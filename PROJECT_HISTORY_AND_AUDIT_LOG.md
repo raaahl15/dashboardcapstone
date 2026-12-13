@@ -293,6 +293,23 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-097] 2026-12-13 WIB — P&ID DME-PID-002 Rev C: inisial BY/CHK'D/APP'D baris revisi A dan B
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM 13 Des. Lanjutan LOG-096, tetap Rev C.
+* **Cadangan**: DXF/PDF/PNG Rev C versi LOG-096 (v3) dan skripnya disalin ke `03_CAD_DWG\_backup\PID_RevC_v3_2026-12-13\` (DXF 1.699.912 B, PDF 305.796 B, PNG 1.310.308 B).
+* **Skrip**: `03_CAD_DWG\_backup\build_pid_RevC_2026-12-13.py` diperbarui. Hanya tabel `REV` yang diubah.
+* **Perubahan**:
+  - Baris revisi A (29-10-26) dan B (04-11-26): kolom BY / CHK'D / APP'D kelompok pertama diubah dari "-" menjadi JN / RG / RG, sama dengan baris C.
+  - CHK'D/APP'D klien tetap kosong.
+  - Tanggal, deskripsi, dan baris lain tidak berubah.
+* **Tidak berubah**: isi gambar lainnya (cek otomatis: 46 tag, HV-101..116 + NRV/ST, 969 entitas sama dengan LOG-096).
+* **Hasil `03_CAD_DWG`** (menimpa Rev C; v3 ada di cadangan):
+  - `DME-PID-002_Draft_PID_Area1_RevC_A3.dxf`: 1.699.932 B, sha256 `70dace4d9d0ec3ef…`.
+  - `.pdf`: 306.103 B, sha256 `6254e4c512cdae2b…`.
+  - `_preview.png`: 1.312.011 B, 4.962 × 3.507 px, 300 dpi, sha256 `95dc6a9c918cc792…`.
+* **Drive `03_CAD_DWG`**: berkas baru `DME-PID-002_RevC_REVIEW_preview_300dpi_v4.png` (`1M5fzC0H0QA_39bMUNYcvKbuHaZ9zlGaP`, 1.312.011 B = lokal). PNG v1–v3 tidak dihapus.
+
+---
+
 ### [LOG-096] 2026-12-13 WIB — P&ID DME-PID-002 Rev C perbaikan kecil: sinyal PDT→PDAH-112, pola garis utilitas, label line 105
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM (disetujui PM 13 Des). Lanjutan LOG-095, tetap Rev C.
 * **Cadangan**: DXF/PDF/PNG Rev C versi LOG-095 (v2) dan skripnya disalin ke `03_CAD_DWG\_backup\PID_RevC_v2_2026-12-13\` (DXF 1.699.715 B, PDF 304.057 B, PNG 1.305.572 B).
