@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T19:30:00+07:00",
-  "updated_by": "Claude Code (LOG-106)",
+  "updated_at": "2026-12-13T22:30:00+07:00",
+  "updated_by": "Claude Code (LOG-107)",
   "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
   "drive": {
     "root": {
@@ -95,7 +95,7 @@
         "url": "https://drive.google.com/file/d/1S-dv9Kd3LiqflQ8Z24luLNXFjftXIK1m/view",
         "folder": "03_CAD_DWG",
         "group": "Gambar Teknik (PFD & P&ID)",
-        "note": "PFD Area 1 Rev E (terkini): T-101 drum bertekanan setelah P-101A/B, oper. 16,7 bar(a), desain 19 barg (FDS §1.1; LOG-105/106)",
+        "note": "PFD Area 1 Rev E (terkini, disetujui PM 13 Des 2026, LOG-107): T-101 drum bertekanan setelah P-101A/B, oper. 16,7 bar(a), desain 19 barg (FDS §1.1; LOG-105/106)",
         "sha256_16": "41e5da8a89eabae7"
       },
       {
@@ -115,7 +115,7 @@
         "url": "https://drive.google.com/file/d/1LI492Fbe5Hc1qduFyZ3iMfND5uonhkBg/view",
         "folder": "03_CAD_DWG",
         "group": "Gambar Teknik (PFD & P&ID)",
-        "note": "Pratinjau PNG 300 dpi PFD Rev E (review; terkini)",
+        "note": "Pratinjau PNG 300 dpi PFD Rev E (terkini); dibagikan siapa saja dengan tautan (pembaca) agar bisa disisipkan sebagai Gambar 3.1 Laporan (LOG-107)",
         "sha256_16": "56b1b4b8741ab954"
       },
       {
@@ -125,7 +125,7 @@
         "url": "https://drive.google.com/file/d/1-hZ80-duQMzVSodKe1Ib5_NEr-iJ3xrV/view",
         "folder": "03_CAD_DWG",
         "group": "Gambar Teknik (PFD & P&ID)",
-        "note": "Draf P&ID Area 1 Rev E (terkini): 57 tag, FIC-101 di S-102, T-101/PSV-102 19 barg, PIC-116 SP 16,7 bar(a) (LOG-105/106)",
+        "note": "Draf P&ID Area 1 Rev E (terkini, disetujui PM 13 Des 2026, LOG-107): 57 tag, FIC-101 di S-102, T-101/PSV-102 19 barg, PIC-116 SP 16,7 bar(a) (LOG-105/106)",
         "sha256_16": "665a838851b9e21b"
       },
       {
@@ -145,8 +145,27 @@
         "url": "https://drive.google.com/file/d/12Rh5u1xGO5d6lFr3wo1dGWS5OwkyqRsz/view",
         "folder": "03_CAD_DWG",
         "group": "Gambar Teknik (PFD & P&ID)",
-        "note": "Pratinjau PNG 300 dpi Draf P&ID Rev E (review; terkini)",
+        "note": "Pratinjau PNG 300 dpi Draf P&ID Rev E (terkini); dibagikan siapa saja dengan tautan (pembaca) agar bisa disisipkan sebagai Gambar A.1 Laporan (LOG-107)",
         "sha256_16": "1c5489a265bf89ac"
+      },
+      {
+        "key": "bfd_dme_bfd_001_png",
+        "title": "DME-BFD-001_Area1_draft.png",
+        "id": "16Fn9Iko-TnwFds4yF0KFfV8OFokUAc_G",
+        "url": "https://drive.google.com/file/d/16Fn9Iko-TnwFds4yF0KFfV8OFokUAc_G/view",
+        "folder": "03_CAD_DWG",
+        "group": "Gambar Teknik (PFD & P&ID)",
+        "note": "BFD pabrik DME dan batas Area 1 (draf, Gambar 3.2 Laporan); dibagikan siapa saja dengan tautan (pembaca) untuk disisipkan (LOG-107)"
+      },
+      {
+        "key": "logo_ugm_laporan_png",
+        "title": "logoUGM_laporan_PSTF1.png",
+        "id": "11Kh141XCdEQhta0X0i8JswDJNG10vw_B",
+        "url": "https://drive.google.com/file/d/11Kh141XCdEQhta0X0i8JswDJNG10vw_B/view",
+        "folder": "06_LIVING_REPORTS_GDOCS",
+        "group": "Template & Library CAD",
+        "note": "Salinan logoUGM.png dari template LaTeX PSTF 1 untuk sampul Laporan (lebar 5 cm); dibagikan siapa saja dengan tautan (pembaca) (LOG-107)",
+        "sha256_16": "be158a703272e932"
       },
       {
         "key": "pfd_dme_pfd_001_revD_png",
@@ -584,8 +603,8 @@
       "target_folder": "06_LIVING_REPORTS_GDOCS",
       "pic": "Altaf Ramadhan Parvez",
       "status": "WIP",
-      "data_status": "REV 0.4.2",
-      "note": "Bab 1.1 Basis Sizing Instrumen (rev 0.4.2, disetujui PM 13 Des 2026); Bab 5-7 oleh AL (WO-024); Tabel 6.2 L/H/HH TT-101 = 240/360/400 C (L 240 disetujui dosen 13 Des 2026, LOG-099); acuan gambar P&ID Rev E (LOG-105/106)"
+      "data_status": "REV 0.5.4",
+      "note": "Rev 0.5.4: konfirmasi Area 3 S-114 15,5 bar(a) dicatat, usulan pompa booster S-114 untuk PSTF 2 (LOG-107). Bab 1.1 Basis Sizing Instrumen (rev 0.4.2, disetujui PM 13 Des 2026); Bab 5-7 oleh AL (WO-024); Tabel 6.2 L/H/HH TT-101 = 240/360/400 C (L 240 disetujui dosen 13 Des 2026, LOG-099); acuan gambar P&ID Rev E (LOG-105/106)"
     },
     {
       "key": "laporan_pstf1",
@@ -641,7 +660,7 @@
       },
       "final_check_before_submission": "Rahul Ghulam Hidayatulloh (PM)",
       "status": "WIP",
-      "data_status": "DRAF G1",
+      "data_status": "DRAF G2",
       "tab_links": [
         {
           "title": "Bagian Depan",

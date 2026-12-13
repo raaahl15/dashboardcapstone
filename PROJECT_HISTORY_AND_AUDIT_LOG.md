@@ -293,6 +293,72 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-107] 2026-12-13 WIB — Persiapan G2: Rev E disetujui PM, gambar tertanam di Laporan, halaman pengesahan, konfirmasi Area 3 S-114 (usulan pompa booster), FDS 0.5.4 dan mirror repo
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM Rahul.
+* **Keputusan PM pada sesi ini**:
+  - PFD DME-PFD-001 Rev E dan Draf P&ID DME-PID-002 Rev E **disetujui PM** (13 Des 2026).
+  - Logbook sudah diajukan ke dosen pembimbing; Lampiran B Laporan dibiarkan sampai logbook berparaf kembali.
+  - Edit manual cockpit (daftar isian LOG-106) ditunda.
+  - S-114: pilihan "catat konfirmasi + usulkan pompa booster" (lihat butir 3).
+* **Batasan**: model DWSIM `DME.dwxmz` dan HMB tidak diubah. `pull:sheets` tidak dijalankan. Tidak ada berkas Drive yang dihapus atau ditimpa.
+* **Cadangan** (scratchpad sesi): mirror FDS, registry .json dan .md sebelum LOG-107. Isi Google Docs tetap dapat dipulihkan dari riwayat versi Docs.
+* **1. Drive dan akses gambar** (izin PM untuk membuka akses publik):
+  - Logo UGM diunggah sebagai berkas baru `logoUGM_laporan_PSTF1.png` (`11Kh141XCdEQhta0X0i8JswDJNG10vw_B`, 514.663 B, folder 06_LIVING_REPORTS_GDOCS). Berkas `logoUGM.png` lama tidak disentuh.
+  - Akses diubah dari terbatas → "siapa saja dengan tautan, pembaca" untuk 4 gambar: logo, PNG PFD Rev E (`1LI492Fbe5Hc1qduFyZ3iMfND5uonhkBg`), BFD draf (`16Fn9Iko-TnwFds4yF0KFfV8OFokUAc_G`), PNG P&ID Rev E (`12Rh5u1xGO5d6lFr3wo1dGWS5OwkyqRsz`). Alasannya: Google Docs `insertInlineImage` hanya menerima URL publik.
+* **2. Laporan PSTF 1** (`1sR0IRYj7mvfL_qnL9qyKI035ig14XihuafEGQR_c62w`):
+
+  | Tab / lokasi | Lama | Baru |
+  | :--- | :--- | :--- |
+  | Bagian Depan, sampul | `[Diisi Rahul: logo UGM lebar 5 cm …]` | Gambar logo UGM, lebar 141,7 pt (5 cm) |
+  | Bagian Depan, Lembar Pengesahan | tanggal `[Diisi Rahul: tanggal]`; `[isi nama Dosen Koordinator]`, `[isi nama Praktisi Industri 1/2]` | Dikosongkan sesuai instruksi PM: garis titik `....................................` |
+  | Bagian Depan, Pakta Integritas | `Yogyakarta, [Diisi Rahul: tanggal]` | `Yogyakarta, ....................................` |
+  | Bagian Depan, NIM | Sampul, pengesahan, pakta dan tabel tanda tangan sudah memuat 5 nama + NIM yang sama dengan daftar PM | Tidak berubah (sudah benar) |
+  | Catatan Penyusunan, NIM | `NIM: [isi]` | `NIM: Rahul 23/519760/TK/57266; Ihsaan 23/520237/TK/57343; Altaf 23/516814/TK/56822; Jonathan 23/520442/TK/57378; Heidi 23/515183/TK/56608` |
+  | Bab 3, Gambar 3.1 | `[Sisipkan gambar PFD Rev E …]` | Gambar PNG PFD Rev E, lebar 396 pt |
+  | Bab 3, Gambar 3.2 | `[Sisipkan gambar DME-BFD-001_Area1_draft.png …]` | Gambar BFD draf, lebar 396 pt |
+  | Lampiran A, Gambar A.1 | `[Sisipkan plot P&ID Rev E …]` | Gambar PNG P&ID Rev E, lebar 396 pt (lebar teks A4; plot A3 penuh dimasukkan dari PDF saat finalisasi LaTeX) |
+  | Lampiran B | `[Rekap 12 baris logbook …]` | Tidak berubah (logbook masih di dosen) |
+  | Bab 2, antarmuka | "Area 3 perlu mengirim S-114 … 16,9 bar(a) [TBD sebelum G2: konfirmasi firma Area 3]" | Konfirmasi Area 3 dicatat; kekurangan sekitar 1,4 bar; usulan pompa booster `[TBD PSTF 2: sizing pompa, tag, dan revisi P&ID]` |
+  | Bab 2, 2.7 Butir Terbuka | "Yang harus ditutup … konfirmasi tekanan kirim S-114 … dengan firma Area 3." | Butir sebelum G2 dinyatakan ditutup 13 Des 2026; booster dirancang di PSTF 2 |
+  | Bab 2, pembuka | "FDS-IC-DME-2026-001 Rev 0.5.2" | "Rev 0.5.4" |
+  | Bab 3, 3.3 alur P&ID | "tekanan masuk S-114 minimal sekitar 16,9 bar(a) masih harus disepakati … sebelum G2" | "pompa booster daur ulang pada S-114 (… 15,5 bar(a), kurang sekitar 1,4 bar …) belum digambar"; kalimat penutup ditambah "pompa booster S-114" |
+  | Bab 3, batas Area 1 (BFD) | "Tekanan masuk S-114 … masih [TBD sebelum G2]" | Konfirmasi Area 3 15,5 bar(a) dan 25,3 °C; booster diusulkan untuk PSTF 2 |
+  | Bab 4, 4.1 CAPEX I&C | "Master Instrument Index Rev D (57 tag," | "Master Instrument Index Rev D yang selaras dengan P&ID Rev E (57 tag," |
+  | Bab 4, judul Tabel 4.1 | "(bottom-up dari Instrument Index Rev D)" | "(bottom-up dari Instrument Index Rev D, P&ID Rev E)" |
+  | Bab 4, CAPEX Area 1 | — | Ditambah: CAPEX belum memuat pompa booster S-114; biaya dihitung bersama sizing pompa di PSTF 2 |
+
+  - Rujukan "Rev B/C/D" lain di Laporan (Tabel 1.1, Tabel 1.10 TBD-07, 3.1.1, Tabel 3.3, Tabel 3.10, Bab 4 payback) dibiarkan karena berupa riwayat keputusan yang benar.
+  - Pemeriksaan ulang `read_doc`: 4 gambar tertanam (`contentUri` ada, rasio aspek terjaga), placeholder tanggal/nama sudah jadi garis titik, tidak ada lagi butir berlabel `[TBD sebelum G2]` atau teks "16,9 bar(a) … sebelum G2" di Laporan. Kalimat definisi label di pembuka Bab 2 diubah: "sedangkan [TBD sebelum G2] menandai butir yang masih harus ditutup tim sebelum Evaluasi PSTF 1." → "sedangkan label [TBD sebelum G2] dipakai untuk butir yang harus ditutup tim sebelum Evaluasi PSTF 1; per 13 Des 2026 tidak ada lagi butir dengan label ini." Daftar isi otomatis dan nomor halaman tetap tugas manual PM (API Docs tidak bisa menyisipkan daftar isi).
+  - Tidak ada "isi lama" Bab 2–4 lagi di tab Bab 1 (sudah bersih). URS-015/025 sudah memuat T-101 bertekanan 16,7 bar(a), PT-106 0–25 bar(a) dan PSV-102 19 barg: butir terbuka LOG-103 ini sudah selesai sebelumnya.
+* **3. S-114 (konfirmasi Area 3)**:
+  - Data dari PM: 1.550 kPa, 25,3345 °C, 2.234,73 kg/jam, 69,3042 kmol/jam, 2,83998 m³/jam. Nilai ini sama dengan HMB DWSIM S-114 (15,5 bar(a), 25 °C, 2.234,73 kg/jam).
+  - Syarat FDS §1.1: S-114 tiba minimal sekitar 16,9 bar(a), karena T-101 dioperasikan sekitar 16,7 bar(a). Selisihnya sekitar 1,4 bar (1.550 kPa dibaca sebagai absolut, sama dengan konvensi HMB). Bila 1.550 kPa ternyata gauge (16,5 bar(a)), tetap kurang sekitar 0,4 bar.
+  - Keputusan PM: catat konfirmasi dan usulkan pompa booster daur ulang pada S-114 di sisi Area 1. Sizing pompa, tag, P&ID Rev F dan CAPEX dikerjakan di PSTF 2. Gambar dan angka Rev E tidak berubah.
+* **4. FDS master** (`1PFiIfHzHZzQxRegLekQ-NUGTXEvloy-lQOi0O3T34wg`), Rev 0.5.3 → **0.5.4**:
+  - Bab 1 (antarmuka), Bab 1.1 (asumsi hidraulik), Bab 4 (antarmuka Area 3): konfirmasi Area 3 dan usulan booster.
+  - Bab 8 butir 8: status Rev 0.5.4, tidak ada lagi butir `[TBD sebelum G2]`.
+  - Bab 9: baris log revisi 0.5.4 ditambahkan.
+* **5. Repo**:
+  - `06_COLLABORATIVE_WORKSPACE/mirrors/FDS-IC-DME-2026-001.md` dibangun ulang penuh dari master Rev 0.5.4 lewat `read_doc` dan konverter doc2md sederhana di scratchpad. Mirror lama berbasis Rev 0.4.1 (+ Bab 6.2 LOG-100) dan belum memuat §1.1. Kini 244 baris, termasuk §1.1, Tabel 2.1 dan Bab 5–9.
+  - `google_workspace_registry.json` (`updated_at` 22:30, `updated_by` LOG-107):
+    - Note PDF PFD/P&ID Rev E: "terkini" → "terkini, disetujui PM 13 Des 2026".
+    - Note PNG Rev E: ditambah keterangan akses tautan.
+    - Entri baru: `bfd_dme_bfd_001_png` dan `logo_ugm_laporan_png`.
+    - FDS `data_status` REV 0.4.2 → REV 0.5.4.
+    - Laporan `data_status` DRAF G1 → DRAF G2.
+  - `google_workspace_registry.md`: rev 1.1 dengan paragraf Rev E disetujui PM.
+  - `tools/validate_tags.py`: mirror baru memuat rujukan "ASME VIII-1 UG-27" sehingga terbaca sebagai tag liar (1 ERROR). `NOT_TAGS` ditambah `"UG"` (paragraf ASME, bukan tag). Hasil validasi: sebelumnya 0 ERROR / 0 WARNING (mirror lama), setelah mirror baru 1 ERROR / 2 WARNING, setelah perbaikan **0 ERROR / 2 WARNING**. `pytest tools/test_validate_tags.py`: 9 passed.
+  - Dua WARNING `LOOP_FUNCTION_NOT_LISTED` adalah temuan nyata: alarm **LAH-105** (75 %) dan **TAL-104** (240 °C) yang ditetapkan di FDS Rev 0.5.1 belum menjadi tag sendiri di Master Instrument Index (57 tag). Ini belum diubah karena akan mengubah jumlah tag di Index, P&ID dan Laporan. Keputusan diserahkan ke PM.
+  - IO_List di Sheets diperiksa: tab ini rumus `FILTER` dari Instrument_Index sehingga sudah otomatis mengikuti Index 57 tag (AI 14, AO 9, DI 3, DO 3, total 29). Tidak ada yang perlu diubah; catatan "IO_List masih Rev C" di LOG-103 sudah tidak berlaku.
+* **Tetap terbuka**:
+  - Lampiran B logbook berparaf, menunggu dosen.
+  - Edit manual cockpit (LOG-106), ditunda PM.
+  - Daftar isi otomatis dan nomor halaman Laporan, manual oleh PM.
+  - Laporan ke dosen soal Rev E.
+  - PSTF 2: pompa booster S-114, ukuran PSV-101 dan PV-116A/B, HAZOP/LOPA.
+
+---
+
 ### [LOG-106] 2026-12-13 WIB — Rujukan dirapikan ke Rev E: PDF/DXF Rev E di Drive, registry (Rev A–D arsip, WO-031 240/360/400 °C), daftar isian cockpit manual
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM Rahul.
 * **Batasan**: `pull:sheets` tidak dijalankan. Model DWSIM tidak diubah. Tidak ada berkas Drive yang dihapus atau ditimpa.
