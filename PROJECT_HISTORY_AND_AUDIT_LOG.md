@@ -293,6 +293,34 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-099] 2026-12-13 WIB — Batas alarm L R-101 (TAL-101) diturunkan 250 → 240 °C, disetujui dosen PSTF 1 (rujukan WO-031)
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM.
+* **Keputusan** (dilaporkan PM): Pak Thomas Oka Pratama (dosen PSTF 1) menyetujui pada 13 Des 2026 bahwa batas alarm L suhu bed R-101 diturunkan dari 250 °C ke 240 °C. H dan HH tetap.
+  - Alasan: L 250 °C sama dengan SP TIC-101 (250 °C), sehingga alarm aktif saat operasi normal. Ini melanggar prinsip ISA-18.2, karena alarm hanya untuk kondisi abnormal yang perlu tindakan operator.
+  - Keputusan ini mengubah sebagian LOG-086 (WO-031, diterima Bimbingan 8: 250/360/400) dan menutup catatan LOG-076 bahwa L sama dengan setpoint.
+
+  | Tag | Lama (LOG-086, Bimbingan 8) | Baru (13 Des 2026) |
+  | :--- | ---: | ---: |
+  | TAL-101 (L) | 250 °C | **240 °C** |
+  | TAH-101 (H) | 360 °C | 360 °C (tetap) |
+  | TAHH-101 (HH) | 400 °C | 400 °C (tetap) |
+
+* **Drive** (sudah diperbarui PM, tidak disentuh agent): Instrument Index (TT-101, TAL-101), FDS 6.2, Laporan URS-012, dan TBD-04.
+* **P&ID DME-PID-002 Rev C (lokal `03_CAD_DWG`, tidak diunggah ke Drive)**:
+  - Cadangan v4 (LOG-097) dan skripnya ada di `03_CAD_DWG\_backup\PID_RevC_v4_2026-12-13\`.
+  - Hanya angka L yang diubah, di tiga teks: marker vertikal "L 240 / H 360 / HH 400 C", Note D "TAL 240 C / TAH 360 C / TAHH 400 C", dan ringkasan loop 101 "R-101, 240/360/400 C".
+  - Diff DXF terhadap v4: hanya tiga teks tersebut yang berbeda, geometri sama, 969 entitas, 46 tag utuh.
+  - Note D tetap berbunyi "(WO-031, ACCEPTED BIMBINGAN 8)" sesuai instruksi "ubah hanya angka L".
+  - Hasil: DXF 1.699.932 B (sha256 `691a3867d894bd29…`); PDF 306.046 B (`bf39fac1b196d5bf…`); PNG 300 dpi 1.311.963 B (`dd9f5087774959fb…`).
+  - Skrip `_backup\build_pid_RevC_2026-12-13.py` diperbarui.
+* **Hal terbuka**:
+  - [ ] Berkas repo yang masih menulis 250 untuk alarm L R-101 (tidak diubah di LOG ini): `04_INSTRUMENTATION_ISA20/Master_Instrument_Index_DME.csv/.md`, `05_SAFETY_AND_CONTROL/Master_Alarm_Database_ISA182.csv/.md`, `06_COLLABORATIVE_WORKSPACE/mirrors/FDS-IC-DME-2026-001.md`, `07_FINAL_DELIVERABLES/reports/laporan_pstf1/BAB1_Konseptualisasi_Sistem.md`. Logbook W13/W14 adalah catatan historis dan tidak perlu diubah.
+  - [ ] Teks Note D di P&ID ("ACCEPTED BIMBINGAN 8") dapat ditambah rujukan persetujuan 13-12-26 bila PM menghendaki.
+  - [ ] Unggah PNG review P&ID ke Drive setelah PM memberi izin.
+  - [ ] Bukti persetujuan dosen (MoM/paraf) disimpan ke `08_WORK_ORDERS_EVIDENCE`.
+
+---
+
 ### [LOG-098] 2026-12-13 WIB — Hitung ulang loop 101 (FE/FT/FIC/FV-101) ke laju umpan PFD Rev C (S-103, 10.553,2 kg/h)
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM. Menutup hal terbuka LOG-094 tentang dasar dP FE-101 dan SP FIC-101.
 * **Dasar**:
