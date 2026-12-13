@@ -310,8 +310,9 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
   - 21 teks blok judul yang dirapikan berada di dalam kolomnya.
   - Cek visual zoom per bagian.
 * **Hasil** (`03_CAD_DWG`, menimpa Rev B lama): DXF 1,62 MB (sebelumnya 6,46 MB), PDF 392 KB, PNG preview 68 KB. REV tetap B, tanggal baris B tetap 26-11-26.
+* **Drive (atas instruksi PM, 13-12-26)**: hanya PNG preview baru diunggah ke `03_CAD_DWG` sebagai berkas baru **`DME-PFD-001_RevB_rapi_REVIEW_preview.png`** (`1gb41wenUSZeTLXsoYkuVQ3uJ-U--rDmE`, 67.777 B, SHA-256 sama dengan berkas lokal). Berkas Rev B lama di Drive tidak ditimpa atau dihapus; PDF dan DXF belum diunggah.
 * **Belum selesai**:
-  - [ ] PM cek PDF/PNG; setelah disetujui, agen mengunggah ke Drive `03_CAD_DWG` (ganti berkas Rev B: PDF `1Y-ymGil…`, PNG `1f1O5B41…`, DXF `1RXFA-pq…`).
+  - [ ] PM review PNG `…_REVIEW_preview.png`; setelah disetujui, PDF dan DXF baru diunggah (keputusan ganti/arsip berkas Rev B lama: PDF `1Y-ymGil…`, PNG `1f1O5B41…`, DXF `1RXFA-pq…` di tangan PM).
   - [ ] Judul baris HMB "LINE NUMBER (CLASS/INSUL. TBC)" sengaja tidak diubah (tabel HMB); perlu diselaraskan dengan Note H jika PM setuju.
   - [ ] Tindak lanjut LOG-089 tetap berlaku (Gambar 3.1, tag_map, Bab 1/3/4, P&ID Rev C).
 
