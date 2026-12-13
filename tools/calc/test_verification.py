@@ -136,8 +136,11 @@ def test_orifice_gagal_bila_beta_di_luar_batas(tmp_path, hmb):
 def test_npv_contoh_buku_teks(tmp_path, hmb):
     doc = {"tag": "NPV-EX", "calculator": "npv", "inputs": {
         "capex": v(1000, "USD"), "opex": v(0, "USD"), "revenue": v(500, "USD"), "rate": v(10.0, "%"),
-        "life": v(3, "tahun"), "hurdle": v(10.0, "%"), "payback_target": v(5.0, "tahun")}}
+        "life": v(3, "tahun"), "hurdle": v(10.0, "%")}}
     res = npv.run(write_yaml(tmp_path, "npv.yaml", doc), hmb)
+    # payback hanya informasi (LOG-104): tidak ada baris CEK payback
+    assert not any(r[1] == "CEK" and "Payback" in r[2] for r in res.rows)
+    assert res.passed is True
     assert val(res, "Net Present Value") == pytest.approx(500 * (1 / 1.1 + 1 / 1.1**2 + 1 / 1.1**3) - 1000, abs=0.01)  # 243,43
     irr = val(res, "Internal Rate of Return") / 100
     assert sum(c / (1 + irr) ** t for t, c in enumerate([-1000, 500, 500, 500])) == pytest.approx(0, abs=1e-3)

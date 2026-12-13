@@ -12,4 +12,3 @@ inputs:
   rate:    {value: 10.0, unit: "%", label: Suku bunga diskonto, source: "BI-Rate 5,75 % (RDG BI 20-21 Okt 2026) + premi risiko 4,25 %", status: ASUMSI}
   life:    {value: 20, unit: tahun, label: Umur ekonomi, source: "Towler & Sinnott (umur pabrik kimia tipikal)", status: ASUMSI}
   hurdle:  {value: 10.0, unit: "%", label: Batas IRR minimum, source: "Sama dengan suku bunga diskonto (BI-Rate 5,75 % + premi 4,25 %)", status: ASUMSI}
-  payback_target: {value: 5.0, unit: tahun, label: Target payback, source: "Kriteria umum industri kimia (< 5 tahun)", status: ASUMSI}

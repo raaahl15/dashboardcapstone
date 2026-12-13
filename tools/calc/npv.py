@@ -13,8 +13,9 @@ from common import Result, check, load_inputs, start_result
 REQUIRED = {
     "capex": "CAPEX", "opex": "OPEX per tahun", "revenue": "Pendapatan/penghematan per tahun",
     "rate": "Suku bunga diskonto", "life": "Umur ekonomi", "hurdle": "Batas IRR minimum",
-    "payback_target": "Target payback",
 }
+# Payback (sederhana & terdiskonto) hanya informasi, tanpa target PASS/FAIL: RFP dan Panduan PSTF tidak
+# menetapkan batas payback (keputusan PM 13 Des 2026, LOG-104).
 
 
 def cash_flows(capex: float, opex: float, revenue: float, life: int) -> list[float]:
@@ -47,11 +48,11 @@ def run(path, hmb) -> Result:
     res.add("HASIL", "Arus kas bersih tahunan", "CF", net, p["capex"].unit + "/tahun", "pendapatan - OPEX", s)
     res.add("HASIL", "Net Present Value", "NPV", npv, p["capex"].unit, f"sum CF_t/(1+i)^t, t=0..{life}", s)
     res.add("HASIL", "Internal Rate of Return", "IRR", irr * 100, "%", "NPV(IRR) = 0", s)
-    res.add("HASIL", "Payback sederhana", "PBP", pb if pb is not None else "tidak tercapai", "tahun", "CAPEX / CF", s)
-    res.add("HASIL", "Payback terdiskonto", "DPBP", dpb if dpb is not None else "tidak tercapai", "tahun", "kumulatif PV = 0", s)
+    res.add("HASIL", "Payback sederhana", "PBP", pb if pb is not None else "tidak tercapai", "tahun",
+            "CAPEX / CF; informasi, tanpa target (RFP/Panduan tidak menetapkan batas)", s)
+    res.add("HASIL", "Payback terdiskonto", "DPBP", dpb if dpb is not None else "tidak tercapai", "tahun",
+            "kumulatif PV = 0; informasi, tanpa target", s)
     check(res, "NPV > 0", npv > 0, f"NPV = {npv:,.0f}", "kriteria kelayakan")
     check(res, "IRR > batas minimum", irr * 100 > p["hurdle"].value, f"IRR = {irr*100:.2f} % vs {p['hurdle'].value} %", "kriteria kelayakan")
-    check(res, "Payback < target", pb is not None and pb < p["payback_target"].value,
-          f"PBP = {pb if pb is None else round(pb, 2)} vs {p['payback_target'].value} tahun", "kriteria kelayakan")
     res.add("KESIMPULAN", "Hasil", "", "PASS" if res.passed else "FAIL", "", "Kelayakan bergantung pada status input", s)
     return res

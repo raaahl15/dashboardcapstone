@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T07:32:12.117Z",
+ "generated_at": "2026-12-13T09:15:10.048Z",
  "calculators": [
   {
    "file": "CALC_API520_PSV.csv",
@@ -3851,7 +3851,7 @@
     {
      "tag": "NPV-001",
      "description": "Kelayakan Area 1 - porsi margin penjualan DME (alpha = 1/3) vs CAPEX Area 1 (faktorial + I&C bottom-up)",
-     "result": "FAIL",
+     "result": "PASS",
      "data_status": "ASUMSI",
      "rows": [
       {
@@ -3918,15 +3918,6 @@
        "status": "ASUMSI"
       },
       {
-       "section": "INPUT",
-       "parameter": "Target payback",
-       "symbol": "",
-       "value": "5",
-       "unit": "tahun",
-       "source": "Kriteria umum industri kimia (< 5 tahun)",
-       "status": "ASUMSI"
-      },
-      {
        "section": "HASIL",
        "parameter": "Arus kas bersih tahunan",
        "symbol": "CF",
@@ -3959,7 +3950,7 @@
        "symbol": "PBP",
        "value": "5.17658",
        "unit": "tahun",
-       "source": "CAPEX / CF",
+       "source": "CAPEX / CF; informasi, tanpa target (RFP/Panduan tidak menetapkan batas)",
        "status": "ASUMSI"
       },
       {
@@ -3968,7 +3959,7 @@
        "symbol": "DPBP",
        "value": "7.66058",
        "unit": "tahun",
-       "source": "kumulatif PV = 0",
+       "source": "kumulatif PV = 0; informasi, tanpa target",
        "status": "ASUMSI"
       },
       {
@@ -3990,19 +3981,10 @@
        "status": "ASUMSI"
       },
       {
-       "section": "CEK",
-       "parameter": "Payback < target",
-       "symbol": "",
-       "value": "FAIL",
-       "unit": "",
-       "source": "PBP = 5.18 vs 5.0 tahun [kriteria kelayakan]",
-       "status": "ASUMSI"
-      },
-      {
        "section": "KESIMPULAN",
        "parameter": "Hasil",
        "symbol": "",
-       "value": "FAIL",
+       "value": "PASS",
        "unit": "",
        "source": "Kelayakan bergantung pada status input",
        "status": "ASUMSI"

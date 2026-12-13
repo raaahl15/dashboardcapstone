@@ -46,7 +46,7 @@ tags: ["Bab 4", "CAPEX", "OPEX", "I&C", "NPV", "IRR", "Sensitivitas", "WO-027"]
 | Harga DME untuk NPV = 0 | 550 USD/t, dasar 560 (549) |
 | Skenario harga Q3 2026 (DME 570, metanol 480) | NPV −27,6 juta USD (−27,4) |
 
-Perubahan Rev D (P&ID Rev D disetujui PM 13 Des 2026): T-101 bejana tekan desain 17 barg (D 1,4 m × L 2,8 m, t 14 mm, ±2.000 kg; sebelumnya drum atmosferik ±1.500 kg), P-101A/B 2 unit, + PT-116, PV-116A/B, PI-108A/B, HS/YL-115A/B (I/O), LV-105 pindah ke kelompok ≤ 2" (line 2" S-103, Kv 14,8; FV-101 Kv 11,7). Payback 5,2 tahun kini sedikit di atas target 5 tahun.
+Perubahan Rev D (P&ID Rev D disetujui PM 13 Des 2026): T-101 bejana tekan desain 17 barg (D 1,4 m × L 2,8 m, t 14 mm, ±2.000 kg; sebelumnya drum atmosferik ±1.500 kg), P-101A/B 2 unit, + PT-116, PV-116A/B, PI-108A/B, HS/YL-115A/B (I/O), LV-105 pindah ke kelompok ≤ 2" (line 2" S-103, Kv 14,8; FV-101 Kv 11,7). Payback 5,2 tahun dilaporkan sebagai informasi (RFP dan Panduan tidak menetapkan batas); naik dari 4,7 tahun pada Rev C karena P-101B dan T-101 bejana tekan 17 barg.
 
 Kesimpulan: **layak bersyarat**; risiko dominan adalah selisih harga DME–metanol, bukan suku bunga atau biaya I&C.
 

@@ -6,13 +6,11 @@ NPV-001,INPUT,Porsi Area 1 atas margin penjualan DME per tahun,,1697194,USD,alph
 NPV-001,INPUT,Suku bunga diskonto,,10,%,"BI-Rate 5,75 % (RDG BI 20-21 Okt 2026) + premi risiko 4,25 %",ASUMSI
 NPV-001,INPUT,Umur ekonomi,,20,tahun,Towler & Sinnott (umur pabrik kimia tipikal),ASUMSI
 NPV-001,INPUT,Batas IRR minimum,,10,%,"Sama dengan suku bunga diskonto (BI-Rate 5,75 % + premi 4,25 %)",ASUMSI
-NPV-001,INPUT,Target payback,,5,tahun,Kriteria umum industri kimia (< 5 tahun),ASUMSI
 NPV-001,HASIL,Arus kas bersih tahunan,CF,392574,USD/tahun,pendapatan - OPEX,ASUMSI
 NPV-001,HASIL,Net Present Value,NPV,1310012,USD,"sum CF_t/(1+i)^t, t=0..20",ASUMSI
 NPV-001,HASIL,Internal Rate of Return,IRR,18.6902,%,NPV(IRR) = 0,ASUMSI
-NPV-001,HASIL,Payback sederhana,PBP,5.17658,tahun,CAPEX / CF,ASUMSI
-NPV-001,HASIL,Payback terdiskonto,DPBP,7.66058,tahun,kumulatif PV = 0,ASUMSI
+NPV-001,HASIL,Payback sederhana,PBP,5.17658,tahun,"CAPEX / CF; informasi, tanpa target (RFP/Panduan tidak menetapkan batas)",ASUMSI
+NPV-001,HASIL,Payback terdiskonto,DPBP,7.66058,tahun,"kumulatif PV = 0; informasi, tanpa target",ASUMSI
 NPV-001,CEK,NPV > 0,,PASS,,"NPV = 1,310,012 [kriteria kelayakan]",ASUMSI
 NPV-001,CEK,IRR > batas minimum,,PASS,,IRR = 18.69 % vs 10.0 % [kriteria kelayakan],ASUMSI
-NPV-001,CEK,Payback < target,,FAIL,,PBP = 5.18 vs 5.0 tahun [kriteria kelayakan],ASUMSI
-NPV-001,KESIMPULAN,Hasil,,FAIL,,Kelayakan bergantung pada status input,ASUMSI
+NPV-001,KESIMPULAN,Hasil,,PASS,,Kelayakan bergantung pada status input,ASUMSI

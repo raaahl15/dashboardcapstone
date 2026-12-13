@@ -293,6 +293,32 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-104] 2026-12-13 WIB — Target payback < 5 tahun dihapus; payback hanya informasi (keputusan PM)
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas keputusan PM Rahul 13 Des 2026.
+* **Dasar**: RFP dan Panduan PSTF tidak menetapkan batas payback. Target 5 tahun adalah asumsi tim tanpa sumber.
+  - Laporan PSTF 1 Bab 4 (Tabel 4.6 dan paragrafnya) sudah diubah PM di Drive dan tidak disentuh agent.
+  - Model DWSIM tidak diubah. Tidak ada file Drive yang diubah.
+* **Cadangan**: `tools\out\backup_LOG-104_2026-12-13\` (npv.py, test_verification.py, NPV-001.yaml, CALC_TeknoEkonomi_NPV csv/md, CALC_Bab4 md, calc_results.json).
+* **Nilai lama → baru**:
+
+  | Item | Lama | Baru |
+  | :--- | :--- | :--- |
+  | `inputs/NPV-001.yaml` `payback_target` | 5.0 tahun, "Kriteria umum industri kimia (< 5 tahun)", ASUMSI | dihapus |
+  | `tools/calc/npv.py` input wajib | termasuk `payback_target` | tidak lagi |
+  | `npv.py` cek "Payback < target" | PASS/FAIL (NPV-001: FAIL, PBP 5,18 vs 5,0) | dihapus. PBP 5,18 th dan DPBP 7,66 th tetap dihitung, dengan basis "informasi, tanpa target" |
+  | CSV NPV-001 KESIMPULAN | FAIL | PASS (NPV > 0 dan IRR 18,69 % > 10 %) |
+  | `test_verification.py` NPV | input contoh memuat `payback_target` 5,0 | input dihapus. Ditambah assert: tidak ada baris CEK payback dan `res.passed` True |
+  | `CALC_Bab4_Ekonomi_Area1.md` | "Payback 5,2 tahun kini sedikit di atas target 5 tahun." | "Payback 5,2 tahun dilaporkan sebagai informasi (RFP dan Panduan tidak menetapkan batas); naik dari 4,7 tahun pada Rev C karena P-101B dan T-101 bejana tekan 17 barg." |
+  | `CALC_TeknoEkonomi_NPV.md` | "cek payback < 5 tahun kini FAIL" | "payback dilaporkan sebagai informasi, tanpa target" |
+
+* **Diregenerasi**:
+  - `npm run calc` menghasilkan `CALC_TeknoEkonomi_NPV.csv` (baris INPUT Target payback dan CEK payback hilang).
+  - `node tools/build_manifest.js` menghasilkan `calc_results.json`, `health.json` dan `library_manifest.json`.
+  - pytest tools/calc: 26 lulus.
+* **Status**: selesai. Catatan payback di LOG-103 dibiarkan apa adanya sebagai riwayat.
+
+---
+
 ### [LOG-103] 2026-12-13 WIB — Rev D disetujui PM: Laporan (Tabel 1.1, TBD-07, Bab 4), FDS, Sheets Instrument Index, CAPEX Bab 4 disamakan
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM Rahul.
 * **Dasar**: PM menyetujui PFD Rev D dan P&ID Rev D v2 (opsi B), lalu meminta daftar yang ditahan di LOG-102 dikerjakan.
