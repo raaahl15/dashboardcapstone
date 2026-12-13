@@ -293,6 +293,30 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-096] 2026-12-13 WIB — P&ID DME-PID-002 Rev C perbaikan kecil: sinyal PDT→PDAH-112, pola garis utilitas, label line 105
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM (disetujui PM 13 Des). Lanjutan LOG-095, tetap Rev C.
+* **Cadangan**: DXF/PDF/PNG Rev C versi LOG-095 (v2) dan skripnya disalin ke `03_CAD_DWG\_backup\PID_RevC_v2_2026-12-13\` (DXF 1.699.715 B, PDF 304.057 B, PNG 1.305.572 B).
+* **Skrip**: `03_CAD_DWG\_backup\build_pid_RevC_2026-12-13.py` diperbarui.
+* **Perubahan**:
+  1. **PDAH-112**:
+     - Ditambah garis sinyal listrik (ISA_ELECTRIC) dari PDT-112 ke PDAH-112.
+     - PDAH-112 dinaikkan 3 mm (y 185,4 → 188,4). Tujuannya supaya ruas sinyal 4 mm tampak putus-putus; dengan celah 1 mm garisnya akan tampak pejal.
+  2. **Garis utilitas**:
+     - Ruas MP steam R-101 → HV-111/PV-111/HV-112 ternyata sudah di layer `16_UTILITY_LINES`. Ruas itu tampak menerus karena pola 6,0/1,5 lebih panjang dari ruasnya (13 mm).
+     - Pola `PID_UTIL` diperpendek: 6,0/1,5 → 0,8/0,6 (strip pendek), tetap lineweight 0,35. Sinyal tetap `ISA_ELECTRIC` 2,0/1,0, lineweight 0,18, jadi beda panjang strip dan tebalnya.
+     - Ruas pendek antar katup (sekitar 2,1 mm) pada hot oil return, CWR, steam, dan BFW sekarang tampak putus-putus.
+     - Contoh di legend ikut berubah karena memakai linetype yang sama.
+  3. **Label line 105** `6"-EFF-10-1005-S3A-IH` digeser dari x 298 ke x 284, menjauhi belah ketupat 105.
+* **Tidak berubah**: topologi, nomor line, tabel stream, 46 tag (cek otomatis: 0 hilang/lebih/ganda), katup HV-101..116 / NRV-101/102 / ST-101, alarm 250/360/400 C, baris revisi C, SHEETS 1 OF 1.
+* **Hasil `03_CAD_DWG`** (menimpa Rev C; versi v2 ada di cadangan):
+  - `DME-PID-002_Draft_PID_Area1_RevC_A3.dxf`: 1.699.912 B, 969 entitas, sha256 `a020e9f7d7f746d6…`.
+  - `.pdf`: 305.796 B, sha256 `d59ad110c307356f…`.
+  - `_preview.png`: 1.310.308 B, 4.962 × 3.507 px, 300 dpi, sha256 `299214d040aced77…`.
+* **Drive `03_CAD_DWG`**: berkas baru `DME-PID-002_RevC_REVIEW_preview_300dpi_v3.png` (`1rn_zcc_j0gDjX80i9Jbd2RD8Z0q7AP4g`, 1.310.308 B = lokal). PNG v1 dan v2 tidak dihapus.
+* **Hal terbuka**: sama seperti LOG-094.
+
+---
+
 ### [LOG-095] 2026-12-13 WIB — P&ID DME-PID-002 Rev C lanjutan: katup tangan (HV/NRV/ST), SHEETS 1 OF 1, rute sinyal TT-109, linetype utilitas vs sinyal
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM (disetujui PM 13 Des). Lanjutan LOG-094, tetap Rev C (file Rev C diperbarui, bukan revisi baru).
 * **Cadangan**: DXF/PDF/PNG Rev C versi LOG-094 dan skrip lama disalin ke `03_CAD_DWG\_backup\PID_RevC_sebelum-katup_2026-12-13\` (DXF 1.669.574 B, PDF 297.727 B, PNG 1.239.706 B).
