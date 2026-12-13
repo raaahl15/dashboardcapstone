@@ -293,6 +293,80 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-102] 2026-12-13 WIB — Rev D lanjutan: FIC-101 opsi B (S-102), LV-105 ke S-103, sizing loop 101/105 ulang, repo dibawa ke Rev D
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas keputusan PM Rahul 13 Des 2026 (opsi B).
+* **Dasar keputusan**:
+  - RFP §2.1: "Flow Controller (FC) pada pompa umpan PUMP-01".
+  - Di DWSIM hanya S-01 yang ditetapkan: 261,65 kmol/h = 8.321,3 kg/h.
+  - Model DWSIM `DME.dwxmz` tidak diubah.
+* **Cadangan**:
+  - P&ID Rev D versi opsi A: `03_CAD_DWG\_backup\RevD_v1_2026-12-13\` (semua berkas `*_RevD_A3*` dan kedua skrip).
+  - Berkas repo sebelum diubah: `tools\out\backup_LOG-102_2026-12-13\` (FE/FV yaml, CALC csv/md, Index csv/md, tag_map csv/md).
+* **Sizing loop 101 (FE/FT/FIC/FV-101), nilai lama (LOG-098) → baru** (`tools/calc/run_all.py`):
+
+  | Item | LOG-098 (S-103) | LOG-102 (S-102) |
+  | :--- | :--- | :--- |
+  | Basis aliran | 10.553,2 kg/h | 8.321,3 kg/h |
+  | FE-101 bore d / β | 30,28 mm / 0,577 | 27,21 mm / 0,518 |
+  | FE-101 C / Re_D | 0,6106 / 129.807 | 0,6087 / 101.784 |
+  | FE-101 kecepatan / rugi permanen | 1,71 m/s / 16,3 kPa | 1,35 m/s / 17,8 kPa |
+  | FE-101 ΔP @ normal | 25 kPa | 25 kPa |
+  | FE-101 aliran & ΔP maks. | 13.191,5 kg/h; 39,1 kPa | 10.401,6 kg/h; 39,1 kPa (94,6 % span) |
+  | Range FT/FIC-101 | 0–14.000 kg/h = 0–44,1 kPa | 0–11.000 kg/h = 0–43,8 kPa |
+  | Aliran normal, % span | 75,4 % | 75,6 % |
+  | FV-101 Kv normal / maks. | 11,87 / 14,84 | 9,36 / 11,70 (Cv 10,8 / 13,5) |
+  | Letak | S-103 (T-101 → E-101) | S-102 (discharge P-101A/B → T-101) |
+
+* **Sizing LV-105 (baru, `inputs/LV-105.yaml`)**:
+  - Letak lama → baru: S-102 → S-103 (line 1003).
+  - Basis 10.553,2 kg/h, ΔP 1,0 bar.
+  - Kv 11,87 normal / 14,84 maks. (Cv 13,7 / 17,2). Semua cek PASS.
+* **P&ID DME-PID-002 Rev D, versi opsi B**:
+  - FE-101, FT-101, FIC-101 dan FV-101 dipindah ke S-102. FV-101 dipasang di riser x120 dengan HV-105 dan HV-106.
+  - LV-105 dipindah ke S-103 dengan HV-101 dan HV-102. LT-105 kini mengambil tapping dari bawah T-101; LIC-105 dan LAL-105 ada di atas S-103.
+  - Kaskade TIC-101 → SP FIC-101 dirutekan ulang.
+  - Note B dan C diubah. Note M diganti dengan keputusan opsi B.
+  - Ringkasan loop: 101 → "S-102, P-101A/B DISCH."; 105 → "T-101 / S-103".
+  - Deskripsi rev D ditambah ", FIC-101 ON S-102".
+  - Tetap 57 tag, dan penomoran HV tidak berubah.
+  - Skrip: `_backup\build_pid_RevD_2026-12-13.py`.
+  - **PFD tidak berubah**, karena PFD tidak memuat I&C.
+* **Drive** (03_CAD_DWG, file baru, tidak menimpa):
+  - Diunggah `DME-PID-002_RevD_REVIEW_preview_300dpi_v2.png` (id `1YvvDfLaR92CgMPYmaSnlwE8YvwF8kRk8`).
+  - PDF dan DXF tidak diunggah.
+* **FDS** (Google Docs master dan mirror `06_COLLABORATIVE_WORKSPACE/mirrors/FDS-IC-DME-2026-001.md`):
+  - Kalimat slave controller lama: "...pada line discharge P-101".
+  - Kalimat baru: FV-101 berada di line umpan segar S-102 (P&ID Rev D, opsi B, RFP §2.1). Laju umpan reaktor S-103 mengikuti level T-101 lewat LIC-105/LV-105, sehingga respons kaskade TIC-101 ke reaktor sedikit lebih lambat.
+* **Berkas repo**:
+  - Instrument Index CSV/md menjadi 57 baris:
+    - FE-101: 0–43,8 kPa, di S-102.
+    - FT/FIC-101: 0–11.000 kg/h.
+    - FV-101: Kv 9,4/11,7.
+    - LV-105: di S-103, Kv 11,9/14,8.
+    - PT-106: 0–25 bar(a).
+    - PSV-102: 17 barg, ke flare.
+    - PI-108 → PI-108A/B.
+    - Baris baru: PI-106, PAH-106, HS/YL-115A/B, PT/PIC-116, PV-116A/B.
+  - Banner md mencatat bahwa **repo kini lebih baru dari Sheets: jangan jalankan `pull:sheets`**.
+  - tag_map csv/md: T-101 = drum bertekanan (S-102 + S-114 → S-103), MIX-01 dalam bentuk fisik T-101, ditambah P-101A/B USULAN. `validate_tags`: 0 error, 0 warning.
+  - `CALC_ISO5167_Orifice` dan `CALC_ISA75_ControlValve` (md/csv) menjadi rev 1.3.
+* **Daftar perubahan yang ditahan** (baru dikerjakan setelah PNG Rev D disetujui):
+  1. **Laporan di Drive**:
+     - Tabel 1.1: urutan alat T-101 → P-101 menjadi P-101 → T-101; T-101 atmosferik menjadi drum bertekanan 15,5 bar(a), desain 17 barg; P-101 menjadi P-101A/B.
+     - TBD-07 (urutan P-101/T-101): ditutup oleh Rev D.
+     - BAB1 baris 41: urutan alat dan letak FIC-101 di S-102.
+     - FDS tabel FIC-101: range 0–12.500 → 0–11.000 kg/h.
+     - FDS langkah startup 2: urutan P-101/T-101, rujukan [TBD-07] dihapus.
+  2. **Instrument Index di Google Sheets**: samakan dengan CSV repo, nilai lama → baru seperti daftar di atas. Isinya 46 tag lama, PI-108 dipecah menjadi A/B, ditambah 12 usulan.
+  3. **CAPEX Bab 4**:
+     - T-101: tangki atmosferik → pressure vessel desain 17 barg (biaya naik).
+     - P-101: 1 → 2 unit (A/B).
+     - Item baru: PSV-102 17 barg, PV-116A/B, PT-116, FV-101 Kv 11,7 (sebelumnya 14,8).
+     - LV-105 sekarang Kv 14,8.
+* **Status**: menunggu persetujuan PM atas PNG Rev D v2. Perubahan desain Rev D perlu dilaporkan ke dosen.
+
+---
+
 ### [LOG-101] 2026-12-13 WIB — PFD DME-PFD-001 & P&ID DME-PID-002 Rev D: P-101A/B → T-101 drum pencampur bertekanan (keputusan PM)
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas keputusan PM Rahul 13 Des 2026. Keputusan dibuat tanpa menunggu JN atau dosen.
 * **Dasar**: pola PFD Turton DME Unit 200: pompa → feed drum (bercampur recycle) → preheater. Rev D membalik keputusan Bimbingan 6 (LOG-081) bahwa T-101 adalah bejana atmosferik sebelum P-101 tempat S-101 dan S-114 bercampur. Perlu dilaporkan ke dosen.

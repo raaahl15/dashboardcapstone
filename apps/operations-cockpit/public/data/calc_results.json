@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T05:23:36.560Z",
+ "generated_at": "2026-12-13T07:18:57.540Z",
  "calculators": [
   {
    "file": "CALC_API520_PSV.csv",
@@ -1199,7 +1199,7 @@
    "items": [
     {
      "tag": "FV-101",
-     "description": "Control valve FV-101 pengatur laju umpan metanol cair (discharge P-101, line 2\"-ME-10-1003-A1A-NI, S-103)",
+     "description": "Control valve FV-101 pengatur laju umpan metanol cair (discharge P-101A/B sebelum T-101, line 2\"-ME-10-1002-A1A-NI, S-102)",
      "result": "PASS",
      "data_status": "ASUMSI",
      "rows": [
@@ -1207,7 +1207,312 @@
        "section": "INFO",
        "parameter": "Deskripsi",
        "symbol": "",
-       "value": "Control valve FV-101 pengatur laju umpan metanol cair (discharge P-101, line 2\"-ME-10-1003-A1A-NI, S-103)",
+       "value": "Control valve FV-101 pengatur laju umpan metanol cair (discharge P-101A/B sebelum T-101, line 2\"-ME-10-1002-A1A-NI, S-102)",
+       "unit": "",
+       "source": "IEC 60534-2-1 / ISA-75.01.01",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Laju alir massa normal",
+       "symbol": "q_m",
+       "value": "8321.27",
+       "unit": "kg/h",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.mass_flow",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Densitas cairan",
+       "symbol": "rho",
+       "value": "791.72",
+       "unit": "kg/m3",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.props_by_phase.liquid.rho",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Viskositas cairan",
+       "symbol": "mu",
+       "value": "0.55065",
+       "unit": "cP",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.props_by_phase.liquid.mu",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Suhu",
+       "symbol": "T1",
+       "value": "25.3345",
+       "unit": "degC",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.T",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan hulu (discharge P-101)",
+       "symbol": "P1",
+       "value": "15.5",
+       "unit": "bar(a)",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.P",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Beda tekanan desain katup",
+       "symbol": "dP",
+       "value": "1",
+       "unit": "bar",
+       "source": "Belum ada di model DWSIM (tidak ada katup); diambil 1,0 bar sebagai porsi rugi tekanan sistem untuk kendali yang baik; tetapkan dari hidrolik jalur",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju desain maksimum terhadap normal",
+       "symbol": "",
+       "value": "1.25",
+       "unit": "-",
+       "source": "Margin desain umum 1,1-1,3 x normal; tetapkan dari URS (turndown/kapasitas maksimum)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Antoine A metanol",
+       "symbol": "",
+       "value": "5.20409",
+       "unit": "-",
+       "source": "NIST Chemistry WebBook, methanol, log10(P/bar)=A-B/(T+C), 288-357 K; dipakai sebagai pendekatan Pv campuran (x MeOH 0,983 di S-102)",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Antoine B metanol",
+       "symbol": "",
+       "value": "1581.34",
+       "unit": "K",
+       "source": "NIST Chemistry WebBook, methanol",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Antoine C metanol",
+       "symbol": "",
+       "value": "-33.5",
+       "unit": "K",
+       "source": "NIST Chemistry WebBook, methanol",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan kritis metanol",
+       "symbol": "Pc",
+       "value": "81",
+       "unit": "bar",
+       "source": "NIST Chemistry WebBook, methanol (Pc ~ 81 bar)",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor pemulihan tekanan cairan",
+       "symbol": "FL",
+       "value": "0.9",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, nilai tipikal globe single-port, plug parabolik, flow-to-open; ganti dengan data vendor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Valve style modifier",
+       "symbol": "Fd",
+       "value": "0.46",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, nilai tipikal globe single-port, plug parabolik, flow-to-open; ganti dengan data vendor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Diameter dalam pipa",
+       "symbol": "D",
+       "value": "52.51",
+       "unit": "mm",
+       "source": "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev D)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran katup",
+       "symbol": "d",
+       "value": "52.51",
+       "unit": "mm",
+       "source": "Sementara sama dengan pipa (tanpa reducer, Fp = 1); setelah Kv diketahui pilih ukuran katup lalu hitung ulang",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan uap pada T1",
+       "symbol": "Pv",
+       "value": "17.2352",
+       "unit": "kPa",
+       "source": "Persamaan Antoine (input LITERATUR)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (normal)",
+       "symbol": "Q",
+       "value": "10.5104",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (normal)",
+       "symbol": "Kv",
+       "value": "9.35618",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (normal)",
+       "symbol": "Cv",
+       "value": "10.8157",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (normal)",
+       "symbol": "FF",
+       "value": "0.947084",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (normal)",
+       "symbol": "Re_v",
+       "value": "169610",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (normal)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 1.0 bar vs FL^2 (P1 - FF Pv) = 12.423 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (normal)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 1.7e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (maksimum)",
+       "symbol": "Q",
+       "value": "13.138",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (maksimum)",
+       "symbol": "Kv",
+       "value": "11.6952",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (maksimum)",
+       "symbol": "Cv",
+       "value": "13.5197",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (maksimum)",
+       "symbol": "FF",
+       "value": "0.947084",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (maksimum)",
+       "symbol": "Re_v",
+       "value": "189784",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (maksimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 1.0 bar vs FL^2 (P1 - FF Pv) = 12.423 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (maksimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 1.9e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak flashing (P2 > Pv)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "P2 = 14.500 bar(a), Pv = 0.1724 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "KESIMPULAN",
+       "parameter": "Hasil",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Kv dipakai memilih ukuran katup dari katalog vendor (bukan bagian skrip)",
+       "status": "ASUMSI"
+      }
+     ]
+    },
+    {
+     "tag": "LV-105",
+     "description": "Control valve LV-105 pengatur level T-101 di keluaran drum (S-103 ke E-101, line 2\"-ME-10-1003-A1A-NI)",
+     "result": "PASS",
+     "data_status": "ASUMSI",
+     "rows": [
+      {
+       "section": "INFO",
+       "parameter": "Deskripsi",
+       "symbol": "",
+       "value": "Control valve LV-105 pengatur level T-101 di keluaran drum (S-103 ke E-101, line 2\"-ME-10-1003-A1A-NI)",
        "unit": "",
        "source": "IEC 60534-2-1 / ISA-75.01.01",
        "status": "ASUMSI"
@@ -1250,7 +1555,7 @@
       },
       {
        "section": "INPUT",
-       "parameter": "Tekanan hulu (discharge P-101)",
+       "parameter": "Tekanan hulu (T-101)",
        "symbol": "P1",
        "value": "15.5",
        "unit": "bar(a)",
@@ -1335,7 +1640,7 @@
        "symbol": "D",
        "value": "52.51",
        "unit": "mm",
-       "source": "CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1003 (P&ID Rev C)",
+       "source": "CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1003 (P&ID Rev D)",
        "status": "ASUMSI"
       },
       {
@@ -1509,7 +1814,7 @@
    "items": [
     {
      "tag": "FE-101",
-     "description": "Orifice plate FE-101 untuk FT-101/FIC-101, umpan metanol cair di discharge P-101 (line 2\"-ME-10-1003-A1A-NI, S-103)",
+     "description": "Orifice plate FE-101 untuk FT-101/FIC-101, umpan metanol segar cair di discharge P-101A/B sebelum T-101 (line 2\"-ME-10-1002-A1A-NI, S-102)",
      "result": "PASS",
      "data_status": "ASUMSI",
      "rows": [
@@ -1517,7 +1822,7 @@
        "section": "INFO",
        "parameter": "Deskripsi",
        "symbol": "",
-       "value": "Orifice plate FE-101 untuk FT-101/FIC-101, umpan metanol cair di discharge P-101 (line 2\"-ME-10-1003-A1A-NI, S-103)",
+       "value": "Orifice plate FE-101 untuk FT-101/FIC-101, umpan metanol segar cair di discharge P-101A/B sebelum T-101 (line 2\"-ME-10-1002-A1A-NI, S-102)",
        "unit": "",
        "source": "ISO 5167-2:2022",
        "status": "ASUMSI"
@@ -1526,9 +1831,9 @@
        "section": "INPUT",
        "parameter": "Laju alir massa normal",
        "symbol": "q_m",
-       "value": "10553.2",
+       "value": "8321.27",
        "unit": "kg/h",
-       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.mass_flow",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.mass_flow",
        "status": "HMB"
       },
       {
@@ -1537,34 +1842,34 @@
        "symbol": "P1",
        "value": "15.5",
        "unit": "bar(a)",
-       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.P",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.P",
        "status": "HMB"
       },
       {
        "section": "INPUT",
        "parameter": "Suhu hulu",
        "symbol": "T1",
-       "value": "25.3064",
+       "value": "25.3345",
        "unit": "degC",
-       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.T",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.T",
        "status": "HMB"
       },
       {
        "section": "INPUT",
        "parameter": "Densitas cairan",
        "symbol": "rho",
-       "value": "790.73",
+       "value": "791.72",
        "unit": "kg/m3",
-       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.props_by_phase.liquid.rho",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.props_by_phase.liquid.rho",
        "status": "HMB"
       },
       {
        "section": "INPUT",
        "parameter": "Viskositas cairan",
        "symbol": "mu",
-       "value": "0.547583",
+       "value": "0.55065",
        "unit": "cP",
-       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.props_by_phase.liquid.mu",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.props_by_phase.liquid.mu",
        "status": "HMB"
       },
       {
@@ -1573,7 +1878,7 @@
        "symbol": "",
        "value": "liquid",
        "unit": "-",
-       "source": "hmb_streams.json S-103 vapor_fraction = 0",
+       "source": "hmb_streams.json S-102 vapor_fraction = 0",
        "status": "HMB"
       },
       {
@@ -1582,7 +1887,7 @@
        "symbol": "D",
        "value": "52.51",
        "unit": "mm",
-       "source": "CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1003 (P&ID Rev C)",
+       "source": "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev D)",
        "status": "ASUMSI"
       },
       {
@@ -1591,7 +1896,7 @@
        "symbol": "dP",
        "value": "25",
        "unit": "kPa",
-       "source": "Dipertahankan 25 kPa pada laju normal (LOG-098: beta tetap di rentang 0,2-0,75); perlu ditetapkan PIC",
+       "source": "Dipertahankan 25 kPa pada laju normal (LOG-102: beta tetap di rentang 0,2-0,75); perlu ditetapkan PIC",
        "status": "ASUMSI"
       },
       {
@@ -1616,16 +1921,16 @@
        "section": "INPUT",
        "parameter": "Batas atas range FT-101/FIC-101",
        "symbol": "q_m_FS",
-       "value": "14000",
+       "value": "11000",
        "unit": "kg/h",
-       "source": "Usulan LOG-098: angka bulat, laju normal ~75 % span dan laju maks < 100 % span",
+       "source": "Usulan LOG-102: angka bulat, laju normal ~75 % span dan laju maks < 100 % span (LOG-098: 14000 untuk S-103)",
        "status": "ASUMSI"
       },
       {
        "section": "HASIL",
        "parameter": "Diameter bore orifice",
        "symbol": "d",
-       "value": "30.2795",
+       "value": "27.2084",
        "unit": "mm",
        "source": "ISO 5167-2:2022 pers. (1), diselesaikan iteratif",
        "status": "ASUMSI"
@@ -1634,7 +1939,7 @@
        "section": "HASIL",
        "parameter": "Rasio diameter",
        "symbol": "beta",
-       "value": "0.576642",
+       "value": "0.518157",
        "unit": "-",
        "source": "d/D",
        "status": "ASUMSI"
@@ -1643,7 +1948,7 @@
        "section": "HASIL",
        "parameter": "Koefisien discharge",
        "symbol": "C",
-       "value": "0.610593",
+       "value": "0.608659",
        "unit": "-",
        "source": "Reader-Harris/Gallagher, ISO 5167-2:2022 pers. (4)",
        "status": "ASUMSI"
@@ -1661,7 +1966,7 @@
        "section": "HASIL",
        "parameter": "Bilangan Reynolds pipa",
        "symbol": "Re_D",
-       "value": "129807",
+       "value": "101784",
        "unit": "-",
        "source": "4 q_m / (pi D mu)",
        "status": "ASUMSI"
@@ -1670,7 +1975,7 @@
        "section": "HASIL",
        "parameter": "Kecepatan di pipa",
        "symbol": "v",
-       "value": "1.7119",
+       "value": "1.34816",
        "unit": "m/s",
        "source": "q_m / (rho A)",
        "status": "ASUMSI"
@@ -1679,7 +1984,7 @@
        "section": "HASIL",
        "parameter": "Rugi tekanan permanen",
        "symbol": "dw",
-       "value": "16.3066",
+       "value": "17.8355",
        "unit": "kPa",
        "source": "ISO 5167-2:2022 pers. (7)",
        "status": "ASUMSI"
@@ -1688,7 +1993,7 @@
        "section": "HASIL",
        "parameter": "Cek balik laju alir",
        "symbol": "q_m",
-       "value": "10553.2",
+       "value": "8321.27",
        "unit": "kg/h",
        "source": "ISO 5167-1 pers. (1) dengan d, C, epsilon hasil",
        "status": "ASUMSI"
@@ -1697,7 +2002,7 @@
        "section": "HASIL",
        "parameter": "Laju alir (laju maksimum)",
        "symbol": "q_m",
-       "value": "13191.5",
+       "value": "10401.6",
        "unit": "kg/h",
        "source": "input",
        "status": "ASUMSI"
@@ -1706,7 +2011,7 @@
        "section": "HASIL",
        "parameter": "Beda tekanan (laju maksimum)",
        "symbol": "dP",
-       "value": "39.1368",
+       "value": "39.1282",
        "unit": "kPa",
        "source": "ISO 5167-2:2022 pers. (1), d tetap",
        "status": "ASUMSI"
@@ -1715,7 +2020,7 @@
        "section": "HASIL",
        "parameter": "Persen span pada laju ini (laju maksimum)",
        "symbol": "",
-       "value": "94.2249",
+       "value": "94.5599",
        "unit": "%",
        "source": "q_m / q_m_FS",
        "status": "ASUMSI"
@@ -1724,7 +2029,7 @@
        "section": "HASIL",
        "parameter": "Laju alir (batas atas range transmitter)",
        "symbol": "q_m",
-       "value": "14000",
+       "value": "11000",
        "unit": "kg/h",
        "source": "input",
        "status": "ASUMSI"
@@ -1733,7 +2038,7 @@
        "section": "HASIL",
        "parameter": "Beda tekanan (batas atas range transmitter)",
        "symbol": "dP",
-       "value": "44.102",
+       "value": "43.7769",
        "unit": "kPa",
        "source": "ISO 5167-2:2022 pers. (1), d tetap",
        "status": "ASUMSI"
@@ -1751,7 +2056,7 @@
        "section": "HASIL",
        "parameter": "Laju normal terhadap span",
        "symbol": "",
-       "value": "75.3799",
+       "value": "75.6479",
        "unit": "%",
        "source": "q_m / q_m_FS",
        "status": "ASUMSI"
@@ -1762,7 +2067,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "13191 <= 14000 kg/h [range transmitter]",
+       "source": "10402 <= 11000 kg/h [range transmitter]",
        "status": "ASUMSI"
       },
       {
@@ -1771,7 +2076,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "d = 30.28 mm [ISO 5167-2:2022 §5.3.1]",
+       "source": "d = 27.21 mm [ISO 5167-2:2022 §5.3.1]",
        "status": "ASUMSI"
       },
       {
@@ -1789,7 +2094,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "beta = 0.5766 [ISO 5167-2:2022 §5.3.1]",
+       "source": "beta = 0.5182 [ISO 5167-2:2022 §5.3.1]",
        "status": "ASUMSI"
       },
       {
@@ -1798,7 +2103,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "Re_D = 129807 >= 5000 [ISO 5167-2:2022 §5.3.1 (flange taps)]",
+       "source": "Re_D = 101784 >= 5000 [ISO 5167-2:2022 §5.3.1 (flange taps)]",
        "status": "ASUMSI"
       },
       {
@@ -1807,7 +2112,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "selisih 1.12e-06 % [konsistensi]",
+       "source": "selisih 5.78e-07 % [konsistensi]",
        "status": "ASUMSI"
       },
       {

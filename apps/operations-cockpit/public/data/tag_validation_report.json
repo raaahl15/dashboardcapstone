@@ -1,17 +1,17 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T12:23:16+07:00",
+  "generated_at": "2026-12-13T14:13:12+07:00",
   "validator": "tools/validate_tags.py",
   "firm_area": "1",
-  "index_instruments": 46,
-  "tag_map_plant_tags": 14,
+  "index_instruments": 57,
+  "tag_map_plant_tags": 16,
   "pid_dxf_checked": [],
   "sources": [
    {
     "source": "Master Instrument Index (kolom lokasi/layanan)",
     "path": "04_INSTRUMENTATION_ISA20\\Master_Instrument_Index_DME.csv",
-    "sha256": "b6b0db18035d",
-    "tags_found": 17
+    "sha256": "fba719b3f274",
+    "tags_found": 24
    },
    {
     "source": "Cause_and_Effect_Matrix_ESD",

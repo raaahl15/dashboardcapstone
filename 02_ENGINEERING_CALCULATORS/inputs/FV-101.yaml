@@ -1,16 +1,16 @@
 # Input kalkulator control valve FV-101 (loop FIC-101, umpan metanol cair di discharge P-101).
 # Tag mengikuti DME-PID-002 (ISA-5.1: FV = katup kendali aliran); dulu FCV-101 (LOG-036).
-# LOG-098: basis pindah ke S-103 (discharge P-101 menurut PFD Rev C); sebelumnya S-102 8321 kg/h.
+# LOG-102 (PM 13-12-26, opsi B): basis S-102 (umpan segar, discharge P-101A/B sebelum T-101); LOG-098 memakai S-103.
 tag: FV-101
 calculator: control_valve_liquid
-description: Control valve FV-101 pengatur laju umpan metanol cair (discharge P-101, line 2"-ME-10-1003-A1A-NI, S-103)
+description: Control valve FV-101 pengatur laju umpan metanol cair (discharge P-101A/B sebelum T-101, line 2"-ME-10-1002-A1A-NI, S-102)
 standard: IEC 60534-2-1 / ISA-75.01.01
 inputs:
-  q_m: {stream: S-103, field: mass_flow, symbol: q_m, label: Laju alir massa normal}
-  rho: {stream: S-103, field: props_by_phase.liquid.rho, unit: kg/m3, symbol: rho, label: Densitas cairan}
-  mu:  {stream: S-103, field: props_by_phase.liquid.mu, unit: cP, symbol: mu, label: Viskositas cairan}
-  T1:  {stream: S-103, field: T, symbol: T1, label: Suhu}
-  P1:  {stream: S-103, field: P, symbol: P1, label: Tekanan hulu (discharge P-101)}
+  q_m: {stream: S-102, field: mass_flow, symbol: q_m, label: Laju alir massa normal}
+  rho: {stream: S-102, field: props_by_phase.liquid.rho, unit: kg/m3, symbol: rho, label: Densitas cairan}
+  mu:  {stream: S-102, field: props_by_phase.liquid.mu, unit: cP, symbol: mu, label: Viskositas cairan}
+  T1:  {stream: S-102, field: T, symbol: T1, label: Suhu}
+  P1:  {stream: S-102, field: P, symbol: P1, label: Tekanan hulu (discharge P-101)}
   dP:  {value: 1.0, unit: bar, symbol: dP, label: Beda tekanan desain katup,
         source: "Belum ada di model DWSIM (tidak ada katup); diambil 1,0 bar sebagai porsi rugi tekanan sistem untuk kendali yang baik; tetapkan dari hidrolik jalur",
         status: ASUMSI}
@@ -18,7 +18,7 @@ inputs:
         source: "Margin desain umum 1,1-1,3 x normal; tetapkan dari URS (turndown/kapasitas maksimum)",
         status: ASUMSI}
   antoine_A: {value: 5.20409, unit: "-", label: Antoine A metanol,
-        source: "NIST Chemistry WebBook, methanol, log10(P/bar)=A-B/(T+C), 288-357 K; dipakai sebagai pendekatan Pv campuran (x MeOH 0,966 di S-103)",
+        source: "NIST Chemistry WebBook, methanol, log10(P/bar)=A-B/(T+C), 288-357 K; dipakai sebagai pendekatan Pv campuran (x MeOH 0,983 di S-102)",
         status: LITERATUR}
   antoine_B: {value: 1581.341, unit: K, label: Antoine B metanol, source: "NIST Chemistry WebBook, methanol", status: LITERATUR}
   antoine_C: {value: -33.50, unit: K, label: Antoine C metanol, source: "NIST Chemistry WebBook, methanol", status: LITERATUR}
@@ -30,7 +30,7 @@ inputs:
         source: "IEC 60534-2-1 Lampiran A, nilai tipikal globe single-port, plug parabolik, flow-to-open; ganti dengan data vendor",
         status: ASUMSI}
   D:   {value: 52.51, unit: mm, symbol: D, label: Diameter dalam pipa,
-        source: "CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1003 (P&ID Rev C)",
+        source: "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev D)",
         status: ASUMSI}
   d_valve: {value: 52.51, unit: mm, symbol: d, label: Ukuran katup,
         source: "Sementara sama dengan pipa (tanpa reducer, Fp = 1); setelah Kv diketahui pilih ukuran katup lalu hitung ulang",

@@ -1,23 +1,23 @@
 # Input kalkulator orifice FE-101 (loop FIC-101, umpan metanol di discharge P-101).
 # Nilai bersumber HMB diambil otomatis; nilai lain WAJIB punya sumber + status (Blueprint §1.3).
-# LOG-098: basis pindah ke S-103 (discharge P-101 menurut PFD Rev C / P&ID DME-PID-002 Rev C catatan C);
-# sebelumnya S-102 8321 kg/h (topologi lama, recycle masuk setelah pompa).
+# LOG-102 (PM 13-12-26, opsi B): basis kembali ke S-102 (umpan segar, discharge P-101A/B sebelum T-101; RFP 2.1
+# "FC pada pompa umpan PUMP-01"; DWSIM hanya menetapkan S-01 261,65 kmol/h). Sebelumnya S-103 (LOG-098, PFD Rev C).
 tag: FE-101
 calculator: orifice
-description: Orifice plate FE-101 untuk FT-101/FIC-101, umpan metanol cair di discharge P-101 (line 2"-ME-10-1003-A1A-NI, S-103)
+description: Orifice plate FE-101 untuk FT-101/FIC-101, umpan metanol segar cair di discharge P-101A/B sebelum T-101 (line 2"-ME-10-1002-A1A-NI, S-102)
 standard: ISO 5167-2:2022
 inputs:
-  q_m:   {stream: S-103, field: mass_flow, symbol: q_m, label: Laju alir massa normal}
-  P1:    {stream: S-103, field: P, symbol: P1, label: Tekanan hulu}
-  T1:    {stream: S-103, field: T, symbol: T1, label: Suhu hulu}
-  rho:   {stream: S-103, field: props_by_phase.liquid.rho, unit: kg/m3, symbol: rho, label: Densitas cairan}
-  mu:    {stream: S-103, field: props_by_phase.liquid.mu, unit: cP, symbol: mu, label: Viskositas cairan}
-  phase: {value: liquid, unit: "-", source: "hmb_streams.json S-103 vapor_fraction = 0", status: HMB, label: Fase fluida}
+  q_m:   {stream: S-102, field: mass_flow, symbol: q_m, label: Laju alir massa normal}
+  P1:    {stream: S-102, field: P, symbol: P1, label: Tekanan hulu}
+  T1:    {stream: S-102, field: T, symbol: T1, label: Suhu hulu}
+  rho:   {stream: S-102, field: props_by_phase.liquid.rho, unit: kg/m3, symbol: rho, label: Densitas cairan}
+  mu:    {stream: S-102, field: props_by_phase.liquid.mu, unit: cP, symbol: mu, label: Viskositas cairan}
+  phase: {value: liquid, unit: "-", source: "hmb_streams.json S-102 vapor_fraction = 0", status: HMB, label: Fase fluida}
   D:     {value: 52.51, unit: mm, symbol: D, label: Diameter dalam pipa,
-          source: "CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1003 (P&ID Rev C)",
+          source: "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev D)",
           status: ASUMSI}
   dP:    {value: 25.0, unit: kPa, symbol: dP, label: Beda tekanan desain pada laju normal,
-          source: "Dipertahankan 25 kPa pada laju normal (LOG-098: beta tetap di rentang 0,2-0,75); perlu ditetapkan PIC",
+          source: "Dipertahankan 25 kPa pada laju normal (LOG-102: beta tetap di rentang 0,2-0,75); perlu ditetapkan PIC",
           status: ASUMSI}
   taps:  {value: flange, unit: "-", label: Jenis pengambilan tekanan,
           source: "ISO 5167-2 §5.2.1 (flange taps umum di industri); konfirmasi dengan spesifikasi orifice flange",
@@ -25,6 +25,6 @@ inputs:
   flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju desain maksimum terhadap normal,
           source: "Sama dengan FV-101.yaml (margin 1,1-1,3 x normal); tetapkan dari URS",
           status: ASUMSI}
-  q_m_range: {value: 14000.0, unit: kg/h, symbol: q_m_FS, label: Batas atas range FT-101/FIC-101,
-          source: "Usulan LOG-098: angka bulat, laju normal ~75 % span dan laju maks < 100 % span",
+  q_m_range: {value: 11000.0, unit: kg/h, symbol: q_m_FS, label: Batas atas range FT-101/FIC-101,
+          source: "Usulan LOG-102: angka bulat, laju normal ~75 % span dan laju maks < 100 % span (LOG-098: 14000 untuk S-103)",
           status: ASUMSI}

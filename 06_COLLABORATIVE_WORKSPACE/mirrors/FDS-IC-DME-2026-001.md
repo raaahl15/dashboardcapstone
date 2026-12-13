@@ -43,7 +43,7 @@ tags: ["Mirror", "FDS", "Generated"]
 
 - **Master controller (primary):** temperature controller TIC-101 mengendalikan suhu bed katalis R-101 dari elemen multi-titik TE-101/TT-101. Suhu keluaran E-101 dipantau terpisah oleh TT-104 dengan alarm TAH-104.
 
-- **Slave controller (secondary):** flow controller FIC-101 (pengukuran FT-101 dari orifice FE-101) mengatur katup FV-101 (fail-closed) pada line discharge P-101; setpoint FIC-101 berasal dari output TIC-101.
+- **Slave controller (secondary):** flow controller FIC-101 (pengukuran FT-101 dari orifice FE-101) mengatur katup FV-101 (fail-closed) pada line umpan segar S-102 (discharge P-101A/B, sebelum drum T-101; P&ID Rev D, keputusan PM 13 Des 2026, opsi B sesuai RFP §2.1); setpoint FIC-101 berasal dari output TIC-101. Karena T-101 kini drum pencampur bertekanan di antara FV-101 dan reaktor, laju umpan reaktor (S-103) mengikuti level T-101 melalui LIC-105/LV-105 di S-103, sehingga respons kaskade TIC-101 terhadap reaktor sedikit lebih lambat (tertunda oleh kapasitas penyangga T-101).
 
 - **Prinsip operasi:** jika suhu reaksi melampaui setpoint (250 °C), output TIC-101 memodulasi pasokan panas pada E-101 dan membatasi laju umpan metanol melalui FIC-101 untuk mencegah pelepasan panas eksotermik berlebih.
 

@@ -43,6 +43,10 @@ Objek Area 2 dan Area 3 tetap dicantumkan (`plant_tag` kosong) agar seluruh isi 
 
 Alur Area 1: `S-101 → P-101 → S-102 → M-101 (+ S-114) → S-103 → E-101 → S-104 → R-101 → S-105 → E-102 → S-107 → [Area 2]`. R-101 juga punya outlet cair S-106.
 
+Wujud fisik Rev D (keputusan PM 13 Des 2026, LOG-101/102):
+- Alur: `S-101 → P-101A/B → S-102 → T-101 (+ S-114) → S-103 → E-101`.
+- P-101A/B (1 operasi, 1 siaga) = PUMP-01. Drum bertekanan T-101 = M-101/MIX-01.
+
 ## 2. Aturan Penomoran
 1. Nomor mengikuti **nomor objek DWSIM**, ditulis dengan gaya tag pabrik area 100: `S-0n → S-10n`, `S-14 → S-114`, `PUMP-01 → P-101`, `RC-01 → R-101`, `MIX-01 → M-101`.
 2. Heat exchanger memakai kode `E`. Karena HEAT-01 dan COOL-01 sama-sama bernomor 01 di DWSIM, urutan mengikuti **arah aliran**: `HEAT-01 → E-101` (pemanas umpan), `COOL-01 → E-102` (pendingin efluen).
@@ -80,3 +84,4 @@ Topologi dibaca dari XML di dalam `DME.dwxmz` (salinan di folder sementara; file
 | 1.0 | 2026-11-03 | Ihsaan Z. T. Prawira / Jonathan P. M. Siahaan | Dikonfirmasi; status baris `FINAL`, dokumen `Review Internal` (LOG-016). |
 | 1.1 | 2026-11-04 | Claude Code (AI) | Tambah baris `T-101` (drum umpan dari P&ID, status `USULAN`, tanpa objek DWSIM); temuan 10 (LOG-036). Baris lain tetap `FINAL`. |
 | 1.2 | 2026-11-12 | Claude Code (AI) | `T-101` naik ke `FINAL`: drum umpan atmosferik **sebelum P-101** (from OSBL, to S-101), diterima dosen Bimbingan 6; temuan 10 ditutup (LOG-081). M-101 tetap titik campur in-line S-102 + S-114. |
+| 1.3 | 2026-12-13 | Claude Code (AI) | Rev D (keputusan PM): `T-101` = drum pencampur bertekanan **setelah P-101A/B** (from S-102; S-114, to S-103), padanan fisik MIX-01/M-101; baris usulan `P-101A`/`P-101B` (padanan PUMP-01). Membalik posisi Bimbingan 6/LOG-081, perlu dilaporkan ke dosen (LOG-102). |

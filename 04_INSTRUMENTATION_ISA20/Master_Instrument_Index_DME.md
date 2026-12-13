@@ -19,6 +19,14 @@ tags: ["Instrument Index", "IO List", "ISA-5.1"]
 
 # Panduan Penggunaan: Master_Instrument_Index_DME.csv
 
+> ⚠️ **Rev D repo (2026-12-13, LOG-102), mendahului Google Sheets.** CSV ini berisi **57 tag** sesuai P&ID DME-PID-002 Rev D (keputusan PM). **Sheets (master) belum diubah** sampai PNG Rev D disetujui, jadi jangan jalankan `pull:sheets` sebelum Sheets disamakan; bila dijalankan, perubahan di bawah tertimpa.
+> - Topologi: P-101A/B → T-101 drum bertekanan.
+> - FIC-101 opsi B: FE/FT/FIC/FV-101 di S-102 (line 1002), range 0–11.000 kg/h ≙ 0–43,8 kPa, Kv 9,4/11,7.
+> - LV-105 di S-103 (line 1003), Kv 11,9/14,8.
+> - PT-106 0–25 bar(a); PSV-102 set 17 barg; PI-107 di header isap P-101A/B.
+> - PI-108 → PI-108A/B.
+> - Tag baru: PI-106, PAH-106, HS-115A/B, YL-115A/B, PT-116, PIC-116, PV-116A/B.
+>
 > ✅ **WO-031 (2026-11-26, LOG-086; L diperbarui LOG-099/LOG-100):** `TAL/TAH/TAHH-101` = **240**/360/400 °C. Nilai semula 250/360/400 °C (Ihsan) **diterima dosen pada Bimbingan 8 (19 Nov 2026)**. L diturunkan ke 240 °C, **disetujui dosen PSTF 1 (Pak Thomas Oka Pratama) 13 Des 2026**, karena 250 °C sama dengan SP TIC-101 sehingga alarm aktif saat operasi normal (ISA-18.2). Status `ASUMSI`.
 
 > 🔁 **Rev C data (2026-11-12, LOG-082):** 46 tag, mendahului gambar P&ID Rev C (WO-026). Tambahan dari keputusan WO-025 dan arahan Bimbingan 6: penanda L/H/HH `TAL/TAH/TAHH-101` (nilai dari WO-031), `PIC-103`/`PV-103` (tekanan balik S-107), `TIC-104`/`TV-104` (minyak panas E-101), `PT-111`/`PIC-111`/`PV-111` (kukus sisi cangkang R-101), `PDT-112`/`PDAH-112` (ΔP unggun), `LT-113`/`LIC-113`/`LV-113`/`LAL-113` (level air ketel R-101). `LV-105` pindah ke aliran masuk T-101 (T-101 sebelum P-101, LOG-081). Tag SIS 102 ditandai lingkup PSTF 2. Nomor line memakai format 6 segmen Legend Rev 1. IO_List: 22 I/O (13 AI, 7 AO, 1 DI, 1 DO).
@@ -58,3 +66,5 @@ tags: ["Instrument Index", "IO List", "ISA-5.1"]
 | 0.7 | 2026-11-12 | Claude Code (AI) | Rev C data: +16 tag (loop 101 L/H/HH, 103, 104, 111, 112, 113), LV-105 di aliran masuk T-101, SIS 102 → lingkup PSTF 2, nomor line 6 segmen; Sheets diperbarui lalu disinkron via `pull_sheets.js`; `validate_tags.py` 0 ERROR 0 WARNING (LOG-082). Gambar P&ID Rev C menyusul (WO-026, JN). |
 | 0.8 | 2026-11-26 | Claude Code (AI) | Setpoint `TAL/TAH/TAHH-101` = 250/360/400 °C (WO-031, diterima dosen Bimbingan 8) dan keterangan `TT-101`; status → `ASUMSI`; Sheets diperbarui lalu disinkron via `pull_sheets.js`; `validate_tags.py` 0 ERROR 0 WARNING (LOG-086). |
 | 0.9 | 2026-12-13 | Claude Code (AI) | `TAL-101` L 250 → 240 °C (disetujui dosen PSTF 1, 13 Des 2026; WO-031) dan keterangan `TT-101`, disalin dari Sheets ke CSV hanya untuk dua baris itu (LOG-100). Baris loop 101 lain di Sheets sudah berisi nilai LOG-098 dan belum disinkron ke CSV. |
+
+| 1.0 | 2026-12-13 | Claude Code (AI) | Rev D (repo saja, Sheets belum): 46 → 57 tag; loop 101 ke S-102 (opsi B, CALC rev 1.3), LV-105 ke S-103, PT-106/PSV-102 untuk drum bertekanan, PI-108A/B, loop 115 (HS/YL P-101A/B) dan 116 (PT/PIC/PV-116A/B blanket N2) (LOG-102). |
