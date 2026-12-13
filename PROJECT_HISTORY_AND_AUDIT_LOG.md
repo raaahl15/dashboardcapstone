@@ -312,8 +312,23 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 * **Hasil** (`03_CAD_DWG`, menimpa Rev B lama): DXF 1,62 MB (sebelumnya 6,46 MB), PDF 392 KB, PNG preview 68 KB. REV tetap B, tanggal baris B tetap 26-11-26.
 * **Drive (atas instruksi PM, 13-12-26)**: hanya PNG preview baru diunggah ke `03_CAD_DWG` sebagai berkas baru **`DME-PFD-001_RevB_rapi_REVIEW_preview.png`** (`1gb41wenUSZeTLXsoYkuVQ3uJ-U--rDmE`, 67.777 B, SHA-256 sama dengan berkas lokal). Berkas Rev B lama di Drive tidak ditimpa atau dihapus; PDF dan DXF belum diunggah.
 * **Drive, PNG 300 dpi (atas instruksi PM, 13-12-26)**: dirender ulang dari DXF hasil revisi (`render_png.py`, scratchpad; pengaturan render sama dengan `build_pfd.py`, ukuran A3 dipaksa setelah `finalize()` yang sebelumnya mengecilkan figure). Hasil 4.962 × 3.507 px, metadata 300 dpi, 683.645 B; potongan blok judul dan P-101 dicek tajam. Diunggah sebagai berkas baru **`DME-PFD-001_RevB_rapi_REVIEW_preview_300dpi.png`** (`1yhCpwJNK4GwwtbsaxY9M249OtiNbrvYC`). Tidak ada berkas lain di Drive yang ditimpa atau dihapus.
+* **Rapi2 (atas instruksi PM, 13-12-26)**: perbaikan lanjutan di DXF tanpa mengubah HMB, angka DWSIM, atau topologi. Hasil rapi1 dicadangkan dulu ke `_backup\RevB_rapi1_2026-12-13\`; skrip disalin sebagai `build_pfd_RevB_kerapian2_2026-12-13.py`.
+  1. **Reference Dwg**: DME-PID-002 / DME-LEG-001 beserta judulnya diletakkan MIDDLE_CENTER di tengah baris (tidak lagi di atas garis). Baris rev A/B dan header tabel revisi juga ditaruh di tengah baris.
+  2. **"TITLE" / "TITLE :"**: penyebab tampil "IIILL" / "|" adalah `path.snap` matplotlib yang membuang goresan horizontal huruf SHX. Dimatikan saat render; data DXF tidak rusak.
+  3. **Jarak dari garis atas**: semua label kotak (PROJECT TITLE :, TITLE :, CLIENT :, CONSULTANT :, SCALE…STATUS, NOTES) diturunkan sekitar 2,3 mm dari garis atas. Ditemukan juga 31 garis grid sisa Rev A di belakang tabel HMB (layer 01_TITLE_BLOCK); semuanya dihapus.
+  4. **Tabel HMB**: x 12,0–281,5 (frame 7,76; panel Unit Energy Balance mulai 296), dengan lebar kolom 30,5. Tidak ada entitas yang menabrak frame atau panel.
+  5. **Teks**: semua warna 7 (hitam). Lineweight teks dibuat proporsional terhadap tinggi huruf (0,25–0,90 mm, ≈0,28 × h). Render memakai `txt.shx` asli dari folder Fonts AutoCAD 2027, bukan TTF pengganti ezdxf yang tidak mengikuti lineweight.
+  - **Verifikasi** (`verify2.py`, scratchpad): PASS.
+    - Isi teks non-blok-judul sama dengan asli, kecuali Note H dan Note C yang memang diminta.
+    - 53 teks area proses identik posisi.
+    - 8 belah ketupat identik.
+    - 24 segmen proses identik dengan rapi1.
+    - 10 teks blok judul ada di dalam kolomnya.
+    - Crop visual dicek.
+  - **Hasil**: `03_CAD_DWG` ditimpa dengan rapi2 (DXF 1,62 MB, PDF 261 KB, PNG 300 dpi 4.962 × 3.507 px, 1.014.604 B).
+  - **Drive**: hanya PNG yang diunggah, sebagai berkas baru **`DME-PFD-001_RevB_rapi2_REVIEW_preview_300dpi.png`** (`1IV8QHOK_Fsc6FUt2ODyObBO_ZJgYp4lD`). Tidak ada berkas lain di Drive yang ditimpa atau dihapus; PDF dan DXF belum diunggah.
 * **Belum selesai**:
-  - [ ] PM review PNG `…_REVIEW_preview.png`; setelah disetujui, PDF dan DXF baru diunggah (keputusan ganti/arsip berkas Rev B lama: PDF `1Y-ymGil…`, PNG `1f1O5B41…`, DXF `1RXFA-pq…` di tangan PM).
+  - [ ] PM review PNG `…_rapi2_REVIEW_preview_300dpi.png` (menggantikan review rapi1); setelah disetujui, PDF dan DXF baru diunggah (keputusan ganti/arsip berkas Rev B lama: PDF `1Y-ymGil…`, PNG `1f1O5B41…`, DXF `1RXFA-pq…` di tangan PM).
   - [ ] Judul baris HMB "LINE NUMBER (CLASS/INSUL. TBC)" sengaja tidak diubah (tabel HMB); perlu diselaraskan dengan Note H jika PM setuju.
   - [ ] Tindak lanjut LOG-089 tetap berlaku (Gambar 3.1, tag_map, Bab 1/3/4, P&ID Rev C).
 
