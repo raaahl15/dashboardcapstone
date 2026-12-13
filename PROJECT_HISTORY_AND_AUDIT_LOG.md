@@ -293,6 +293,40 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-095] 2026-12-13 WIB — P&ID DME-PID-002 Rev C lanjutan: katup tangan (HV/NRV/ST), SHEETS 1 OF 1, rute sinyal TT-109, linetype utilitas vs sinyal
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM (disetujui PM 13 Des). Lanjutan LOG-094, tetap Rev C (file Rev C diperbarui, bukan revisi baru).
+* **Cadangan**: DXF/PDF/PNG Rev C versi LOG-094 dan skrip lama disalin ke `03_CAD_DWG\_backup\PID_RevC_sebelum-katup_2026-12-13\` (DXF 1.669.574 B, PDF 297.727 B, PNG 1.239.706 B).
+* **Skrip**: `03_CAD_DWG\_backup\build_pid_RevC_2026-12-13.py` diperbarui (versi lama ada di folder cadangan di atas).
+* **Perubahan**:
+  1. **Katup tangan** (simbol Legend Rev 1 `LEG_VLV_HV`, `LEG_VLV_CHECK`, `LEG_EQ_STRAINER`). Ini item line list; Instrument Index tidak diubah (tetap 46 tag).
+     - Hisap P-101 (line 1002): HV-103, lalu ST-101.
+     - Buang P-101 (line 1003): NRV-101, lalu HV-104.
+     - Recycle 114 sebelum T-101: NRV-102.
+     - Isolasi hulu/hilir control valve, tanpa bypass: LV-105 HV-101/102; FV-101 HV-105/106; TV-104 HV-107/108; LV-113 HV-109/110; PV-111 HV-111/112; PV-103 HV-113/114; TV-109 HV-115/116.
+     - Penomoran HV-101..HV-116 berurutan, dicek assert di skrip.
+     - Beberapa label dan belah ketupat digeser sedikit sepanjang line agar katup muat. Topologi dan nomor line tetap.
+     - Note I baris 2 jadi: "VENTS, DRAINS & CONTROL VALVE BYPASSES NOT SHOWN (DRAFT)". Baris 1 (PSV/sizing TBD) tetap.
+     - Legend ditambah HAND VALVE (HV), CHECK VALVE (NRV), Y-STRAINER (ST).
+  2. **Blok judul**: SHEETS 1 OF 1 (sebelumnya 2 OF 4).
+  3. **E-102**:
+     - CWS dinaikkan ke y 140,5. TIC-109 berada di antara CWS dan CWR. Aktuator TV-109 menghadap ke bawah.
+     - Sinyal TT-109 → TIC-109 lewat kanan bendera CWS, sehingga tidak menyilang garis CWS/CWR.
+     - Linetype dibedakan:
+       - Sinyal listrik: `ISA_ELECTRIC` 2,0/1,0, lineweight 0,18.
+       - Utilitas: `PID_UTIL` 6,0/1,5 (dash panjang), lineweight 0,35.
+       - Sebelumnya `PFD_UTIL` memakai pola 2/1, sama dengan sinyal.
+     - Contoh di legend diperpanjang.
+  4. **Bendera REACTOR EFFLUENT TO AREA 2 (OSBL)** dilebarkan menjadi 26 mm agar teks berjarak dari tepi kiri.
+* **Tidak berubah**: topologi, nomor line, tabel stream (HMB), 46 tag instrumen, alarm 250/360/400 C, baris revisi C.
+* **Hasil `03_CAD_DWG`** (menimpa file Rev C; versi sebelumnya ada di cadangan):
+  - `DME-PID-002_Draft_PID_Area1_RevC_A3.dxf`: 1.699.715 B, 968 entitas, sha256 `472aec4f6f2084a1…`.
+  - `.pdf`: 304.057 B, sha256 `bda7e472c0de831b…`.
+  - `_preview.png`: 1.305.572 B, 4.962 × 3.507 px, 300 dpi, sha256 `f20aa6d229531a21…`.
+* **Drive `03_CAD_DWG`**: berkas baru `DME-PID-002_RevC_REVIEW_preview_300dpi_v2.png` (`1YK3m1UE7DHj-x4KRJV6d13zNUsoAblj4`, 1.305.572 B = lokal). PNG lama (`1ooWu7cmgf6JZwNZxnCr4iDsL0lyvGMgx`) tidak dihapus.
+* **Hal terbuka**: tetap seperti LOG-094 (nomor line dan SP FIC-101 di Index, review JN/dosen, tautan cockpit).
+
+---
+
 ### [LOG-094] 2026-12-13 WIB — P&ID DME-PID-002 Rev C: digambar ulang mengikuti PFD Rev C dan Instrument Index Rev C (46 tag)
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM. Menutup bagian gambar WO-026 (sisa LOG-080/081/082).
 * **Cara kerja**: skrip DXF ezdxf (`03_CAD_DWG\_backup\build_pid_RevC_2026-12-13.py`).
