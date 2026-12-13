@@ -293,6 +293,52 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-092] 2026-12-13 WIB — PFD DME-PFD-001 Revisi C (title block, Reference Dwg, inisial revisi, bendera utilitas, zona border)
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM: lanjutkan revisi PFD sebagai Rev C; simpan Rev B rapi2 sebagai cadangan; jangan ubah data HMB, angka DWSIM, atau topologi.
+* **Cadangan**: Rev B rapi2 (DXF/PDF/PNG) disalin ke `03_CAD_DWG\_backup\RevB_rapi2_2026-12-13\`. Berkas Rev B di `03_CAD_DWG` tidak diubah; Rev C ditulis sebagai berkas baru `DME-PFD-001_PFD_Area1_RevC_A3.{dxf,pdf,_preview.png}`. Skrip: `_backup\build_pfd_RevC_2026-12-13.py`.
+* **Perubahan**:
+  1. **Jarak judul**: "PROJECT TITLE :" → dua baris judul proyek (h 2,2 → 2,0 supaya muat), dan "TITLE :" → "PROCESS FLOW DIAGRAM" → sub judul. Jarak bersih antarbaris 1,1 mm.
+  2. **STATUS** di tengah kotaknya. Label dan isi baris SCALE…STATUS lain ikut ditengahkan; SIZE sebelumnya juga bergeser ±0,8 mm.
+  3. **Utilitas → bendera off-page/area limit**, gaya sama dengan METHANOL FEED FROM OSBL TANK:
+     - HOT OIL SUPPLY 300 C, HOT OIL RETURN 200 C, MP STEAM 21 bar(a), BFW 105 C (SHELL SIDE), CWR 40 C, CWS 30 C.
+     - Untuk aliran masuk, bendera ada di awal garis; untuk aliran keluar, bendera ada di akhir garis.
+     - Garis utilitas hot oil dan BFW diberi kaki horizontal pendek ke bendera. Titik sambung ke alat tidak berubah.
+  4. **Kotak T/P S-107** (89 / 10.4) digeser ke kanan (x 329–338). Penunjuknya vertikal ke garis 107 dan tidak menyentuh garis keluaran E-102 maupun belah ketupat.
+  5. **Reference Dwg** (dari Drive `03_CAD_DWG/symbol_libraries` & `templates`, sama dengan lokal):
+
+     | No. | Judul |
+     |---|---|
+     | DME-PID-002 | Draft P&ID Area 1 Rev B (tetap, dirujuk Note I) |
+     | DME_PID_Master_Legend_Rev1 | P&ID Legend Rev 1 (DME-LEG-001) |
+     | DME_Master_Template | A3 Drawing Template / Title Block |
+     | ISO10628_Equipment | ISO 10628 Equipment Symbols |
+     | ISA51_Instruments | ISA-5.1 Instrument Symbols |
+
+     Kolom nomor memakai nama berkas library tanpa ekstensi, karena library tidak punya nomor gambar. DME-PID-002 tetap memakai nomor gambarnya.
+  6. **Baris revisi**:
+     - BY = **IH** (Ihsaan Zauhair Tsaqif Prawira, Lead Process Engineer, kode blueprint §tim).
+     - CHK'D/APP'D pertama = **RG** (Rahul, PM).
+     - Pasangan CHK'D/APP'D kedua (klien/dosen) kosong.
+     - "AI" di baris A dan B diganti IH.
+  7. **Baris C** 13-12-26 "TIDY-UP: TITLE BLOCK, REF DWG, UTILITY FLAGS (IFR)"; kotak REV. = C.
+  8. **Zona border** dibuat ulang rata: 12 kolom × 31,10 mm dan 8 baris × 32,87 mm pada frame dalam. Angka 1–12 ada di atas dan bawah, huruf A–H di kiri dan kanan.
+     - Sebelumnya angka 8–12 di bawah dan huruf H di kanan hilang.
+     - Lebar zona sebelumnya juga tidak rata (kolom 12 = 49 mm, baris A = 33,6 mm vs H = 39,7 mm).
+* **Verifikasi** (`verify3.py` vs Rev B rapi2, scratchpad): PASS.
+  - 269 teks non-blok-judul identik isi dan posisi, termasuk seluruh HMB, nomor line, tag, dan T/P lain.
+  - 24 segmen proses, 8 belah ketupat, dan 5 blok alat identik.
+  - Label utilitas hanya dipecah menjadi isi bendera (kata yang sama).
+  - Semua teks blok judul berada di dalam selnya; warna teks semua 7.
+  - Cek visual crop per bagian.
+* **Hasil**: DXF 1,63 MB, PDF 270 KB, PNG 4.962 × 3.507 px 300 dpi (1.058.000 B).
+* **Drive**: hanya PNG yang diunggah ke `03_CAD_DWG`, sebagai berkas baru **`DME-PFD-001_RevC_REVIEW_preview_300dpi.png`** (`18R8wt193W2BWQZtlbU5-MFQdHSkpwjNY`). Tidak ada berkas lain di Drive yang ditimpa atau dihapus.
+* **Belum selesai**:
+  - [ ] PM review PNG Rev C; setelah disetujui, PDF/DXF Rev C diunggah dan keputusan arsip berkas Rev B di Drive.
+  - [ ] Judul baris HMB "LINE NUMBER (CLASS/INSUL. TBC)" masih belum diselaraskan dengan Note H (bagian tabel HMB, menunggu keputusan PM).
+  - [ ] Inisial RG di CHK'D/APP'D diisi atas instruksi PM; status dokumen tetap IFR (belum ACC dosen).
+
+---
+
 ### [LOG-091] 2026-12-13 WIB — PFD DME-PFD-001 Rev B: revisi kerapian (logo, blok judul, sambungan nozzle, garis utilitas, Note C/H)
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM: revisi kerapian PFD Rev B tanpa mengubah data HMB, angka DWSIM, atau topologi; simbol HX tetap; ekspor ulang PDF/PNG dan tunjukkan dulu sebelum diunggah ke Drive.
 * **Cadangan**: berkas asli Rev B (DXF/PDF/PNG) dan skrip `build_pfd.py` asli disalin ke `D:\rahul\CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\RevB_asli_2026-12-13\` (hash SHA-256 dicek sama). Skrip asli terbukti menghasilkan ulang Rev B identik (jumlah entitas per layer + seluruh teks sama) sebelum diubah.
