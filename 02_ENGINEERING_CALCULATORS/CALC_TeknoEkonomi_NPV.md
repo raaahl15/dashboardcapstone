@@ -22,7 +22,7 @@ tags: ["Economics", "CAPEX", "OPEX", "NPV", "IRR"]
 
 > 🔄 **FILE HASIL GENERATE (LOG-020).** CSV ditulis ulang oleh `npm run calc` dari `inputs/NPV-001.yaml`. Jangan edit CSV; ubah input YAML.
 >
-> ✅ **INPUT KASUS DASAR BAB 4 (LOG-083, status ASUMSI).** Input diganti dengan hasil `tools/calc/bab4_ekonomi.py` (lihat `CALC_Bab4_Ekonomi_Area1.md`): CAPEX Area 1 2.032.192 USD, OPEX 1.304.620 USD/tahun, porsi margin Area 1 1.697.194 USD/tahun, i = 10 %, n = 20 tahun (Rev D, LOG-103; sebelumnya CAPEX 1.877.960, OPEX 1.298.220). Hasil: NPV 1.310.012 USD, IRR 18,69 %, payback 5,18 tahun (terdiskonto 7,66 tahun), cocok dengan model Bab 4; payback dilaporkan sebagai informasi, tanpa target (sebelumnya NPV 1.518.731 USD, IRR 20,76 %, payback 4,71 tahun). Data contoh lama (CAPEX 4,85 jt USD) sudah tidak dipakai.
+> ✅ **INPUT KASUS DASAR BAB 4 (LOG-083, status ASUMSI).** Input diganti dengan hasil `tools/calc/bab4_ekonomi.py` (lihat `CALC_Bab4_Ekonomi_Area1.md`): CAPEX Area 1 2.057.789 USD, OPEX 1.305.920 USD/tahun, porsi margin Area 1 1.697.194 USD/tahun, i = 10 %, n = 20 tahun (Rev E, LOG-105: T-101 19 barg pelat 16 mm, motor P-101 6,6 kW; Rev D LOG-103: CAPEX 2.032.192, OPEX 1.304.620). Hasil: NPV 1.273.347 USD, IRR 18,36 %, payback 5,26 tahun (terdiskonto 7,84 tahun), cocok dengan model Bab 4; payback dilaporkan sebagai informasi, tanpa target (Rev D: NPV 1.310.012 USD, IRR 18,69 %, payback 5,18 tahun / 7,66 tahun). Data contoh lama (CAPEX 4,85 jt USD) sudah tidak dipakai.
 
 ## 1. Cakupan
 Menurut Panduan Capstone DTNTF 2026 (BAB III §3.3), kajian tekno-ekonomi **berbasis Draf P&ID** dan mencakup: estimasi CAPEX (perangkat keras, software, pipa, jasa engineering), OPEX (listrik, kalibrasi, maintenance), NPV, IRR terhadap suku bunga acuan, dan Payback Period. Rubrik nilai *Sangat Baik* menuntut analisis risiko suku bunga pasar (sensitivitas).
@@ -57,3 +57,4 @@ Asumsi umur pabrik 20 tahun dan discount rate 10% juga belum memiliki rujukan.
 | 0.2 | 2026-11-03 | Claude Code (AI) | Status → Draft; penandaan PLACEHOLDER; hitung ulang NPV/Payback (LOG-004). |
 | 1.0 | 2026-11-03 | Claude Code (AI) | Kalkulator skrip `tools/calc/npv.py` + payback terdiskonto; input contoh dipindah ke YAML (PLACEHOLDER); uji verifikasi (LOG-020). |
 | 1.1 | 2026-11-12 | Claude Code (AI) | Input diganti nilai kasus dasar Bab 4 (status ASUMSI); verifikasi silang cocok (LOG-083). |
+| 1.2 | 2026-12-13 | Claude Code (AI) | Input CAPEX/OPEX Rev E dari bab4_ekonomi.py (FDS §1.1); NPV 1.273.347 USD, IRR 18,36 %, PBP 5,26 / DPBP 7,84 tahun (LOG-105). |

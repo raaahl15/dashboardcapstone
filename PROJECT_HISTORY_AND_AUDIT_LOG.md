@@ -293,6 +293,81 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-105] 2026-12-13 WIB — Basis sizing instrumen baru (FDS §1.1): FE-101 dP skala penuh, Kv FV-101/LV-105 min/normal/maks, T-101 19 barg (PFD/P&ID Rev E), CAPEX Bab 4
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM Rahul.
+* **Dasar**: PM menyetujui basis sizing baru pada 13 Des 2026, dengan T-101 didesain 19 barg. Angka lengkap ada di FDS-IC-DME-2026-001 §1.1 "Basis Sizing Instrumen" (Google Docs) dan Laporan PSTF 1 (TBD-02, TBD-07, Tabel 3.3).
+  - Asumsi hidraulik: panjang ekuivalen 50 m per line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan.
+  - PM memilih **revisi baru Rev E** untuk gambar (bukan catatan di Rev D).
+  - Model DWSIM tidak diubah. FDS dan Laporan di Drive tidak diubah. PDF/DXF tidak diunggah.
+* **Cadangan**:
+  - Repo: `tools\out\backup_LOG-105_2026-12-13\` (orifice.py, control_valve.py, bab4_ekonomi.py, test_verification.py, FE-101/FV-101/LV-105/NPV-001.yaml, semua CALC_*.md/csv, Index CSV/md).
+  - Gambar: berkas Rev D di `03_CAD_DWG` tidak ditimpa. Rev E memakai nama baru.
+* **Kalkulator (kode)**:
+  - `orifice.py`: input opsional `dP_basis` (`normal`/`full_scale`) dan `flow_factor_min`. Bore dihitung pada laju basis. Hasil kini memuat ΔP pada laju normal dan pada laju minimum.
+  - `control_valve.py`: kasus minimum opsional (`flow_factor_min`), serta ΔP per kasus (`dP_max`, `dP_min`). Cek flashing memakai P2 terendah.
+  - Input lama tanpa field baru memberi hasil yang sama. pytest tools/calc: 26 lulus.
+* **Nilai lama → baru (repo)**:
+
+  | Item | Lama | Baru |
+  | :--- | :--- | :--- |
+  | FE-101 basis dP | 25 kPa pada laju normal 8.321 kg/h | 25 kPa pada skala penuh 11.000 kg/h; faktor min. 0,5 |
+  | FE-101 β / d | 0,518 / 27,21 mm | 0,587 / 30,82 mm |
+  | FE-101 rentang / dP normal / rugi permanen | 0–43,8 kPa / 25,0 kPa / 17,8 kPa | 0–25 kPa / 14,3 kPa / 9,1 kPa (dP maks. 22,3 kPa, min. 3,5 kPa) |
+  | FV-101 dP (normal/maks./min.) | 1,0 / 1,0 / – bar | 1,0 / 0,866 / 1,185 bar (FDS: 1,0/0,87/1,18) |
+  | FV-101 Kv (normal/maks./min.) | 9,36 / 11,70 / – | 9,36 / 12,57 / 4,30 |
+  | LV-105 P1 | 15,5 bar(a) (HMB S-103) | 16,73 bar(a) (T-101, ASUMSI FDS §1.1) |
+  | LV-105 dP (normal/maks./min.) | 1,0 / 1,0 / – bar | 1,0 / 0,419 / 1,78 bar (FDS: 1,0/0,42/1,78) |
+  | LV-105 Kv (normal/maks./min.) | 11,87 / 14,84 / – | 11,87 / 22,93 / 4,45 |
+  | Index CSV FE-101 | 0–43,8 kPa | 0–25 kPa + catatan sizing baru |
+  | Index CSV FV-101 / LV-105 | Kv 9,4/11,7; 11,9/14,8 | Kv normal/maks./min. seperti di atas |
+  | Index CSV PSV-102 | set 17 barg (prelim., Rev D) | set 19 barg (FDS §1.1, Rev E) |
+  | Index CSV PIC-116 | SP 15.5 bar(a) | SP 16,7 bar(a) |
+  | Index CSV PT-106 (deskripsi) | drum 15,5 bar(a) | drum ~16,7 bar(a) |
+
+  - Catatan: dP maks./min. di YAML ditulis 3 desimal, diturunkan balik dari Kv FDS. FDS hanya menulis 2 desimal, yang memberi Kv maks. 12,54 / 22,90.
+  - **Selisih kecil**: FDS menulis Kv normal FV-101 9,35, sedangkan skrip memberi 9,356 (dibulatkan 9,36). Angka FDS tidak diubah agent.
+* **Google Sheets `Instrument_Index`**: diubah I2:K2 (FE-101), K5 (FV-101), K29 (LV-105), C32 (PT-106), K33 (PSV-102), K56 (PIC-116). Isinya sama dengan CSV repo.
+* **PFD/P&ID Rev E** (`D:\rahul\CAPSTONE_DME_AREA1\03_CAD_DWG`, berkas `*_RevE_A3.dxf/.pdf/_preview.png`; skrip `_backup\build_pfd_RevE_2026-12-13.py` dan `_backup\build_pid_RevE_2026-12-13.py`):
+  - PFD: Note B "OPER. 16.7 bar(a), DESIGN 19 barg" (dulu 15.5 bar(a), 17 barg prelim.).
+  - PFD: Note J tentang hidraulik FDS 1.1 (P-101A/B dP ~17,0 bar; S-114 ≥ 16,9 bar(a)).
+  - PFD: HMB tetap 15,5 bar(a) (DWSIM). Kotak REV = E. Rujukan P&ID REV E.
+  - P&ID: Note B (oper. 16.7 bar(a), design 19 barg), Note I (PSV-102 set 19 barg) dan Note K (PIC-116 SP 16.7 bar(a)).
+  - P&ID: Note L (S-114 ≥ 16.9 bar(a)) dan Note A/tabel aliran "PFD REV E". 57 tag tergambar, tidak ada yang hilang.
+  - Tabel revisi hanya 4 baris, jadi **baris Rev A dikeluarkan** dan B–E ditampilkan.
+    - PFD E: "T-101 DESIGN 19 barg (SIZING BASIS FDS 1.1) (IFR)", IH/RG/RG.
+    - P&ID E: "T-101/PSV-102 19 barg, PIC-116 SP 16.7 bar(a)", JN/RG/RG.
+  - Drive 03_CAD_DWG (file baru, PNG saja):
+    - `DME-PFD-001_RevE_REVIEW_preview_300dpi.png` (id 1LI492Fbe5Hc1qduFyZ3iMfND5uonhkBg)
+    - `DME-PID-002_RevE_REVIEW_preview_300dpi.png` (id 12Rh5u1xGO5d6lFr3wo1dGWS5OwkyqRsz)
+* **CAPEX Bab 4** (`bab4_ekonomi.py`, konstanta `T101_P = 19`, `T101_T = 0.016`, `P101_KW = 6.6`):
+
+  | Item | Lama (LOG-103/104) | Baru |
+  | :--- | :--- | :--- |
+  | T-101 desain / pelat / massa | 17 barg / 14 mm / ±2.000 kg | 19 barg / 16 mm (UG-27 11,4 + CA 3 = 14,4 mm) / ±2.300 kg |
+  | Harga T-101 (USD 2010) | 33.345 | 36.088 |
+  | Motor P-101A/B (2 unit, USD 2010) | 9.671 (5,65 kW) | 10.831 (6,6 kW; dP pompa ~17,0 bar) |
+  | Listrik P-101 | 3.164 USD/tahun | 3.696 USD/tahun |
+  | CAPEX I&C | 643.092 USD | 643.092 USD (tetap) |
+  | CAPEX Area 1 | 2.032.192 USD | 2.057.789 USD |
+  | OPEX Area 1 | 1.304.620 USD/tahun | 1.305.920 USD/tahun |
+  | NPV (i 10 %, 20 tahun) | 1.310.008 USD | 1.273.344 USD (NPV-001: 1.273.347) |
+  | IRR | 18,69 % | 18,36 % |
+  | Payback sederhana / terdiskonto (informasi) | 5,18 / 7,66 tahun | 5,26 / 7,84 tahun |
+  | Harga DME untuk NPV = 0 | 550,2 USD/t | 550,5 USD/t |
+
+  - `NPV-001.yaml` capex 2.057.789 dan opex 1.305.920. NPV-001 tetap PASS.
+  - Diperbarui juga: `CALC_Bab4_Ekonomi_Area1.md` rev 0.3, `CALC_TeknoEkonomi_NPV.md` rev 1.2, `CALC_ISO5167_Orifice.md` rev 1.4, `CALC_ISA75_ControlValve.md` rev 1.4, `Master_Instrument_Index_DME.md` rev 1.2.
+  - Laporan Bab 4 di Drive tidak diubah. Bila perlu, angka baru ini dibawa PM.
+* **Diregenerasi**: `npm run calc`, `bab4_ekonomi.py`, `node tools/build_manifest.js`.
+* **Terbuka**:
+  - Rev E perlu persetujuan PM dan dilaporkan ke dosen.
+  - Mirror FDS repo (`06_COLLABORATIVE_WORKSPACE/mirrors/FDS-IC-DME-2026-001.md`) belum memuat §1.1.
+  - Laporan Bab 4 (Tabel 4.x) masih angka LOG-103/104.
+  - PSV-101 dan PV-116A/B sizing masih TBD.
+* **Status**: selesai, menunggu review PNG Rev E oleh PM.
+
+---
+
 ### [LOG-104] 2026-12-13 WIB — Target payback < 5 tahun dihapus; payback hanya informasi (keputusan PM)
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas keputusan PM Rahul 13 Des 2026.
 * **Dasar**: RFP dan Panduan PSTF tidak menetapkan batas payback. Target 5 tahun adalah asumsi tim tanpa sumber.

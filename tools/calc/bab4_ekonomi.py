@@ -92,8 +92,11 @@ CAT = {
 }
 # elemen yang harganya sudah termasuk di item lain: TE-101 (dalam TT-101), XY-102 (dalam ESDV); fungsi Soft = 0
 # HS/YL-115A/B: kontak MCC, biaya hanya I/O DCS (DI/DO) dan kabel tidak dihitung terpisah
-# T-101 Rev D (LOG-103): drum bertekanan, P desain 17 barg; holdup 10 menit S-103 (13,3 m3/jam) pada level 50 %
-T101_D, T101_L, T101_T = 1.4, 2.8, 0.014       # m, m (T/T), m: ASME VIII-1 t = PR/(SE-0,6P) = 10,2 mm + CA 3 mm -> 14 mm (SA-516-70, S 138 MPa, E 0,85)
+# T-101 Rev E (LOG-105, FDS §1.1): drum bertekanan, P desain 19 barg (dulu 17 barg, LOG-103); holdup 10 menit S-103 (13,3 m3/jam) pada level 50 %
+T101_P = 19                                     # barg
+T101_D, T101_L, T101_T = 1.4, 2.8, 0.016       # m, m (T/T), m: ASME VIII-1 UG-27 t = PR/(SE-0,6P) = 11,4 mm + CA 3 mm = 14,4 -> pelat 16 mm (SA-516-70, S 138 MPa, E 0,85); dulu 14 mm @ 17 barg
+# Daya P-101 (LOG-105, FDS §1.1): hidraulik S-102/S-103 (50 m ekuivalen per line, dP E-101 0,8 bar, R-101 14,7 bar(a)) -> dP pompa ~17,0 bar, daya ~6,6 kW (DWSIM 14,5 bar / 5,65 kW)
+P101_KW = 6.6
 T101_MASS = round(1.1 * 7850 * T101_T * (math.pi * T101_D * T101_L + 2 * 1.084 * T101_D ** 2), -2)   # shell + 2 head 2:1 + 10 % nozzle
 
 
@@ -169,9 +172,9 @@ def main():
     a_r101 = q_r101 * 1e3 / (100 * (250 - 214.9))
     eq = [
         ("P-101A/B pompa sentrifugal (2 unit)", 2 * towler(8000, 240, 0.9, flow_ls), f"2 × (S = {flow_ls:.2f} L/s; a=8.000 b=240 n=0,9); 1 operasi + 1 siaga"),
-        ("P-101A/B motor (2 unit)", 2 * towler(-1100, 2100, 0.6, 5.65), "2 × (S = 5,65 kW; a=-1.100 b=2.100 n=0,6)"),
+        ("P-101A/B motor (2 unit)", 2 * towler(-1100, 2100, 0.6, P101_KW), f"2 × (S = {P101_KW:.1f} kW, dP pompa ~17,0 bar FDS §1.1; a=-1.100 b=2.100 n=0,6)".replace(".", ",", 1)),
         ("T-101 drum pencampur bertekanan (= M-101)", towler(11600, 34, 0.85, T101_MASS),
-         f"bejana tekan vertikal CS SA-516-70, P desain 17 barg; D {T101_D} m × L {T101_L} m T/T, t {T101_T * 1000:.0f} mm; massa ±{T101_MASS:,.0f} kg; a=11.600 b=34 n=0,85"),
+         f"bejana tekan vertikal CS SA-516-70, P desain {T101_P} barg; D {T101_D} m × L {T101_L} m T/T, t {T101_T * 1000:.0f} mm; massa ±{T101_MASS:,.0f} kg; a=11.600 b=34 n=0,85"),
         ("E-101 U-tube", towler(24000, 46, 1.2, a_e101), f"A = {a_e101:.0f} m² (U 300 W/m²K, LMTD minyak panas 300/200 °C); a=24.000 b=46 n=1,2"),
         ("E-102 U-tube", towler(24000, 46, 1.2, a_e102), f"A = {a_e102:.0f} m² (U 500 W/m²K, CW 30/40 °C)"),
         ("R-101 multitubular", 1.5 * towler(24000, 46, 1.2, a_r101), f"A = {a_r101:.0f} m² (U 100 W/m²K, ΔT 35,1 K) × 1,5 konstruksi reaktor"),
@@ -197,7 +200,7 @@ def main():
         fuel = q_e101 / V["eta_heater"] * V["hours"] * 3600 / 1.055056e6 * V["fuel"]
         steam = -(q_r101 / (2798.3 - 440.3) * 3.6) * V["hours"] * V["p_steam"]
         cw = q_e102 / (4.18 * 10) * 3.6 * V["hours"] * V["p_cw"]
-        elec = 5.65 * V["hours"] * V["p_elec"]
+        elec = P101_KW * V["hours"] * V["p_elec"]
         labor = V["operators"] * V["salary"]
         maint = V["f_maint"] * capex_a1
         opex = fuel + steam + cw + elec + labor + maint + opex_ic_total

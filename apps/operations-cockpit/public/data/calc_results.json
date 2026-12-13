@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T09:15:10.048Z",
+ "generated_at": "2026-12-13T09:43:40.432Z",
  "calculators": [
   {
    "file": "CALC_API520_PSV.csv",
@@ -957,12 +957,12 @@
       },
       {
        "section": "CAPEX_A1",
-       "value": "9670.7555",
+       "value": "10830.9372",
        "unit": "USD (2010)"
       },
       {
        "section": "CAPEX_A1",
-       "value": "33344.7497",
+       "value": "36087.6764",
        "unit": "USD (2010)"
       },
       {
@@ -982,17 +982,17 @@
       },
       {
        "section": "CAPEX_A1",
-       "value": "317146.1958",
+       "value": "322990.2382",
        "unit": "USD"
       },
       {
        "section": "CAPEX_A1",
-       "value": "1389100.3376",
+       "value": "1414697.2433",
        "unit": "USD"
       },
       {
        "section": "CAPEX_A1",
-       "value": "2032192.4126",
+       "value": "2057789.3183",
        "unit": "USD"
       },
       {
@@ -1037,7 +1037,7 @@
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "3164.0",
+       "value": "3696.0",
        "unit": "USD/tahun"
       },
       {
@@ -1047,137 +1047,137 @@
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "60965.7724",
+       "value": "61733.6795",
        "unit": "USD/tahun"
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "1304620.3725",
+       "value": "1305920.2797",
        "unit": "USD/tahun"
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "392573.5801",
+       "value": "391273.6729",
        "unit": "USD/tahun"
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "1310007.7762",
+       "value": "1273344.0279",
        "unit": "USD"
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "18.6902",
+       "value": "18.3613",
        "unit": "%"
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "5.1766",
+       "value": "5.2592",
        "unit": "tahun"
       },
       {
        "section": "SENS_RATE",
-       "value": "2563423.3781",
+       "value": "2522609.2641",
        "unit": "USD"
       },
       {
        "section": "SENS_RATE",
-       "value": "1822152.8649",
+       "value": "1783793.279",
        "unit": "USD"
       },
       {
        "section": "SENS_RATE",
-       "value": "1310007.7762",
+       "value": "1273344.0279",
        "unit": "USD"
       },
       {
        "section": "SENS_RATE",
-       "value": "900113.8123",
+       "value": "864807.3232",
        "unit": "USD"
       },
       {
        "section": "SENS_RATE",
-       "value": "425055.753",
+       "value": "391322.2974",
        "unit": "USD"
       },
       {
        "section": "SENS_DME",
-       "value": "-6715253.1156",
+       "value": "-6751916.8639",
        "unit": "USD"
       },
       {
        "section": "SENS_DME",
-       "value": "1310007.7762",
+       "value": "1273344.0279",
        "unit": "USD"
       },
       {
        "section": "SENS_DME",
-       "value": "13347899.1138",
+       "value": "13311235.3655",
        "unit": "USD"
       },
       {
        "section": "SENS_DME",
-       "value": "26723333.9333",
+       "value": "26686670.185",
        "unit": "USD"
       },
       {
        "section": "SENS_DME",
-       "value": "38894979.6191",
+       "value": "38858315.8708",
        "unit": "USD"
       },
       {
        "section": "SENS_MEOH",
-       "value": "8866666.0423",
+       "value": "8830002.294",
        "unit": "USD"
       },
       {
        "section": "SENS_MEOH",
-       "value": "1310007.7762",
+       "value": "1273344.0279",
        "unit": "USD"
       },
       {
        "section": "SENS_MEOH",
-       "value": "-13803308.7562",
+       "value": "-13839972.5045",
        "unit": "USD"
       },
       {
        "section": "SENS_MEOH",
-       "value": "-28916625.2886",
+       "value": "-28953289.0369",
        "unit": "USD"
       },
       {
        "section": "SENS_MEOH",
-       "value": "-44029941.8209",
+       "value": "-44066605.5692",
        "unit": "USD"
       },
       {
        "section": "SENS_ALPHA",
-       "value": "-2302284.4389",
+       "value": "-2338948.1872",
        "unit": "USD"
       },
       {
        "section": "SENS_ALPHA",
-       "value": "1310007.7762",
+       "value": "1273344.0279",
        "unit": "USD"
       },
       {
        "section": "SENS_ALPHA",
-       "value": "4199841.5482",
+       "value": "4163177.7999",
        "unit": "USD"
       },
       {
        "section": "SENS_ALPHA",
-       "value": "8534592.2062",
+       "value": "8497928.4579",
        "unit": "USD"
       },
       {
        "section": "SKENARIO",
-       "value": "-27579081.8066",
+       "value": "-27615745.5549",
        "unit": "USD"
       },
       {
        "section": "IMPAS",
-       "value": "535.0124",
+       "value": "535.0951",
        "unit": "USD/t"
       },
       {
@@ -1187,7 +1187,7 @@
       },
       {
        "section": "IMPAS",
-       "value": "550.2059",
+       "value": "550.48",
        "unit": "USD/t"
       }
      ]
@@ -1259,11 +1259,29 @@
       },
       {
        "section": "INPUT",
-       "parameter": "Beda tekanan desain katup",
+       "parameter": "Beda tekanan katup pada laju normal",
        "symbol": "dP",
        "value": "1",
        "unit": "bar",
-       "source": "Belum ada di model DWSIM (tidak ada katup); diambil 1,0 bar sebagai porsi rugi tekanan sistem untuk kendali yang baik; tetapkan dari hidrolik jalur",
+       "source": "FDS-IC-DME-2026-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Beda tekanan katup pada laju maksimum",
+       "symbol": "dP_max",
+       "value": "0.866",
+       "unit": "bar",
+       "source": "FDS-IC-DME-2026-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Beda tekanan katup pada laju minimum",
+       "symbol": "dP_min",
+       "value": "1.185",
+       "unit": "bar",
+       "source": "FDS-IC-DME-2026-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max)",
        "status": "ASUMSI"
       },
       {
@@ -1272,7 +1290,16 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "Margin desain umum 1,1-1,3 x normal; tetapkan dari URS (turndown/kapasitas maksimum)",
+       "source": "FDS-IC-DME-2026-001 §1.1: maks. 1,25 x normal (keputusan proyek)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju desain minimum terhadap normal",
+       "symbol": "",
+       "value": "0.5",
+       "unit": "-",
+       "source": "FDS-IC-DME-2026-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
        "status": "ASUMSI"
       },
       {
@@ -1358,6 +1385,15 @@
       },
       {
        "section": "HASIL",
+       "parameter": "Beda tekanan katup (normal)",
+       "symbol": "dP",
+       "value": "1",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
        "parameter": "Laju volumetrik (normal)",
        "symbol": "Q",
        "value": "10.5104",
@@ -1421,6 +1457,15 @@
       },
       {
        "section": "HASIL",
+       "parameter": "Beda tekanan katup (maksimum)",
+       "symbol": "dP",
+       "value": "0.866",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
        "parameter": "Laju volumetrik (maksimum)",
        "symbol": "Q",
        "value": "13.138",
@@ -1432,7 +1477,7 @@
        "section": "HASIL",
        "parameter": "Koefisien aliran Kv (maksimum)",
        "symbol": "Kv",
-       "value": "11.6952",
+       "value": "12.5675",
        "unit": "m3/h",
        "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
        "status": "ASUMSI"
@@ -1441,7 +1486,7 @@
        "section": "HASIL",
        "parameter": "Koefisien aliran Cv (maksimum)",
        "symbol": "Cv",
-       "value": "13.5197",
+       "value": "14.5281",
        "unit": "US gpm/psi^0.5",
        "source": "Cv = 1,156 Kv",
        "status": "ASUMSI"
@@ -1459,7 +1504,7 @@
        "section": "HASIL",
        "parameter": "Reynolds katup (maksimum)",
        "symbol": "Re_v",
-       "value": "189784",
+       "value": "183143",
        "unit": "-",
        "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
        "status": "ASUMSI"
@@ -1470,7 +1515,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "dP = 1.0 bar vs FL^2 (P1 - FF Pv) = 12.423 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "source": "dP = 0.866 bar vs FL^2 (P1 - FF Pv) = 12.423 bar [IEC 60534-2-1 / ISA-75.01.01]",
        "status": "ASUMSI"
       },
       {
@@ -1479,7 +1524,79 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "Re_v = 1.9e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "source": "Re_v = 1.83e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan katup (minimum)",
+       "symbol": "dP",
+       "value": "1.185",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (minimum)",
+       "symbol": "Q",
+       "value": "5.25519",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (minimum)",
+       "symbol": "Kv",
+       "value": "4.29744",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (minimum)",
+       "symbol": "Cv",
+       "value": "4.96784",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (minimum)",
+       "symbol": "FF",
+       "value": "0.947084",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (minimum)",
+       "symbol": "Re_v",
+       "value": "124988",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (minimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 1.185 bar vs FL^2 (P1 - FF Pv) = 12.423 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (minimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 1.25e+05 [IEC 60534-2-1 / ISA-75.01.01]",
        "status": "ASUMSI"
       },
       {
@@ -1488,7 +1605,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "P2 = 14.500 bar(a), Pv = 0.1724 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",
+       "source": "P2 = 14.315 bar(a), Pv = 0.1724 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",
        "status": "ASUMSI"
       },
       {
@@ -1557,18 +1674,36 @@
        "section": "INPUT",
        "parameter": "Tekanan hulu (T-101)",
        "symbol": "P1",
-       "value": "15.5",
+       "value": "16.73",
        "unit": "bar(a)",
-       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.P",
-       "status": "HMB"
+       "source": "FDS-IC-DME-2026-001 §1.1 (PM 13-12-26): T-101 operasi ~16,7 bar(a) = SP PIC-116, dari hidraulik LV-105/E-101/line S-103 (HMB S-103 15,5 bar(a) tidak memberi dP katup)",
+       "status": "ASUMSI"
       },
       {
        "section": "INPUT",
-       "parameter": "Beda tekanan desain katup",
+       "parameter": "Beda tekanan katup pada laju normal",
        "symbol": "dP",
        "value": "1",
        "unit": "bar",
-       "source": "Belum ada di model DWSIM (tidak ada katup); diambil 1,0 bar sebagai porsi rugi tekanan sistem untuk kendali yang baik; tetapkan dari hidrolik jalur",
+       "source": "FDS-IC-DME-2026-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Beda tekanan katup pada laju maksimum",
+       "symbol": "dP_max",
+       "value": "0.419",
+       "unit": "bar",
+       "source": "FDS-IC-DME-2026-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Beda tekanan katup pada laju minimum",
+       "symbol": "dP_min",
+       "value": "1.78",
+       "unit": "bar",
+       "source": "FDS-IC-DME-2026-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max)",
        "status": "ASUMSI"
       },
       {
@@ -1577,7 +1712,16 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "Margin desain umum 1,1-1,3 x normal; tetapkan dari URS (turndown/kapasitas maksimum)",
+       "source": "FDS-IC-DME-2026-001 §1.1: maks. 1,25 x normal (keputusan proyek)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju desain minimum terhadap normal",
+       "symbol": "",
+       "value": "0.5",
+       "unit": "-",
+       "source": "FDS-IC-DME-2026-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
        "status": "ASUMSI"
       },
       {
@@ -1663,6 +1807,15 @@
       },
       {
        "section": "HASIL",
+       "parameter": "Beda tekanan katup (normal)",
+       "symbol": "dP",
+       "value": "1",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
        "parameter": "Laju volumetrik (normal)",
        "symbol": "Q",
        "value": "13.3461",
@@ -1712,7 +1865,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "dP = 1.0 bar vs FL^2 (P1 - FF Pv) = 12.423 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "source": "dP = 1.0 bar vs FL^2 (P1 - FF Pv) = 13.419 bar [IEC 60534-2-1 / ISA-75.01.01]",
        "status": "ASUMSI"
       },
       {
@@ -1722,6 +1875,15 @@
        "value": "PASS",
        "unit": "",
        "source": "Re_v = 1.92e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan katup (maksimum)",
+       "symbol": "dP",
+       "value": "0.419",
+       "unit": "bar",
+       "source": "input",
        "status": "ASUMSI"
       },
       {
@@ -1737,7 +1899,7 @@
        "section": "HASIL",
        "parameter": "Koefisien aliran Kv (maksimum)",
        "symbol": "Kv",
-       "value": "14.8414",
+       "value": "22.9281",
        "unit": "m3/h",
        "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
        "status": "ASUMSI"
@@ -1746,7 +1908,7 @@
        "section": "HASIL",
        "parameter": "Koefisien aliran Cv (maksimum)",
        "symbol": "Cv",
-       "value": "17.1566",
+       "value": "26.5048",
        "unit": "US gpm/psi^0.5",
        "source": "Cv = 1,156 Kv",
        "status": "ASUMSI"
@@ -1764,7 +1926,7 @@
        "section": "HASIL",
        "parameter": "Reynolds katup (maksimum)",
        "symbol": "Re_v",
-       "value": "215151",
+       "value": "173961",
        "unit": "-",
        "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
        "status": "ASUMSI"
@@ -1775,7 +1937,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "dP = 1.0 bar vs FL^2 (P1 - FF Pv) = 12.423 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "source": "dP = 0.419 bar vs FL^2 (P1 - FF Pv) = 13.419 bar [IEC 60534-2-1 / ISA-75.01.01]",
        "status": "ASUMSI"
       },
       {
@@ -1784,7 +1946,79 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "Re_v = 2.15e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "source": "Re_v = 1.74e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan katup (minimum)",
+       "symbol": "dP",
+       "value": "1.78",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (minimum)",
+       "symbol": "Q",
+       "value": "6.67307",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (minimum)",
+       "symbol": "Kv",
+       "value": "4.44964",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (minimum)",
+       "symbol": "Cv",
+       "value": "5.14378",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (minimum)",
+       "symbol": "FF",
+       "value": "0.947094",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (minimum)",
+       "symbol": "Re_v",
+       "value": "156654",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (minimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 1.78 bar vs FL^2 (P1 - FF Pv) = 13.419 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (minimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 1.57e+05 [IEC 60534-2-1 / ISA-75.01.01]",
        "status": "ASUMSI"
       },
       {
@@ -1793,7 +2027,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "P2 = 14.500 bar(a), Pv = 0.1721 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",
+       "source": "P2 = 14.950 bar(a), Pv = 0.1721 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",
        "status": "ASUMSI"
       },
       {
@@ -1892,11 +2126,20 @@
       },
       {
        "section": "INPUT",
-       "parameter": "Beda tekanan desain pada laju normal",
+       "parameter": "Beda tekanan desain pada skala penuh q_m_FS",
        "symbol": "dP",
        "value": "25",
        "unit": "kPa",
-       "source": "Dipertahankan 25 kPa pada laju normal (LOG-102: beta tetap di rentang 0,2-0,75); perlu ditetapkan PIC",
+       "source": "FDS-IC-DME-2026-001 §1.1 (disetujui PM 13-12-26): 25 kPa pada skala penuh 11.000 kg/h, konvensi rentang DP 0-100 inH2O (0-25 kPa); beta 0,2-0,7. Dulu 25 kPa pada laju normal (LOG-102)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Basis dP desain",
+       "symbol": "",
+       "value": "full_scale",
+       "unit": "-",
+       "source": "FDS-IC-DME-2026-001 §1.1 (LOG-105): dP desain dinyatakan pada batas atas range transmitter",
        "status": "ASUMSI"
       },
       {
@@ -1914,7 +2157,16 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "Sama dengan FV-101.yaml (margin 1,1-1,3 x normal); tetapkan dari URS",
+       "source": "FDS-IC-DME-2026-001 §1.1: maks. 1,25 x normal (keputusan proyek, sama dengan FV-101.yaml)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju desain minimum terhadap normal",
+       "symbol": "",
+       "value": "0.5",
+       "unit": "-",
+       "source": "FDS-IC-DME-2026-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
        "status": "ASUMSI"
       },
       {
@@ -1928,9 +2180,18 @@
       },
       {
        "section": "HASIL",
+       "parameter": "Basis dP desain",
+       "symbol": "",
+       "value": "skala penuh",
+       "unit": "-",
+       "source": "dP 25 kPa pada 11000 kg/h (q_m_FS)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
        "parameter": "Diameter bore orifice",
        "symbol": "d",
-       "value": "27.2084",
+       "value": "30.8242",
        "unit": "mm",
        "source": "ISO 5167-2:2022 pers. (1), diselesaikan iteratif",
        "status": "ASUMSI"
@@ -1939,7 +2200,7 @@
        "section": "HASIL",
        "parameter": "Rasio diameter",
        "symbol": "beta",
-       "value": "0.518157",
+       "value": "0.587016",
        "unit": "-",
        "source": "d/D",
        "status": "ASUMSI"
@@ -1948,7 +2209,7 @@
        "section": "HASIL",
        "parameter": "Koefisien discharge",
        "symbol": "C",
-       "value": "0.608659",
+       "value": "0.611786",
        "unit": "-",
        "source": "Reader-Harris/Gallagher, ISO 5167-2:2022 pers. (4)",
        "status": "ASUMSI"
@@ -1982,9 +2243,18 @@
       },
       {
        "section": "HASIL",
-       "parameter": "Rugi tekanan permanen",
+       "parameter": "Beda tekanan pada laju normal",
+       "symbol": "dP_n",
+       "value": "14.2669",
+       "unit": "kPa",
+       "source": "ISO 5167-2:2022 pers. (1), d tetap",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rugi tekanan permanen (laju normal)",
        "symbol": "dw",
-       "value": "17.8355",
+       "value": "9.13854",
        "unit": "kPa",
        "source": "ISO 5167-2:2022 pers. (7)",
        "status": "ASUMSI"
@@ -2011,7 +2281,7 @@
        "section": "HASIL",
        "parameter": "Beda tekanan (laju maksimum)",
        "symbol": "dP",
-       "value": "39.1282",
+       "value": "22.3421",
        "unit": "kPa",
        "source": "ISO 5167-2:2022 pers. (1), d tetap",
        "status": "ASUMSI"
@@ -2021,6 +2291,33 @@
        "parameter": "Persen span pada laju ini (laju maksimum)",
        "symbol": "",
        "value": "94.5599",
+       "unit": "%",
+       "source": "q_m / q_m_FS",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju alir (laju minimum)",
+       "symbol": "q_m",
+       "value": "4160.64",
+       "unit": "kg/h",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan (laju minimum)",
+       "symbol": "dP",
+       "value": "3.53488",
+       "unit": "kPa",
+       "source": "ISO 5167-2:2022 pers. (1), d tetap",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Persen span pada laju ini (laju minimum)",
+       "symbol": "",
+       "value": "37.824",
        "unit": "%",
        "source": "q_m / q_m_FS",
        "status": "ASUMSI"
@@ -2038,7 +2335,7 @@
        "section": "HASIL",
        "parameter": "Beda tekanan (batas atas range transmitter)",
        "symbol": "dP",
-       "value": "43.7769",
+       "value": "25",
        "unit": "kPa",
        "source": "ISO 5167-2:2022 pers. (1), d tetap",
        "status": "ASUMSI"
@@ -2076,7 +2373,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "d = 27.21 mm [ISO 5167-2:2022 §5.3.1]",
+       "source": "d = 30.82 mm [ISO 5167-2:2022 §5.3.1]",
        "status": "ASUMSI"
       },
       {
@@ -2094,7 +2391,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "beta = 0.5182 [ISO 5167-2:2022 §5.3.1]",
+       "source": "beta = 0.5870 [ISO 5167-2:2022 §5.3.1]",
        "status": "ASUMSI"
       },
       {
@@ -2112,7 +2409,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "selisih 5.78e-07 % [konsistensi]",
+       "source": "selisih 4.23e-13 % [konsistensi]",
        "status": "ASUMSI"
       },
       {
@@ -3867,16 +4164,16 @@
        "section": "INPUT",
        "parameter": "CAPEX Area 1",
        "symbol": "",
-       "value": "2032192",
+       "value": "2057789",
        "unit": "USD",
-       "source": "bab4_ekonomi.py: PCE Towler & Sinnott x CEPCI 797,9/532,9 x (Lang 4,74 - 0,36) + CAPEX I&C 643.092 USD; Rev D: T-101 bejana tekan 17 barg, P-101A/B 2 unit (LOG-103)",
+       "source": "bab4_ekonomi.py: PCE Towler & Sinnott x CEPCI 797,9/532,9 x (Lang 4,74 - 0,36) + CAPEX I&C 643.092 USD; Rev D: T-101 bejana tekan, P-101A/B 2 unit (LOG-103); Rev E: T-101 19 barg pelat 16 mm, motor P-101 6,6 kW (LOG-105, FDS §1.1)",
        "status": "ASUMSI"
       },
       {
        "section": "INPUT",
        "parameter": "OPEX Area 1 per tahun",
        "symbol": "",
-       "value": "1304620",
+       "value": "1305920",
        "unit": "USD",
        "source": "bab4_ekonomi.py: bahan bakar minyak panas, kredit kukus, CW, listrik, gaji, pemeliharaan 3 %, OPEX I&C",
        "status": "ASUMSI"
@@ -3921,7 +4218,7 @@
        "section": "HASIL",
        "parameter": "Arus kas bersih tahunan",
        "symbol": "CF",
-       "value": "392574",
+       "value": "391274",
        "unit": "USD/tahun",
        "source": "pendapatan - OPEX",
        "status": "ASUMSI"
@@ -3930,7 +4227,7 @@
        "section": "HASIL",
        "parameter": "Net Present Value",
        "symbol": "NPV",
-       "value": "1310012",
+       "value": "1273347",
        "unit": "USD",
        "source": "sum CF_t/(1+i)^t, t=0..20",
        "status": "ASUMSI"
@@ -3939,7 +4236,7 @@
        "section": "HASIL",
        "parameter": "Internal Rate of Return",
        "symbol": "IRR",
-       "value": "18.6902",
+       "value": "18.3613",
        "unit": "%",
        "source": "NPV(IRR) = 0",
        "status": "ASUMSI"
@@ -3948,7 +4245,7 @@
        "section": "HASIL",
        "parameter": "Payback sederhana",
        "symbol": "PBP",
-       "value": "5.17658",
+       "value": "5.2592",
        "unit": "tahun",
        "source": "CAPEX / CF; informasi, tanpa target (RFP/Panduan tidak menetapkan batas)",
        "status": "ASUMSI"
@@ -3957,7 +4254,7 @@
        "section": "HASIL",
        "parameter": "Payback terdiskonto",
        "symbol": "DPBP",
-       "value": "7.66058",
+       "value": "7.83768",
        "unit": "tahun",
        "source": "kumulatif PV = 0; informasi, tanpa target",
        "status": "ASUMSI"
@@ -3968,7 +4265,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "NPV = 1,310,012 [kriteria kelayakan]",
+       "source": "NPV = 1,273,347 [kriteria kelayakan]",
        "status": "ASUMSI"
       },
       {
@@ -3977,7 +4274,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "IRR = 18.69 % vs 10.0 % [kriteria kelayakan]",
+       "source": "IRR = 18.36 % vs 10.0 % [kriteria kelayakan]",
        "status": "ASUMSI"
       },
       {

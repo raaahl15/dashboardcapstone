@@ -34,19 +34,21 @@ tags: ["Bab 4", "CAPEX", "OPEX", "I&C", "NPV", "IRR", "Sensitivitas", "WO-027"]
 ## 2. Section CSV
 `INPUT` (nilai, sumber, status) · `CAPEX_IC` · `OPEX_IC` · `CAPEX_A1` · `PRODUKSI` · `EKONOMI_BASE` · `SENS_RATE` / `SENS_DME` / `SENS_MEOH` / `SENS_ALPHA` · `SKENARIO` (harga Q3 2026) · `IMPAS`.
 
-## 3. Hasil kasus dasar (Rev D, 2026-12-13, LOG-103; nilai Rev C 2026-11-12 dalam kurung)
+## 3. Hasil kasus dasar (Rev E, 2026-12-13, LOG-105; nilai Rev D LOG-103 dalam kurung)
 | Besaran | Nilai |
 | :--- | ---: |
-| CAPEX I&C | 643.092 USD (Rp 11,61 miliar) (608.099) |
-| OPEX I&C | 48.499 USD/tahun (46.726) |
-| CAPEX Area 1 | 2.032.192 USD (1.877.960) |
-| OPEX Area 1 | 1.304.620 USD/tahun (1.298.220) |
-| Arus kas bersih Area 1 (α = 1/3) | 392.574 USD/tahun (398.974) |
-| NPV (i = 10 %, 20 tahun) / IRR / PBP | 1.310.008 USD / 18,7 % / 5,2 tahun (1.518.727 / 20,8 % / 4,7) |
-| Harga DME untuk NPV = 0 | 550 USD/t, dasar 560 (549) |
-| Skenario harga Q3 2026 (DME 570, metanol 480) | NPV −27,6 juta USD (−27,4) |
+| CAPEX I&C | 643.092 USD (Rp 11,61 miliar) (tetap) |
+| OPEX I&C | 48.499 USD/tahun (tetap) |
+| CAPEX Area 1 | 2.057.789 USD (2.032.192) |
+| OPEX Area 1 | 1.305.920 USD/tahun (1.304.620) |
+| Arus kas bersih Area 1 (α = 1/3) | 391.274 USD/tahun (392.574) |
+| NPV (i = 10 %, 20 tahun) / IRR / PBP | 1.273.344 USD / 18,4 % / 5,3 tahun (1.310.008 / 18,7 % / 5,2) |
+| Harga DME untuk NPV = 0 | 550,5 USD/t, dasar 560 (550,2) |
+| Skenario harga Q3 2026 (DME 570, metanol 480) | NPV −27,6 juta USD (−27,6) |
 
 Perubahan Rev D (P&ID Rev D disetujui PM 13 Des 2026): T-101 bejana tekan desain 17 barg (D 1,4 m × L 2,8 m, t 14 mm, ±2.000 kg; sebelumnya drum atmosferik ±1.500 kg), P-101A/B 2 unit, + PT-116, PV-116A/B, PI-108A/B, HS/YL-115A/B (I/O), LV-105 pindah ke kelompok ≤ 2" (line 2" S-103, Kv 14,8; FV-101 Kv 11,7). Payback 5,2 tahun dilaporkan sebagai informasi (RFP dan Panduan tidak menetapkan batas); naik dari 4,7 tahun pada Rev C karena P-101B dan T-101 bejana tekan 17 barg.
+
+Perubahan Rev E (basis sizing instrumen FDS-IC-DME-2026-001 §1.1, disetujui PM 13 Des 2026, LOG-105): T-101 desain 19 barg (UG-27: t = 11,4 mm + CA 3 mm → pelat 16 mm, dulu 14 mm; massa ±2.300 kg, dulu ±2.000 kg), motor P-101A/B 6,6 kW (dP pompa ±17,0 bar; DWSIM 5,65 kW / 14,5 bar). Item I&C tidak berubah (tag dan jumlah I/O sama). Payback sederhana 5,18 → 5,26 tahun (dibulatkan 5,3; terdiskonto 7,66 → 7,84 tahun), tetap dilaporkan sebagai informasi.
 
 Kesimpulan: **layak bersyarat**; risiko dominan adalah selisih harga DME–metanol, bukan suku bunga atau biaya I&C.
 
@@ -60,3 +62,4 @@ Kesimpulan: **layak bersyarat**; risiko dominan adalah selisih harga DME–metan
 | :--- | :--- | :--- | :--- |
 | 0.1 | 2026-11-12 | Claude Code (AI) | Model dua lapis Bab 4 dibuat; harga dari riset web dengan sitasi; diisi ke Laporan PSTF 1 Bab 4 (Tabel 4.1–4.7) (LOG-083). |
 | 0.2 | 2026-12-13 | Claude Code (AI) | Rev D: Index 57 tag/29 I/O, T-101 bejana tekan 17 barg, P-101A/B 2 unit, katup/transmitter baru; Laporan Bab 4 Tabel 4.1–4.7 diperbarui (LOG-103). |
+| 0.3 | 2026-12-13 | Claude Code (AI) | Rev E (FDS §1.1): T-101 19 barg pelat 16 mm, motor P-101 6,6 kW; CAPEX Area 1 2.057.789 USD, NPV 1.273.344 USD, IRR 18,4 %, PBP 5,26 tahun (LOG-105). Laporan Drive tidak diubah. |

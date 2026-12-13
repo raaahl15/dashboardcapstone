@@ -39,14 +39,25 @@ def run(path, hmb) -> Result:
     D = p["D"].value / 1000.0                      # mm -> m
     mu = p["mu"].value / 1000.0                    # cP -> Pa.s
     P1 = p["P1"].value * 1e5                       # bar(a) -> Pa
-    P2 = P1 - p["dP"].value * 1e3                  # kPa -> Pa
     rho, taps = p["rho"].value, p["taps"].value
     k = p["k"].value if "k" in p else None
     eps_spec = 1.0 if liquid else None
 
-    d = differential_pressure_meter_solver(D=D, rho=rho, mu=mu, k=k, P1=P1, P2=P2, m=m,
+    # Basis dP desain (LOG-105): "normal" (default) = dP pada laju normal q_m; "full_scale" = dP pada batas
+    # atas range transmitter q_m_range (konvensi rentang DP, FDS §1.1). Bore d dihitung pada laju basis itu.
+    basis = p["dP_basis"].value if "dP_basis" in p else "normal"
+    if basis not in ("normal", "full_scale"):
+        raise ValueError("dP_basis harus normal atau full_scale")
+    if basis == "full_scale" and "q_m_range" not in p:
+        raise ValueError("dP_basis full_scale memerlukan input q_m_range")
+    m_basis = p["q_m_range"].value / 3600.0 if basis == "full_scale" else m
+    d = differential_pressure_meter_solver(D=D, rho=rho, mu=mu, k=k, P1=P1, P2=P1 - p["dP"].value * 1e3, m=m_basis,
                                            meter_type="ISO 5167 orifice", taps=taps,
                                            epsilon_specified=eps_spec)
+    # beda tekanan pada laju normal (sama dengan input dP bila basis normal)
+    P2 = differential_pressure_meter_solver(D=D, D2=d, rho=rho, mu=mu, k=k, P1=P1, m=m,
+                                            meter_type="ISO 5167 orifice", taps=taps,
+                                            epsilon_specified=eps_spec)
     if liquid:
         # cairan: epsilon = 1 (ISO 5167-2 §5.3.2.2); C langsung dari persamaan RHG
         C, eps = C_Reader_Harris_Gallagher(D=D, Do=d, rho=rho, mu=mu, m=m, taps=taps), 1.0
@@ -61,13 +72,17 @@ def run(path, hmb) -> Result:
     m_back = C / math.sqrt(1 - beta**4) * eps * math.pi / 4 * d**2 * math.sqrt(2 * (P1 - P2) * rho)
 
     s = res.status
+    if basis == "full_scale":
+        res.add("HASIL", "Basis dP desain", "", "skala penuh", "-",
+                f"dP {p['dP'].value:g} kPa pada {p['q_m_range'].value:g} kg/h (q_m_FS)", s)
     res.add("HASIL", "Diameter bore orifice", "d", d * 1000, "mm", f"{STD} pers. (1), diselesaikan iteratif", s)
     res.add("HASIL", "Rasio diameter", "beta", beta, "-", "d/D", s)
     res.add("HASIL", "Koefisien discharge", "C", C, "-", f"Reader-Harris/Gallagher, {STD} pers. (4)", s)
     res.add("HASIL", "Faktor ekspansibilitas", "epsilon", eps, "-", "1 untuk cairan" if liquid else f"{STD} pers. (5)", s)
     res.add("HASIL", "Bilangan Reynolds pipa", "Re_D", ReD, "-", "4 q_m / (pi D mu)", s)
     res.add("HASIL", "Kecepatan di pipa", "v", v, "m/s", "q_m / (rho A)", s)
-    res.add("HASIL", "Rugi tekanan permanen", "dw", loss / 1e3, "kPa", f"{STD} pers. (7)", s)
+    res.add("HASIL", "Beda tekanan pada laju normal", "dP_n", (P1 - P2) / 1e3, "kPa", f"{STD} pers. (1), d tetap", s)
+    res.add("HASIL", "Rugi tekanan permanen (laju normal)", "dw", loss / 1e3, "kPa", f"{STD} pers. (7)", s)
     res.add("HASIL", "Cek balik laju alir", "q_m", m_back * 3600, "kg/h", "ISO 5167-1 pers. (1) dengan d, C, epsilon hasil", s)
 
     # Opsional (LOG-098): dP pada laju maksimum dan pada batas atas range transmitter, bore d tetap.
@@ -81,6 +96,8 @@ def run(path, hmb) -> Result:
     extra = []
     if "flow_factor_max" in p:
         extra.append(("laju maksimum", p["q_m"].value * p["flow_factor_max"].value))
+    if "flow_factor_min" in p:
+        extra.append(("laju minimum", p["q_m"].value * p["flow_factor_min"].value))
     if "q_m_range" in p:
         extra.append(("batas atas range transmitter", p["q_m_range"].value))
     for lbl, q in extra:

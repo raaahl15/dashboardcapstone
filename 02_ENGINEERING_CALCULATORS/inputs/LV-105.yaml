@@ -1,5 +1,6 @@
 # Input kalkulator control valve LV-105 (loop LIC-105, level T-101), dibuat LOG-102 (PM 13-12-26, opsi B FIC-101):
 # LV-105 pindah ke keluaran T-101 (S-103, T-101 -> E-101, line 2"-ME-10-1003-A1A-NI). Data katup = FV-101 LOG-098.
+# LOG-105 (FDS §1.1, PM 13-12-26): P1 16,73 bar(a) (T-101), dP 1,0/0,42/1,78 bar (normal/maks./min.), faktor 1,25/0,5.
 tag: LV-105
 calculator: control_valve_liquid
 description: Control valve LV-105 pengatur level T-101 di keluaran drum (S-103 ke E-101, line 2"-ME-10-1003-A1A-NI)
@@ -9,12 +10,23 @@ inputs:
   rho: {stream: S-103, field: props_by_phase.liquid.rho, unit: kg/m3, symbol: rho, label: Densitas cairan}
   mu:  {stream: S-103, field: props_by_phase.liquid.mu, unit: cP, symbol: mu, label: Viskositas cairan}
   T1:  {stream: S-103, field: T, symbol: T1, label: Suhu}
-  P1:  {stream: S-103, field: P, symbol: P1, label: Tekanan hulu (T-101)}
-  dP:  {value: 1.0, unit: bar, symbol: dP, label: Beda tekanan desain katup,
-        source: "Belum ada di model DWSIM (tidak ada katup); diambil 1,0 bar sebagai porsi rugi tekanan sistem untuk kendali yang baik; tetapkan dari hidrolik jalur",
+  P1:  {value: 16.73, unit: bar(a), symbol: P1, label: Tekanan hulu (T-101),
+        source: "FDS-IC-DME-2026-001 §1.1 (PM 13-12-26): T-101 operasi ~16,7 bar(a) = SP PIC-116, dari hidraulik LV-105/E-101/line S-103 (HMB S-103 15,5 bar(a) tidak memberi dP katup)",
+        status: ASUMSI}
+  dP:  {value: 1.0, unit: bar, symbol: dP, label: Beda tekanan katup pada laju normal,
+        source: "FDS-IC-DME-2026-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",
+        status: ASUMSI}
+  dP_max: {value: 0.419, unit: bar, symbol: dP_max, label: Beda tekanan katup pada laju maksimum,
+        source: "FDS-IC-DME-2026-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",
+        status: ASUMSI}
+  dP_min: {value: 1.78, unit: bar, symbol: dP_min, label: Beda tekanan katup pada laju minimum,
+        source: "FDS-IC-DME-2026-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max)",
         status: ASUMSI}
   flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju desain maksimum terhadap normal,
-        source: "Margin desain umum 1,1-1,3 x normal; tetapkan dari URS (turndown/kapasitas maksimum)",
+        source: "FDS-IC-DME-2026-001 §1.1: maks. 1,25 x normal (keputusan proyek)",
+        status: ASUMSI}
+  flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju desain minimum terhadap normal,
+        source: "FDS-IC-DME-2026-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
         status: ASUMSI}
   antoine_A: {value: 5.20409, unit: "-", label: Antoine A metanol,
         source: "NIST Chemistry WebBook, methanol, log10(P/bar)=A-B/(T+C), 288-357 K; dipakai sebagai pendekatan Pv campuran (x MeOH 0,966 di S-103)",

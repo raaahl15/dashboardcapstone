@@ -34,25 +34,35 @@ def run(path, hmb) -> Result:
     T_K = p["T1"].value + 273.15
     Psat = antoine_bar(T_K, p["antoine_A"].value, p["antoine_B"].value, p["antoine_C"].value) * 1e5
     P1 = p["P1"].value * 1e5
-    P2 = P1 - p["dP"].value * 1e5
     rho, mu = p["rho"].value, p["mu"].value / 1000.0
     D, d = p["D"].value / 1000.0, p["d_valve"].value / 1000.0
     Pc = p["Pc"].value * 1e5
     res.add("HASIL", "Tekanan uap pada T1", "Pv", Psat / 1e3, "kPa", "Persamaan Antoine (input LITERATUR)", s)
 
-    for label, factor in (("normal", 1.0), ("maksimum", p["flow_factor_max"].value)):
+    # Kasus sizing (LOG-105): normal, maksimum, dan opsional minimum. dP katup per kasus boleh berbeda
+    # (input dP_max / dP_min dari hidraulik jalur, FDS §1.1); bila tidak diberikan dipakai dP normal.
+    cases = [("normal", 1.0, p["dP"].value), ("maksimum", p["flow_factor_max"].value,
+                                              p["dP_max"].value if "dP_max" in p else p["dP"].value)]
+    if "flow_factor_min" in p:
+        cases.append(("minimum", p["flow_factor_min"].value, p["dP_min"].value if "dP_min" in p else p["dP"].value))
+    P2_min = None
+    for label, factor, dP_bar in cases:
+        P2 = P1 - dP_bar * 1e5
+        P2_min = P2 if P2_min is None else min(P2_min, P2)
         Q = p["q_m"].value * factor / 3600.0 / rho  # m3/s
         out = size_control_valve_l(rho=rho, Psat=Psat, Pc=Pc, mu=mu, P1=P1, P2=P2, Q=Q,
                                    D1=D, D2=D, d=d, FL=p["FL"].value, Fd=p["Fd"].value, full_output=True)
         kv = out["Kv"]
+        res.add("HASIL", f"Beda tekanan katup ({label})", "dP", dP_bar, "bar", "input", s)
         res.add("HASIL", f"Laju volumetrik ({label})", "Q", Q * 3600, "m3/h", "q_m / rho", s)
         res.add("HASIL", f"Koefisien aliran Kv ({label})", "Kv", kv, "m3/h", f"{STD} pers. (1)", s)
         res.add("HASIL", f"Koefisien aliran Cv ({label})", "Cv", kv * KV_TO_CV, "US gpm/psi^0.5", "Cv = 1,156 Kv", s)
         res.add("HASIL", f"Faktor rasio tekanan kritis ({label})", "FF", out["FF"], "-", f"{STD} pers. (8)", s)
         res.add("HASIL", f"Reynolds katup ({label})", "Re_v", out["Rev"], "-", f"{STD} pers. (23)", s)
         check(res, f"Tidak choked ({label})", not out["choked"],
-              f"dP = {p['dP'].value} bar vs FL^2 (P1 - FF Pv) = {p['FL'].value**2 * (P1 - out['FF']*Psat)/1e5:.3f} bar", STD)
+              f"dP = {dP_bar} bar vs FL^2 (P1 - FF Pv) = {p['FL'].value**2 * (P1 - out['FF']*Psat)/1e5:.3f} bar", STD)
         check(res, f"Aliran turbulen ({label})", not out["laminar"], f"Re_v = {out['Rev']:.3g}", STD)
+    P2 = P2_min
     check(res, "Tidak flashing (P2 > Pv)", P2 > Psat, f"P2 = {P2/1e5:.3f} bar(a), Pv = {Psat/1e5:.4f} bar(a)", STD)
     res.add("KESIMPULAN", "Hasil", "", "PASS" if res.passed else "FAIL", "",
             "Kv dipakai memilih ukuran katup dari katalog vendor (bukan bagian skrip)", s)

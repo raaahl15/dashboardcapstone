@@ -30,6 +30,8 @@ tags: ["Flow", "Orifice", "Area-100", "Instrumentation"]
 > - DWSIM hanya menetapkan S-01 (261,65 kmol/h).
 >
 > LOG-098 (basis S-103, 10.553,2 kg/h; β 0,577; range 0–14.000 kg/h) tidak berlaku lagi.
+>
+> 🔁 **LOG-105 (2026-12-13, basis sizing disetujui PM, FDS-IC-DME-2026-001 §1.1):** ΔP desain 25 kPa kini pada **skala penuh 11.000 kg/h** (dulu pada laju normal), faktor laju min. 0,5. Hasil: β 0,518 → **0,587**, d 27,21 → **30,82 mm**, range 0–43,8 → **0–25 kPa**, ΔP normal 25,0 → **14,3 kPa**, rugi permanen 17,8 → **9,1 kPa**.
 
 ## 1. Tujuan & Ruang Lingkup
 Menghitung diameter bore orifice ($d$), rasio diameter ($\beta = d/D$), koefisien debit ($C$), faktor ekspansi ($\varepsilon$), dan rugi tekanan permanen untuk **FE-101** (loop FIC-101), yaitu pengukuran laju umpan metanol segar **cair** di discharge pompa P-101A/B sebelum T-101 (aliran **S-102**, line 2"-ME-10-1002-A1A-NI; transmitter FT-101). Sejak LOG-098 juga dihitung ΔP pada laju maksimum dan pada batas atas range FT-101, dengan bore tetap. CSV lama memakai uap 250 °C di S-01, padahal FIC-101 menurut index berada di discharge pompa (cair); hal ini sudah dikoreksi.
@@ -49,10 +51,10 @@ Menghitung diameter bore orifice ($d$), rasio diameter ($\beta = d/D$), koefisie
 | Densitas cair | $\rho_1$ | 791,7 kg/m³ | `hmb_streams.json` → S-102 (NRTL) | HMB |
 | Viskositas cair | $\mu$ | 0,551 cP | `hmb_streams.json` → S-102 | HMB |
 | Diameter dalam pipa | $D$ | 52,51 mm | CALC_LineSizing S-102 → 2" Sch 40 (ASME B36.10M) | ASUMSI |
-| ΔP desain pada laju normal | $\Delta p$ | 25 kPa | Dipertahankan (β tetap 0,2–0,75); tetapkan PIC | ASUMSI |
+| ΔP desain pada skala penuh ($q_{m,FS}$) | $\Delta p$ | 25 kPa | FDS §1.1 (PM 13-12-26): konvensi rentang DP 0–100 inH₂O; β 0,2–0,7 | ASUMSI |
 | Jenis tapping | – | flange | ISO 5167-2 §5.2.1; konfirmasi spesifikasi | ASUMSI |
-| Faktor laju maksimum | – | 1,25 × normal | Sama dengan FV-101; tetapkan dari URS | ASUMSI |
-| Batas atas range FT-101/FIC-101 | $q_{m,FS}$ | 11.000 kg/h | Usulan LOG-102 (normal ≈ 75 % span) | ASUMSI |
+| Faktor laju maks. / min. | – | 1,25 / 0,5 × normal | FDS §1.1 (keputusan proyek) | ASUMSI |
+| Batas atas range FT-101/FIC-101 | $q_{m,FS}$ | 11.000 kg/h | LOG-102; FDS §1.1 (normal 70–80 % span, maks. ≤ 95 %) | ASUMSI |
 
 Untuk cairan $\varepsilon = 1$; eksponen isentropik tidak dipakai.
 
@@ -61,28 +63,30 @@ $$q_m = \frac{C}{\sqrt{1 - \beta^4}}\, \varepsilon\, \frac{\pi}{4} d^2 \sqrt{2\,
 
 Batas keberlakuan orifice (flange/corner/D–D/2 tappings): $0{,}1 \le \beta \le 0{,}75$, $d \ge 12{,}5$ mm, $50 \le D \le 1000$ mm, dan batas $Re_D$ minimum sesuai jenis tapping.
 
-## 5. Hasil Skrip (verifikasi silang, LOG-102: S-102, D = 52,51 mm)
+## 5. Hasil Skrip (verifikasi silang, LOG-105: S-102, D = 52,51 mm, ΔP 25 kPa pada 11.000 kg/h)
 
 | Hasil | Nilai | Cek ISO 5167-2 §5.3.1 |
 | :--- | ---: | :--- |
-| Diameter bore $d$ | 27,21 mm | ≥ 12,5 mm ✅ |
-| $\beta$ | 0,518 | 0,10–0,75 ✅ |
-| $C$ (Reader-Harris/Gallagher) | 0,6087 | – |
+| Diameter bore $d$ | 30,82 mm | ≥ 12,5 mm ✅ |
+| $\beta$ | 0,587 | 0,10–0,75 ✅ (FDS §1.1: 0,2–0,7) |
+| $C$ (Reader-Harris/Gallagher, laju normal) | 0,6118 | – |
 | $Re_D$ | 101.784 | ≥ max(5000; 170 β² D) ✅ |
 | Kecepatan di pipa | 1,35 m/s | – |
-| Rugi tekanan permanen (laju normal) | 17,8 kPa | – |
+| ΔP pada laju normal | 14,3 kPa | – |
+| Rugi tekanan permanen (laju normal) | 9,1 kPa | – |
 
 **Range transmitter (bore tetap; $C$ dihitung ulang pada tiap laju):**
 
 | Titik | Laju | % span (0–11.000 kg/h) | ΔP |
 | :--- | ---: | ---: | ---: |
-| Normal (HMB S-102) | 8.321,3 kg/h | 75,6 % | 25,0 kPa |
-| Maksimum (1,25 × normal) | 10.401,6 kg/h | 94,6 % | 39,1 kPa |
-| Batas atas range | 11.000 kg/h | 100 % | 43,8 kPa |
+| Minimum (0,5 × normal) | 4.160,6 kg/h | 37,8 % | 3,5 kPa |
+| Normal (HMB S-102) | 8.321,3 kg/h | 75,6 % | 14,3 kPa |
+| Maksimum (1,25 × normal) | 10.401,6 kg/h | 94,6 % | 22,3 kPa |
+| Batas atas range | 11.000 kg/h | 100 % | 25,0 kPa |
 
-Range ΔP FE-101/FT-101 dikalibrasi **0–43,8 kPa ≙ 0–11.000 kg/h** (ekstraksi akar di FT/DCS). Nilai LOG-098 (S-103: β 0,577, d 30,28 mm, 0–44,1 kPa ≙ 0–14.000 kg/h) diganti.
+Range ΔP FE-101/FT-101 dikalibrasi **0–25 kPa ≙ 0–11.000 kg/h** (ekstraksi akar di FT/DCS; LOG-105). Nilai LOG-102 (β 0,518, d 27,21 mm, 0–43,8 kPa) dan LOG-098 (S-103: β 0,577, d 30,28 mm, 0–44,1 kPa ≙ 0–14.000 kg/h) diganti.
 
-**Temuan (LOG-020) ditindaklanjuti di LOG-036:** pipa 6" terlalu besar (0,16 m/s, β 0,18). Line sizing menetapkan 2" Sch 40 (1,35 m/s), sehingga β = 0,52, di tengah rentang yang disarankan.
+**Temuan (LOG-020) ditindaklanjuti di LOG-036:** pipa 6" terlalu besar (0,16 m/s, β 0,18). Line sizing menetapkan 2" Sch 40 (1,35 m/s), sehingga β = 0,52 (LOG-036) dan kini 0,587 (LOG-105), di dalam rentang yang disarankan.
 
 **Uji verifikasi** (`tools/calc/test_verification.py`): $C$ dari skrip dibandingkan dengan implementasi **independen** persamaan (4) ISO 5167-2 yang ditulis langsung dari standar (3 kasus, selisih < 10⁻⁵), dan laju alir dihitung balik dengan persamaan dasar ISO 5167-1 (selisih < 10⁻⁴). Kasus β < 0,10 terbukti ditolak (FAIL).
 
@@ -108,3 +112,4 @@ Range ΔP FE-101/FT-101 dikalibrasi **0–43,8 kPa ≙ 0–11.000 kg/h** (ekstra
 | 1.1 | 2026-11-04 | Claude Code (AI) | D = 52,51 mm dari line sizing (2" Sch 40); β 0,518; status data PLACEHOLDER → ASUMSI (LOG-036). |
 | 1.2 | 2026-12-13 | Claude Code (AI) | Basis S-102 → S-103 (10.553,2 kg/h, PFD Rev C); β 0,577, d 30,28 mm; ΔP pada laju maks dan range 0–14.000 kg/h ≙ 0–44,1 kPa (LOG-098). |
 | 1.3 | 2026-12-13 | Claude Code (AI) | Rev D opsi B (PM): basis kembali ke S-102 (8.321,3 kg/h, line 1002); β 0,518, d 27,21 mm; range 0–11.000 kg/h ≙ 0–43,8 kPa (LOG-102). |
+| 1.4 | 2026-12-13 | Claude Code (AI) | Basis sizing FDS §1.1 (PM): ΔP 25 kPa pada skala penuh 11.000 kg/h (input `dP_basis: full_scale`), faktor min. 0,5; β 0,587, d 30,82 mm, range 0–25 kPa, ΔP normal 14,3 kPa, rugi permanen 9,1 kPa (LOG-105). |

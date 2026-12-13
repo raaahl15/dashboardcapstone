@@ -21,9 +21,9 @@ tags: ["Instrument Index", "IO List", "ISA-5.1"]
 
 > ✅ **Rev D (2026-12-13, LOG-102/LOG-103).** CSV ini berisi **57 tag** sesuai P&ID DME-PID-002 Rev D (disetujui PM 13 Des 2026). Tab `Instrument_Index` di Google Sheets sudah disamakan dengan CSV ini (A1:O58, LOG-103), jadi `pull:sheets` kembali aman.
 > - Topologi: P-101A/B → T-101 drum bertekanan.
-> - FIC-101 opsi B: FE/FT/FIC/FV-101 di S-102 (line 1002), range 0–11.000 kg/h ≙ 0–43,8 kPa, Kv 9,4/11,7.
-> - LV-105 di S-103 (line 1003), Kv 11,9/14,8.
-> - PT-106 0–25 bar(a); PSV-102 set 17 barg; PI-107 di header isap P-101A/B.
+> - FIC-101 opsi B: FE/FT/FIC/FV-101 di S-102 (line 1002), range 0–11.000 kg/h ≙ 0–25 kPa (LOG-105; dulu 0–43,8 kPa), Kv 9,36/12,57/4,30 (normal/maks./min.).
+> - LV-105 di S-103 (line 1003), Kv 11,87/22,93/4,45 (LOG-105; dulu 11,9/14,8).
+> - PT-106 0–25 bar(a); PSV-102 set 19 barg (LOG-105, Rev E; dulu 17 barg); SP PIC-116 16,7 bar(a); PI-107 di header isap P-101A/B.
 > - PI-108 → PI-108A/B.
 > - Tag baru: PI-106, PAH-106, HS-115A/B, YL-115A/B, PT-116, PIC-116, PV-116A/B.
 >
@@ -69,3 +69,4 @@ tags: ["Instrument Index", "IO List", "ISA-5.1"]
 
 | 1.0 | 2026-12-13 | Claude Code (AI) | Rev D (repo saja, Sheets belum): 46 → 57 tag; loop 101 ke S-102 (opsi B, CALC rev 1.3), LV-105 ke S-103, PT-106/PSV-102 untuk drum bertekanan, PI-108A/B, loop 115 (HS/YL P-101A/B) dan 116 (PT/PIC/PV-116A/B blanket N2) (LOG-102). |
 | 1.1 | 2026-12-13 | Claude Code (AI) | Sheets `Instrument_Index` disamakan dengan CSV Rev D 57 tag setelah PNG Rev D disetujui PM (LOG-103). |
+| 1.2 | 2026-12-13 | Claude Code (AI) | Basis sizing FDS §1.1 (PM): FE-101 0–25 kPa, Kv FV-101/LV-105 normal/maks./min., PSV-102 set 19 barg, SP PIC-116 16,7 bar(a), PT-106 ~16,7 bar(a); Sheets ikut diperbarui (LOG-105). |
