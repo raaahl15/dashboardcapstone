@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-11-26T09:30:00+07:00",
- "updated_by": "Claude Code (LOG-090)",
+ "updated_at": "2026-12-13T19:30:00+07:00",
+ "updated_by": "Claude Code (LOG-106)",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -89,14 +89,135 @@
     "note": "Standar thermowell (hak cipta ASME, akses tim saja); dasar tools/calc/thermowell.py (LOG-035/036)"
    },
    {
+    "key": "pfd_dme_pfd_001_revE_pdf",
+    "title": "DME-PFD-001_PFD_Area1_RevE_A3.pdf",
+    "id": "1S-dv9Kd3LiqflQ8Z24luLNXFjftXIK1m",
+    "url": "https://drive.google.com/file/d/1S-dv9Kd3LiqflQ8Z24luLNXFjftXIK1m/view",
+    "folder": "03_CAD_DWG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "PFD Area 1 Rev E (terkini): T-101 drum bertekanan setelah P-101A/B, oper. 16,7 bar(a), desain 19 barg (FDS §1.1; LOG-105/106)",
+    "sha256_16": "41e5da8a89eabae7"
+   },
+   {
+    "key": "pfd_dme_pfd_001_revE_dxf",
+    "title": "DME-PFD-001_PFD_Area1_RevE_A3.dxf",
+    "id": "1qKC3Ns1esh6-8jJEkNhJMe-k-frMYRtd",
+    "url": "https://drive.google.com/file/d/1qKC3Ns1esh6-8jJEkNhJMe-k-frMYRtd/view",
+    "folder": "03_CAD_DWG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "DXF PFD Rev E (terkini; buka di AutoCAD, simpan sebagai DWG native)",
+    "sha256_16": "633aeb29488d712e"
+   },
+   {
+    "key": "pfd_dme_pfd_001_revE_png",
+    "title": "DME-PFD-001_RevE_REVIEW_preview_300dpi.png",
+    "id": "1LI492Fbe5Hc1qduFyZ3iMfND5uonhkBg",
+    "url": "https://drive.google.com/file/d/1LI492Fbe5Hc1qduFyZ3iMfND5uonhkBg/view",
+    "folder": "03_CAD_DWG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "Pratinjau PNG 300 dpi PFD Rev E (review; terkini)",
+    "sha256_16": "56b1b4b8741ab954"
+   },
+   {
+    "key": "pid_dme_pid_002_revE_pdf",
+    "title": "DME-PID-002_Draft_PID_Area1_RevE_A3.pdf",
+    "id": "1-hZ80-duQMzVSodKe1Ib5_NEr-iJ3xrV",
+    "url": "https://drive.google.com/file/d/1-hZ80-duQMzVSodKe1Ib5_NEr-iJ3xrV/view",
+    "folder": "03_CAD_DWG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "Draf P&ID Area 1 Rev E (terkini): 57 tag, FIC-101 di S-102, T-101/PSV-102 19 barg, PIC-116 SP 16,7 bar(a) (LOG-105/106)",
+    "sha256_16": "665a838851b9e21b"
+   },
+   {
+    "key": "pid_dme_pid_002_revE_dxf",
+    "title": "DME-PID-002_Draft_PID_Area1_RevE_A3.dxf",
+    "id": "1emZBuWZbR4AQ6TiTD3UYtbrghv_gU8F9",
+    "url": "https://drive.google.com/file/d/1emZBuWZbR4AQ6TiTD3UYtbrghv_gU8F9/view",
+    "folder": "03_CAD_DWG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "DXF Draf P&ID Rev E (terkini)",
+    "sha256_16": "da2f0c042b4e2270"
+   },
+   {
+    "key": "pid_dme_pid_002_revE_png",
+    "title": "DME-PID-002_RevE_REVIEW_preview_300dpi.png",
+    "id": "12Rh5u1xGO5d6lFr3wo1dGWS5OwkyqRsz",
+    "url": "https://drive.google.com/file/d/12Rh5u1xGO5d6lFr3wo1dGWS5OwkyqRsz/view",
+    "folder": "03_CAD_DWG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "Pratinjau PNG 300 dpi Draf P&ID Rev E (review; terkini)",
+    "sha256_16": "1c5489a265bf89ac"
+   },
+   {
+    "key": "pfd_dme_pfd_001_revD_png",
+    "title": "DME-PFD-001_RevD_REVIEW_preview_300dpi.png",
+    "id": "1TwRibPqRL1BQFJW_MOR22tMVP-2rIUv1",
+    "url": "https://drive.google.com/file/d/1TwRibPqRL1BQFJW_MOR22tMVP-2rIUv1/view",
+    "folder": "03_CAD_DWG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP: pratinjau review PFD Rev D (LOG-101/103; PDF/DXF Rev D tidak diunggah). Terkini Rev E",
+    "archived": true
+   },
+   {
+    "key": "pid_dme_pid_002_revD_png",
+    "title": "DME-PID-002_RevD_REVIEW_preview_300dpi_v2.png",
+    "id": "1YvvDfLaR92CgMPYmaSnlwE8YvwF8kRk8",
+    "url": "https://drive.google.com/file/d/1YvvDfLaR92CgMPYmaSnlwE8YvwF8kRk8/view",
+    "folder": "03_CAD_DWG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP: pratinjau review P&ID Rev D v2 opsi B (LOG-102/103; v1 1_fuualYDwP28A7Obc9bv7q7mA7LKggmY). Terkini Rev E",
+    "archived": true
+   },
+   {
+    "key": "pfd_dme_pfd_001_revC_pdf",
+    "title": "DME-PFD-001_PFD_Area1_RevC_A3.pdf",
+    "id": "1NfzzqwH8ti67DhyIK4uiU6deARft70N0",
+    "url": "https://drive.google.com/file/d/1NfzzqwH8ti67DhyIK4uiU6deARft70N0/view",
+    "folder": "03_CAD_DWG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP: PFD Rev C (LOG-093). Terkini Rev E",
+    "archived": true
+   },
+   {
+    "key": "pfd_dme_pfd_001_revC_dxf",
+    "title": "DME-PFD-001_PFD_Area1_RevC_A3.dxf",
+    "id": "19d7xjFse9f9tGaF9P30TcZ7oIKUjcFeb",
+    "url": "https://drive.google.com/file/d/19d7xjFse9f9tGaF9P30TcZ7oIKUjcFeb/view",
+    "folder": "03_CAD_DWG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP: DXF PFD Rev C (LOG-093). Terkini Rev E",
+    "archived": true
+   },
+   {
+    "key": "pfd_dme_pfd_001_revC_png",
+    "title": "DME-PFD-001_PFD_Area1_RevC_A3_preview_300dpi.png",
+    "id": "13cZrqyFH-9LnyaSPMF2ioTbi2PMl-r4Z",
+    "url": "https://drive.google.com/file/d/13cZrqyFH-9LnyaSPMF2ioTbi2PMl-r4Z/view",
+    "folder": "03_CAD_DWG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP: pratinjau PFD Rev C (LOG-093). Terkini Rev E",
+    "archived": true
+   },
+   {
+    "key": "pid_dme_pid_002_revC_png",
+    "title": "DME-PID-002_RevC_REVIEW_preview_300dpi_v4.png",
+    "id": "1M5fzC0H0QA_39bMUNYcvKbuHaZ9zlGaP",
+    "url": "https://drive.google.com/file/d/1M5fzC0H0QA_39bMUNYcvKbuHaZ9zlGaP/view",
+    "folder": "03_CAD_DWG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP: pratinjau review P&ID Rev C v4 (LOG-094..097; PDF/DXF Rev C tidak diunggah). Terkini Rev E",
+    "archived": true
+   },
+   {
     "key": "pfd_dme_pfd_001_revB_pdf",
     "title": "DME-PFD-001_PFD_Area1_RevB_A3.pdf",
     "id": "1Y-ymGilomzP5XTFISfIF1HwuiLT828hA",
     "url": "https://drive.google.com/file/d/1Y-ymGilomzP5XTFISfIF1HwuiLT828hA/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "PFD Area 1 Rev B (terkini): T-101 feed vessel tempat pencampuran S-101 + S-114, simbol HX kesepakatan tim (LOG-089)",
-    "sha256_16": "51cb6dd076714526"
+    "note": "ARSIP: PFD Area 1 Rev B (T-101 feed vessel, simbol HX tim; LOG-089). Digantikan Rev C/D, terkini Rev E (LOG-106)",
+    "sha256_16": "51cb6dd076714526",
+    "archived": true
    },
    {
     "key": "pfd_dme_pfd_001_revB_png",
@@ -105,8 +226,9 @@
     "url": "https://drive.google.com/file/d/1f1O5B41S7387Z8U9gwc8MnF3bjINIx58/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Pratinjau PNG PFD Rev B (untuk Gambar 3.1 laporan)",
-    "sha256_16": "1c29e90e6a39bf54"
+    "note": "ARSIP: pratinjau PNG PFD Rev B. Terkini Rev E (LOG-106)",
+    "sha256_16": "1c29e90e6a39bf54",
+    "archived": true
    },
    {
     "key": "pfd_dme_pfd_001_revB_dxf",
@@ -115,8 +237,9 @@
     "url": "https://drive.google.com/file/d/1RXFA-pqTqDdpj5Wr5hT4Wg1iipZO4lMa/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DXF PFD Rev B (buka di AutoCAD, simpan sebagai DWG native)",
-    "sha256_16": "279e877ac70e55f9"
+    "note": "ARSIP: DXF PFD Rev B. Terkini Rev E (LOG-106)",
+    "sha256_16": "279e877ac70e55f9",
+    "archived": true
    },
    {
     "key": "pfd_dme_pfd_001_revA_pdf",
@@ -125,7 +248,7 @@
     "url": "https://drive.google.com/file/d/1HISWg19ijyfHglzKjLr5c8dcThzrPuxg/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "ARSIP: PFD Rev A (digantikan Rev B)",
+    "note": "ARSIP: PFD Rev A (digantikan Rev B; terkini Rev E)",
     "archived": true
    },
    {
@@ -135,7 +258,7 @@
     "url": "https://drive.google.com/file/d/1C8_sFM4sh_SWQhN3un43LkQ2L3SysLk5/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "ARSIP: pratinjau PFD Rev A",
+    "note": "ARSIP: pratinjau PFD Rev A (terkini Rev E)",
     "archived": true
    },
    {
@@ -145,7 +268,8 @@
     "url": "https://drive.google.com/file/d/1ZiTbj2EO0v7hV0v2dJdpymXqxd894Mh8/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "PDF Draf P&ID Area 1 Rev B A3 (Rev C menyusul, WO-026)"
+    "note": "ARSIP: PDF Draf P&ID Area 1 Rev B A3. Digantikan Rev C/D, terkini Rev E (LOG-106)",
+    "archived": true
    },
    {
     "key": "pid_dme_pid_002_revB_a3",
@@ -154,8 +278,9 @@
     "url": "https://drive.google.com/file/d/139mgb1OOiHVfaICTTI8mvU8B30UethwH/view",
     "folder": "03_CAD_DWG",
     "sha256_16": "42972fbff65f11ca",
-    "note": "Draf P&ID Area 1 Rev B pada DME_Master_Template A3 (ISOCPEUR, logo UGM, title block resmi, LOG-055)",
-    "group": "Gambar Teknik (PFD & P&ID)"
+    "note": "ARSIP: Draf P&ID Area 1 Rev B pada DME_Master_Template A3 (LOG-055). Terkini Rev E (LOG-106)",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "archived": true
    },
    {
     "key": "pid_dme_pid_002_revB_a3_preview",
@@ -164,8 +289,9 @@
     "url": "https://drive.google.com/file/d/17RGU8aGjvnmexQzAtmXyJBw53snWQsLU/view",
     "folder": "03_CAD_DWG",
     "sha256_16": "165e03a959a4515b",
-    "note": "Gambar pratinjau Draf P&ID Area 1 Rev B A3 (LOG-055)",
-    "group": "Gambar Teknik (PFD & P&ID)"
+    "note": "ARSIP: pratinjau Draf P&ID Area 1 Rev B A3 (LOG-055). Terkini Rev E (LOG-106)",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "archived": true
    },
    {
     "key": "pid_dme_pid_002_revB",
@@ -174,8 +300,9 @@
     "url": "https://drive.google.com/file/d/1qdbzklqY3AtoZBy6To6xCuslK_2FyGZR/view",
     "folder": "03_CAD_DWG",
     "sha256_16": "92135c824e85225c",
-    "note": "Draf P&ID Area 1 Rev B (LOG-036); Rev A 1BVOyqj0szbffzpYt4y1oWs68yRcwS96G di folder 'aa' (arsip)",
-    "group": "Gambar Teknik (PFD & P&ID)"
+    "note": "ARSIP: Draf P&ID Area 1 Rev B (LOG-036); Rev A 1BVOyqj0szbffzpYt4y1oWs68yRcwS96G di folder 'aa'. Terkini Rev E (LOG-106)",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "archived": true
    },
    {
     "key": "cad_master_template_dwt",
@@ -322,7 +449,7 @@
     "url": "https://drive.google.com/file/d/1b9M1oCXvzoCRWTfnBEzqOlQjtTa6ziki/view",
     "folder": "(root, belum dipindah)",
     "group": "Bukti Work Order",
-    "note": "WO-031 (Ihsan): tabel batas L/H/HH = 250/360/400 C, diterima dosen B8"
+    "note": "WO-031 (Ihsan): tabel batas L/H/HH TT-101 = 240/360/400 C (L 250 -> 240 C disetujui dosen PSTF 1 13 Des 2026, LOG-099; H/HH diterima dosen B8)"
    },
    {
     "key": "wo031_verifikasi_doc",
@@ -331,7 +458,7 @@
     "url": "https://docs.google.com/document/d/1hYOQtSmWjUV_yqRjEoZUFeJVrxWUQlhgUdkw_VK1F6k/edit",
     "folder": "(pintasan di root)",
     "group": "Bukti Work Order",
-    "note": "WO-031: dokumen verifikasi suhu adiabatik 371,2 C dan batas L/H/HH"
+    "note": "WO-031: dokumen verifikasi suhu adiabatik 371,2 C dan batas L/H/HH; nilai berlaku 240/360/400 C (L 240 disetujui dosen 13 Des 2026, LOG-099)"
    },
    {
     "key": "cockpit_ui_v2_cover",
@@ -444,7 +571,7 @@
    "pic": "Jonathan Pangihutan Michael Siahaan",
    "status": "Draft",
    "data_status": "REV D (ASUMSI)",
-   "note": "57 tag, 29 I/O, Rev D disamakan dari repo (LOG-103); TAL/TAH/TAHH-101 = 240/360/400 C (LOG-099)"
+   "note": "57 tag, 29 I/O, Rev D disamakan dari repo (LOG-103) + basis sizing FDS §1.1 (LOG-105); TAL/TAH/TAHH-101 = 240/360/400 C (LOG-099); P&ID terkini Rev E"
   },
   {
    "key": "fds",
@@ -457,8 +584,8 @@
    "target_folder": "06_LIVING_REPORTS_GDOCS",
    "pic": "Altaf Ramadhan Parvez",
    "status": "WIP",
-   "data_status": "REV 0.4.1",
-   "note": "Bab 5-7 oleh AL (WO-024); Tabel 6.2 L/H/HH terisi (LOG-086); Rev 0.5 menunggu P&ID Rev C"
+   "data_status": "REV 0.4.2",
+   "note": "Bab 1.1 Basis Sizing Instrumen (rev 0.4.2, disetujui PM 13 Des 2026); Bab 5-7 oleh AL (WO-024); Tabel 6.2 L/H/HH TT-101 = 240/360/400 C (L 240 disetujui dosen 13 Des 2026, LOG-099); acuan gambar P&ID Rev E (LOG-105/106)"
   },
   {
    "key": "laporan_pstf1",

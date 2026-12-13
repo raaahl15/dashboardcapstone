@@ -293,6 +293,56 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-106] 2026-12-13 WIB — Rujukan dirapikan ke Rev E: PDF/DXF Rev E di Drive, registry (Rev A–D arsip, WO-031 240/360/400 °C), daftar isian cockpit manual
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM Rahul.
+* **Batasan**: `pull:sheets` tidak dijalankan. Model DWSIM tidak diubah. Tidak ada berkas Drive yang dihapus atau ditimpa.
+* **Cadangan**: `tools\out\backup_LOG-106_2026-12-13\` (registry .json/.md dan salinan `public/data/google_workspace_registry.json`).
+* **1. Drive 03_CAD_DWG (`1Kri4FOP8JjNkdQP5sHrPKeI8lrOVDFgo`)**:
+  - Sebelum unggah, `title contains 'RevE'` hanya menemukan 2 PNG review (LOG-105). PDF/DXF Rev E belum ada.
+  - Diunggah sebagai berkas baru. Ukuran Drive sama dengan berkas lokal di `D:\rahul\CAPSTONE_DME_AREA1\03_CAD_DWG`:
+
+  | Berkas | ID Drive | Ukuran (byte) |
+  | :--- | :--- | ---: |
+  | DME-PFD-001_PFD_Area1_RevE_A3.pdf | 1S-dv9Kd3LiqflQ8Z24luLNXFjftXIK1m | 279.572 |
+  | DME-PFD-001_PFD_Area1_RevE_A3.dxf | 1qKC3Ns1esh6-8jJEkNhJMe-k-frMYRtd | 1.636.269 |
+  | DME-PID-002_Draft_PID_Area1_RevE_A3.pdf | 1-hZ80-duQMzVSodKe1Ib5_NEr-iJ3xrV | 349.986 |
+  | DME-PID-002_Draft_PID_Area1_RevE_A3.dxf | 1emZBuWZbR4AQ6TiTD3UYtbrghv_gU8F9 | 1.729.619 |
+
+* **2. `google_workspace_registry.json` / `.md`** (`updated_at` 2026-12-13T19:30+07:00, `updated_by` LOG-106; md rev 1.0):
+  - `drive.files`: 36 → 48 entri.
+  - Ditambah 6 entri Rev E sebagai terkini, dengan `sha256_16` dari berkas lokal: PFD pdf/dxf/png review dan P&ID pdf/dxf/png review.
+  - Ditambah 6 entri arsip (`archived: true`):
+    - PFD Rev C pdf/dxf/png
+    - P&ID Rev C review v4
+    - PFD Rev D review
+    - P&ID Rev D review v2
+  - Entri Rev B (PFD pdf/png/dxf, P&ID pdf/dxf A3/png/dxf lama) kini `archived: true`. Tidak ada entri yang dihapus.
+    - Note lama "PFD Area 1 Rev B (terkini)" → "ARSIP … terkini Rev E".
+    - Note lama "Rev C menyusul, WO-026" → "ARSIP … terkini Rev E".
+  - Entri Rev A sudah `archived` dan note-nya ditambah "terkini Rev E".
+  - Note `wo031_tabel_lhhh_csv`: "L/H/HH = 250/360/400 C, diterima dosen B8" → "240/360/400 C (L 250 -> 240 C disetujui dosen PSTF 1 13 Des 2026, LOG-099; H/HH diterima dosen B8)". Note `wo031_verifikasi_doc` ditambah nilai berlaku 240/360/400 C.
+  - `documents.fds`: note "Tabel 6.2 L/H/HH terisi (LOG-086); Rev 0.5 menunggu P&ID Rev C" → "Bab 1.1 Basis Sizing … Tabel 6.2 L/H/HH TT-101 = 240/360/400 C … acuan gambar P&ID Rev E". `data_status` REV 0.4.1 → REV 0.4.2.
+  - `documents.instrument_index`: note ditambah LOG-105 dan "P&ID terkini Rev E".
+  - Sisa teks "250/360/400" di registry: 0.
+  - `node tools/build_manifest.js` (menyalin registry ke `apps/operations-cockpit/public/data/`) dan `node tools/check_companions.js`: PASS.
+* **3. Cockpit (Firestore)**: **tidak diubah**. Sesi ini tidak punya alat Claude in Chrome (tool `mcp__claude-in-chrome__*` tidak tersedia) dan tidak ada jalur lain yang dipakai, sesuai instruksi. Isian yang perlu diubah manual oleh PM di UI cockpit:
+
+  | Lokasi di cockpit | Isian | Nilai lama | Nilai baru |
+  | :--- | :--- | :--- | :--- |
+  | Deliverables → "Sub-Antarmuka S-107" (`key: sub-s107`) | Link berkas (`fileUrl`) | PDF PFD Rev B `https://drive.google.com/file/d/1Y-ymGilomzP5XTFISfIF1HwuiLT828hA/view` (LOG-090) | `https://drive.google.com/file/d/1S-dv9Kd3LiqflQ8Z24luLNXFjftXIK1m/view` (PDF PFD Rev E) |
+  | Deliverables → "Lampiran A: Draf P&ID A3" (`key: lampiran-a`) | Link berkas (`fileUrl`) | PDF P&ID Rev B `https://drive.google.com/file/d/1ZiTbj2EO0v7hV0v2dJdpymXqxd894Mh8/view` (LOG-090) | `https://drive.google.com/file/d/1-hZ80-duQMzVSodKe1Ib5_NEr-iJ3xrV/view` (PDF P&ID Rev E) |
+  | Work Orders → WO-031 | Setiap isian teks yang menulis batas L/H/HH (judul, instruksi, output dan catatan; isi persisnya tidak terbaca dari sesi ini) | "250/360/400 °C" (L 250 °C) | "240/360/400 °C (L 240 °C disetujui dosen PSTF 1, 13 Des 2026; H/HH diterima Bimbingan 8)" |
+  | Work Orders → WO-031 | Status | Selesai (LOG-086) | **jangan diubah** |
+
+  - Seed `apps/operations-cockpit/src/data/initialData.ts` tidak diubah (hanya data awal; `del-4`/`del-6` masih menunjuk folder Drive/laporan).
+* **4. Verifikasi baca ulang**:
+  - Registry JSON di-parse ulang: 48 berkas, 6 entri Rev E tanpa `archived`, semua entri Rev A–D `archived`.
+  - Drive `search_files` folder 03_CAD_DWG: keempat berkas Rev E ada, dengan ukuran di atas.
+  - Cockpit tidak bisa dibaca ulang dari sesi ini.
+* **Status**: selesai, kecuali butir 3 (cockpit), yang menunggu isian manual PM.
+
+---
+
 ### [LOG-105] 2026-12-13 WIB — Basis sizing instrumen baru (FDS §1.1): FE-101 dP skala penuh, Kv FV-101/LV-105 min/normal/maks, T-101 19 barg (PFD/P&ID Rev E), CAPEX Bab 4
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM Rahul.
 * **Dasar**: PM menyetujui basis sizing baru pada 13 Des 2026, dengan T-101 didesain 19 barg. Angka lengkap ada di FDS-IC-DME-2026-001 §1.1 "Basis Sizing Instrumen" (Google Docs) dan Laporan PSTF 1 (TBD-02, TBD-07, Tabel 3.3).

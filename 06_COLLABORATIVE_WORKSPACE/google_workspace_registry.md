@@ -13,7 +13,7 @@ reviewer: "Rahul Ghulam Hidayatulloh"
 status: "WIP"
 review_evidence: ""
 google_ref: "https://drive.google.com/drive/folders/1aV2msrsmDPdYxKelZ3UlncmAsO6kmKod"
-last_updated: "2026-11-26"
+last_updated: "2026-12-13"
 tags: ["Google Workspace", "Registry", "Drive", "Sheets", "Docs"]
 ---
 
@@ -35,6 +35,8 @@ Daftar ID dan URL folder Drive serta dokumen Google (Sheets/Docs) proyek. File i
 | `laporan_pstf1` | Docs | Laporan PSTF 1 FEED (Draf) | `06_LIVING_REPORTS_GDOCS` | Draft, kerangka |
 
 Ketiga dokumen sudah berada di folder targetnya (dipindah Antigravity, LOG-011). Seluruh 7 folder Blueprint §3.3 tercatat di `drive.folders`; `folders_pending` kosong.
+
+**Gambar teknik (LOG-106, 2026-12-13):** revisi terkini PFD DME-PFD-001 dan Draf P&ID DME-PID-002 adalah **Rev E** (PDF, DXF dan PNG review 300 dpi di `03_CAD_DWG`). Rev A/B/C/D tetap tercatat sebagai `archived: true` dan tidak dihapus. Batas alarm TT-101 di catatan WO-031 = 240/360/400 °C (L 240 disetujui dosen PSTF 1 13 Des 2026, LOG-099).
 
 Entri Sheets yang disinkron ke repo juga punya `sync_tab`, `key_column`, dan `required_columns`, yang dipakai `tools/sync/pull_sheets.js` untuk validasi.
 
@@ -62,3 +64,4 @@ Entri Sheets yang disinkron ke repo juga punya `sync_tab`, `key_column`, dan `re
 | 0.7 | 2026-11-05 | Antigravity (AI) | + `drive.files`: P&ID DME-PID-002 Rev B A3 DXF & gambar pratinjau PNG (03_CAD_DWG) diunggah ke Drive (LOG-056). |
 | 0.8 | 2026-11-05 | Antigravity (AI) | + `drive.files`: Master Legend P&ID Rev 1 DXF & gambar pratinjau PNG (`03_CAD_DWG/symbol_libraries`) diunggah ke Drive (LOG-060). |
 | 0.9 | 2026-11-26 | Claude Code (AI) | `drive.files` dilengkapi jadi 36 berkas dalam 6 grup (standar & acuan, PFD Rev B + arsip Rev A, P&ID, template & library CAD, slide bimbingan, bukti WO-031, desain cockpit); `tab_links` laporan per bab; status FDS/Instrument Index/laporan diperbarui (LOG-090). |
+| 1.0 | 2026-12-13 | Claude Code (AI) | + PFD/P&ID Rev E (PDF, DXF, PNG review) sebagai revisi terkini; Rev C/D (PNG review, PDF/DXF PFD Rev C) ditambahkan sebagai arsip; entri Rev A/B ditandai `archived`; catatan WO-031 jadi 240/360/400 °C; catatan FDS/Instrument Index diperbarui (LOG-106). |
