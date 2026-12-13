@@ -4,7 +4,7 @@
 **Tahun Akademik:** 2026/2027  
 **Dokumen Kontrol:** DOC-CAPSTONE-DME-2026-MASTER-001  
 **Status Anggaran:** Bebas biaya (Rp 0), berbasis FOSS, free tier, dan akun UGM — lihat batasan di BAB VII  
-**Versi:** 2.5 (v2.4 + siklus mingguan Work Order & rencana update cockpit)  
+**Versi:** 2.6 (v2.5 + tenggat G2 25 Des 2026 & rencana PSTF 2 sesuai arahan Dosen Koordinator)  
 **Status Dokumen:** Disetujui PM (2026-11-03); v2.4 atas instruksi PM "lanjutkan P2" (2026-11-04)  
 **Catatan Riwayat Pengerjaan:** [`PROJECT_HISTORY_AND_AUDIT_LOG.md`](PROJECT_HISTORY_AND_AUDIT_LOG.md)
 
@@ -14,6 +14,7 @@
 
 | Versi | Tanggal | Penyusun | Ringkasan |
 | :--- | :--- | :--- | :--- |
+| 2.6 | 2026-12-13 | Claude Code (AI agent) + PM | §1.7: G2 tenggat pengumpulan 25 Des 2026 (Google Form + link Drive), penilai PSTF 1 tanpa praktisi industri, bundel G2 memuat lampiran dokumen terkendali; Rencana PSTF 2 mengikuti arahan Dosen Koordinator P13/P14 (HAZOP, ISA S20, sizing, P&ID detail, ILD ISA-5.4, network diagram, HMI CODESYS, BoM ≤ CAPEX; SIL dan JB/cable schedule opsional; hook-up dan MR dihapus) (LOG-109). |
 | 2.5 | 2026-11-05 | Claude Code (AI agent) + PM | §7.4 siklus mingguan Work Order (Minggu 07.00 → Selasa 19.00 → review PM → bimbingan Kamis → revisi Sabtu 19.00); §7.5 rencana update cockpit UPD-01…04 (LOG-061). |
 | 2.4 | 2026-11-04 | Claude Code (AI agent) + PM | BAB IV: 12 modul diringkas menjadi 8 menu dalam 3 grup; Action Item MoM = WO; Weekly Planner = tampilan Gantt; status deliverable §1.4 dengan progres dihitung (audit Fase 4 P1–P2, LOG-030/032). |
 | 1.0 | 2026-11-02 | Antigravity (AI agent) + PM | Konsep awal 8 bab, 5 pilar, roadmap 5 fase. |
@@ -169,11 +170,32 @@ Panduan resmi hanya mendefinisikan **dua evaluasi formal**, tetapi juga mewajibk
 | Gate | Titik Kontrol di Panduan | Waktu | Penentu Lolos | Bukti Wajib | Isi Bundel Minimum |
 | :---: | :--- | :--- | :--- | :--- | :--- |
 | **G1** | ACC Pembimbing atas draf Laporan PSTF 1 (Lampiran 1, Tahap 2, syarat maju presentasi) | Akhir minggu **efektif** 13 PSTF 1 (2 minggu UTS tidak dihitung) = **29 Nov 2026** (keputusan PM, dikonfirmasi dosen, LOG-044) | Dosen Pembimbing | Paraf/ACC tercatat di MoM | Laporan PSTF 1 Bab 1–4, PFD + neraca massa & panas, Draf P&ID A3, tekno-ekonomi, logbook |
-| **G2** | **Evaluasi PSTF 1** — panel Koordinator + Pembimbing + Praktisi (Tahap 3) | Minggu 14–16 PSTF 1 (jadwal cockpit: **15 Des 2026**) | Panel evaluasi: *Layak* / *Revisi Mayor* | Berita acara / nilai Lampiran 4A–4B | Bundel G1 versi final + slide presentasi tender |
-| **G3** | ACC final Pembimbing atas kalkulasi sizing & DED (Lampiran 1, Tahap 4) | Akhir minggu 13 PSTF 2 | Dosen Pembimbing | Paraf/ACC tercatat di MoM | Laporan PSTF 2 Bab 1–6, P&ID Final, ISA-20, loop & logic, hook-up, BoM, Virtual FAT |
+| **G2** | **Evaluasi PSTF 1** — Dosen Koordinator + Pembimbing (Tahap 3; isian praktisi industri dicoret pada PSTF 1, arahan koordinator P13) | Pengumpulan via Google Form + link Drive (termasuk berkas AutoCAD): **tenggat 25 Des 2026** (keputusan PM 2026-12-13, LOG-109; semula 15 Des 2026 = batas FEED RFP) | Panel evaluasi: *Layak* / *Revisi Mayor* | Berita acara / nilai Lampiran 4A–4B | Bundel G1 versi final + lampiran dokumen terkendali (URS, FDS, PFD A3, P&ID A3, Instrument Index, Estimasi CAPEX-OPEX) + slide presentasi tender |
+| **G3** | ACC final Pembimbing atas kalkulasi sizing & DED (Lampiran 1, Tahap 4) | Akhir minggu 13 PSTF 2 | Dosen Pembimbing | Paraf/ACC tercatat di MoM | Laporan PSTF 2 + lampiran sesuai **Rencana PSTF 2** di bawah (tanpa hook-up dan MR; SIL opsional) |
 | **G4** | **Evaluasi Akhir PSTF 2** (Tahap 5) | Minggu 14–16 PSTF 2 | Panel evaluasi | Nilai Lampiran 5A–5B | Bundel G3 final + cetak biru A3 |
 
 Aturan: gate berikutnya tidak bisa dibuka sebelum gate sebelumnya lolos (sesuai sifat prasyarat PSTF 1 → PSTF 2). Ringkasan panduan: [`00_CORE_GUIDELINES/Panduan_Capstone_DTNTF_2026.md`](00_CORE_GUIDELINES/Panduan_Capstone_DTNTF_2026.md).
+
+#### Rencana PSTF 2 (disesuaikan arahan Dosen Koordinator P13/P14, disetujui PM 2026-12-13, LOG-109)
+
+Sumber: [`00_CORE_GUIDELINES/kuliah_koordinator/Arahan_Koordinator_Pertemuan13_14.md`](00_CORE_GUIDELINES/kuliah_koordinator/Arahan_Koordinator_Pertemuan13_14.md). Arahan ini menggantikan daftar serahan PSTF 2 lama (hook-up, MR, SIL wajib).
+
+| No | Serahan PSTF 2 | Status | Catatan |
+| :---: | :--- | :--- | :--- |
+| 1 | Tabel HAZOP (Excel): node, design intent, guideword, deviasi, penyebab, konsekuensi, likelihood × severity, safeguard, PIC | Wajib | Hanya deviasi kuning/merah; safeguard menurunkan risiko ≥ 1 tingkat; hasil HAZOP mengubah P&ID. Masukan: PFD final, P&ID, URS, FDS, HMB, datasheet |
+| 2 | Instrument Specification ISA S20 (Excel) | Wajib | Pemilihan jenis sensor dengan justifikasi (ditanyakan di seminar) |
+| 3 | Sizing orifice, katup kendali, dan pipa (perkiraan) | Wajib | InstruCalc boleh dipakai; hasil dan teori dicantumkan. Basis FDS §1.1 |
+| 4 | P&ID detail (menuju AFC) | Wajib | Ukuran pipa/katup, reducer, FO/FC, instrumen lokal, perubahan dari HAZOP |
+| 5 | Instrument Loop Diagram ISA-5.4 | Wajib | Satu per loop/titik monitoring; nomor loop dan JB dikoordinasikan dengan Area 2 dan 3 |
+| 6 | System Communication Network Diagram | Wajib | Level 1 PLC/kontroler, Level 2 SCADA/DCS, Level 3, opsional Level 4 |
+| 7 | Implementasi HMI (CODESYS atau perangkat lunak gratis lain) | Wajib | Selaras ISA-101 (URS-051 s.d. 054) |
+| 8 | Bill of Material instrumentasi (merek riil, harga estimasi) | Wajib | Total ≤ CAPEX I&C PSTF 1 **USD 643.092** (EST-IC-DME-REA-001) |
+| 9 | Pompa booster daur ulang S-114 | Wajib (dari PSTF 1) | Area 3 kirim 15,5 bar(a) vs kebutuhan ±16,9 bar(a) (LOG-107) |
+| 10 | SIL / LOPA (IEC 61511) | **Opsional** | Lingkup mahasiswa BPCS; TSHH-102 2oo3 tetap di P&ID |
+| 11 | JB wiring dan cable schedule | Opsional | "Mungkin masih bisa" (P13) |
+| – | Hook-up drawing, Material Requisition | **Dihapus** | Tidak diperlukan menurut Dosen Koordinator |
+
+Seminar PSTF 2 terbuka, per empat kelompok, nilai perorangan.
 
 ---
 

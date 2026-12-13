@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T22:30:00+07:00",
- "updated_by": "Claude Code (LOG-107)",
+ "updated_at": "2026-12-13T23:30:00+07:00",
+ "updated_by": "Claude Code (Rakai), LOG-109",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -166,6 +166,91 @@
     "group": "Template & Library CAD",
     "note": "Salinan logoUGM.png dari template LaTeX PSTF 1 untuk sampul Laporan (lebar 5 cm); dibagikan siapa saja dengan tautan (pembaca) (LOG-107)",
     "sha256_16": "be158a703272e932"
+   },
+   {
+    "key": "folder_lampiran_dokumen_terkendali",
+    "title": "LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1 (folder)",
+    "id": "19YNBDwUTP9_Hn8g5yAYLCn4PM8HVKaWS",
+    "url": "https://drive.google.com/drive/folders/19YNBDwUTP9_Hn8g5yAYLCn4PM8HVKaWS",
+    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "Folder lampiran dokumen terkendali PSTF 1 (Lampiran C Laporan) (LOG-109)"
+   },
+   {
+    "key": "urs_ic_dme_rea_001_rev0_pdf",
+    "title": "URS-IC-DME-REA-001_Rev0.pdf",
+    "id": "1tEDDXpg2T9gIkk7OAMBQemMd46Xdv-x6",
+    "url": "https://drive.google.com/file/d/1tEDDXpg2T9gIkk7OAMBQemMd46Xdv-x6/view",
+    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "URS Area 1 Rev 0, dokumen terkendali (Lampiran C.1), dari Laporan subbab 1.3; struktur templat URS bersama Area 1-3 (LOG-109)",
+    "sha256_16": "a69f7f8da18445f2"
+   },
+   {
+    "key": "urs_ic_dme_rea_001_rev0_gdoc",
+    "title": "URS-IC-DME-REA-001 Rev 0 (Google Docs)",
+    "id": "1wVMCjUf0FbZP_cxqLE5VHV7LDf1cPkXeJvry8roGBEg",
+    "url": "https://docs.google.com/document/d/1wVMCjUf0FbZP_cxqLE5VHV7LDf1cPkXeJvry8roGBEg/edit",
+    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "Versi Google Docs dari URS terkendali (sumber PDF) (LOG-109)"
+   },
+   {
+    "key": "fds_rev054_controlled_pdf",
+    "title": "FDS-IC-DME-2026-001_Rev0.5.4.pdf",
+    "id": "1vsYsoQtI7tQQturb13uhwlrpYjx9kM2v",
+    "url": "https://drive.google.com/file/d/1vsYsoQtI7tQQturb13uhwlrpYjx9kM2v/view",
+    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "Salinan terkendali FDS Rev 0.5.4 (Lampiran C.2); master tetap Google Docs FDS (LOG-109)",
+    "sha256_16": "e813c03c2bfb27a9"
+   },
+   {
+    "key": "fds_rev054_controlled_gdoc",
+    "title": "FDS-IC-DME-2026-001 Rev 0.5.4 salinan terkendali (Google Docs)",
+    "id": "11xu46-sUSRcGhJn4pdar2oPNgRn4ELebSl1nAJUJZB8",
+    "url": "https://docs.google.com/document/d/11xu46-sUSRcGhJn4pdar2oPNgRn4ELebSl1nAJUJZB8/edit",
+    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "Versi Google Docs salinan terkendali FDS (LOG-109)"
+   },
+   {
+    "key": "idx_ic_dme_rea_001_revD_pdf",
+    "title": "IDX-IC-DME-REA-001_RevD.pdf",
+    "id": "1DXQ1atEtPMblEW2h1bqzDcEXZ79LdZmt",
+    "url": "https://drive.google.com/file/d/1DXQ1atEtPMblEW2h1bqzDcEXZ79LdZmt/view",
+    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "Master Instrument Index Rev D terkendali, 57 tag, landscape (Lampiran C.5) (LOG-109)",
+    "sha256_16": "e4115ab93ee9cb29"
+   },
+   {
+    "key": "idx_ic_dme_rea_001_revD_gdoc",
+    "title": "IDX-IC-DME-REA-001 Rev D (Google Docs)",
+    "id": "1ox7B5MsjgSEPSHq0ifB3sFRl8iKeQk6vf6ayfKW5ZOA",
+    "url": "https://docs.google.com/document/d/1ox7B5MsjgSEPSHq0ifB3sFRl8iKeQk6vf6ayfKW5ZOA/edit",
+    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "Versi Google Docs Index terkendali; sumber data tetap Google Sheets (LOG-109)"
+   },
+   {
+    "key": "est_ic_dme_rea_001_rev0_pdf",
+    "title": "EST-IC-DME-REA-001_Rev0.pdf",
+    "id": "14fAQ8mbBVHUDM79xdLsq5o-UmNYpukCL",
+    "url": "https://drive.google.com/file/d/14fAQ8mbBVHUDM79xdLsq5o-UmNYpukCL/view",
+    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "Estimasi CAPEX-OPEX I&C Rev 0 terkendali (Lampiran C.6), isi = Bab 4; batas atas BoM PSTF 2 USD 643.092 (LOG-109)",
+    "sha256_16": "4ab29844fbcdba10"
+   },
+   {
+    "key": "est_ic_dme_rea_001_rev0_gdoc",
+    "title": "EST-IC-DME-REA-001 Rev 0 (Google Docs)",
+    "id": "1x8Wg0QSXKntIUfBUeGy6GLZCcLz7-R212YSzas9t5_A",
+    "url": "https://docs.google.com/document/d/1x8Wg0QSXKntIUfBUeGy6GLZCcLz7-R212YSzas9t5_A/edit",
+    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "Versi Google Docs estimasi terkendali (LOG-109)"
    },
    {
     "key": "pfd_dme_pfd_001_revD_png",
@@ -549,7 +634,8 @@
    "Template & Library CAD",
    "Bimbingan",
    "Bukti Work Order",
-   "Desain Cockpit"
+   "Desain Cockpit",
+   "Lampiran Dokumen Terkendali"
   ]
  },
  "documents": [

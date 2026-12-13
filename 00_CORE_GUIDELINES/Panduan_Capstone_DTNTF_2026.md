@@ -90,7 +90,7 @@ tags: ["Panduan", "Rubrik", "PSTF 1", "PSTF 2", "Stage-Gate"]
 ## 9. Struktur Laporan (Lampiran 3A/3B)
 - **PSTF 1** (template: `http://ugm.id/TemplatePSTF1`): Bab 1 Konseptualisasi (TOR, first-principle, URS) · Bab 2 FDS/Control Narrative · Bab 3 Basic Engineering (PFD + neraca massa & panas) · Bab 4 Tekno-ekonomi · Lampiran A Draf P&ID (A3) · Lampiran B Logbook.
   - **Keputusan PM (LOG-025): struktur 4 bab di atas yang berlaku.** Template LaTeX resmi (`templates/PSTF1_LaTeX/`, catatan di `templates/PSTF1_LaTeX.md`) dipakai hanya untuk format dan halaman awal. Contoh isinya yang 5 bab (Bab 4 Kajian Keselamatan HAZOP/SIL, subbab matriks pembobot dan CV/MV/DV) tidak diikuti; HAZOP/SIL masuk PSTF 2. Koreksi atas LOG-024.
-- **TOR/RFP proyek:** KAK-IC-DME-2026-001 (ringkasan `RFP_KAK-IC-DME-2026-001.md`): FEED 15-12-2026, DED 30-06-2027.
+- **TOR/RFP proyek:** KAK-IC-DME-2026-001 (ringkasan `RFP_KAK-IC-DME-2026-001.md`): FEED 15-12-2026, DED 30-06-2027. Tenggat pengumpulan PSTF 1 (G2) ditetapkan PM 25-12-2026 (LOG-109).
 - **PSTF 2** (template: `http://ugm.id/TemplatePSTF2`): Bab 1 Review FEED · Bab 2 Sizing & Safety · Bab 3 DED (ISA-20, spec break, BoM) · Bab 4 Kendali, HMI & SIS · Bab 5 Virtual FAT · Bab 6 SOP · Lampiran A–D (P&ID Final, Loop & Logic, Hook-up, Datasheet + BoM).
 
 ## 10. Implikasi untuk Sistem Proyek Ini

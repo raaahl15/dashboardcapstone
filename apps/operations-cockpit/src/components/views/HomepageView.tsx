@@ -199,7 +199,7 @@ export const HomepageView: React.FC = () => {
   // Tenggat dari satu sumber: config.tenderDeadline + config.projectStartDate (P1 audit, LOG-030)
   const tenderTargetMs = useMemo(() => {
     const d = parseIndoDate(config.tenderDeadline);
-    if (!d) return new Date('2026-12-15T23:59:00+07:00').getTime(); // RFP KAK-IC-DME-2026-001
+    if (!d) return new Date('2026-12-25T23:59:00+07:00').getTime(); // tenggat G2 PSTF 1 (LOG-109)
     d.setHours(23, 59, 0, 0);
     return d.getTime();
   }, [config.tenderDeadline]);

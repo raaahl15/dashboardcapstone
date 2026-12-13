@@ -6,13 +6,13 @@ standard: "Panduan PSTF Prodi Teknik Fisika DTNTF FT UGM, 2026"
 target_files:
   - "Transkrip_Kuliah_PSTF_Pertemuan13.txt"
   - "Transkrip_Kuliah_PSTF_Pertemuan14.txt"
-generated_by: "Claude Code (Rakai) atas permintaan PM, 2026-12-13 (LOG-108)"
+generated_by: "Claude Code (Rakai) atas permintaan PM, 2026-12-13 (LOG-108; status keputusan LOG-109)"
 source_data:
   - "Transkrip rekaman kuliah Pertemuan 13 dan 14 (diunggah PM 2026-12-13; salinan di folder ini)"
 author: "Claude Code (AI), ringkasan untuk PM Rahul Ghulam Hidayatulloh"
 reviewer: "Rahul Ghulam Hidayatulloh"
-status: "Draft"
-review_evidence: ""
+status: "Diajukan"
+review_evidence: "Keputusan PM 2026-12-13 atas 5 butir (LOG-109)"
 google_ref: ""
 last_updated: "2026-12-13"
 tags: ["Kuliah", "Dosen Koordinator", "PSTF 1", "PSTF 2", "Pengumpulan"]
@@ -67,13 +67,13 @@ Ringkasan ini disusun dari transkrip rekaman. Transkrip adalah hasil pengenalan 
 | No | Temuan | Kondisi proyek sekarang | Tindak lanjut usulan | Status |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | Pengumpulan lewat Google Form + link Drive berisi semua berkas termasuk AutoCAD | Drive `CAPSTONE_DME_AREA1` sudah memuat PDF/DXF Rev E; folder `07_FINAL_DELIVERABLES_PDF` ada | Siapkan satu folder serahan berisi laporan PDF, lampiran, DWG/DXF, dan Excel CAPEX; tunggu Form dari dosen | Terbuka |
-| 2 | Batas waktu kira-kira 1 minggu setelah UAS, bukan 15 Des | RFP dan Blueprint memakai FEED 15-12-2026 (= G2) | PM menetapkan target internal; tanggal G2 di cockpit/Blueprint disesuaikan setelah tanggal pasti diketahui | Keputusan PM |
-| 3 | Lampiran berupa dokumen terkendali (header/footer: judul, no. dokumen, rev, pembuat/pemeriksa/penyetuju, halaman x dari y) | Laporan baru punya Lampiran A (P&ID) dan B (logbook). FDS punya no. dokumen tetapi belum header/footer gaya ISO | Tambah lampiran dokumen terkendali: FDS-IC-DME-2026-001, PFD DME-PFD-001 A3, P&ID DME-PID-002 A3, Master Instrument Index, Estimasi CAPEX-OPEX; URS menunggu butir 4 | Usulan, keputusan PM |
-| 4 | URS: dokumen tersendiri atau cukup di laporan | URS-011 s.d. URS-054 ada di Bab 1.3 | Tanya pembimbing atau koordinator. Bila perlu, URS dibuat sebagai dokumen terkendali dari Bab 1.3 | Keputusan PM |
-| 5 | Isian praktisi/pembimbing industri dicoret di PSTF 1 | Lembar Pengesahan memuat "Praktisi Industri" ×2 (dikosongkan, LOG-107) | Hapus dua baris Praktisi Industri dari lembar pengesahan PSTF 1 | Keputusan PM |
+| 2 | Batas waktu kira-kira 1 minggu setelah UAS, bukan 15 Des | RFP dan Blueprint memakai FEED 15-12-2026 (= G2) | PM menetapkan tenggat **25 Des 2026** (LOG-109); Blueprint §1.7 dan fallback cockpit diperbarui | Diputuskan (LOG-109) |
+| 3 | Lampiran berupa dokumen terkendali (header/footer: judul, no. dokumen, rev, pembuat/pemeriksa/penyetuju, halaman x dari y) | Laporan baru punya Lampiran A (P&ID) dan B (logbook). FDS punya no. dokumen tetapi belum header/footer gaya ISO | Tambah lampiran dokumen terkendali: FDS-IC-DME-2026-001, PFD DME-PFD-001 A3, P&ID DME-PID-002 A3, Master Instrument Index, Estimasi CAPEX-OPEX; URS menunggu butir 4 | Selesai (LOG-109): Lampiran C Laporan + folder Drive LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1 (URS, FDS, IDX, EST sebagai Google Docs + PDF; PFD/P&ID dengan title block) |
+| 4 | URS: dokumen tersendiri atau cukup di laporan | URS-011 s.d. URS-054 ada di Bab 1.3 | PM: URS tampil di Bab 1.3 **dan** sebagai dokumen terkendali URS-IC-DME-REA-001 Rev 0 (struktur templat URS bersama Area 1-3) | Selesai (LOG-109) |
+| 5 | Isian praktisi/pembimbing industri dicoret di PSTF 1 | Lembar Pengesahan memuat "Praktisi Industri" ×2 (dikosongkan, LOG-107) | Dua baris Praktisi Industri dihapus dari lembar pengesahan | Selesai (LOG-109) |
 | 6 | CAPEX-OPEX estimasi, OPEX memperhitungkan spare | OPEX sudah memuat suku cadang 3 %/tahun, cadangan I/O 20 %; harga vendor sebagai estimasi | Sudah sesuai | Sesuai |
 | 7 | BoM PSTF 2 tidak boleh melebihi estimasi | CAPEX I&C Area 1 USD 643.092 (Bab 4) | Jadikan batas atas BoM PSTF 2 | Catatan PSTF 2 |
-| 8 | SIL tidak wajib; hook-up dan MR tidak perlu | Panduan dan Blueprint mencantumkan SIL (IEC 61511), hook-up 3D (API RP 551), C&E; P&ID memuat TSHH-102 2oo3 | Rencana PSTF 2 disesuaikan: SIL opsional, hook-up dan MR dihapus; tambah Network Diagram dan HMI (CODESYS) | Usulan, keputusan PM |
+| 8 | SIL tidak wajib; hook-up dan MR tidak perlu | Panduan dan Blueprint mencantumkan SIL (IEC 61511), hook-up 3D (API RP 551), C&E; P&ID memuat TSHH-102 2oo3 | Rencana PSTF 2 di Blueprint §1.7 v2.6 disesuaikan | Selesai (LOG-109) |
 | 9 | Pemilihan sensor akan ditanyakan di seminar | Index sudah menulis TE-101/TE-102 termokopel tipe K, LT-105/113 DP, FE-101 orifice | Siapkan justifikasi. Menurut dosen RTD dipakai sampai sekitar 400 °C, sedangkan suhu bed R-101 250 °C (rentang 0–500 °C), jadi pilihan termokopel perlu alasan (respons cepat, multi-titik, rentang trip) | Catatan PSTF 2 |
 | 10 | Nomor loop dan JB dikoordinasikan dengan Area 2 dan 3 | Tag Area 1 memakai seri 1xx (LOG-014/015) | Sepakati awalan JB per area dengan firma Area 2/3 sebelum loop diagram | Catatan PSTF 2 |
 | 11 | Nilai individual, termasuk di PSTF 1 | Logbook 12 baris sudah diajukan ke dosen; WO per anggota tercatat di cockpit | Pastikan logbook dan WO menunjukkan kontribusi tiap anggota | Berjalan |

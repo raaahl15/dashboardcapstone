@@ -40,6 +40,8 @@ Ketiga dokumen sudah berada di folder targetnya (dipindah Antigravity, LOG-011).
 
 **Rev E disetujui PM (LOG-107, 2026-12-13):** PNG review PFD/P&ID Rev E, BFD draf dan salinan logo UGM (`logoUGM_laporan_PSTF1.png`, folder `06_LIVING_REPORTS_GDOCS`) dibagikan "siapa saja dengan tautan" (pembaca) atas izin PM, karena Google Docs hanya bisa menyisipkan gambar dari URL publik. Keempat gambar sudah tertanam di Laporan PSTF 1 (sampul, Gambar 3.1, 3.2, A.1). FDS master naik ke Rev 0.5.4 (konfirmasi Area 3 untuk S-114).
 
+**Lampiran dokumen terkendali (LOG-109, 2026-12-13):** sesuai arahan Dosen Koordinator P13, lampiran Laporan berupa dokumen terkendali. Folder `07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1` memuat URS, FDS, Instrument Index dan Estimasi CAPEX-OPEX (Google Docs + PDF). PFD/P&ID Rev E tetap di `03_CAD_DWG` (title block A3). Semua tercantum di Lampiran C Laporan. Master data tetap: FDS Google Docs, Instrument Index Google Sheets, Laporan Bab 1.3/Bab 4.
+
 Entri Sheets yang disinkron ke repo juga punya `sync_tab`, `key_column`, dan `required_columns`, yang dipakai `tools/sync/pull_sheets.js` untuk validasi.
 
 ## 3. Skema
@@ -67,4 +69,5 @@ Entri Sheets yang disinkron ke repo juga punya `sync_tab`, `key_column`, dan `re
 | 0.8 | 2026-11-05 | Antigravity (AI) | + `drive.files`: Master Legend P&ID Rev 1 DXF & gambar pratinjau PNG (`03_CAD_DWG/symbol_libraries`) diunggah ke Drive (LOG-060). |
 | 0.9 | 2026-11-26 | Claude Code (AI) | `drive.files` dilengkapi jadi 36 berkas dalam 6 grup (standar & acuan, PFD Rev B + arsip Rev A, P&ID, template & library CAD, slide bimbingan, bukti WO-031, desain cockpit); `tab_links` laporan per bab; status FDS/Instrument Index/laporan diperbarui (LOG-090). |
 | 1.0 | 2026-12-13 | Claude Code (AI) | + PFD/P&ID Rev E (PDF, DXF, PNG review) sebagai revisi terkini; Rev C/D (PNG review, PDF/DXF PFD Rev C) ditambahkan sebagai arsip; entri Rev A/B ditandai `archived`; catatan WO-031 jadi 240/360/400 °C; catatan FDS/Instrument Index diperbarui (LOG-106). |
+| 1.2 | 2026-12-13 | Claude Code (AI) | Grup baru "Lampiran Dokumen Terkendali": folder `07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1` dengan URS-IC-DME-REA-001 Rev 0, salinan terkendali FDS Rev 0.5.4, IDX-IC-DME-REA-001 Rev D, EST-IC-DME-REA-001 Rev 0 (masing-masing Google Docs + PDF; header/footer gaya ISO, halaman x dari y) (LOG-109). |
 | 1.1 | 2026-12-13 | Claude Code (AI) | Rev E disetujui PM; entri BFD draf dan logo UGM Laporan ditambahkan; 4 PNG dibagikan via tautan untuk disisipkan ke Laporan; FDS `data_status` REV 0.5.4; Laporan `data_status` DRAF G2 (LOG-107). |

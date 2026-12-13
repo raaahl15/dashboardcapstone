@@ -293,6 +293,52 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-109] 2026-12-13 WIB — Tenggat G2 25 Des 2026; lampiran dokumen terkendali (URS, FDS, PFD, P&ID, Index, Estimasi); praktisi dihapus dari pengesahan; rencana PSTF 2 diperbarui
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas keputusan PM Rahul atas 5 butir LOG-108: (1) tenggat 25 Des 2026; (2) kerjakan lampiran dokumen terkendali; (3) URS tampil di Bab 1.3 **dan** sebagai dokumen sendiri, memakai templat URS/FDS yang disepakati semua area DME; (4) ikuti arahan koordinator (coret praktisi); (5) setuju rencana PSTF 2.
+* **Templat**: pencarian di repo (tidak ada) dan Drive. Ditemukan `URS-template-3 (1)` (templat umum, My Drive) dan dokumen bersama `URS_PSTF_Area_2_DME` (milik Area 2, tab General/Area 2/Area 3) yang strukturnya diturunkan dari templat itu. Struktur URS Area 1 mengikuti tab Area 2: Document Approval, Revision History, 1 Introduction, 2 Scope, 3 Reference & Definitions, 4 Design Basis, 5 Criticality/Verification/Applicability, 6 User Requirements 6.1–6.8, 7 Acceptance Criteria, 8 Open Items, 9 Traceability, 10 Closing. **Templat FDS bersama tidak ditemukan**, sehingga FDS-IC-DME-2026-001 dipakai apa adanya (salinan terkendali).
+* **Dokumen terkendali baru** (Drive `07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1`, folder `19YNBDwUTP9_Hn8g5yAYLCn4PM8HVKaWS`; masing-masing Google Docs + PDF; semuanya berkas baru, tidak ada berkas lama yang ditimpa):
+  - Header: firma/proyek, judul, nomor dokumen, revisi, tanggal, "Halaman x dari y".
+  - Footer: Disusun / Diperiksa / Disetujui dengan paraf.
+
+  | Dokumen | Disusun oleh | Isi |
+  | :--- | :--- | :--- |
+  | URS-IC-DME-REA-001 Rev 0 | Ihsaan | Isi = Bab 1.3 (URS-011 s.d. 054, TBD-01 s.d. 07, matriks ketertelusuran) |
+  | FDS-IC-DME-2026-001 Rev 0.5.4, salinan terkendali | Altaf | Dari mirror; master tetap Google Docs FDS |
+  | IDX-IC-DME-REA-001 Rev D | Jonathan | 57 tag dari CSV repo, landscape |
+  | EST-IC-DME-REA-001 Rev 0 | Heidi | Isi = Bab 4 (CAPEX I&C USD 643.092, CAPEX Area 1 2.057.789, NPV 1,27 juta, IRR 18,4 %) |
+
+  - Diperiksa: Rahul (PM). Disetujui: Dosen Pembimbing (kosong).
+  - Pembuat: skrip python-docx (venv scratch) → .docx → konversi Google Docs → ekspor PDF. Skrip dan sumber dicadangkan di `D:\rahul\CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\controlled_docs_2026-12-13\`.
+  - Dua draf URS pertama (dibuat sesi ini, lebar kolom salah) dipindah ke Sampah oleh agent.
+  - PFD/P&ID Rev E tidak dibuat ulang; title block A3 sudah berfungsi sebagai kontrol dokumen.
+* **Laporan PSTF 1 (Google Docs)**:
+  - Lembar Pengesahan: baris "2. Praktisi Industri" dan "3. Praktisi Industri" dihapus. "1. Dosen Koordinator:" → "Dosen Koordinator:".
+  - Bab 1.3 ditambah kalimat bahwa URS juga terbit sebagai dokumen terkendali URS-IC-DME-REA-001 Rev 0 (Lampiran C.1).
+  - Tab Lampiran ditambah **LAMPIRAN C Dokumen Terkendali** (C.1 URS, C.2 FDS, C.3 PFD, C.4 P&ID, C.5 Index, C.6 Estimasi) dengan tautan PDF. Lampiran A (P&ID) dan B (logbook) tidak diubah.
+* **Tenggat**:
+  - G2 15 Des 2026 → **25 Des 2026**: Blueprint §1.7, `RFP_KAK-IC-DME-2026-001.md` (catatan; batas FEED RFP 15-12 tetap fakta RFP), `Panduan_Capstone_DTNTF_2026.md` §ringkasan.
+  - Cockpit: `initialData.ts` tenderDeadline '15 Des 2026' → '25 Des 2026'; fallback `HomepageView.tsx` 2026-12-15 → 2026-12-25; teks gate G2/G3 di `StageGateTimeline.tsx`. `tsc --noEmit` lulus.
+  - **Catatan**: nilai `tenderDeadline` yang tersimpan di Firestore (Pengaturan cockpit) tetap harus diubah PM menjadi "25 Des 2026, 23:59 WIB". Kode hanya mengubah nilai awal dan fallback.
+* **Blueprint v2.5 → v2.6**:
+  - §1.7 G2: penilai tanpa praktisi; bundel ditambah lampiran dokumen terkendali.
+  - G3 tidak lagi memuat hook-up.
+  - Subbagian baru "Rencana PSTF 2" (11 butir): HAZOP, ISA S20, sizing/InstruCalc, P&ID detail, ILD ISA-5.4, network diagram, HMI CODESYS, BoM ≤ USD 643.092, pompa booster S-114.
+  - SIL dan JB/cable schedule opsional; hook-up dan MR dihapus.
+* **Arahan_Koordinator_Pertemuan13_14.md**: status Draft → Diajukan. Butir 2, 3, 4, 5 dan 8 tabel dampak ditandai diputuskan/selesai (LOG-109).
+* **Registry**:
+  - JSON: grup baru "Lampiran Dokumen Terkendali" dan 9 entri (folder + 4 PDF dengan sha256_16 + 4 Google Docs); `updated_by` LOG-109.
+  - MD Rev 1.2.
+* **Tidak diubah**: HMB/DWSIM, Sheets Index, FDS master, gambar CAD.
+* **Terbuka**:
+  - Tenggat di Firestore cockpit (manual PM).
+  - Lampiran B logbook menunggu dosen.
+  - Daftar isi/nomor halaman Laporan (manual).
+  - DXF → DWG asli via AutoCAD.
+  - Slide presentasi.
+  - Tag LAH-105/TAL-104.
+
+---
+
 ### [LOG-108] 2026-12-13 WIB — Catatan arahan Dosen Koordinator (kuliah Pertemuan 13 dan 14, dari rekaman)
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("analisis dan catat apa saja isinya").
 * **Berkas baru** di `00_CORE_GUIDELINES/kuliah_koordinator/`:

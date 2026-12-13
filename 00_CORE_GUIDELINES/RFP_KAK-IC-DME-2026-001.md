@@ -30,7 +30,7 @@ tags: ["RFP", "TOR", "KAK", "I&C", "FEED", "DED", "Lingkup"]
 | No. dokumen | KAK-IC-DME-2026-001, terbit 25-08-2026 |
 | Penerbit / konsultan utama | DTNTF FT UGM |
 | Sifat pengadaan | Spesialisasi Sistem Instrumentasi & Kontrol (I&C) |
-| **Batas penawaran** | **FEED 15-12-2026** (= G2 Evaluasi PSTF 1) · **DED 30-06-2027** (acuan G3/G4 PSTF 2) |
+| **Batas penawaran** | **FEED 15-12-2026** · **DED 30-06-2027** (acuan G3/G4 PSTF 2). Tenggat pengumpulan G2 Evaluasi PSTF 1 ditetapkan PM **25-12-2026** (arahan Dosen Koordinator: ±1 minggu setelah UAS; LOG-109) |
 
 ## 2. Lingkup (§1.2–1.3)
 - **Termasuk:** I&C Design Basis, filosofi operasi, arsitektur DCS/SIS/FGS + integrasi PLC paket; logika keselamatan, SIL assessment & verification, C&E **reaktor dan kolom distilasi**; sizing + datasheet control valve, safety relief valve, transmitter, process analyzer; loop diagram, hook-up, JB wiring, cable schedule; MR & TBE.

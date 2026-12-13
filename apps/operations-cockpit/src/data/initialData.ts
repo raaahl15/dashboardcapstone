@@ -120,7 +120,7 @@ export const INITIAL_USERS: User[] = [
 
 export const INITIAL_CONFIG: Config = {
   projectStartDate: '2026-09-14',
-  tenderDeadline: '15 Des 2026, 23:59 WIB',
+  tenderDeadline: '25 Des 2026, 23:59 WIB', // tenggat pengumpulan PSTF 1 (G2), keputusan PM LOG-109
   projectStatus: 'ON TRACK',
   statusDescription: 'Sesuai target NAMUR NA 35; tidak ada revisi tertunda.',
   speedAuditPercent: 104,

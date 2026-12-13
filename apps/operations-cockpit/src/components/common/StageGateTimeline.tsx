@@ -29,10 +29,10 @@ const GATES: Gate[] = [
   {
     id: 'G2',
     title: 'Evaluasi PSTF 1',
-    control: 'Tahap 3, panel Koordinator + Pembimbing + Praktisi',
+    control: 'Tahap 3, Dosen Koordinator + Pembimbing (Google Form + link Drive)',
     decider: 'Panel evaluasi: Layak / Revisi Mayor',
     evidence: 'Berita acara / nilai Lampiran 4A–4B',
-    bundle: ['Bundel G1 versi final', 'Slide presentasi tender'],
+    bundle: ['Bundel G1 versi final', 'Lampiran dokumen terkendali', 'Slide presentasi tender'],
   },
   {
     id: 'G3',
@@ -40,7 +40,7 @@ const GATES: Gate[] = [
     control: 'Lampiran 1 Tahap 4',
     decider: 'Dosen Pembimbing',
     evidence: 'Paraf/ACC tercatat di MoM',
-    bundle: ['Laporan PSTF 2 Bab 1–6', 'P&ID Final', 'ISA-20', 'Loop & logic', 'Hook-up', 'BoM', 'Virtual FAT'],
+    bundle: ['HAZOP', 'ISA S20', 'Sizing', 'P&ID detail', 'Loop diagram ISA-5.4', 'Network diagram', 'HMI CODESYS', 'BoM ≤ CAPEX'],
   },
   {
     id: 'G4',
@@ -52,11 +52,11 @@ const GATES: Gate[] = [
   },
 ];
 
-/** RFP KAK-IC-DME-2026-001: batas penawaran FEED 15-12-2026 (= G2) dan DED 30-06-2027 (acuan G4). */
+/** RFP KAK-IC-DME-2026-001: FEED 15-12-2026, DED 30-06-2027 (acuan G4). G2 = tenggat pengumpulan PSTF 1 25-12-2026 (LOG-109). */
 export const RFP_DED_DEADLINE = new Date(2027, 5, 30);
 const DATE_NOTE: Record<Gate['id'], string> = {
   G1: 'akhir minggu efektif 13 PSTF 1 (tanpa 2 minggu UTS)',
-  G2: 'tenggat FEED (RFP)',
+  G2: 'tenggat pengumpulan PSTF 1',
   G3: 'jadwal PSTF 2 belum dirilis',
   G4: 'tenggat DED (RFP)',
 };

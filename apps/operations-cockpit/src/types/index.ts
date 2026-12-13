@@ -27,7 +27,7 @@ export type UserPatch = Partial<
 
 export interface Config {
   projectStartDate: string;
-  tenderDeadline: string; // "15 Des 2026, 23:59 WIB"
+  tenderDeadline: string; // "25 Des 2026, 23:59 WIB"
   projectStatus: 'ON TRACK' | 'NEEDS ATTENTION' | 'CRITICAL';
   statusDescription: string;
   speedAuditPercent: number;
