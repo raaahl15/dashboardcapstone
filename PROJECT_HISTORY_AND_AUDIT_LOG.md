@@ -311,6 +311,7 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
   - Cek visual zoom per bagian.
 * **Hasil** (`03_CAD_DWG`, menimpa Rev B lama): DXF 1,62 MB (sebelumnya 6,46 MB), PDF 392 KB, PNG preview 68 KB. REV tetap B, tanggal baris B tetap 26-11-26.
 * **Drive (atas instruksi PM, 13-12-26)**: hanya PNG preview baru diunggah ke `03_CAD_DWG` sebagai berkas baru **`DME-PFD-001_RevB_rapi_REVIEW_preview.png`** (`1gb41wenUSZeTLXsoYkuVQ3uJ-U--rDmE`, 67.777 B, SHA-256 sama dengan berkas lokal). Berkas Rev B lama di Drive tidak ditimpa atau dihapus; PDF dan DXF belum diunggah.
+* **Drive, PNG 300 dpi (atas instruksi PM, 13-12-26)**: dirender ulang dari DXF hasil revisi (`render_png.py`, scratchpad; pengaturan render sama dengan `build_pfd.py`, ukuran A3 dipaksa setelah `finalize()` yang sebelumnya mengecilkan figure). Hasil 4.962 × 3.507 px, metadata 300 dpi, 683.645 B; potongan blok judul dan P-101 dicek tajam. Diunggah sebagai berkas baru **`DME-PFD-001_RevB_rapi_REVIEW_preview_300dpi.png`** (`1yhCpwJNK4GwwtbsaxY9M249OtiNbrvYC`). Tidak ada berkas lain di Drive yang ditimpa atau dihapus.
 * **Belum selesai**:
   - [ ] PM review PNG `…_REVIEW_preview.png`; setelah disetujui, PDF dan DXF baru diunggah (keputusan ganti/arsip berkas Rev B lama: PDF `1Y-ymGil…`, PNG `1f1O5B41…`, DXF `1RXFA-pq…` di tangan PM).
   - [ ] Judul baris HMB "LINE NUMBER (CLASS/INSUL. TBC)" sengaja tidak diubah (tabel HMB); perlu diselaraskan dengan Note H jika PM setuju.
