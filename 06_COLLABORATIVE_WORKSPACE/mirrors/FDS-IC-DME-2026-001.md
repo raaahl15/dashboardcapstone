@@ -4,7 +4,7 @@ title: "Mirror teks FDS-IC-DME-2026-001 (dari Google Docs)"
 category: "Mirror"
 standard: "ISA-5.06.01 / NAMUR NA 35"
 target_files: []
-generated_by: "Claude Code via konektor Google Docs (read_doc) + doc2md, 2026-11-26 (LOG-088)"
+generated_by: "Claude Code via konektor Google Docs (read_doc) + doc2md, 2026-11-26 (LOG-088); Bab 6.2 (TAL-101 240 °C) disalin dari master 2026-12-13 (LOG-100)"
 source_data:
   - "Google Docs 1PFiIfHzHZzQxRegLekQ-NUGTXEvloy-lQOi0O3T34wg (Rev 0.4.1, Bab 5-7 oleh AL)"
 author: "Altaf Ramadhan Parvez (PIC dokumen master)"
@@ -12,7 +12,7 @@ reviewer: "Jonathan Pangihutan Michael Siahaan"
 status: "Draft"
 review_evidence: ""
 google_ref: "https://docs.google.com/document/d/1PFiIfHzHZzQxRegLekQ-NUGTXEvloy-lQOi0O3T34wg/edit"
-last_updated: "2026-11-26"
+last_updated: "2026-12-13"
 tags: ["Mirror", "FDS", "Generated"]
 ---
 
@@ -95,11 +95,11 @@ Pada operasi normal, TIC-101 berada pada AUTO, FIC-101 pada CAS, LIC-105 pada AU
 
 **6.2 Batas Operasi Aman** 
 
-Sesuai arahan Bimbingan 6, sensor suhu reaktor berfungsi sebagai indikator dengan penanda batas alarm. Batas suhu bed R-101 (TT-101) ditetapkan lewat WO-031 dan diterima dosen pada Bimbingan 8 (19 Nov 2026): L 250 °C (titik operasi), H 360 °C (di bawah suhu adiabatik 371 °C), HH 400 °C (batas deaktivasi katalis, Turton). Alarm L sama dengan setpoint TIC-101, sehingga di DCS diberi deadband/penundaan waktu. Batas lain masih [TBD] sampai rasionalisasi alarm. 
+Sesuai arahan Bimbingan 6, sensor suhu reaktor berfungsi sebagai indikator dengan penanda batas alarm. Batas suhu bed R-101 (TT-101) ditetapkan lewat WO-031 dan diterima dosen pada Bimbingan 8 (19 Nov 2026): L 240 °C (10 °C di bawah titik operasi 250 °C; semula 250 °C, diubah dan disetujui dosen 13 Des 2026), H 360 °C (di bawah suhu adiabatik 371 °C), HH 400 °C (batas deaktivasi katalis, Turton). Batas L semula sama dengan setpoint TIC-101 sehingga akan aktif pada operasi normal; karena itu L diturunkan ke 240 °C, di luar pita kendali ±1,5 °C (prinsip manajemen alarm ISA-18.2). Batas lain masih [TBD] sampai rasionalisasi alarm. 
 
 | **Instrumen** | **L** | **H** | **HH** |
 | :--- | :--- | :--- | :--- |
-| TT-101 (bed R-101) | TAL-101: 250 °C | TAH-101: 360 °C | TAHH-101: 400 °C (batas katalis); trip TSHH-102 terpisah [LINGKUP PSTF 2] |
+| TT-101 (bed R-101) | TAL-101: 240 °C | TAH-101: 360 °C | TAHH-101: 400 °C (batas katalis); trip TSHH-102 terpisah [LINGKUP PSTF 2] |
 | TT-104 (keluaran E-101) | [TBD] | TAH-104:  [TBD] | — |
 | LT-105 (level T-101) | LAL-105:  [TBD] | [TBD] | — |
 | PT-103 (tekanan R-101) | — | [TBD] | — |

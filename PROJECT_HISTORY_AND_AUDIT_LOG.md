@@ -293,6 +293,34 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-100] 2026-12-13 WIB — Lanjutan LOG-099: TAL-101 = 240 °C disamakan di berkas repo dan Note D P&ID Rev C
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM.
+* **Dasar**: persetujuan dosen PSTF 1 (Pak Thomas Oka Pratama) 13 Des 2026, WO-031 (LOG-099). Yang diubah hanya angka L dan rujukan persetujuannya. H 360 °C, HH 400 °C, dan SP TIC-101 250 °C tetap.
+* **Cadangan**: enam berkas repo lama disalin ke `tools\out\backup_LOG-100_2026-12-13\` (gitignored). P&ID versi LOG-099 disalin ke `03_CAD_DWG\_backup\PID_RevC_v5_2026-12-13\`.
+* **Berkas repo**:
+
+  | Berkas | Perubahan |
+  | :--- | :--- |
+  | `04_INSTRUMENTATION_ISA20/Master_Instrument_Index_DME.csv` | Hanya baris `TT-101` dan `TAL-101` (kolom SETPOINT_ALARM), disalin persis dari Google Sheets yang sudah diperbarui PM. Sheets hanya dibaca. |
+  | `04_INSTRUMENTATION_ISA20/Master_Instrument_Index_DME.md` | Banner WO-031 → 240/360/400 dengan rujukan persetujuan; rev 0.9. |
+  | `05_SAFETY_AND_CONTROL/Master_Alarm_Database_ISA182.csv` | `TAL-101` SETPOINT 250 → 240 degC. |
+  | `05_SAFETY_AND_CONTROL/Master_Alarm_Database_ISA182.md` | Banner, source_data, dan "Catatan nilai L" (L kini 10 °C di bawah SP); rev 0.5. |
+  | `06_COLLABORATIVE_WORKSPACE/mirrors/FDS-IC-DME-2026-001.md` | Paragraf Bab 6.2 dan baris tabel TT-101 disalin persis dari FDS di Google Docs (dibaca, tidak diubah). |
+  | `07_FINAL_DELIVERABLES/reports/laporan_pstf1/BAB1_Konseptualisasi_Sistem.md` | URS-012 dan TBD-04 → 240/360/400 dengan rujukan persetujuan, sesuai Laporan di Drive. Sitasi `[6]` di repo dipertahankan. |
+
+  - Logbook W13/W14 dan baris log revisi lama (Index 0.8, Alarm DB 0.4, FDS 0.4.1) dibiarkan sebagai catatan historis.
+  - `validate_tags.py`: 0 ERROR, 0 WARNING. `npm run test:py`: 45 lulus. Data cockpit dibundel ulang.
+* **P&ID DME-PID-002 Rev C** (lokal `03_CAD_DWG`, tidak diunggah ke Drive):
+  - Note D kini tiga baris: "TAL 240 C / TAH 360 C / TAHH 400 C (WO-031; 250/360/400 C ACCEPTED BIMBINGAN 8; L LOWERED TO 240 C, BELOW TIC-101 SP 250 C, APPROVED BY LECTURER 13-12-26). TAHH-101 IS A DCS ALARM, NOT AN SIS TRIP."
+  - Diff terhadap v5: hanya teks Note D, geometri sama, 970 entitas (+1 baris teks), 46 tag utuh. Tata letak catatan dicek visual.
+  - Hasil: DXF 1.700.269 B (sha256 `98f6c877412c0d5e…`); PDF 308.626 B (`218150dfbbf00bf6…`); PNG 300 dpi 1.322.692 B (`c8fffc9a1adf332c…`). Skrip `_backup\build_pid_RevC_2026-12-13.py` diperbarui.
+* **Hal terbuka**:
+  - [ ] Catatan registry `google_workspace_registry.json` (baris WO-031 di `note` dan Instrument Index) masih menulis 250/360/400. Di luar daftar instruksi, belum diubah.
+  - [ ] Baris loop 101 lain di Sheets sudah berisi nilai LOG-098 (range 0–14.000 kg/h, line 1003, dll.), tetapi CSV repo belum disinkron. Perlu `npm run pull:sheets` penuh bila PM setuju.
+  - [ ] Unggah PNG review P&ID ke Drive setelah PM memberi izin.
+
+---
+
 ### [LOG-099] 2026-12-13 WIB — Batas alarm L R-101 (TAL-101) diturunkan 250 → 240 °C, disetujui dosen PSTF 1 (rujukan WO-031)
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM.
 * **Keputusan** (dilaporkan PM): Pak Thomas Oka Pratama (dosen PSTF 1) menyetujui pada 13 Des 2026 bahwa batas alarm L suhu bed R-101 diturunkan dari 250 °C ke 240 °C. H dan HH tetap.
