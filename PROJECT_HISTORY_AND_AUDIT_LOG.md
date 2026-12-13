@@ -293,6 +293,26 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-093] 2026-12-13 WIB — PFD Rev C disetujui PM; judul baris HMB diselaraskan Note H; PDF/DXF/PNG Rev C diunggah ke Drive
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM. PM (Rahul) menyetujui PFD Rev C (LOG-092).
+* **Perubahan**:
+  - Judul baris tabel HMB "LINE NUMBER (CLASS/INSUL. TBC)" → **"LINE NUMBER (CLASS/INSUL. PRELIMINARY)"**, sama dengan Note H.
+  - Teksnya lebih panjang, jadi baris ini dipadatkan dengan width factor 0,917 supaya tetap di kolom label (x 13,2–55,0; kolom 12–56).
+  - Isi kolom, angka DWSIM, dan topologi tidak diubah.
+* **Cadangan**: Rev C sebelum perubahan ini disalin ke `03_CAD_DWG\_backup\RevC_awal_2026-12-13\`. Skrip `_backup\build_pfd_RevC_2026-12-13.py` diperbarui.
+* **Verifikasi** (`diff_all.py`, scratchpad): 597 entitas sebelum dan sesudah. Satu-satunya perbedaan adalah TEXT judul baris tersebut (posisi dan tinggi sama). Teks itu dicek visual.
+* **Hasil `03_CAD_DWG`**: DXF 1.631.315 B, PDF 270.629 B, PNG 4.962 × 3.507 px 300 dpi (1.059.379 B).
+* **Drive `03_CAD_DWG`** (berkas baru, ukuran sama dengan lokal):
+  - `DME-PFD-001_PFD_Area1_RevC_A3.pdf` (`1NfzzqwH8ti67DhyIK4uiU6deARft70N0`)
+  - `DME-PFD-001_PFD_Area1_RevC_A3.dxf` (`19d7xjFse9f9tGaF9P30TcZ7oIKUjcFeb`)
+  - `DME-PFD-001_PFD_Area1_RevC_A3_preview_300dpi.png` (`13cZrqyFH-9LnyaSPMF2ioTbi2PMl-r4Z`)
+  - Berkas Rev A/B dan PNG review sebelumnya (`…_REVIEW_…`, termasuk Rev C review LOG-092 yang masih memakai judul "TBC") tidak ditimpa atau dihapus.
+* **Belum selesai**:
+  - [ ] Tautan PFD di cockpit/registry (`google_workspace_registry.json`, deliverable S-107 masih ke PDF Rev B `1Y-ymGil…`) belum diarahkan ke PDF Rev C; menunggu instruksi PM.
+  - [ ] Status dokumen tetap IFR; ACC dosen belum (kolom CHK'D/APP'D kedua kosong).
+
+---
+
 ### [LOG-092] 2026-12-13 WIB — PFD DME-PFD-001 Revisi C (title block, Reference Dwg, inisial revisi, bendera utilitas, zona border)
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM: lanjutkan revisi PFD sebagai Rev C; simpan Rev B rapi2 sebagai cadangan; jangan ubah data HMB, angka DWSIM, atau topologi.
 * **Cadangan**: Rev B rapi2 (DXF/PDF/PNG) disalin ke `03_CAD_DWG\_backup\RevB_rapi2_2026-12-13\`. Berkas Rev B di `03_CAD_DWG` tidak diubah; Rev C ditulis sebagai berkas baru `DME-PFD-001_PFD_Area1_RevC_A3.{dxf,pdf,_preview.png}`. Skrip: `_backup\build_pfd_RevC_2026-12-13.py`.
