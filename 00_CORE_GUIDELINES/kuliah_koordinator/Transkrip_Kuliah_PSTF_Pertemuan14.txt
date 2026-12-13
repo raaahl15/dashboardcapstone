@@ -1,0 +1,123 @@
+[00:00] ...instrument specification-nya. Seperti itu. Misalkan contohnya Anda pilih, "Oh ternyata sensornya menggunakan orifice," dengan satunya menggunakan venturi misalkan, itu berbeda pastinya. Di sini ada flow element, jadi gambar P&ID Anda harus didetailkan lagi. Di sini ada I/P misalkan, terus control valve-nya juga akan berbeda.
+
+[00:40] Instrument specification pasti nanti didetailkan lagi dengan apa namanya, ada yang bagian ketiga, yaitu ditambahkan yang disebut dengan sizing. Karena Anda menggunakan contohnya menggunakan venturi, maka venturi-nya harus di-sizing. "Oh ternyata saya tidak menggunakan venturi, saya menggunakan orifice," maka tandanya pun akan berbeda. Oke?
+
+[01:15] Jadi Anda harus melihat oh itu instrumentation specification itu tidak hanya bentuknya tabel sesuai dengan ISA S20, tetapi juga sampai ke P&ID-nya juga harus dirubah di PSTF 2 nanti.
+
+[01:45] Kemudian sizing perlu enggak? Ternyata kita harus perlu sizing. Karena misalkan contohnya di sini ada pipanya, pipa harus di-sizing, kemudian ada control valve-nya, berarti di sini harus hati-hati dengan beda tekanan yang timbul karena adanya penghambat di sini. Kemudian kalau di sini menggunakan orifice juga harus dihitung. Jadi ada sizing orifice, kemudian ada sizing control valve, dan lain sebagainya.
+
+[02:35] Sehingga nanti dokumennya menjadi lebih jelas misalkan di sini, "Oh ini 2 inch, kemudian ini 3 inch, ini jenisnya fail open atau fail close," misalkan seperti itu. Itu juga harus didetailkan. Jadi P&ID-nya yang sekarang P&ID draft, kemudian nanti di PSTF 2 sudah menjadi P&ID detail. Dengan apa? Dengan menentukan sizing. Perhitungan sizing-nya Anda cantumkan juga di dalam laporan PSTF 2. Jadi PSTF 2 itu memang sangat jauh lebih detail dibandingkan ini. Kalau dihitung dokumennya bisa dua kali lipat.
+
+[03:30] Kemudian yang keempat, Anda juga harus membuat—nah setelah sizing-nya setiap peralatan—itu kita juga harus mendetailkan terkait dengan setiap loop ini seperti apa. Nah ini nanti yang akan saya terangkan hari ini, yaitu Anda harus membuat namanya Instrument Loop Diagram. Dan ini Anda harus membuat satu per satu: satu loop satu diagram, satu monitoring satu diagram dan lain sebagainya, sehingga nanti bisa didapatkan desainnya.
+
+[04:25] Terus yang kelima, itu Anda akan membuat apa yang kita sebut sebagai System Communication Network Diagram. Ini terkait dengan diagram sistemnya itu seperti apa. Selain pastinya di akhir juga Anda harus mengimplementasikan HMI Anda di software HMI yang Anda mungkin bisa kuasai. Contohnya misalkan Anda bisa menggunakan CODESYS atau software yang lain.
+
+[05:25] Jadi ada enam setidaknya yang harus Anda submit di PSTF 2. Nanti di PSTF 2 habis Anda selesai, Anda melakukan seminar di hadapan dosen pembimbing dan dosen dari industri. Open ya, jadi ada teman-teman Anda juga. Bukan ujian tertutup tapi ujian terbuka. Berempat-berempat ujian terbuka. Saya belum tahu gimana teknisnya karena ini baru pertama.
+
+[06:30] Oke, ada pertanyaan sampai di sini? Di PSTF 2 nanti habis ini saya akan terangkan beberapa detail terkait dengan apa yang harus Anda pelajari, harus Anda tahu dari ini dan bagaimana cara membuatnya. Dokumennya itu ada presentasi. Presentasinya nanti di depan itu ada mahasiswa, ada dosennya juga, Anda menjawab dan lain sebagainya. Sehingga nanti yang dinilai adalah tidak hanya nilai kelompok tapi juga nilai perorangan.
+
+[07:15] Nanti tahunya nilai gimana? Tahunya lulus atau enggaknya nanti di akhir, di transkrip nilai. Jadi habis ujian nanti ada transkrip nilai, sama dengan ujian skripsi. Ujian skripsi Anda keluar dari ujian Anda enggak tahu nilainya apa. Tahunya dari mana? Ya nanti di transkrip nilai. Kalau belum lulus ya ngulang lagi, kayak kuliah biasa itu. Ada pertanyaan sampai di sini?
+
+[08:50] Kita masuk di pertemuan hari ini, yaitu pertemuan terakhir. Nanti dikumpulkan kapan PSTF 1? Dikumpulkan nanti ya sekitar 1 minggu setelah waktu terakhir ujian. Jadi Anda masih punya banyak waktu. Sekarang pun banyak yang masih ujian kan?
+
+[09:40] Ada yang mau ujian skripsi? Insyaallah ya. Lumayan banyak di grup ini. Atau mau di UTS? Belum, ya enggak apa-apa, nanti di UTS. Tapi setidaknya 80% sudah maju.
+
+[11:40] Kalau seminar ini itu bebas. Misalkan Anda mau ujian skripsi sekarang yang periode ini, nanti kemudian Anda ingin lulus cepat di bulan Februari masih memungkinkan. Oke? Karena Anda bisa mengerjakan PSTF 2 di waktu senggang antar semester. Anda ketemu sama dosennya. Dosen pembimbingnya kan sama. Kalau Anda dengan Pak Oka ya masih Pak Oka, kalau dengan Pak Bimo ya dengan Pak Bimo. Plan-nya sama, dikerjakan berbarengan. Jangan khawatir.
+
+[13:05] Kalau di UTS seperti apa? Yang ujian skripsi di UTS, usahakan nanti jangan ngambil mata kuliah di semester depan. Karena kalau semester depan ngambil mata kuliah nanti ujiannya di masa UTS, antara masa UTS sama masa ujian skripsinya akan barengan. Kan akan kesulitan nantinya. Kalau bisa sudah free Anda masuk. Kalau enggak free gimana Pak? Ya lebih baik ujiannya dipindah ke setelah UAS semester depan kalau Anda memang tidak kosong.
+
+[14:30] Dan yang UTS itu harus memasukkan KRS-nya di semester depan. Jangan sampai lupa. Karena kalau Anda lupa nanti bisa tidak terdaftar nilainya, karena nilainya langsung diambil sama DTNTF.
+
+[15:10] Oke, ada pertanyaan sampai di sini? Kita terakhir sudah membahas tentang bagaimana memilih sensor. Perbandingan memilih sensor itu tergantung jenisnya. Misalkan di situ menggunakan PT100 atau RTD, kemudian ada Thermocouple, ada Pyrometer, dan ada Bimetal. Masing-masing ini punya jenis yang berbeda-beda. Yang jelas dari rentang suhunya saja.
+
+[16:00] Kalau rentang suhunya ada di sekitar 0 sampai 200 derajat, itu kita perlu sesuatu yang pasti sensitif sehingga mau tidak mau kita harus menggunakan RTD. Tapi kalau rentangnya sudah sampai minus 200 sampai ke sekitar 1000 atau 800, maka kita bisa menggunakan Thermocouple. Kalau sampai 2000-an lebih, itu kita bisa menggunakan Pyrometer.
+
+[16:45] Jadi kalau Anda lihat di P&ID sekarang, itu kan Anda cuma tulis Temperature Transmitter atau Temperature Element, tapi kita enggak tahu sensornya itu tipe apa. Nah nanti di PSTF 2 Anda harus menentukan tipenya tergantung dengan masing-masing, apakah dia pakai RTD, Thermocouple, atau Pyrometer. Kenapa? Karena Anda harus menuliskan di dalam Excel dari ISA S20.
+
+[17:45] Kemudian juga kaitannya dengan harga. Salah satu keluaran yang harus di-submit di PSTF 2 adalah Bill of Material. Bill of Material itu sudah detail peralatannya apa, harganya berapa. Mau tidak mau Anda harus—kalau di CAPEX itu Anda cuma memperhitungkan perkiraan/estimate saja—tapi nanti ketika masuk ke Bill of Material Anda sudah harus masuk ke detailnya seperti apa. Tapi ingat ya, Bill of Material itu nanti hanya untuk instrumentasi, bukan untuk perangkat-perangkat yang lain. Jelas sampai di sini?
+
+[18:55] Selanjutnya kita juga kemarin sudah membahas terkait dengan Piezoresistive, Capacitive, Strain Gauge, Bourdon Tube dan lain sebagainya untuk pemilihan sensor tekanan. Formatnya berbeda-beda tergantung di ISA S20. Tapi kalau kita lihat di kenyataannya biasanya bentuknya adalah Pressure Transmitter.
+
+[19:50] Kemudian yang paling banyak, yang pasti harus diamati di dalam setiap stream/pipa—stream yang masuk, stream yang keluar, stream pemanas, stream air pendingin—itu adalah yang terkait dengan Flowmeter. Flow itu menjadi sesuatu yang penting sekali. Jenisnya macam-macam tergantung pada jenis alirannya: ada aliran laminer, ada aliran turbulen.
+
+[20:30] Misalkan aliran laminer menggunakan orifice bisa enggak? Enggak. Kenapa enggak bisa? Mampet. Karena aliran laminer itu viskositas fluidanya tinggi, contohnya lumpur. Beda dengan aliran turbulen, itu bisa menggunakan orifice. Jadi Anda harus jeli, dan itu pengetahuan yang sebenarnya Anda dapatkan di Mekanika Fluida.
+
+[21:45] Saya kemarin ngobrol dengan teman dari PT Pupuk Indonesia. Sekarang Pupuk Indonesia untuk Instrument Engineer itu spesifik jurusan teknik yang diambil adalah Teknik Fisika, bukan yang lain. Kenapa? Karena kebutuhannya adalah kebutuhan untuk bisa memahami fenomena fisiknya, bukan sekadar instrumentasinya. Anda memahami tentang mekanika fluida, cuma memilih sensor saja dibutuhkan. Kalau Anda salah memilih sensor akan kesulitan.
+
+[22:45] Di sini ada Coriolis, Turbine Meter, Vortex, dan lain sebagainya. Anda harus tahu kapan dan mengapa Anda memilih Orifice, DP, Coriolis, Turbine, Elektromagnetik. Dan ini nanti akan ditanyakan di seminar. Karena nanti di seminar Anda akan mencantumkan spesifikasi di laporan. Dari spesifikasi itu nanti Anda ditanya: "Oh mengapa kok Anda milih ini dalam kasus Anda?" Di situ diuji kemampuan perseorangan Anda. Jadi nilainya dalam satu kelompok akan beda-beda tergantung penguasaannya per mahasiswa, bukan tugas kelompok. Bahkan di PSTF 1 pun nanti pembimbing juga akan memberikan nilai yang berbeda bagi yang aktif dan yang tidak aktif.
+
+[24:35] Selanjutnya kemarin terakhir ada empat variabel yang biasanya paling sering digunakan di industri proses: pressure, temperatur, level, dan flow. Yang paling banyak sensornya adalah flow, karena di situ yang paling banyak adalah terkait dengan neraca massa.
+
+[25:35] Oke, saya akan mencoba untuk merubah bagaimana Anda mengubah dari yang tadinya P&ID draft pada PSTF 1 menjadi P&ID detail di PSTF 2. PFD itu baru aliran makro. Ketika detail P&ID, ini sudah mencakup setiap peralatan dan tidak hanya peralatan yang sifatnya kontrol, tapi juga sifatnya monitoring itu sudah ada. Bahkan di sini sudah dicantumkan ukuran pipa, kondisi prosesnya seperti apa. Bagian ini sebenarnya teman-teman dari mekanikal, tetapi yang penting Anda estimasi adalah ukuran pipanya saja.
+
+[27:05] Kalau kita lihat di lokal, itu sudah ada beberapa perangkat yang mungkin sedikit berbeda. Ada Pressure Gauge, ada Pressure Transmitter, ada Pressure Indicator, ada Pressure Switch. Pressure Gauge itu adalah perangkat yang ada di lokal yang kita bisa amati berapa angkanya.
+
+[27:55] Contohnya misalkan Anda punya reaktor. Di P&ID sekarang Anda mungkin menggambarkan ada Level Transmitter, Level Indicator Control, Level Valve. Kemudian Anda harus lihat ternyata Anda harus memasang Level Gauge. Kenapa Level Gauge itu ada? Karena suatu ketika perangkat ini harus di-maintenance, butuh untuk diamati di lapangan. Sehingga Anda harus membuat di sini ada Level Indicator yang letaknya di lokal.
+
+[29:25] Anda berada di daur hidup perancang, tapi peralatan itu daur hidupnya akan panjang sampai ke maintenance. Sehingga Anda harus memperhatikan terkait dengan maintenance-nya seperti apa. Bahkan orang proses/mekanikal ketika ada sebuah vessel itu harus menambahkan lubang tertentu (manhole) untuk orang bisa membersihkan vessel tadi pada saat turn around atau overhaul.
+
+[30:35] Jadi kalau Pressure Transmitter kita enggak bisa lihat di lapangan angkanya. Ini ada Level Switch, cuma untuk mengetahui high atau tidak, berarti dia digital (1 atau 0 saja). Pressure Transmitter sama Pressure Switch High kalau dilihat sekilas peralatannya mirip, tetapi yang dikirim datanya beda: yang satu diskrit, yang satu analog. Seluruh peralatan di pabrik mau tidak mau harus di-maintenance. Proses pemeliharaannya rutin, setidaknya 10 hari dalam setahun itu off seluruh pabrik.
+
+[32:00] Sehingga tanda ini menjadi penting sekali, jangan sampai lupa. Ada tanda bulat saja (di lokal), ada tanda bulat dengan garis di tengah (di control room/DCS). Kalau Anda menggambarkan P&ID salah, nanti tukangnya memasangnya salah. Mengapa dokumen P&ID dan Instrument Loop Diagram harus sesuai standar? Karena nanti akan diimplementasikan oleh orang yang berbeda, bahkan beda disiplin ilmu. Yang merancang adalah insinyur (Fakultas Teknik), yang mengimplementasikan teman-teman dari Sekolah Vokasi. Dua bidang keilmuan itu saling membutuhkan.
+
+[34:15] Terus yang ketiga nanti hubungannya dengan Control Valve. Control valve tergantung pada letaknya dan sistem keselamatannya. Di sini ada tulisan Fail Open (FO) atau Fail Close (FC). Fail Open itu ketika power-nya bermasalah dia akan open. Ketika power-nya bermasalah dia akan close itu Fail Close. Kalau di input tangki kira-kira seperti apa untuk keselamatan? Fail to Close. Kenapa? Kalau dia open, masuk terus isinya. Beda dengan control valve yang ada di output, di sini Fail Open. Itu pun Anda harus paham nanti ini masuk ke mana lagi. Di P&ID detail Anda sudah harus menambahkan simbol apakah dia Fail Open atau Fail Close, selain ukurannya (misal 4 inch, 2 inch, atau orifice bore-nya berapa).
+
+[37:05] Terus HAZOP gimana? HAZOP kemarin ketika Anda sudah mendapatkan HAZOP pasti akan ada yang diubah. Oh ternyata di sini butuh Pressure Safety Valve (PSV) di dalam reaktor. Sehingga ketika mekanikal dia bermasalah, secara mekanikal otomatis dia akan terbuka kalau pressure-nya terlalu tinggi. Tapi detail P&ID akan Anda submit di PSTF 2, bukan sekarang.
+
+[38:20] Akhirnya nanti dokumen P&ID yang dihasilkan adalah P&ID yang AFC (Approved for Construction), artinya siap untuk dibangun. Tapi walaupun sudah AFC, bisa jadi ketika construction ada perubahan. Sehingga P&ID sebelum diserahterimakan diubah lagi menjadi dokumen namanya As-Built Drawing. Jadi P&ID itu berubah-ubah: dari Draft, kemudian menjadi AFC, kemudian menjadi As-Built Drawing. Kayak bangun rumah, gambar arsitek, gambar struktur sipil, lalu pas dibangun di lapangan ada perubahan sanitasi, harusnya digambar ulang jadi As-Built Drawing.
+
+[40:30] Sekarang kita akan membahas dokumen P&ID yang sudah detail tadi didetailkan lagi. Karena P&ID yang sudah detail pun belum bisa diimplementasikan secara langsung. Padahal dokumen DED (Detail Engineering Design) adalah dokumen yang bisa langsung diserahkan ke tukang.
+
+[41:30] Kalau di P&ID ada banyak LIC, FIC, PT, enggak tahu gimana cara mengimplementasikannya dan bagaimana koneksinya. Berarti setiap peralatan atau satu loop harus Anda gambarkan koneksinya satu per satu. Kalau jumlah loop-nya ada 15, berarti Anda harus membuat 15 detail dari P&ID tadi. Dokumen itu namanya Instrument Loop Diagram. Loop Diagram ada di standar ISA 5.4.
+
+[43:20] Anda harus mendetailkan satu loop di P&ID (misal FT, Orifice, FIC, I/P, Valve) menjadi gambar Instrument Loop Diagram. Gambar ini mencantumkan koneksi per peralatan dan letaknya di mana. Bedanya: PFD itu sistem bejana/peralatan proses; P&ID itu konfigurasi instrumen dan pipanya; Loop Diagram itu koneksi detail per instrumen, bahkan sudah ada jenis kawatnya, nomor terminalnya, dan utilitasnya.
+
+[45:30] Misalkan control valve penggeraknya pneumatik, berarti butuh tekanan (air supply). Oh ternyata sumbernya 20 PSI air supply-nya, keluarannya 3 sampai 15 PSI. Itu harus digambarkan di situ. Kegunaannya nanti semua dokumen ini akan digambar ulang setelah proses commissioning menjadi As-Built Drawing, untuk mengetahui desain terpasangnya, strategi kontrol, dan untuk troubleshooting.
+
+[47:30] Pertama Anda harus mengidentifikasi instrumennya pada loop tertentu, misalkan loop 42. Penomoran dalam satu tim besar harus diskusi bersama-sama, jangan sampai ada nomor yang sama. Standar ISA S5.1 mengatur terkait identifikasi ini.
+
+[49:00] Di P&ID terlihat instrumen primer (FT, FIC, FV), tapi ada yang tidak terlihat di P&ID, contohnya Square Root Extraction (FY), atau konverter arus ke tekanan (I/P) yang menerjemahkan 4-20 mA menjadi 3-15 PSI, serta sumber daya (20 PSI air supply, 120 VAC 60 Hz). Di Instrument Loop Diagram itu sudah mulai terlihat.
+
+[51:20] Ketiga, di P&ID belum ada pemetaan geografi (letaknya di mana). Di Instrument Loop Diagram dibagi berdasarkan letak: di Field/Lokal, di Junction Box (JB), di Marshalling, dan di Control Room. Perjalanan sinyal itu digambarkan di dalam Instrument Loop Diagram.
+
+[52:30] Sensor-sensor di lapangan akan dikumpulkan dalam satu peralatan namanya Junction Box (JB), isinya konektor terminal (nomor 1, 2, 3, dst). Dari lokal ke JB kabelnya cuma dua-dua. Dari JB dikoneksikan ke Marshalling di Central Control Room, kabelnya dijadikan satu selongsong (multicore). Nomor JB-nya jangan sampai sama! Anda harus koordinasi dengan satu grup besar.
+
+[54:40] Saya waktu pertama kali kerja jadi Commissioning Engineer, mengetes sistem yang sudah jadi (cold start). Kita coba satu per satu, ternyata peralatannya enggak jalan karena kesalahan koneksi/wiring. Itu memperlama proses commissioning, padahal pabrik rugi besar kalau off 1-2 hari saja.
+
+[57:10] Di gambar Loop Diagram itu detail: warna kabel (merah, hitam), ground, nomor terminal, JB-12, masuk ke JB-1, masuk ke panel front (FIC), masuk ke electrical supply 120 VAC, dan masuk ke air supply 20 PSI.
+
+[58:35] Tapi model baru sudah banyak yang menggunakan Fieldbus. Fieldbus asalnya dari kata bus (layanan umum). Dulu setiap sensor masuk ke satu kabel sendiri ke JB, di electrical room isinya kabel semua. Dengan teknologi mikroprosesor kecil di sensor, sensor bisa komunikasi digital. Biasanya dipakai untuk sensor multivariabel seperti Coriolis (mengirim flow rate, temperatur, viskositas bersamaan). Junction Box diganti dengan Segment Coupler dan Bus Terminator, tapi konsekuensinya field device-nya harus instrumen yang cerdas (smart).
+
+[01:02:15] Selain Instrument Loop Diagram, nanti Anda juga harus melakukan Sizing. Peralatan instrumentasi yang paling banyak memerlukan sizing adalah Orifice dan Control Valve. Ukurannya berupa diameter karena letaknya di stream pipa, hubungannya dengan pressure drop. Jangan sampai pressure di peralatan berikutnya tidak tercapai karena pressure drop dari orifice atau valve.
+
+[01:04:40] Cara menghitungnya Anda bisa menggunakan software InstruCalc di Lab Multifisika di atas. Software-nya sederhana berbasis Visual Basic, tapi harganya mahal (100 juta per lisensi) karena konten perhitungannya.
+
+[01:06:15] Control valve juga sama, Anda tentukan ukurannya. Misal pipanya 4 inch, tapi control valve-nya 2,5 inch, berarti di sini ada reducer-nya. Anda harus gambarkan reducer di P&ID. Kalau dibuat terlalu besar rugi harga mahal, kalau terlalu kecil bisa ada efek water hammer—seolah-olah air seperti palu, tekanannya besar dan bisa meledak. Makanya Anda harus paham mekanika fluida.
+
+[01:08:50] Saya ini basic-nya Teknik Elektro. Waktu pertama kali kerja magang di PT Semen Cibinong Narogong, diskusi sama orang proses saya enggak ngerti sama sekali tentang kalsinasi, perpindahan panas, bilangan Reynolds, fluida kompresibel vs inkompresibel. Anda di Teknik Fisika dapat Termodinamika, Teknik Proses, Perpindahan Panas Massa, itu luar biasa. Jangan hanya bermain dengan PLC saja, harus paham fenomena fisisnya.
+
+[01:12:40] Selanjutnya adalah System Communication Network Diagram (jaringan komunikasi). Yang kita pelajari sebagai Instrument Engineer itu sebenarnya OT (Operational Technology), yaitu IT yang digunakan di industri dengan spesifikasi khusus. Nanti Anda gambarkan Level 1 (PLC/Controller), Level 2 (SCADA/DCS), dan Level 3. Harus konsisten dengan Instrument Loop Diagram Anda. Sekarang bahkan ada Level 4 yaitu ERP (Enterprise Resource Planning), contohnya software SAP, untuk mengetahui keadaan pabrik secara keseluruhan di perusahaan konglomerasi.
+
+[01:17:00] Jadi PSTF 2 nanti Anda akan mempunyai banyak dokumen. Anda persiapkan dari sekarang:
+1. HAZOP
+2. Instrumentation Specification (ISA S20)
+3. Sizing (Orifice, Control Valve, Pipa)
+4. Instrument Loop Diagram (ISA 5.4)
+5. System Communication Network Diagram
+6. HMI Specification / Implementasi
+7. Bill of Material (khusus instrumentasi)
+
+[01:19:00] [Mahasiswa]: Pak, SIL perlu enggak?
+[01:19:05] [Dosen]: SIL itu enggak ada, terlalu berat untuk Anda selesaikan. Boleh kalau Anda punya waktu untuk didiskusikan, tapi bukan kewajiban karena konteks Anda adalah mendesain Basic Process Control System (BPCS) saja.
+
+[01:20:30] Masih konsultasi dengan pembimbing kan? Nanti saya kirimkan Google Form untuk pengumpulan PSTF 1: anggotanya siapa, link Google Drive di mana file-file-nya ada semua (tidak hanya PDF, juga file AutoCAD-nya dan lain sebagainya).
+
+[01:21:30] Yang mau ujian skripsi silakan secepatnya. Kalau yang mau ujian skripsi di UTS, waktu UTS hanya 2 minggu. Kalau Anda masih ngambil mata kuliah, lebih baik ujiannya di UAS semester depan. Semoga 98 mahasiswa angkatan ini yang sudah ambil skripsi bisa lulus maksimal Agustus, jadi lulus kurang dari 4 tahun karena wisuda periode pertama itu November.
+
+[01:25:15] [Mahasiswa]: Pak, untuk sidang PSTF 2 nanti gimana?
+[01:25:20] [Dosen]: Bukan sidang, seminar terbuka. Jadi teman-teman Anda harus lihat dan diskusi. Nilainya adalah nilai perorangan, bukan nilai kelompok.
+
+[01:26:50] [Mahasiswa]: Pak, PPT ini dibagikan enggak ya?
+[01:26:55] [Dosen]: Enggak, ini saya generate pakai AI. Tapi saya kasih bukunya, saya punya buku dari Total, nanti link bukunya saya kasih.
+[01:27:25] [Mahasiswa]: Kalau contoh dokumen-dokumennya ada enggak ya, Pak?
+[01:27:30] [Dosen]: Contoh dokumen saya usahakan nanti saya share.

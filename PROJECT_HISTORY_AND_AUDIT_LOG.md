@@ -293,6 +293,34 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-108] 2026-12-13 WIB — Catatan arahan Dosen Koordinator (kuliah Pertemuan 13 dan 14, dari rekaman)
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("analisis dan catat apa saja isinya").
+* **Berkas baru** di `00_CORE_GUIDELINES/kuliah_koordinator/`:
+  - `Transkrip_Kuliah_PSTF_Pertemuan13.txt` (38.188 B)
+  - `Transkrip_Kuliah_PSTF_Pertemuan14.txt` (20.901 B)
+
+  Keduanya salinan unggahan PM, isinya tidak diubah.
+  - `Arahan_Koordinator_Pertemuan13_14.md` (status Draft): ringkasan arahan dengan rujukan waktu transkrip, ditambah tabel dampak ke proyek berisi 11 butir.
+* **Inti arahan PSTF 1**:
+  - Dikumpulkan sekitar 1 minggu setelah UAS lewat Google Form, berisi link Drive dengan semua berkas termasuk AutoCAD.
+  - Lampiran adalah bagian terpenting dan berupa dokumen terkendali gaya ISO (header/footer: judul, nomor dokumen, pembuat, jumlah halaman): URS, PFD, P&ID A3, estimasi CAPEX-OPEX.
+  - Isian praktisi industri pada template PSTF 1 dicoret.
+  - CAPEX-OPEX masih estimasi tanpa pemilihan sensor; OPEX perlu memperhitungkan spare.
+  - Nilai individual.
+* **Inti arahan PSTF 2**:
+  - Wajib: tabel HAZOP (Excel, tanpa forum), spesifikasi ISA S20, sizing (InstruCalc boleh), P&ID detail, loop diagram ISA-5.4, network diagram, implementasi HMI (CODESYS), BoM instrumentasi (maksimal sebesar estimasi CAPEX-OPEX).
+  - Tidak wajib: hook-up drawing, material requisition, SIL.
+  - Seminar terbuka per empat kelompok dengan nilai perorangan.
+* **Butir yang menunggu keputusan PM** (tabel dampak no. 2, 3, 4, 5, 8):
+  - Tanggal G2: 15 Des (RFP/Blueprint) atau sekitar 1 minggu setelah UAS.
+  - Lampiran dokumen terkendali.
+  - URS sebagai dokumen tersendiri.
+  - Menghapus baris Praktisi Industri dari Lembar Pengesahan PSTF 1.
+  - Menyesuaikan rencana PSTF 2 (SIL opsional, hook-up dan MR dihapus).
+* **Tidak ada perubahan** pada Laporan, FDS, Index, gambar, cockpit, atau DWSIM.
+
+---
+
 ### [LOG-107] 2026-12-13 WIB — Persiapan G2: Rev E disetujui PM, gambar tertanam di Laporan, halaman pengesahan, konfirmasi Area 3 S-114 (usulan pompa booster), FDS 0.5.4 dan mirror repo
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM Rahul.
 * **Keputusan PM pada sesi ini**:

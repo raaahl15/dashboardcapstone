@@ -1,0 +1,214 @@
+[00:00] Bisa dipahami? Nah, HAZOP tabel nanti ini akan merubah P&ID pastinya. Oke, bisa dipahami? Enggak mungkin Anda sudah punya HAZOP, apa namanya, HAZOP-nya nanti akan merubah P&ID-nya. Akan ada perubahan-perubahan dikit karena akan ada tambahan-tambahan peralatan atau apa setelah melakukan HAZOP. Bisa dipahami?
+
+[00:25] Nah, di sini sekarang Anda tidak perlu melakukan diskusi HAZOP. Oke, bisa dipahami ya?
+
+[00:38] Kemudian ini itu nanti Anda pakai Instrument Loop Diagram, oke. Nah, seharusnya dari Instrument Loop Diagram itu didetailkan menjadi gambar namanya apa namanya, Hook-Up Diagram. Tapi kayaknya waktunya juga enggak memenuhi karena jumlah SKS-nya cuma 3 SKS, jadi nanti Instrument Loop Diagram-nya tidak perlu... eh, sorry, Hook-Up Diagram-nya enggak perlu. Hook-Up Drawings-nya enggak perlu. Oke, bisa dipahami? Karena Anda harus gambar tiga dimensi untuk setiap peralatan, saya kira itu akan sulit sekali. Oke, bisa dipahami ya?
+
+[01:28] Wiring, apa namanya, Junction Wiring dan apa namanya, Cable Schedule mungkin masih bisa dilakukan karena untuk mendetailkan dari apa yang kita sebut sebagai Instrument Loop Diagram-nya. Kemudian Material Requisition enggak perlu ini ya. Terus langsung ke Bill of Material. Jelas ya sampai di sini?
+
+[01:58] Jadi Anda akan lebih apa namanya, lebih mudah dilakukan. Oke, jelas ya?
+
+[02:13] Jadi apa yang Anda lakukan sekarang, Anda sudah mendapatkan URS. URS-nya dengan apa namanya, Heat and Mass Balance-nya, dengan FDS-nya itu didetailkan. Oke? Laporannya itu melaporkan itu, tapi yang penting itu sebenarnya di laporan itu adalah bagian lampiran. Oke, bisa dipahami ya? Bagian lampiran. Lampirannya itu penting.
+
+[02:49] Karena di industri aslinya itu enggak membuat laporan. Jadi bagian-bagian laporan itu bukan sesuatu yang penting banget lah kalau di industri yang asli. Yang apa namanya, ketika kita di industri, itu yang akan kita submit ya dokumen-dokumen yang ada di lampiran. Bisa dipahami? Dokumen apa namanya, laporannya itu enggak ada sebenarnya. Ya lampirannya saja.
+
+[03:17] Kakak angkatan Anda itu malah tidak membuat laporan, cuma membuat apa namanya, membuat dokumen saja. Bisa dipahami? Dan itu orang industri tak kasih dokumen kemudian menilai dokumen bisa. Oke, bisa dipahami? Cuma kok sekarang buat laporan kenapa? Karena itu jadi syarat, oke, untuk kelulusan Anda. Oke? Jadi harus buat laporan.
+
+[03:45] Contohnya misalkan URS. URS itu ya dibuat dua pasti di belakang pasti dibuat standar ISO. Jadi ada apa namanya, oh ini dibuat oleh siapa, punya siapa dan lain sebagainya. Di bagian apa namanya? Di bagian lampiran. Oke? Kayak buat dua kali tapi beda konsepnya.
+
+[04:10] Terus kayak P&ID, itu ya benar-benar di lampiran itu benar-benar standar gambar A3 dan lain sebagainya, itu harus digambarkan seperti itu. PFD-nya harus digambarkan seperti itu dan lain sebagainya. Sampai estimasi CAPEX-OPEX-nya ya harus standar ISO. Bisa dipahami ya? Oh ini dibuat oleh siapa, dilaporkan oleh siapa dan lain sebagainya itu ada.
+
+[04:39] Di bagian apa namanya, di bagian lampiran itu harus pakai apa namanya, pakai standar ISO. Kan Anda bisa cari ISO kalau Anda mau buat dokumen ISO itu seperti apa itu banyak di internet. Oh harus ada judulnya, siapa yang membuat dan lain sebagainya. Jadi biasanya itu dokumennya itu enggak hanya itu tapi ada footer, apa namanya, footer dan header-nya itu beda. Bisa terdeteksi siapa yang membuat, jumlah halamannya berapa dan lain sebagainya, dokumennya apa, nomor dokumennya seperti apa dan lain sebagainya. Itu yang ada di lampiran.
+
+[05:27] Kalau di apa namanya, di bagian depan, ya apa namanya istilahnya di laporannya, itu bagaimana Anda membuatnya. Itu yang dilaporkan. Bisa dipahami? Ada pertanyaan sampai di sini? Nah, itu untuk PSTF 1. Ada pertanyaan? Jelas ya? Jelas belakang sendiri? Pojok? Jelas?
+
+[05:57] [Mahasiswa]: Pak.
+[05:59] [Dosen]: Ya.
+[06:01] [Mahasiswa]: Sebenarnya ada dua pertanyaan, Pak. Yang pertama itu ketika kita sudah bikin dokumen FDS atau apa... itu berarti kita enggak perlu bikin lagi di URS ya?
+[06:16] [Dosen]: Ya sebenarnya enggak perlu. Gini, URS itu sebenarnya kan ada di ini... sebenarnya di apa namanya, di RFP ini kan sebenarnya. Oke, Anda buat kalau tadi apa namanya terkait dengan FDS-nya, oh ini jalannya seperti apa, kan ada kontrolnya dan lain sebagainya. Nah, itu dibuat di situ. URS-nya ya bisa dimasukkan ke bagian laporan saja. Oke? Oke, jelas?
+
+[06:58] [Mahasiswa]: Terus yang kedua itu untuk perhitungan tekno-ekonomi, kan nanti kita diminta untuk menghitung CAPEX-OPEX ya, Pak. Itu kan kita juga perlu memperhitungkan sizing dan klasifikasi dari instrumennya, Pak?
+[07:17] [Dosen]: Oh belum, belum. Belum. Ini itu baru estimasi. Oke? Estimasi biaya CAPEX sama OPEX-nya. Nanti kalau detailnya itu di mana? Detailnya itu di Bill of Material. Bisa dipahami ya? Setelah Anda melakukan kegiatan membuat Instrument Data Sheet. Oke. Sekarang kan Anda belum melakukan sizing nih, oke?
+
+[07:50] Di laporan PSTF 1 itu bahkan belum memilih sensornya apa. Kan belum memilih kan? Sensornya apa, jenisnya apa, itu belum dipilih. Anda cuma memilih, "Oh ini itu Pressure Transmitter," gitu kan di P&ID-nya. Oke? Jadi belum dipilih. Jelas ya? Nanti itu masuk di mana? Di ketika Anda sudah masuk ke Detail Engineering Design. Oke? Jadi di laporan itu. Ada pertanyaan? Silakan.
+
+[08:30] [Mahasiswa]: Untuk Bill of Material itu kan kita perlu harga yang tepat ya, Pak. Sedangkan yang saya tahu itu dari brand-brand itu biasanya enggak mau mengasihkan atau...
+[08:41] [Dosen]: Ya estimasi saja, estimasi saja. Enggak usah harus detail. Ini memang biasanya kita kan harus cari quotation ya. Biasanya kalau di industri itu sebagai saya, sebagai orang yang ingin mengadakan, itu cari quotation ke apa namanya, ke vendor-vendor. Nanti vendor itu ngasih harga. Oke?
+
+[09:05] [Mahasiswa]: Semisal nanti di Bill of Material tidak ada justifikasi dari mana tahu harganya...
+[09:13] [Dosen]: Enggak perlu. Ini kan kita bukan benar-benar kayak di industri, tapi tujuan dari apa namanya, dari Capstone adalah Anda sudah pernah mengalami bagaimana proses engineering itu. Ternyata proses engineering itu tidak semata-mata hanya desain gitu ya. Tapi ternyata harus menggunakan apa namanya, terkait dengan ekonomi dan lain sebagainya.
+
+[09:49] Kan Anda bisa, tapi tetap bisa cari mereknya apa itu masih bisa harusnya. Bisa dipahami ya? Cuma yang tidak bisa adalah harganya, harga tepatnya berapa enggak bisa. Bisa dipahami? Jelas ya?
+
+[10:12] Jadi ini penting untuk desain. Apa namanya, memang agak beda dengan apa namanya, desain itu memang menghasilkan dokumen. Nanti gimana setelah menyelesaikan dokumen? Nanti ketika Anda sudah menghasilkan dokumen, nanti Anda bisa mengimplementasikan. Nah, saya lupa kemarin di apa namanya... Mengimplementasikannya di mana? Anda mencoba mengimplementasikannya di sistem HMI-nya setidaknya Anda coba untuk implementasikan. Di apa namanya misalkan sebuah apa namanya, Anda implementasikan di perangkat seperti CODESYS atau apa gitu kan yang free. Bisa dipahami ya?
+
+[11:11] Ya, jadi HMI-nya seperti apa. Nanti masih ada ini digantikan dengan bagaimana implementasi, ya kan? Implementasi. Itu saya kira enggak terlalu sulit. Cuma apa namanya, menggunakan bagaimana mengimplementasikannya. Jadi mengimplementasi tadi Control System Architecture menjadi termasuk di dalamnya sampai ke HMI-nya itu Anda bisa paham. Jelas ya? Enggak apa-apa, enggak terlalu sulit.
+
+[11:51] Ada pertanyaan sampai sini? Jelas ya? Jelas? Ya, silakan.
+
+[11:57] [Mahasiswa]: Mau bertanya, Pak. Terkait CAPEX-OPEX PSTF 1 berarti kan estimasi. Kalau misalkan CAPEX kan berarti berdasarkan jumlah komponen di P&ID... itu bisa fix harganya berapa. Tapi kalau misalkan OPEX kan ada biaya kayak kontingensi, kemudian biaya-biaya maintenance dan lain-lain gitu ya, Pak. Itu berarti bebas saja atau...
+[12:25] [Dosen]: Iya, pasti, pasti. Bebas saja. Kenapa? Tapi Anda harus perhatikan contohnya misalkan peralatan itu tidak hanya cuma satu saja ya jumlahnya. Tapi ternyata untuk maintenance butuh spare. Nah, itu Anda harus perhatikan juga. Bisa dipahami ya?
+
+[12:52] Tapi ada pertanyaan nanti mungkin: "Ini kita sudah estimasi, kok di sini ada Bill of Material lagi?" Nah, ini itu sudah realitanya nanti di lapangan itu seperti apa. Bisa dipahami ya? Tapi kalau ini jadi nanti kira-kira gimana? Kira-kira yang ini itu apa namanya, Bill of Material ini tidak boleh lebih dari CAPEX-OPEX-nya. Bisa dipahami ya? Nah, kalau estimasi Anda berhasil, bisa dikatakan seperti itu. Jelas ya?
+
+[13:34] OPEX, Mas, mengapa kok harus ada OPEX? Kira-kira ada ide? Kok di FEED ini harus ada OPEX? Jadi gini, mengapa ada OPEX? Kan kalau kita lihat, bagian ini—1, 2, 3, 4—ini biasanya di-submit oleh vendor-vendor ketika dia mendapatkan PEP ini, eh sorry, mendapatkan apa? RFP ini. Jadi di PEP dia, ketika mengasihkan "Oh saya mau ikut tender ini," nah itu nanti yang dievaluasi ini, termasuk salah satunya OPEX dan CAPEX-nya.
+
+[14:35] Jadi si apa namanya, si yang punya duit itu bisa tahu, "Oh ini kalau menggunakan apa namanya, sistemnya ini biaya operasionalnya sekian." Bisa dipahami ya? Jelas ya? Jadi bagian ini itu sebenarnya di awal. Namanya biasanya sebenarnya masih Pre-Design. Kalau di sini sudah Detail Design, ketika sudah mendapatkan atau menandatangani kontrak. Sebenarnya seperti itu. Jelas?
+
+[15:18] Jadi kalau sudah menandatangani kontrak baru membuat dokumen ini. Kalau belum dapat kontrak, ya baru ini saja. Jelas ya? Nah, PSTF 1 itu sebelum kontrak sebenarnya. Oke? PSTF 2, yang sebelum kontrak ini disetujui untuk melanjutkan ke dokumen detailnya. Jelas sampai di sini? Ada pertanyaan?
+
+[15:52] Jadi ketika Anda apa namanya, ada tawaran proyek kemudian Anda menawarkan tawaran Anda, itu sebenarnya enggak detail. Bisa dipahami? Pasti enggak detail. Cuma gambaran kasar saja. Nanti kalau... tapi itu dievaluasi ya, itu dievaluasi. Setelah Anda dapat menentukan ini berapa karena ada biaya CAPEX-nya tadi. Oke? Ya CAPEX-nya, OPEX-nya berapa kita bisa tahu, oh ini sesuai atau tidak. Bisa dipahami? Dan dibuat yang realistis ya. Oke? Jangan sampai tidak realistis.
+
+[16:50] Nanti ada seperti yang lalu-lalu, kita ada apa namanya, tapi mungkin Anda sudah dengar karena lulusnya enggak bersama-sama. Kalau yang kemarin itu kita ada semacam apa namanya, rancangan terbaiknya siapa. Tiga grup dengan rancangan terbaik. Nah, kita kasih yang menilai dari industri bukan saya. Yang apa namanya, apa sesuai.
+
+[17:20] Jadi ada mahasiswa yang nilai dari saya itu A minus waktu itu, tapi dia malah justru apa namanya, menurut industri itu yang kemarin itu yang menilai itu Mas Tiar Candra sama Mas Ekra, itu dia bilang ini malah justru yang paling realistis yang bisa diimplementasikan. Bisa dipahami? Menurut saya nilainya itu A minus, bukan A. Yang A malah enggak dapat ranking satu. Bisa dipahami?
+
+[17:58] Karena sudut pandangnya berbeda. Sudut pandang saya adalah sudut pandang akademis, sedangkan mereka adalah sudut pandang industri yang realistis. Bisa dipahami? Ini bisa diimplementasikan, kalau ini enggak bisa diimplementasikan. Jadi ada nilainya. Bisa dipahami?
+
+[18:20] Jadi nanti ada penilaian itu... ya sulitnya adalah Anda bisa lulus dengan waktu yang berbeda-beda. Bisa dipahami ya? Jadi misalkan ada yang bisa lulus bulan Januari, ada yang juga bisa lulus bulan akhir Juli misalkan. Kan ada, bisa jadi kan? Akhir Juli. Jadi bisa beda-beda.
+
+[18:45] Terus yang selanjutnya, nanti juga ada seminar. Oke? Seminar. Sekarang seminar TA kan enggak ada. Oke? Itu digantikan Seminar Perancangan Sistem Teknik Fisika. Nah, Perancangan Sistem Teknik Fisika nanti seminarnya itu berkelompok empat-empat, jadi bukan satu. Bisa dipahami? Sebelum Anda lulus. Jadi kalau mau dinilai, nanti Anda mengajukan seminar. Oke? Berempat, berempat, berempat. Jelas sampai di sini?
+
+[19:33] Ada pertanyaan? Ya.
+[19:36] [Mahasiswa]: Berarti yang dokumen-dokumen itu masuk ke dalam satu laporan atau file-file yang berbeda?
+[19:46] [Dosen]: Masuk di dalam laporan.
+[19:48] [Mahasiswa]: Berarti totalnya ada dua laporan, PSTF 1 sama PSTF 2?
+[19:53] [Dosen]: Iya, memang di panduannya ada dua laporan kan itu. Ya, PSTF 1, PSTF 2.
+[20:00] [Mahasiswa]: Outputnya cuma dua itu berarti?
+[20:02] [Dosen]: Outputnya cuma dua, tapi lampirannya banyak ya itu. Lampirannya lampiran-lampiran-lampiran. Jelas?
+
+[20:15] Kalau dulu bentuknya apa? Bentuknya dulu itu cuma file apa namanya, Google Drive. Oke? Isinya file-file ini semua. Jelas ya? Oke.
+
+[20:33] Ada pertanyaan lagi? Silakan. PSTF 1 nanti apa namanya, kan saya sudah buat template-nya. Itu PSTF 1 template-nya itu kan ada dosen pembimbing industri kalau enggak salah gitu. Itu dicoret dulu yang PSTF 1. Nanti industrinya itu ketika masuk ke PSTF 2. Ada pertanyaan?
+
+[21:27] Silakan ada pertanyaan? Oke. Sekarang kita akan coba lihat apa namanya, sistem kita.
+
+[21:57] Anda sudah membuat P&ID kan? Betul kan? P&ID Anda itu sebenarnya belum komplit. Oke, kalau kita lihat di situ, komplitnya P&ID itu salah satunya Anda harus menambah ukuran dari valve-nya. Ukuran dari valve-nya kan harus ada itu, dicantumkan di P&ID. Kemudian ada ukuran dari pipa dan lain sebagainya, harus ada di P&ID. Terus ada juga—itu kan enggak Anda lakukan sekarang.
+
+[22:36] Terus ada juga tambahan dari HAZOP nanti misalkan. Anda punya diskusi HAZOP, P&ID-nya juga harus diganti sebelum apa namanya... Yang Anda dapatkan sekarang kan baru "Oh ini itu loop-nya apa," oke misalkan seperti itu. "Oh ini itu perlu diamati apa namanya variabelnya, temperaturnya dan lain sebagainya," tapi belum sampai ke detailnya. Atau yang kita sebut sebagai Detail P&ID. Nanti di PSTF 2 itu Anda buat detailnya tadi. Oke? Setelah melakukan kegiatan yang pertama adalah kegiatan yang kita sebut sebagai membuat tabel HAZOP. Nah, membuat tabel HAZOP.
+
+[23:32] Itu yang pertama. Membuat tabel HAZOP itu biasanya dilakukan seperti apa? Kita akan meniru itu tetapi tidak bisa 100%. Apa yang dilakukan biasanya? Yang dilakukan biasanya di industri itu ketika membuat HAZOP itu ada di satu forum seperti ini. Oke? Di satu apa namanya, biasanya kita sewa ruangan sendiri di luar pabrik. Kemudian kita diskusi.
+
+[24:11] Dan diskusi itu tidak hanya satu disiplin ilmu, tapi di diskusi itu ada beberapa disiplin ilmu. Ada orang instrumen, ada orang proses, ada mekanikal, ada elektrikal, semuanya masuk di dalam satu forum. Yang di depan, yang jadi fasilitator itu biasanya punya license sebagai HAZOP Facilitator dan biasanya dia di industri pekerjaannya sebagai Safety Engineer. Bisa dipahami ya? Jadi dia di depan seperti saya, fasilitator, kemudian lihat sama-sama, kita diskusi sama-sama.
+
+[25:05] Nah, kayaknya itu enggak mungkin terjadi di Anda. Bisa dipahami? Karena Anda itu disiplin ilmunya ya cuma satu kan? Tapi Anda harus buat HAZOP, iya. Karena setidaknya Anda punya gambaran bagaimana membuat HAZOP tadi. Bisa dipahami? Dan Anda harus punya concern bahwa keselamatan itu sesuatu yang paling penting dalam dunia engineering. Bisa dipahami? Itu menjadi sesuatu yang harus dipahami. Ada pertanyaan sampai sini?
+
+[25:55] Bagaimana membuatnya? Nanti si fasilitator itu akan bertanya kepada masing-masing. Dan dia harus punya dokumen. Oke? Dokumen-dokumen yang harus ada ketika kita mau diskusi HAZOP.
+
+[26:21] Oke, dokumen yang harus ada yang pertama adalah PFD. Apa PFD kepanjangannya? Process Flow Diagram. Process Flow Diagram itu harus ada di meja dan itu sudah final. Oke, bisa dipahami? Final. Enggak boleh diganti-ganti itu PFD. Dan itu hasil kerja siapa? Kerja Process Engineer. Jadi kalau Anda Process Engineer sudah dapat kerjaan, kerjaan Process Engineer ya di situ. PFD-nya sudah harus ada di situ. Jelas sampai di sini?
+
+[27:05] Apa yang selanjutnya? Yang selanjutnya ada dokumen lain, oke. Dokumen lain itu adalah P&ID, Piping and Instrumentation Diagram. Itu juga harus ada di situ. Jelas? Yang masih draft tadi. Jadi Anda sudah punya kan di PSTF 1 dokumen ini? Terus tambah apa lagi? Tambah Anda harus punya URS dan FDS-nya. Bisa dipahami? Itu harus ada. Setelah itu baru diskusi terkait dengan apa tadi? Terkait dengan HAZOP, Hazard and Operability Studies. Jadi belajar terkait dengan Hazard and Operability: bagaimana terjadinya bahaya dan bagaimana operability-nya.
+
+[28:25] Jadi dokumen yang harus ada yang pertama adalah apa tadi? P&ID dan PFD. Anda sudah punya? Sudah. Oke, di apa? Di PSTF 1. Jadi ini PSTF 2. Kemudian Material Safety pastinya sudah punya di apa? Di Heat and Mass Balance. Setiap sheet di PFD itu, "Oh ini itu alirannya berupa apa, alirannya berupa apa," kan Anda bisa tahu. Layout Diagram, ah ini yang enggak ada ini. Tapi enggak apa-apa.
+
+[29:15] Kemudian instruksional operasional dan prosedur sudah ada pastinya di FDS, sudah ada di apa namanya. Kemudian data pelengkap ada Heat and Mass Balance sama Equipment Data Sheet. Equipment Data Sheet itu proses equipment-nya. Contohnya kondisi operasi dari reaktor, kondisi operasi dari kolom destilasi dan lain sebagainya sudah ada. Jadi Anda sudah punya beberapa dokumen ini.
+
+[29:53] Ada pertanyaan sampai sini? Apa yang dilakukan selanjutnya? Jadi Anda pastikan Anda punya dokumen. Oke? Setelah Anda punya dokumen, Anda memilih Node. Node itu adalah POV (Point of View). Kita lihat point of view kita itu di mana. Oke, bisa dipahami? Itu Node namanya. Kalau di sini namanya Node. Kalau di HAZOP namanya Node. Jadi kita bisa, "Oh ini POV-nya di sini."
+
+[30:35] Nanti diskusi di forum itu nanti bilang, "Oke kita buka POV kita, Node kita adalah Node nomor satu, Node nomor dua dan lain sebagainya." Kemudian kita punya Design Intent-nya. Proses variabelnya itu apa yang kita lihat di dalam setiap Node. Contohnya misalkan kita punya Node itu reaktor, dan kita akan membahas terkait dengan pressure di reaktor. Itu dibahas. Jadi setiap variabel itu dibahas.
+
+[31:15] Terus yang kedua kita tentukan variabelnya apa: pressure. Nah, di pressure itu kita tambahi deviasi atau apa namanya, karena kalau keadaan normal enggak ada masalah dengan pressure, pastinya gitu kan? Tapi kita harus menambahkan beberapa kondisi-kondisi spesifik. Contohnya misalkan pressure ketika tidak ada pressure, misalkan No Pressure. Ketika tidak ada pressure, apa yang terjadi di reaktor? Kita harus lihat.
+
+[31:51] Kemudian yang kedua, ketika misalkan pressure-nya tinggi, apa yang terjadi di reaktor? Bisa dipahami? Ketika kita punya "Oh ini pressure-nya rendah," apa yang terjadi di reaktor? Ada deviasi dari kondisi normal atau ada penyimpangannya.
+
+[32:14] Habis itu kita lakukan analisis sebab akibat. Sebabnya apa, akibatnya apa. Karena kita tadi misalkan sudah pastikan No Pressure. No Pressure itu sebabnya apa? Bisa dipahami? Akibatnya apa? Atau High Pressure. "Oh ini karena levelnya penuh atau karena control valve-nya bermasalah di output sehingga pressure-nya naik." Mungkin. Bisa dipahami?
+
+[32:51] Nah, analisis sebab akibat. Habis itu masuk ke resiko. Masih ingat ya analisis resiko di kuliah Keselamatan Sistem Berbasis Instrumentasi? Ada analisis resiko apa? Assessment. Masih ingat ya, Risk Assessment. Analisis resiko nanti muncul di sini. Anda bisa tahu, "Oh resikonya seperti apa."
+
+[33:25] Resiko itu gabungan dari apa? Ada dua macam. Resiko itu gabungan dari apa, masih ingat enggak? Dua hal, apa saja? Masih ingat? Ada? Resiko gabungan dari... Naik kereta sama naik pesawat mana yang lebih beresiko? Ya, resiko itu gabungan dari dua hal. Apa saja? Frekuensi dan... apa?
+
+[34:31] Frekuensi itu frekuensi apa? Frekuensi kejadian dan satunya lagi? Kerugian. Jadi ada dua: ada Likelihood yaitu frekuensi tadi, seberapa sering dia ada, dan ada Severity, seberapa berat kalau itu terjadi. Jadi tadi ada sebab akibat, sebabnya apa, akibatnya apa. Sebabnya itu seberapa sering? Naik pesawat itu sering enggak kecelakaan pesawat? Jarang. Tetapi ketika pesawatnya bermasalah itu hampir pasti terjadi katastrofi. Banyak yang meninggal pasti. Bisa dipahami?
+
+[35:32] Berarti kalau kita lihat di situ gabungan antara dua hal. Kalau dilihat itu, maka resikonya menjadi medium lah. Beda dengan kalau kejadiannya sering terjadi dan membahayakan. Bisa dipahami? Jelas ya? Jadi ini yang dilakukan di sini, membuat tabel HAZOP-nya.
+
+[36:14] Jadi apa yang dilakukan? Nanti Anda membuat dokumen seperti ini. Sederhana dokumennya. Jadi membuat HAZOP itu tool-nya pakai apa? Excel, betul, pakai Excel. Nanti saya bagikan contoh Excel-nya. Jadi Anda harus tahu, Excel ini: nomor, ini ada Guideword-nya, ini ada Deviasinya, ini ada Penyebabnya apa, Konsekuensinya apa, Safeguard-nya seperti apa. Kalau Safeguard-nya ini sudah dilakukan, dilakukan oleh siapa? Nanti yang akan melakukan itu siapa, penanggung jawabnya.
+
+[37:22] Yang pertama adalah Node-nya. Node tadi kan menentukan pertama menentukan Node kan. Tentukan Node pertama: "Oh misalkan pompa Node-nya," bisa enggak? Bisa. "Pipa antara pompa dengan ini," bisa enggak? Bisa. Anda tentukan Node pertama.
+
+[37:45] Terus yang kedua Anda tentukan parameter, Design Intent-nya atau parameter prosesnya. Parameter prosesnya contohnya apa? Contohnya misalkan bisa jadi flow, aliran, pressure, temperatur, level, ini pasti bisa. Tapi bisa juga operasional, bukan kondisi operasi, contohnya misalkan mixing.
+
+[38:27] Misalkan kita punya CSTR ya. CSTR ini kita jadiin sudut pandang, Node tadi. Salah satu variabel yang bisa digunakan misalkan kita bisa cari pressure itu sebagai design intent kita. Tapi tidak hanya berupa variabel proses atau mungkin level, di HAZOP kita bisa tahu kalau oh ini jadi desain proses. Contohnya misalkan proses mixing-nya tidak bisa jalan. Bisa dipahami enggak? Itu bisa jadi pembahasan di dalam HAZOP Studies.
+
+[39:25] Bisa dipahami? Jadi tidak terbatas pada kondisi fisik saja, tapi bisa juga operasional, bisa juga waktu dan lain sebagainya.
+
+[39:38] Terus ada Guideword-nya. Guideword-nya itu apa? Istilahnya kata sifat yang menyertai tadi design intent. Contohnya misalkan No Pressure, Higher Pressure atau More Pressure, atau Less Pressure, kemudian As Well As apa gitu, terus Part Of, Reverse atau ternyata putaran dari mixing-nya kebalik misalkan apa yang terjadi? Mungkin juga bisa terjadi. Bisa dipahami? Atau Other Than dan lain sebagainya. Bisa juga ditambahi Early, Before, Faster, Slower dan lain sebagainya, tapi ini jarang sekali. Yang banyak: No, More, High, Less dan lain sebagainya.
+
+[40:30] Bisa dipahami? Kalau sudah ditambahi ini jadi sebuah paduan kata: jadi No Pressure, More Pressure, atau Less Pressure dan lain sebagainya. Contohnya di sini jadi No Flow. Ini More sama Temperatur jadi More Temperature. Kalau ini Reverse dengan Flow jadi Reverse Flow misalkan. Kalau ternyata alirannya kebalik apa yang terjadi? Itu harus dibahas.
+
+[41:08] Setelah itu, setelah kita menemukan deviasi, apa yang dilakukan? Kita mencari possible penyebabnya. Contohnya No Flow itu gara-gara valve tidak terbuka. No Flow gara-gara penyumbatan pipa. No Flow bisa jadi karena kurangnya maintenance. Dan akan menyebabkan apa? Oh No Flow akan menyebabkan pabrik shutdown. No Flow bisa jadi kerusakan peralatan atau overheating. Kemudian No Flow juga bisa menurunkan kualitas. Bisa dipahami?
+
+[41:51] Dan ini kan penyebabnya ini. Penyebabnya ini kita bisa punya sense bahwa "Oh di sini itu sering terjadi, atau jarang terjadi, atau kadang-kadang." Bisa dipahami? Ini juga sama, konsekuensinya itu merugikan sekali, tidak merugikan, atau kerugiannya hanya finansial saja.
+
+[42:40] Sehingga kita perlu untuk mendapatkan Safeguard. Kira-kira kejadian itu kalau terjadi apa yang harus kita lakukan? Oh kalau kejadian itu berarti kita harus pencegahan, harus nambahi Pressure Safety Valve dan lain sebagainya. Bisa jadi. Sehingga konsekuensi bisa diturunkan.
+
+[43:08] Masih ingat tabel seperti ini di keselamatan berbasis instrumentasi? Ini Likelihood-nya, ini Severity-nya. Ini seberapa sering dia terjadi, seberapa sering penyebabnya terjadi, seberapa berat konsekuensinya. Bisa jadi dia sangat berat tetapi jarang terjadi, berarti dia medium, cuma kuning saja. Oke? Apa yang dilakukan? Kita perlu mengidentifikasi yang ada di merah ini harus diturunkan resikonya. Yang ada di kuning itu harus diturunkan resikonya sehingga kalau bisa semuanya jadi hijau. Bisa dipahami? Tapi setidaknya yang merah jadi kuning lah. Kalau yang kuning bisa jadi hijau.
+
+[44:25] Nah, nanti kita dapat tabel. Salah satunya tabel, kita bisa mengisi tabel. Oh Node-nya itu apa tadi? Node-nya pipa transfer minyak menuju ke separator. Parameternya flow. Guideword-nya itu No. Oke? Deviasinya jadi No Flow. Penyebabnya, No Flow ini apa? Jarang terjadi atau pernah terjadi? Ternyata kuning dia. Ini penyebabnya apa? Penyebabnya valve-nya tertutup. Oke? Konsekuensinya seperti apa? Konsekuensinya ini sangat berbahaya karena plant-nya bisa shutdown, merah.
+
+[45:13] Sehingga merah ini harus ditambahi apa agar bisa menjadi hijau? Caranya ditambahi Low Flow Alarm di DCS. Kalau Low Alarm di DCS berarti nanti P&ID Anda itu kalau kemarin cuma punya Flow Transmitter gitu, ini enggak cukup lagi karena Anda butuh alarm. Sehingga P&ID-nya harus ditambahi dengan FT kemudian di sini F Alarm misalkan, atau Anda tambahi ini Low-Low Alarm. Bisa dipahami? P&ID-nya harus dirubah karena ada requirement tadi satu ini. Bisa dipahami sampai sini?
+
+[46:19] Nah, itu Anda lakukan di semua Node untuk semua variabel. Tapi apakah semuanya masuk, Pak, di tabel? Enggak semuanya masuk. Yang di tabel yang masuk kalau deviasinya ini menimbulkan minimal kuning atau merah. Kalau ini hijau gimana? Hijau enggak perlu ditampilkan. Oke? Enggak perlu dibahas. Kalau dia kuning bisa dibahas, kalau dia merah dibahas. Oke? Konsekuensinya apa? Yang di sini itu harus hijau atau kuning lah setidaknya. Kalau ini merah berarti di sini harus kuning minimal. Jangan sampai di bagian safeguard itu kita jadi masih merah.
+
+[47:20] Ada pertanyaan sampai di sini? Nah, ini nanti Anda dapat tabel ini. Kadang-kadang deviasi ini bisa tidak digambarkan dalam bentuk warna tetapi bisa dalam bentuk tulisan Medium, High, Low seperti itu. Tapi ya tergantung, nanti ada beberapa macam tabel HAZOP. Tapi prinsipnya Anda bisa paham. Kuning hijau juga boleh. Ada pertanyaan sampai sini?
+
+[48:05] Allocated oleh departemen proses.
+
+[48:15] Pipa. Yang kedua, Anda harus menentukan ukuran pipa. Oke? Ukuran pipa itu sebenarnya bukan tugas Anda sebagai Instrument Engineer, tapi tugas dari departemen apa biasanya? Mekanikal, oke. Departemen mekanikal yang akan mendesain piping-nya. Piping itu desainnya apa biasanya? Yang ditentukan itu ukuran apa? Diameternya. Jadi di pipa itu ada diameternya, ukuran dari diameter pipa itu harus ditentukan.
+
+[49:00] Di konteks Anda, Anda bisa tahunya dari mana? Anda bisa tahu dari dua peralatan, misalkan contohnya ada reaktor dan setelah reaktor masuk ke separator. Di reaktor itu Anda bisa masuk, "Oh ternyata di situ tekanannya berapa di reaktor, tekanannya di separator berapa." Berarti Anda bisa mengira-ngira kira-kira diameter dari pipanya berapa. Oke? Jadi mau tidak mau Anda harus mencoba untuk mengestimasi lah berapa diameter dari pipa.
+
+[50:00] Diameter dari pipa itu tergantung pada apa? Mass flow. Kalau dibuat kecil gimana? Terlalu cepat dan apanya yang besar? Pressure-nya. Berarti di situ orang mekanikal itu harus paham material pasti. Oke? Tapi Anda enggak terlalu harus sampai sana. Juga jenis alirannya. Aliran itu ada beberapa macam, contohnya di sini ada laminar dan turbulen. Apakah semuanya turbulen? Enggak toh? Kalau misalkan ternyata di situ lumpur, apakah dia turbulen? Enggak bisa turbulen, ya kan? Akhirnya harus pakai yang laminar. Kecepatan beda, pipanya pun akan berbeda.
+
+[51:20] Penurunan misalkan ini sampai 65 meter, 70 meter dan lain sebagainya, semakin panjang makin besar gesekan. Kalau semakin besar gesekan, delta P-nya semakin besar. Harus diperhatikan. Juga kalau kita punya hambatan seperti ada control valve di situ, ada T, ada bengkokan segala macam, itu akan tambah delta P enggak? Nambah pasti. Semakin besar, semakin nambah. Semakin banyak lekukan, semakin besar delta P-nya. Kalau semakin besar delta P-nya bisa jadi pressure yang diinginkan di peralatan proses output-nya itu menjadi tidak tercapai lagi. Oke, bisa dipahami ya? Elevasi juga bisa.
+
+[52:45] Sehingga keinginannya di dua peralatan tadi itu kerugian karena elevasi, kerugian karena instalasi, kerugian karena gesekan itu juga harus dihindari agar bisa dapat tekanan yang diinginkan. Jadi setidaknya Anda bisa punya gambaran terkait dengan pipa. Di P&ID nanti di PSTF 2 itu setidaknya Anda sudah bisa menambahkan kira-kira saja, karena bukan mekanikal Anda, ukuran pipanya itu berapa.
+
+[53:40] Terus sekarang kita masuk bagian selanjutnya. Kita di sini adalah menentukan instrumennya. Oke? Sensornya itu apa yang paling dekat dengan kita? Sensornya apa? Aktuatornya apa? Control valve-nya apa? Yang ini nanti harus Anda buat di Excel dalam bentuk yang sudah distandarisasi. Standarnya itu di ISA S20.
+
+[54:55] Di ISA S20 itu kita bisa lihat tabel-tabel apa saja yang harus Anda isi. Oke? Ya berarti kan Anda harus memilih setidaknya sensornya itu apa saja. Atau spesifikasinya nanti Anda bisa lihat di ISA S20. Gimana ngisi? Ya setidaknya kita harus tahu bagaimana memilih sensornya.
+
+[56:00] Sensor yang paling banyak digunakan itu variabel apa di proses? Yang harus diukur banyakan apa dari P&ID Anda? Kan ada F (flow), P (pressure), T (temperatur). Yang paling banyak itu apa? Flow, betul. Mengapa flow? Kenapa bukan temperatur?
+
+[56:58] [Mahasiswa]: Biar reaksi di komponennya itu maksimal.
+[57:04] [Dosen]: Mengapa flow? Karena yang jadi perhitungan utama sebelum neraca panas atau neraca kalor adalah neraca massanya dulu. Kalau neraca massa berarti kita harus memperhitungkan flow rate masuk sama flow rate keluar pasti. Jadi itu paling banyak jadi variabel yang harus diamati, karena kalau itu tidak diamati nanti reaksinya tidak sesuai dengan spesifikasi. Bisa dipahami ya? Jadi benar-benar harus sesuai dengan spesifikasi. Maka sensornya banyak flowmeter gitu kan.
+
+[58:00] Terus yang kedua yang juga cukup harus Anda amati salah satunya adalah temperatur. Oke? Kenapa? Karena hubungannya dengan neraca energi. Kalor yang masuk seperti apa dan lain sebagainya itu bisa direpresentasikan dengan sensor-sensor.
+
+[58:28] Nah, sensor itu macamnya banyak sekali. Ada RTD. Pernah tahu RTD? RTD kepanjangan dari apa? Resistance Temperature Detector. Contohnya apa? Contohnya namanya PT100. PT itu kepanjangan apa? Platinum! Itu bahannya, platinum, PT100. Jangan sampai salah Pressure Transmitter. Kemudian ada Thermocouple. Thermocouple ini juga masih banyak macamnya: tipe S, tipe J, tipe K, tipe L, macam-macam kan. Kemudian ada Pyrometer, ada juga Bimetal. Tapi yang paling banyak digunakan di industri proses hanya dua ini: RTD dan Thermocouple.
+
+[01:01:00] Tapi kita harus menentukan mana yang RTD, mana yang Thermocouple untuk titik pengukuran kita. Yang membedakan kira-kira apa? Kapan kita memilih RTD, kapan memilih Thermocouple? Ruangan ini saya mau pasang sensor. Temperatur ruangan ini di antara berapa suhunya? 25, 26, 27. Saya pasang Thermocouple bisa enggak? Kurang cocok. Sulit terdeteksi.
+
+[01:02:05] Kenapa? Yang jadi variabel pertama yang harus dilihat itu adalah rentang pengukurannya itu ada di mana. Rentang pengukuran Thermocouple itu dari minus 200 sampai 1200, bisa sampai 2500. Rentangnya segitu. Itu direpresentasikan dari 4 sampai 20 mA. Sehingga kalau di ruangan ini cuma bergerak 1 derajat, terdeteksi enggak? Sulit. Enggak presisi, enggak akurat. Paling perubahan 10 derajat baru bisa terdeteksi oleh Thermocouple. Tapi kalau di industri enggak ada masalah karena suhunya memang tinggi-tinggi. Sehingga apa yang dipasang di AC Anda? Ya tidak menggunakan RTD tapi menggunakan semikonduktor sensor di situ.
+
+[01:04:00] Kalau dari akurasi, Thermocouple itu jarang. Responnya cepat, biayanya rendah. Jadi sering dipakai di industri proses terutama yang rentangnya ekstrem, suhunya bisa sampai 2000, 3000, 4000. Lebih ekstrem lagi sampai suhunya sekitar 3000-an, Anda punya furnace di pembangkit listrik, Anda kasih RTD apa yang terjadi? Bisa hilang itu sensornya. Enggak bisa. Akhirnya gimana? Furnace itu enggak perlu dipegang. Kita bisa pakai Pyrometer, pakai infrared dari jarak jauh dengan menggunakan konsep radiasi. Kalau Anda punya thermogun digunakan untuk sensing suhunya cuma 100 derajat, rugi enggak? Rugi karena harganya tinggi.
+
+[01:06:30] Kalau RTD gimana? RTD biayanya sedang tapi rentangnya ya antara 100, 200, 400. Kalau di atas 400 baru pakai Thermocouple. Dan ini Anda harus perhitungkan juga nanti ketika Anda membuat CAPEX. Jadi memilih sensor pun harus hati-hati.
+
+[01:07:30] Kemudian yang kedua yaitu terkait dengan Pressure. Pressure juga pasti ada di tempat Anda karena ada bejana-bejana tertutup. Pressure itu yang diukur ada berapa macam? Ada Gauge Pressure, ada Absolute Pressure, dan ada Differential Pressure. Ada macamnya: ada Piezoresistive, ada yang Kapasitif, ada yang pakai Strain Gauge, ada yang pakai Bourdon Tube, ada yang pakai Diafragma. Untuk akurasi yang paling akurat itu Piezoresistive. Ketahanan getaran tergantung pada prosesnya. Misalkan Anda pasang dekat pompa, pompa pasti banyak getaran di situ, Anda enggak mungkin menggunakan Bourdon Tube. Tapi Anda harus menggunakan Kapasitif misalkan. Bisa dipahami ya?
+
+[01:09:40] Untuk Flowmeter. Flowmeter itu sangat tergantung pada alirannya. Apakah dia aliran yang laminar atau aliran yang turbulen? Kalau alirannya laminar—yang viskositasnya tinggi—kita menggunakan Orifice apa yang terjadi? Mampet, tersumbat. Jadi enggak mungkin. Berarti apa yang harus Anda lakukan pertama? Anda harus mencari bilangan Reynolds-nya. Kalau Anda menggunakan Orifice, kita harus melakukan sizing Orifice. Berapa lubang hole-nya ini harus berapa.
+
+[01:11:30] Setidaknya kalau menggunakan prinsip Differential Pressure, kita bisa mengukur flow dengan menggunakan sensor Orifice atau Venturi. Kemudian contoh untuk flowmeter lagi bisa menggunakan Coriolis. Coriolis ini menarik karena akurasinya bisa sampai 0,25%, dan dia cukup bagus termasuk untuk gas dan aliran-aliran yang laminar itu bisa. Sehingga karena akurasinya bisa sampai 0,25%, biasanya digunakan untuk apa? Metering, Custody Transfer, jual beli minyak.
+
+[01:13:00] Bisa pakai Coriolis, bisa juga pakai Turbine Meter. Turbine Meter itu akurasinya lebih baik lagi, bisa sampai 0,15%. Cuma Turbine Meter itu kendalanya viskositasnya harus rendah dan bersih. Kalau tidak bersih terjadi pressure drop yang cukup besar. Ada juga kalau alirannya konduktif kita bisa menggunakan Magneto Flowmeter, atau Vortex.
+
+[01:14:20] Kapan kita gunakan Orifice? Kalau dia gas, cairannya bersih, uap. Venturi sekarang lebih baik dibandingkan Orifice tapi harganya lebih mahal, sehingga lumpur dan viscous juga bisa digunakan. Turbine meter harus benar-benar bersih, uap pun tidak bisa digunakan. Elektromagnetik itu malah kalau bisa benar-benar laminar yang digunakan.
+
+[01:16:00] Terakhir apa kira-kira? Level. Cuma ada empat sebenarnya: temperatur, pressure, flow, level. Tipenya ada beberapa: yang pertama pakai Hidrostatik, yang kedua pakai Ultrasonik, yang ketiga pakai Kapasitif, dan yang keempat pakai Konduktif. Yang paling banyak digunakan adalah Hidrostatik dan Ultrasonik. Untuk kasus di tempat Anda paling banyak menggunakan Hidrostatik, karena pengukurannya kontinu dan cairannya bersih.
+
+[01:17:20] Oke, ada pertanyaan sampai di sini? Jadi di PSTF 2 nanti Anda mulai menentukan sensornya apa. Dan minggu depan nanti saya akan lebih detailkan bagaimana menentukan ukuran misalkan control valve, menentukan ukuran orifice, sama membuat Instrument Loop Diagram. Oke, bisa dipahami ya? Ada pertanyaan?
+
+[01:18:00] [Mahasiswa]: Pak, untuk sizing pipa, orifice, dan control valve itu apakah pakai perhitungan manual atau boleh pakai InstruCalc?
+[01:18:10] [Dosen]: Boleh pakai InstruCalc. Oke? Pakai software boleh. Kita di departemen ada software untuk menghitung instrumentasi yaitu namanya InstruCalc. Itu ada di lab KMF ya, tapi di atas. Kita sudah beli license-nya sehingga Anda bisa pakai. Satu license satu komputer itu 100 juta. Tapi hitungannya itu diakui. Jadi boleh menggunakan itu, tapi harus dicantumkan ya nanti hasil perhitungannya.
+
+[01:19:40] Ada pertanyaan lain? Karena gini, mengapakah Anda belajar bagaimana menentukan itu kira-kira rumusnya seperti apa? Kalau Anda tidak belajar rumusnya, semua software kayak InstruCalc itu hasilnya tergantung pada inputnya. Kalau Anda kasih input salah saja, hasilnya salah. Sama kalau Anda gunain AI itu kan. AI itu kasih masukan apa saja pasti ada hasilnya, tapi kalau Anda enggak tahu teorinya, dari hasilnya saja kelihatan enggak benar.
+
+[01:21:00] Saran saya, mumpung Anda sekarang masih di kuliah, itu jangan gunakan AI. Nanti gunakan AI ketika Anda sudah kerja. Manfaatin yang 6 bulan ini untuk tidak gunain itu, berusaha dulu. Kemudian nanti ketika Anda kerja, Anda bisa tahu manfaatnya dan bisa tahu benar dan salah. Sehingga kerja Anda menjadi sangat mudah dan efisien, bisa slow living ketika Anda kerja.
+
+[01:23:30] Sama, tool-nya itu kalau bisa dipelajari. Anda pakai InstruCalc boleh, tapi sebelum pakai InstruCalc belajar dulu teorinya. Karena di InstruCalc itu kalau enggak ngerti ya enggak bisa kasih masukan, contohnya ada batasan maksimum, minimum, sama normal, Anda milih yang mana itu bingung juga kalau enggak tahu teorinya.
+
+[01:24:30] Oke, saya sebenarnya hari ini mau nerusin pembahasan sampai ke Instrument Loop Diagram. Cuma di kelas yang satu kemarin itu pembahasannya sampai sini. Insyaallah minggu depan. Cuma minggu depan mungkin saya butuh waktu sampai jam 9.30, bisa enggak? Karena banyak yang harus saya sampaikan.
+
+[01:25:30] Saya kira itu. PSTF 1 dikerjakan. Dari PSTF 1 itu ada yang punya masalah? Misalkan kerja sama dengan timnya enggak bisa dan lain sebagainya? Kalau ada, nanti kontak saya ya. Misalkan satu tim isinya empat, yang kerja cuma dua orang, nanti kita bisa kasihkan solusi.
+
+[01:26:40] Terus kenapa kok Capstone itu harus berkelompok? Karena salah satu yang dinilai dari Capstone itu adalah kemampuan Anda bekerja berkelompok. Karena nanti di industri itu Anda harus bisa bekerja berkelompok. Oke, terima kasih untuk kali ini. Assalamualaikum warahmatullahi wabarakatuh.
