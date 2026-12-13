@@ -293,6 +293,30 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-091] 2026-12-13 WIB — PFD DME-PFD-001 Rev B: revisi kerapian (logo, blok judul, sambungan nozzle, garis utilitas, Note C/H)
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM: revisi kerapian PFD Rev B tanpa mengubah data HMB, angka DWSIM, atau topologi; simbol HX tetap; ekspor ulang PDF/PNG dan tunjukkan dulu sebelum diunggah ke Drive.
+* **Cadangan**: berkas asli Rev B (DXF/PDF/PNG) dan skrip `build_pfd.py` asli disalin ke `D:\rahul\CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\RevB_asli_2026-12-13\` (hash SHA-256 dicek sama). Skrip asli terbukti menghasilkan ulang Rev B identik (jumlah entitas per layer + seluruh teks sama) sebelum diubah.
+* **Perubahan** (skrip `build_pfd.py` dari LOG-089 diubah; salinannya `build_pfd_RevB_kerapian_2026-12-13.py` di folder cadangan):
+  1. **Logo UGM**: blok lama = 39.313 garis scanline (tercetak sebagai lingkaran hitam). Diganti hatch SOLID vektor hasil tracing `00_CORE_GUIDELINES/templates/PSTF1_LaTeX/logoUGM.png`, ukuran dan posisi sama. Poligon dipecah per strip vertikal supaya tanpa lubang, karena deteksi lubang berbasis bounding box di ezdxf/PDF membuat kelopak terisi hitam.
+  2. **Blok judul**: DEPARTEMEN/FAKULTAS/UNIVERSITAS jadi 4 baris (h 1,7) di dalam kotak Client; Notes 1–5 dipecah baris (juga Note 4 yang ikut melewati garis); teks revisi B memakai width factor 0,85 dan perataan sama dengan baris A, sehingga tidak masuk kolom BY.
+  3. **Sambungan nozzle**: 11 ujung garis proses diperpanjang lurus sampai badan alat (SYM_THICK) T-101, P-101, E-101, R-101, E-102. Stub nozzle keluaran ISO_8093 yang turun 0,124 diluruskan ke sumbu pompa (hanya salinan blok di gambar ini; library tidak diubah). Penyebab celah: stub library berhenti ±2 mm dari badan alat.
+  4. **Note H** → "LINE NO. PER LEGEND REV 1; CLASS/INSULATION PRELIMINARY." Class/insulasi pada nomor line tetap.
+  5. **Utilitas** (hot oil, BFW, MP steam, CW): linetype baru `PFD_UTIL` (dash 2 / gap 1 mm), digambar sebagai satu polilinie dengan linetype generation menerus dan disambung ke badan alat. Penyebab tampak garis penuh: DASHED bawaan punya gap 0,254 mm, tertutup pena 0,25 mm.
+  6. **Reference Dwg**: teks dipertebal (h 0,95 → 1,3); baris `hmb_streams.json` dihapus. "DIMETHYLETHER" → "DIMETHYL ETHER". Tanda "-" di CHK'D/APP'D baris A dan B dihapus (kolom kosong).
+  7. **Note C** + baris "S-102/S-103 MASS DIFF. 2.8 kg/h = DWSIM RECYCLE TOLERANCE."
+* **Verifikasi** (`verify.py`, scratchpad): PASS.
+  - Seluruh teks non-blok-judul identik kecuali Note H + baris Note C baru (Note D–I hanya bergeser 1 baris).
+  - 8 belah ketupat aliran identik; 24 segmen proses, 11 hanya diperpanjang kolinear.
+  - 21 teks blok judul yang dirapikan berada di dalam kolomnya.
+  - Cek visual zoom per bagian.
+* **Hasil** (`03_CAD_DWG`, menimpa Rev B lama): DXF 1,62 MB (sebelumnya 6,46 MB), PDF 392 KB, PNG preview 68 KB. REV tetap B, tanggal baris B tetap 26-11-26.
+* **Belum selesai**:
+  - [ ] PM cek PDF/PNG; setelah disetujui, agen mengunggah ke Drive `03_CAD_DWG` (ganti berkas Rev B: PDF `1Y-ymGil…`, PNG `1f1O5B41…`, DXF `1RXFA-pq…`).
+  - [ ] Judul baris HMB "LINE NUMBER (CLASS/INSUL. TBC)" sengaja tidak diubah (tabel HMB); perlu diselaraskan dengan Note H jika PM setuju.
+  - [ ] Tindak lanjut LOG-089 tetap berlaku (Gambar 3.1, tag_map, Bab 1/3/4, P&ID Rev C).
+
+---
+
 ### [LOG-090] 2026-11-26 WIB — Tautan dokumen cockpit diperbarui: standar, regulasi, deliverable, registry Drive
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM: "update website cockpitnya kayak untuk link link dokumennya seperti standart dan lain lain, update linknya yang di website".
 * **Data live Firestore (diedit lewat UI cockpit, Claude in Chrome)**:
