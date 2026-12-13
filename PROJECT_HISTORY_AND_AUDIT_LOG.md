@@ -293,6 +293,76 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-101] 2026-12-13 WIB — PFD DME-PFD-001 & P&ID DME-PID-002 Rev D: P-101A/B → T-101 drum pencampur bertekanan (keputusan PM)
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas keputusan PM Rahul 13 Des 2026. Keputusan dibuat tanpa menunggu JN atau dosen.
+* **Dasar**: pola PFD Turton DME Unit 200: pompa → feed drum (bercampur recycle) → preheater. Rev D membalik keputusan Bimbingan 6 (LOG-081) bahwa T-101 adalah bejana atmosferik sebelum P-101 tempat S-101 dan S-114 bercampur. Perlu dilaporkan ke dosen.
+  - Rencana sementara "tee S-114 di line 103" (dari instruksi PM sebelumnya pada hari yang sama) diganti sebelum diunggah atau di-commit.
+  - Model DWSIM `DME.dwxmz` tidak diubah.
+* **Topologi Rev D**: S-101 (tangki OSBL) → P-101A/B (1 operasi, 1 siaga) → S-102 → T-101 ← S-114 (Area 3) → S-103 → E-101.
+  - T-101 = MIX-01/M-101 DWSIM.
+  - Line: S-101 3", S-102 2", S-103 2", S-114 1-1/2". Tidak perlu nomor line baru.
+* **Cadangan**: semua berkas Rev C PFD+P&ID beserta skripnya ada di `03_CAD_DWG\_backup\RevC_sebelum-RevD_2026-12-13\`. Skrip Rev D: `_backup\build_pfd_RevD_2026-12-13.py` dan `_backup\build_pid_RevD_2026-12-13.py`.
+* **Nilai lama → baru (gambar)**:
+
+  | Item | Rev C | Rev D |
+  | :--- | :--- | :--- |
+  | Urutan alat | T-101 (atmosferik) → P-101 | P-101A/B → T-101 (bertekanan) |
+  | S-114 masuk | T-101 (sebelum pompa) | T-101 (setelah pompa) |
+  | S-102 di tabel HMB | campuran hitung: 25,1 °C; 1,0 bar(a); 10.556,0 kg/h; 330,95 kmol/h; line 3" | DWSIM: 25,3 °C; 15,5 bar(a); 8.321,3 kg/h; 261,65 kmol/h; x 0,9830/0,0170/0; ρ 791,7; Cp 4,063; H −1.290,3 kJ/kg; −2.982,4 kW; line 2"-1002 |
+  | S-101 / S-114 / S-103 (FROM/TO) | OSBL/T-101, AREA 3/T-101, P-101/E-101 | OSBL/P-101A/B, AREA 3/T-101, T-101/E-101 (angka tetap DWSIM) |
+  | Daya P-101 (energi unit) | +7,2 kW (hitung, η 0,75) | +5,6 kW (DWSIM PUMP-01, 1 operasi) |
+  | Tekanan operasi / desain T-101 | atmosferik / – | 15,5 bar(a) / 17 barg (prelim.) |
+  | PSV-102 | set TBD, 0–4 barg, buang ke "safe location" | set 17 barg = desain T-101 (prelim.), buang ke flare |
+  | PT-106 | 0–4 bar(a), tanpa indikator DCS | usul 0–25 bar(a) (15,5 = 62 % span); + PI-106 & PAH-106 di DCS (set PAH TBD, di bawah set PSV-102) |
+  | LV-105 | inlet T-101 dari OSBL (S-101) | S-102 (discharge pompa → T-101). Tidak di sisi isap karena NPSH. Masih mengikuti opsi A FIC-101 di bawah. |
+  | Pompa | P-101, HV-103/104, ST-101, NRV-101, PI-108 | P-101A/B; usulan HV-103A/B, ST-101A/B, NRV-101A/B, HV-104A/B, PI-108A/B, HS-115A/B (start/stop DCS), YL-115A/B (status run) |
+  | Kendali tekanan T-101 | – | usulan PT-116/PIC-116 (SP 15,5 bar(a)) split range → PV-116A (N2 masuk, FC) / PV-116B (vent ke flare, FC) |
+  | Note B PFD/P&ID | T-101 mixing sebelum P-101 (Bimbingan 6) | T-101 drum pencampur bertekanan setelah P-101A/B = DWSIM MIX-01 (Turton V-201) |
+  | Rev row | – | D 13-12-26; PFD IH/RG/RG, P&ID JN/RG/RG; kolom klien kosong |
+  | Tag P&ID | 46 | 57 (46 − PI-108 + 12 usulan) |
+
+* **Pilihan kendali tekanan T-101: blanket N2 dengan PIC-116 split range.** Alasannya:
+  1. Loop level 105 tetap dipakai, jadi drum butuh ruang uap. Opsi drum penuh cairan ditolak karena level tidak bisa dikendalikan.
+  2. Tekanan drum harus tetap, supaya P-101A/B dan PUMP-02 Area 3 mengirim ke tekanan yang pasti. Note J/L: tekanan kirim keduanya harus sedikit di atas tekanan T-101, dan ini syarat antarmuka Area 3.
+  3. PT-116 dipisah dari PT-106 supaya alarm PAH-106 tidak bergantung pada transmitter kendali.
+  4. Konsekuensi: N2 sedikit larut dan terbawa ke E-101/R-101 sebagai inert. Tekanan header N2 masih TBD (≥ sekitar 17 bar(a)).
+* **Letak loop FIC-101: MENUNGGU KEPUTUSAN PM.** Gambar Rev D masih memakai opsi A dan menandainya dengan Note M.
+  - **Opsi A (seperti digambar, LOG-098):** FE/FT/FIC/FV-101 di S-103 (T-101 → E-101, 10.553,2 kg/h).
+    - Sizing LOG-098 tetap berlaku: β 0,577, d 30,28 mm, range 0–14.000 kg/h, Kv 11,87/14,84.
+    - Yang dikendalikan adalah total umpan reaktor (cocok sebagai slave kaskade TIC-101).
+    - LIC-105 mengatur umpan segar lewat LV-105 di S-102.
+    - Dampak ke Index: FE/FT/FIC/FV-101 hanya perlu kolom lokasi "S-103, T-101 → E-101". LV-105 pindah ke S-102 (line 1002).
+  - **Opsi B (Turton):** FV-101 di S-102 (umpan segar 8.321,3 kg/h).
+    - FE-101 dan FV-101 harus di-sizing ulang ke S-102 (kembali ke basis sebelum LOG-098: Kv sekitar 9,4/11,7, dP 25 kPa pada 8.321 kg/h). Range FT/FIC baru perlu ditentukan, dan line jadi 1002.
+    - LIC-105 lalu mengatur keluaran T-101, sehingga LV-105 pindah ke S-103.
+    - Kaskade TIC-101 hanya menggeser umpan segar, sedangkan total umpan ikut recycle.
+    - Dampak ke Index: baris FE/FT/FIC/FV-101 (lokasi, line, range, Kv) dan LV-105 (lokasi, line 1003). CALC_ISO5167/ISA75 rev 1.3.
+* **Hasil** (lokal `03_CAD_DWG`):
+  - `DME-PFD-001_PFD_Area1_RevD_A3.{dxf,pdf,_preview.png}`: 1.636.254 / 279.780 / 1.112.799 B.
+  - `DME-PID-002_Draft_PID_Area1_RevD_A3.{dxf,pdf,_preview.png}`: 1.729.226 / 346.349 / 1.551.386 B.
+  - Verifikasi skrip: 57 tag tergambar, tidak ada yang hilang, lebih, atau ganda. HV-101/102 dan HV-105..116 tetap bernomor sama. Tabrakan teks dicek visual.
+* **Drive 03_CAD_DWG** (hanya PNG review, file baru, tidak ada yang ditimpa):
+  - `DME-PFD-001_RevD_REVIEW_preview_300dpi.png` (id `1TwRibPqRL1BQFJW_MOR22tMVP-2rIUv1`, 1.112.799 B, sha256 `661c5a51…`).
+  - `DME-PID-002_RevD_REVIEW_preview_300dpi.png` (id `1_fuualYDwP28A7Obc9bv7q7mA7LKggmY`, 1.551.386 B, sha256 `21559ee4…`).
+  - PDF/DXF tidak diunggah.
+* **Belum diubah (sesuai instruksi), daftar bagian yang perlu diubah setelah keputusan PM/FIC**:
+  - [ ] Laporan (Docs) dan `BAB1_Konseptualisasi_Sistem.md` baris 41 (M-101/MIX-01: "drum umpan atmosferik T-101 sebelum P-101"), Tabel 1.1, dan TBD-07.
+  - [ ] Instrument Index (Sheets, lalu CSV/md repo):
+    - `PT-106` range 0–4 → 0–25 bar(a).
+    - `PSV-102` (0–4 barg, "drum atmosferik") → set 17 barg, ke flare.
+    - `LV-105` (inlet T-101 dari OSBL) → S-102 atau S-103 sesuai opsi FIC.
+    - `PI-107` → suction P-101A/B, line 1001.
+    - `PI-108` → PI-108A/B.
+    - Tag baru: PI-106, PAH-106, HS-115A/B, YL-115A/B, PT-116, PIC-116, PV-116A/B.
+    - FE/FT/FIC/FV-101 per opsi.
+  - [ ] `01_PROCESS_SIMULATION_DWSIM/tag_map.md` catatan 10 dan `tag_map.csv` MIX-01 (T-101 sebagai titik masuk umpan segar + recycle sebelum pompa).
+  - [ ] `02_ENGINEERING_CALCULATORS/CALC_ISO5167_Orifice.md` baris 27 ("T-101 mencampur sebelum P-101").
+  - [ ] `CALC_Bab4_Ekonomi_Area1.csv` / `tools/calc/bab4_ekonomi.py`: CAPEX T-101 dihitung sebagai bejana atmosferik. Sekarang bejana bertekanan 17 barg, jadi biaya naik dan P-101 jadi dua unit.
+  - [ ] `google_workspace_registry.json` note PFD Rev B ("T-101 feed vessel pencampuran") dan tautan PFD/P&ID ke Rev D setelah disetujui.
+  - [ ] Memori `pfd-t101-hx-convention` sudah diperbarui (T-101 setelah pompa, Rev D).
+
+---
+
 ### [LOG-100] 2026-12-13 WIB — Lanjutan LOG-099: TAL-101 = 240 °C disamakan di berkas repo dan Note D P&ID Rev C
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM.
 * **Dasar**: persetujuan dosen PSTF 1 (Pak Thomas Oka Pratama) 13 Des 2026, WO-031 (LOG-099). Yang diubah hanya angka L dan rujukan persetujuannya. H 360 °C, HH 400 °C, dan SP TIC-101 250 °C tetap.
