@@ -293,6 +293,47 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-094] 2026-12-13 WIB — P&ID DME-PID-002 Rev C: digambar ulang mengikuti PFD Rev C dan Instrument Index Rev C (46 tag)
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM. Menutup bagian gambar WO-026 (sisa LOG-080/081/082).
+* **Cara kerja**: skrip DXF ezdxf (`03_CAD_DWG\_backup\build_pid_RevC_2026-12-13.py`).
+  - Bingkai dan blok judul DME_Master_Template diambil dari PFD Rev C (logo vektor, zona 1–12/A–H sudah rapi). Teks blok judul diubah ke P&ID.
+  - Simbol alat ISO 10628 sama dengan PFD. Instrumen ISA-5.1 (lapangan, DCS, SIS, lokal) mengikuti Legend Rev 1.
+  - Rev C adalah berkas baru. Rev B tidak ditimpa.
+* **Cadangan**: tiga berkas Rev B (`…RevB.dxf`, `…RevB_A3.dxf`, `…RevB_A3_preview.png`) disalin ke `03_CAD_DWG\_backup\PID_RevB_2026-12-13\`.
+* **Isi Rev C**:
+  - **Topologi = PFD Rev C**: T-101 sebelum P-101, menerima 101 (METHANOL FEED FROM OSBL TANK) dan 114 (RECYCLE METHANOL FROM AREA 3).
+    - Aliran 102 T-101→P-101, 103 P-101→E-101, 104 E-101→R-101, 105 R-101→E-102, 107 E-102→Area 2.
+    - Belah ketupat memakai nomor PFD. S-106 tidak digambar.
+  - **Nomor line** 6 segmen sama persis dengan PFD: 1001, 1014, 1002, 1003, 1004, 1005, 1007.
+  - **Bendera off-page**: 101, 114, 107, HOT OIL SUPPLY 300 C / RETURN 200 C, MP STEAM 21 bar(a), BFW 105 C (SHELL SIDE), CWS 30 C / CWR 40 C.
+  - **Instrumen**: 46 tag sesuai Index, diverifikasi otomatis di skrip (0 hilang, 0 lebih, 0 ganda).
+    - Tag baru: FE-101, TAL/TAH/TAHH-101 (250/360/400 C), PIC-103 + PV-103 FO di 107, TIC-104 + TV-104 FC di minyak panas balik, PT/PIC/PV-111, PDT/PDAH-112, LT/LIC/LV/LAL-113.
+    - LV-105 FC di inlet T-101. FE/FT-101 di 103. PI-107 di 102. PI-108 di 103.
+    - Kaskade TIC-101 → SP FIC-101 → FV-101 FC.
+  - **SIS**: jalur sinyal trip merah dihapus. Tag 102 (TE-102A/B/C, TSHH-102, XA-102, XV-102, XY-102) tetap, dalam kotak "SIS – PSTF 2 SCOPE" dan Note E.
+  - **Tabel data aliran** memakai angka HMB PFD Rev C dalam bar(a): 101 / 114 / 102 / 103 / 104 / 105 / 107. Model DWSIM tidak diubah.
+  - Nama alat sama dengan PFD. Teks deskriptif berbahasa Inggris. Catatan 6 Rev B (klarifikasi data PFD) dihapus. Note H sama dengan PFD.
+  - Ringkasan loop memuat 14 baris. Kotak NOTES butir 5 berbunyi: SIS PSTF 2, SIL TBD.
+  - **Blok judul**: TITLE "DRAFT P&ID AREA 1 - REACTOR R-101"; DME-PID-002; REV C; 2 OF 4; A3; IFR.
+  - **Reference Dwg** (6 baris): DME-PFD-001 Rev C, INST-IDX-DME-001 Rev C, Legend Rev 1, DME_Master_Template, ISA51_Instruments, ISO10628_Equipment.
+  - **Baris revisi C** 13-12-26: BY JN, CHK'D/APP'D RG/RG, pasangan klien kosong. Baris A dan B disalin apa adanya dari Rev B ("-").
+* **Hasil `03_CAD_DWG`**:
+  - `DME-PID-002_Draft_PID_Area1_RevC_A3.dxf`: 1.669.574 B, 801 entitas, sha256 `e7ddf949739fd569…`.
+  - `.pdf`: 297.727 B.
+  - `_preview.png`: 4.962 × 3.507 px, 300 dpi.
+  - Hasil dicek visual pada potongan 300 dpi. Garis bantu tabel energi PFD (01_TITLE_BLOCK, y 115,9–129,5) dibuang.
+* **Drive `03_CAD_DWG`**: hanya `DME-PID-002_RevC_REVIEW_preview_300dpi.png` (`1ooWu7cmgf6JZwNZxnCr4iDsL0lyvGMgx`, 1.239.706 B = lokal) sebagai berkas baru. Berkas Rev B di Drive tidak disentuh.
+* **Hal terbuka** (Google Sheets `Instrument_Index` tidak diubah, hanya dibaca):
+  - [ ] Kolom LINE_EQUIPMENT_NO masih memakai nomor line lama, belum mengikuti topologi PFD Rev C:
+    - FE/FT/FIC/FV-101 tertulis `2"-ME-10-1002-A1A-NI`; seharusnya 1003 (S-103).
+    - PI-107 tertulis `3"-ME-10-1001-A1A-NI`; seharusnya 1002.
+    - PI-108 tertulis `…-1002…`; seharusnya 1003.
+  - [ ] SP FIC-101 tertulis "8321 kg/h (HMB S-102)", padahal umpan total sekarang 10.553 kg/h (S-103). Dasar dP desain FE-101 (8321 kg/h) ikut perlu dicek.
+  - [ ] Review JN dan PM. Lembar klien/dosen (pasangan CHK'D/APP'D kedua) kosong.
+  - [ ] DWG native dari AutoCAD. Tautan P&ID di cockpit/registry masih ke Rev B.
+
+---
+
 ### [LOG-093] 2026-12-13 WIB — PFD Rev C disetujui PM; judul baris HMB diselaraskan Note H; PDF/DXF/PNG Rev C diunggah ke Drive
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM. PM (Rahul) menyetujui PFD Rev C (LOG-092).
 * **Perubahan**:
