@@ -70,6 +70,30 @@ def run(path, hmb) -> Result:
     res.add("HASIL", "Rugi tekanan permanen", "dw", loss / 1e3, "kPa", f"{STD} pers. (7)", s)
     res.add("HASIL", "Cek balik laju alir", "q_m", m_back * 3600, "kg/h", "ISO 5167-1 pers. (1) dengan d, C, epsilon hasil", s)
 
+    # Opsional (LOG-098): dP pada laju maksimum dan pada batas atas range transmitter, bore d tetap.
+    # C dihitung ulang pada tiap laju (Re berubah), dP diselesaikan dari ISO 5167-1 pers. (1).
+    def dp_at(q_kg_h: float) -> float:
+        P2x = differential_pressure_meter_solver(D=D, D2=d, rho=rho, mu=mu, k=k, P1=P1, m=q_kg_h / 3600.0,
+                                                 meter_type="ISO 5167 orifice", taps=taps,
+                                                 epsilon_specified=eps_spec)
+        return (P1 - P2x) / 1e3
+
+    extra = []
+    if "flow_factor_max" in p:
+        extra.append(("laju maksimum", p["q_m"].value * p["flow_factor_max"].value))
+    if "q_m_range" in p:
+        extra.append(("batas atas range transmitter", p["q_m_range"].value))
+    for lbl, q in extra:
+        res.add("HASIL", f"Laju alir ({lbl})", "q_m", q, "kg/h", "input", s)
+        res.add("HASIL", f"Beda tekanan ({lbl})", "dP", dp_at(q), "kPa", f"{STD} pers. (1), d tetap", s)
+        res.add("HASIL", f"Persen span pada laju ini ({lbl})", "", q / p["q_m_range"].value * 100 if "q_m_range" in p else float("nan"),
+                "%", "q_m / q_m_FS", s)
+    if "q_m_range" in p:
+        res.add("HASIL", "Laju normal terhadap span", "", p["q_m"].value / p["q_m_range"].value * 100, "%", "q_m / q_m_FS", s)
+        if "flow_factor_max" in p:
+            check(res, "Laju maks di dalam range", p["q_m"].value * p["flow_factor_max"].value <= p["q_m_range"].value,
+                  f"{p['q_m'].value * p['flow_factor_max'].value:.0f} <= {p['q_m_range'].value:.0f} kg/h", "range transmitter")
+
     D_mm = D * 1000
     check(res, "d >= 12,5 mm", d * 1000 >= 12.5, f"d = {d*1000:.2f} mm", f"{STD} §5.3.1")
     check(res, "50 <= D <= 1000 mm", 50 <= D_mm <= 1000, f"D = {D_mm:.2f} mm", f"{STD} §5.3.1")

@@ -293,6 +293,67 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-098] 2026-12-13 WIB — Hitung ulang loop 101 (FE/FT/FIC/FV-101) ke laju umpan PFD Rev C (S-103, 10.553,2 kg/h)
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM. Menutup hal terbuka LOG-094 tentang dasar dP FE-101 dan SP FIC-101.
+* **Dasar**:
+  - FE/FT/FIC/FV-101 berada di S-103 (discharge P-101, `2"-ME-10-1003-A1A-NI`, P&ID DME-PID-002 Rev C catatan C).
+  - HMB S-103 (`hmb_streams.json`, model sha256 `5a03365ee9fa`): 10.553,2 kg/h; 25,3 C; 15,5 bar(a); cair; ρ 790,7 kg/m³; μ 0,548 cP.
+  - Angka lama dihitung pada S-102 = 8.321,3 kg/h (topologi lama). Model DWSIM `DME.dwxmz` tidak diubah.
+* **Cadangan**: YAML/CSV/MD lama dan `orifice.py` disalin ke `tools\out\backup_LOG-098_2026-12-13\` (gitignored). Versi lama juga ada di riwayat git.
+* **Perubahan berkas**:
+  - `inputs/FE-101.yaml` dan `inputs/FV-101.yaml`: rujukan stream S-102 → S-103; deskripsi line → 1003.
+  - `FE-101.yaml` ditambah input `flow_factor_max` 1,25 (sama dengan FV-101) dan `q_m_range` 14.000 kg/h.
+  - `tools/calc/orifice.py`: input opsional baru menghitung dP pada laju maks dan pada batas atas range dengan bore tetap. C dihitung ulang tiap laju. Ada cek tambahan "laju maks di dalam range".
+  - `CALC_ISO5167_Orifice.csv/.md` dan `CALC_ISA75_ControlValve.csv/.md` dibuat ulang lewat `npm run calc` (rev 1.2). CSV kalkulator lain ditulis ulang tanpa perubahan nilai.
+  - Hasil: semua PASS; `npm run test:py` 45 lulus.
+* **1. FE-101 (CALC_ISO5167, ISO 5167-2, flange taps, D 52,51 mm)**: dP desain 25 kPa pada laju normal dipertahankan karena β tetap wajar.
+
+  | Item | Lama (S-102) | Baru (S-103) |
+  | :--- | ---: | ---: |
+  | Laju normal | 8.321,3 kg/h | 10.553,2 kg/h |
+  | dP desain pada laju normal | 25 kPa | 25 kPa (tetap) |
+  | β | 0,518 | 0,577 |
+  | Diameter bore d | 27,21 mm | 30,28 mm |
+  | C (RHG) | 0,6087 | 0,6106 |
+  | Re_D | 101.784 | 129.807 |
+  | Kecepatan pipa | 1,35 m/s | 1,71 m/s |
+  | Rugi tekanan permanen | 17,8 kPa | 16,3 kPa |
+  | Laju maks (1,25 ×) | (tidak dihitung) | 13.191,5 kg/h |
+  | dP pada laju maks | (tidak dihitung) | 39,1 kPa |
+  | dP pada 14.000 kg/h (batas range) | – | 44,1 kPa |
+
+* **2. FV-101 (CALC_ISA75, IEC 60534-2-1)**: dP katup 1,0 bar, FL 0,90, Fd 0,46, katup = pipa; faktor maks 1,25 sama dengan perhitungan lama.
+
+  | Item | Lama (S-102) | Baru (S-103) |
+  | :--- | ---: | ---: |
+  | Q normal / maks | 10,51 / 13,14 m³/h | 13,35 / 16,68 m³/h |
+  | Kv normal | 9,36 m³/h | 11,87 m³/h |
+  | Kv maks | 11,70 m³/h | 14,84 m³/h |
+  | Cv normal / maks | 10,8 / 13,5 | 13,7 / 17,2 |
+  | Choked / laminar / flashing | tidak | tidak (Pv 17,2 kPa) |
+
+* **3. Usulan range FT-101/FIC-101 (ASUMSI, perlu persetujuan PIC)**:
+  - Range lama 0–12.500 kg/h tidak lagi cukup. Laju normal baru di 84,4 % span, dan laju maks 13.191,5 kg/h melebihi batas atas.
+  - Range dP lama 0–25 kPa hanya sampai laju normal.
+
+  | Item | Lama | Usulan baru |
+  | :--- | ---: | ---: |
+  | Range FT-101 / FIC-101 | 0–12.500 kg/h | 0–14.000 kg/h |
+  | Laju normal terhadap span | 66,6 % (8.321) / 84,4 % (10.553) | 75,4 % |
+  | Laju maks terhadap span | – / 105,5 % | 94,2 % |
+  | Range dP FE-101 / kalibrasi FT-101 | 0–25 kPa | 0–44,1 kPa ≙ 0–14.000 kg/h (ekstraksi akar) |
+  | SP normal FIC-101 | 8.321 kg/h (HMB S-102) | 10.553 kg/h (HMB S-103) |
+
+* **Tidak diubah**:
+  - Google Sheets `Instrument_Index` dan salinan lokal `04_INSTRUMENTATION_ISA20/Master_Instrument_Index_DME.csv` (akan diperbarui terpisah: RANGE, SETPOINT_ALARM, dan LINE_EQUIPMENT_NO FE/FT/FIC/FV-101).
+  - Model DWSIM dan gambar P&ID.
+* **Hal terbuka**:
+  - [ ] PIC (AL) menetapkan dP desain, faktor maks (URS), dan range transmitter.
+  - [ ] Pilih ukuran FV-101 dari katalog. Kv maks 14,8 jauh di bawah Kv penuh katup 2", jadi kemungkinan katup 1" atau 1-1/2" dengan reducer; lalu perbarui `d_valve`.
+  - [ ] Perbarui Index (Sheets dan CSV) sesuai tabel di atas.
+
+---
+
 ### [LOG-097] 2026-12-13 WIB — P&ID DME-PID-002 Rev C: inisial BY/CHK'D/APP'D baris revisi A dan B
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM 13 Des. Lanjutan LOG-096, tetap Rev C.
 * **Cadangan**: DXF/PDF/PNG Rev C versi LOG-096 (v3) dan skripnya disalin ke `03_CAD_DWG\_backup\PID_RevC_v3_2026-12-13\` (DXF 1.699.912 B, PDF 305.796 B, PNG 1.310.308 B).
