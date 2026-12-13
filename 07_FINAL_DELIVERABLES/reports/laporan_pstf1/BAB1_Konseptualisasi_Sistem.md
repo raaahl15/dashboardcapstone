@@ -37,8 +37,8 @@ Dasar data proses adalah model DWSIM `DME.dwxmz`, yaitu model referensi yang dat
 
 | Tag pabrik | Objek DWSIM | Fungsi | Kondisi operasi tunak |
 | :--- | :--- | :--- | :--- |
-| P-101 | PUMP-01 | Pompa umpan metanol segar | 1,0 → 15,5 bar(a); 8.321 kg/jam; daya 5,6 kW |
-| M-101 | MIX-01 | Titik pencampuran in-line umpan segar S-102 dan daur ulang S-114 pada 15,5 bar(a). Drum umpan atmosferik T-101 berada sebelum P-101 dan tidak dimodelkan di DWSIM (subbab 3.1) | 10.553 kg/jam campuran |
+| P-101A/B | PUMP-01 | Pompa umpan metanol segar, 2 unit (1 operasi + 1 siaga) | 1,0 → 15,5 bar(a); 8.321 kg/jam; daya 5,6 kW (unit operasi) |
+| T-101 (M-101) | MIX-01 | Drum pencampur bertekanan setelah P-101A/B: umpan segar S-102 dan daur ulang S-114 bercampur pada 15,5 bar(a); tekanan desain 17 barg (prelim.), blanket N2 (PIC-116), PSV-102 set 17 barg. T-101 adalah bentuk fisik MIX-01 DWSIM (PFD dan P&ID Rev D, keputusan PM 13 Des 2026) | 10.553 kg/jam campuran |
 | E-101 | HEAT-01 | Pemanas dan penguap umpan reaktor | 25,3 → 250 °C; beban 4.726 kW |
 | R-101 | RC-01 | Reaktor katalitik dehidrasi metanol (unggun tetap) | 250 °C; 14,7 bar(a); konversi metanol 80,0 %; panas dibuang 733 kW |
 | E-102 | COOL-01 | Pendingin efluen (kondensasi parsial) | 250 → 89 °C; beban 3.246 kW |
@@ -48,7 +48,7 @@ Dasar data proses adalah model DWSIM `DME.dwxmz`, yaitu model referensi yang dat
 | Aliran | Keterangan | T (°C) | P (bar(a)) | Laju massa (kg/jam) | Laju molar (kmol/jam) | Fasa |
 | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
 | S-101 | Umpan metanol segar (masuk batas) | 25,0 | 1,0 | 8.321,3 | 261,65 | Cair |
-| S-102 | Keluaran P-101 | 25,3 | 15,5 | 8.321,3 | 261,65 | Cair |
+| S-102 | Keluaran P-101A/B ke T-101 | 25,3 | 15,5 | 8.321,3 | 261,65 | Cair |
 | S-114 | Daur ulang metanol dari Area 3 (masuk batas) | 25,3 | 15,5 | 2.234,7 | 69,30 | Cair |
 | S-103 | Umpan gabungan ke E-101 | 25,3 | 15,5 | 10.553,2 | 330,87 | Cair |
 | S-104 | Umpan reaktor (keluaran E-101) | 250,0 | 14,7 | 10.553,2 | 330,87 | Uap |
@@ -386,7 +386,7 @@ d. butir terbuka berikut tercatat dan memiliki rencana penutupan.
 | TBD-04 | Parameter kinetika ($k_0$, $E_a$, $K_M$, $K_W$, $K_{eq}$) dan suhu maksimum katalis | Suhu maksimum ditutup lewat WO-031 (diterima dosen, Bimbingan 8): batas katalis 400 °C [6]; penanda TAL/TAH/TAHH-101 = 240/360/400 °C (L diturunkan dari 250 °C, disetujui dosen 13 Des 2026). Parameter kinetika masih terbuka (literatur / data vendor katalis) |
 | TBD-05 | Mekanisme pembuangan panas R-101, volume reaktor, dan massa katalis (untuk $\tau_{th}$) | Mekanisme ditutup di 3.1.1 (R-101 multitubular, kukus 21 bar(a)); volume reaktor dan massa katalis lewat WO-031 |
 | TBD-06 | Transmitter ΔP unggun katalis dan kendali/isolasi media pemanas E-101 pada P&ID | Ditutup di 3.1.1: TIC-104/TV-104 minyak panas dan PDT-112, digambar di P&ID Rev C (JN) |
-| TBD-07 | Status T-101 (drum umpan) terhadap M-101 DWSIM dan tekanan desain T-101 | Ditutup di 3.1.1: T-101 dipertahankan (diterima dosen, Bimbingan 6) sebagai drum atmosferik sebelum P-101 |
+| TBD-07 | Status T-101 (drum umpan) terhadap M-101 DWSIM dan tekanan desain T-101 | Ditutup dengan keputusan Rev D (PM, 13 Des 2026; PFD dan P&ID Rev D disetujui): T-101 menjadi drum pencampur bertekanan setelah P-101A/B (= MIX-01 DWSIM), operasi 15,5 bar(a), desain 17 barg (prelim.). Menggantikan keputusan Bimbingan 6 (drum atmosferik sebelum P-101); perubahan dilaporkan ke dosen |
 
 ### 1.3.7 Matriks Ketertelusuran (*Traceability Matrix*)
 

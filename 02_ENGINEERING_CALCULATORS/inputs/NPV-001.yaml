@@ -6,8 +6,8 @@ calculator: npv
 description: Kelayakan Area 1 - porsi margin penjualan DME (alpha = 1/3) vs CAPEX Area 1 (faktorial + I&C bottom-up)
 standard: Analisis arus kas terdiskonto (sebelum pajak, tanpa eskalasi)
 inputs:
-  capex:   {value: 1877960, unit: USD, label: CAPEX Area 1, source: "bab4_ekonomi.py: PCE Towler & Sinnott x CEPCI 797,9/532,9 x (Lang 4,74 - 0,36) + CAPEX I&C 608.099 USD", status: ASUMSI}
-  opex:    {value: 1298220, unit: USD, label: OPEX Area 1 per tahun, source: "bab4_ekonomi.py: bahan bakar minyak panas, kredit kukus, CW, listrik, gaji, pemeliharaan 3 %, OPEX I&C", status: ASUMSI}
+  capex:   {value: 2032192, unit: USD, label: CAPEX Area 1, source: "bab4_ekonomi.py: PCE Towler & Sinnott x CEPCI 797,9/532,9 x (Lang 4,74 - 0,36) + CAPEX I&C 643.092 USD; Rev D: T-101 bejana tekan 17 barg, P-101A/B 2 unit (LOG-103)", status: ASUMSI}
+  opex:    {value: 1304620, unit: USD, label: OPEX Area 1 per tahun, source: "bab4_ekonomi.py: bahan bakar minyak panas, kredit kukus, CW, listrik, gaji, pemeliharaan 3 %, OPEX I&C", status: ASUMSI}
   revenue: {value: 1697194, unit: USD, label: Porsi Area 1 atas margin penjualan DME per tahun, source: "alpha 1/3 x (47.132 t DME x 560 USD/t - 66.570 t metanol x 320 USD/t); harga IMARC Q1 2026 & S&P Global Platts", status: ASUMSI}
   rate:    {value: 10.0, unit: "%", label: Suku bunga diskonto, source: "BI-Rate 5,75 % (RDG BI 20-21 Okt 2026) + premi risiko 4,25 %", status: ASUMSI}
   life:    {value: 20, unit: tahun, label: Umur ekonomi, source: "Towler & Sinnott (umur pabrik kimia tipikal)", status: ASUMSI}

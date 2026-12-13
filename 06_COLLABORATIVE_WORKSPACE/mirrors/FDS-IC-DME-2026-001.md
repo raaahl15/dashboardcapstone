@@ -68,7 +68,7 @@ Urutan berikut disusun pada tingkat konseptual (FEED) untuk beban nominal HMB. P
 | **No** | **Langkah** | **Kondisi izin (permissive)** | **Mode kontroler** |
 | :--- | :--- | :--- | :--- |
 | 1 | Pemeriksaan awal: tidak ada alarm aktif di HMI, XV-102 tertutup, udara instrumen dan pendingin E-102 tersedia, blok PSV-101 dan PSV-102 terbuka | Sistem SIS siap [LINGKUP PSTF 2] | Semua MAN |
-| 2 | P-101 dijalankan dan T-101 diisi hingga level 50% (LT-105, dikonfirmasi LG-105). FIC-101 pada beban minimum [TBD]. Urutan P-101 terhadap T-101 mengikuti P&ID final [TBD-07] | PI-107 normal (lokal), level T-101 di atas LAL-105 [TBD] | FIC-101 MAN, LIC-105 MAN |
+| 2 | T-101 ditekan ke 15,5 bar(a) dengan blanket N2 (PIC-116). Salah satu P-101A/B dijalankan dari tangki OSBL (HS-115A/B, status YL-115A/B) dan T-101 diisi hingga level 50% (LT-105, dikonfirmasi LG-105) dengan LV-105 tertutup. FIC-101 (S-102, discharge P-101A/B) pada beban minimum [TBD]. Urutan P-101A/B lalu T-101 sesuai P&ID Rev D (TBD-07 ditutup) | PI-107 dan PI-108A/B normal (lokal), PI-106 sekitar 15,5 bar(a), level T-101 di atas LAL-105 [TBD] | FIC-101 MAN, LIC-105 MAN, PIC-116 AUTO |
 | 3 | LIC-105 dialihkan ke AUTO sehingga LV-105 mengalirkan metanol ke E-101. TIC-109 dialihkan ke AUTO, XV-102 dibuka | Level T-101 stabil pada setpoint, tidak ada trip SIS [LINGKUP PSTF 2], Area 2 siap menerima S-107 | LIC-105 AUTO, TIC-109 AUTO |
 | 4 | Pemanasan bertahap hingga TT-104 mencapai 250°C (HMB S-104, beban E-101 4.726 kW). Laju pemanasan [TBD, TBD-04]. Metode pemanasan awal reaktor [TBD, disiplin proses dan HAZOP]. Pengaturan media pemanas dilakukan operator secara manual [TBD: belum ada elemen kendali di MMI Rev B] | Aliran melalui E-101 terbentuk, TAH-104 tidak aktif | TIC-101 MAN |
 | 5 | Stabilisasi suhu bed: profil TE-101/TT-101 dipantau, pembuangan panas R-101 diaktifkan [TBD-05] | TT-104 stabil di sekitar 250°C, tidak ada lonjakan suhu bed | TIC-101 MAN, FIC-101 MAN |
@@ -84,7 +84,7 @@ Nilai acuan adalah beban nominal HMB DWSIM (ekstraksi 2026-11-03, galat neraca m
 
 | **Loop** | **Variabel** | **Setpoint / nominal** | **Toleransi** | **Rentang alat (MII)** | **Sumber** |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| FIC-101 | Laju umpan segar S-102 | 8.321 kg/jam (261,65 kmol/jam) | ±2,0 % | 0–12.500 kg/jam | HMB S-102, URS-011 |
+| FIC-101 | Laju umpan segar S-102 | 8.321 kg/jam (261,65 kmol/jam) | ±2,0 % | 0–11.000 kg/jam (FE-101 di S-102, CALC_ISO5167 rev 1.3) | HMB S-102, URS-011 |
 | TIC-101 | Suhu bed R-101 | 250 °C | ±1,5 °C | 0–500 °C | HMB S-105, URS-012 |
 | TT-104 | Suhu keluaran E-101 | 250 °C | [TBD] | 0–400 °C | HMB S-104 |
 | PT-103 | Tekanan efluen R-101 | 14,7 bar(a) | ±0,5 bar | 0–25 bar(a) | HMB S-105, URS-013 |

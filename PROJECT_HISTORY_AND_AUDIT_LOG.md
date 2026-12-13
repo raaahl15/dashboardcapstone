@@ -293,6 +293,78 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-103] 2026-12-13 WIB — Rev D disetujui PM: Laporan (Tabel 1.1, TBD-07, Bab 4), FDS, Sheets Instrument Index, CAPEX Bab 4 disamakan
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas instruksi PM Rahul.
+* **Dasar**: PM menyetujui PFD Rev D dan P&ID Rev D v2 (opsi B), lalu meminta daftar yang ditahan di LOG-102 dikerjakan.
+  - Model DWSIM tidak diubah. PDF/DXF tidak diunggah.
+  - Rev D masih perlu dilaporkan ke dosen; itu dikerjakan PM, bukan agent.
+* **Cadangan**:
+  - Berkas repo: `tools\out\backup_LOG-103_2026-12-13\` (bab4_ekonomi.py, CALC_Bab4 csv/md, BAB1 md, FDS md + mirror, NPV-001.yaml).
+  - Google Docs/Sheets: riwayat versi bawaan Drive. Isi Sheets lama = Rev C 46 tag dengan nilai LOG-098.
+* **1. Laporan PSTF 1 (Google Docs, tab Bab 1) dan cerminnya `BAB1_Konseptualisasi_Sistem.md`**:
+
+  | Lokasi | Lama | Baru |
+  | :--- | :--- | :--- |
+  | Tabel 1.1 baris pompa | P-101; "Pompa umpan metanol segar"; daya 5,6 kW | P-101A/B; 2 unit (1 operasi + 1 siaga); daya 5,6 kW (unit operasi) |
+  | Tabel 1.1 baris 41 (M-101) | M-101: titik campur in-line; "Drum umpan atmosferik T-101 berada sebelum P-101 dan tidak dimodelkan di DWSIM" | T-101 (M-101): drum pencampur bertekanan setelah P-101A/B, 15,5 bar(a), desain 17 barg (prelim.), blanket N2 PIC-116, PSV-102 17 barg; bentuk fisik MIX-01 (Rev D) |
+  | Tabel 1.2 S-102 | Keluaran P-101 | Keluaran P-101A/B ke T-101 |
+  | TBD-07 | Ditutup di 3.1.1: T-101 drum atmosferik sebelum P-101 (Bimbingan 6) | Ditutup dengan keputusan Rev D (PM 13 Des 2026): drum bertekanan setelah P-101A/B; menggantikan keputusan Bimbingan 6, dilaporkan ke dosen |
+
+* **2. FDS (Google Docs master dan mirror)**:
+  - Tabel range FIC-101: 0–12.500 → 0–11.000 kg/jam (FE-101 di S-102, CALC_ISO5167 rev 1.3).
+  - Langkah startup 2, aksi:
+    - Lama: P-101 dijalankan dan T-101 diisi; urutan menunggu [TBD-07].
+    - Baru: T-101 ditekan ke 15,5 bar(a) dengan N2 (PIC-116); satu P-101A/B dijalankan (HS/YL-115); isi sampai level 50 % dengan LV-105 tertutup; FIC-101 di S-102. Urutan sesuai Rev D, TBD-07 ditutup.
+  - Langkah startup 2, kriteria: + PI-108A/B, PI-106 ≈ 15,5 bar(a).
+  - Langkah startup 2, mode: + PIC-116 AUTO.
+* **3. Google Sheets Instrument Index** (tab `Instrument_Index`, A1:O58) ditulis ulang dari CSV repo: 46 → 57 baris.
+  - Nilai lama → baru per tag sama dengan daftar LOG-102. Contoh:
+    - FE-101: 0–44,1 → 0–43,8 kPa, di S-102.
+    - FT/FIC-101: 0–14.000 → 0–11.000 kg/h.
+    - FV-101: Kv 11,9/14,8 → 9,4/11,7.
+    - LV-105: dari 3"-1001 (inlet T-101) → 2"-1003 (S-103), Kv 11,9/14,8.
+    - PT-106: 0–4 → 0–25 bar(a).
+    - PSV-102: TBD atmosferik → set 17 barg ke flare.
+    - PI-108 → PI-108A/B.
+    - Baris baru: PI-106, PAH-106, HS/YL-115A/B, PT/PIC-116, PV-116A/B.
+  - Dibaca ulang: cocok dengan CSV. Banner Index md diubah: `pull:sheets` aman lagi.
+  - Registry: data_status REV D; catatan 57 tag/29 I/O, TAL 240.
+  - Tab IO_List tidak diubah (belum diminta).
+* **4. CAPEX Bab 4** (`tools/calc/bab4_ekonomi.py`, Laporan tab Bab 4 Tabel 4.1–4.7 dan narasi, `CALC_Bab4` md, `NPV-001.yaml`):
+
+  | Besaran | Rev C (LOG-083) | Rev D |
+  | :--- | ---: | ---: |
+  | T-101 | drum vertikal CS ±1.500 kg: 28.628 USD (2010) | bejana tekan SA-516-70, desain 17 barg, D 1,4 × L 2,8 m, t 14 mm (ASME VIII-1: 10,2 mm + CA 3 mm), ±2.000 kg: 33.345 USD (2010) |
+  | Pompa + motor | P-101: 8.630 + 4.835 | P-101A/B 2 unit: 17.259 + 9.671 |
+  | Transmitter tekanan/DP | 7 → 21.000 | 8 (+PT-116) → 24.000 |
+  | Katup ≤ 2" | FV-101, PV-111, LV-113 (3) → 15.000 | + LV-105 (pindah dari 3–4"), PV-116A/B (6) → 30.000 |
+  | Katup 3–4" | 3 → 27.000 | PV-103, TV-104 (2) → 18.000 |
+  | PSV | PSV-101, PSV-102 → 6.000 | sama (PSV-102 set 17 barg ke flare) |
+  | Pressure gauge | PI-107, PI-108 → 600 | PI-107, PI-108A/B → 900 |
+  | DCS | 27 I/O (22 + 20 %) → 175.110 | 35 I/O (29 + 20 %) → 182.550 |
+  | Kabel/JB | 21 perangkat → 42.000 | 24 → 48.000 |
+  | CAPEX I&C | 608.099 USD | 643.092 USD (Rp 11,61 M) |
+  | PCE / FCI proses | 289.923 / 1.269.861 | 317.146 / 1.389.100 |
+  | CAPEX Area 1 | 1.877.960 USD | 2.032.192 USD (Rp 36,70 M) |
+  | OPEX I&C / OPEX Area 1 | 46.726 / 1.298.220 | 48.499 / 1.304.620 USD/tahun |
+  | CF Area 1 | 398.974 | 392.574 USD/tahun |
+  | NPV / IRR / PBP | 1.518.727 / 20,8 % / 4,7 th | 1.310.008 / 18,7 % / 5,2 th |
+  | Harga DME NPV = 0 | 549 USD/t | 550 USD/t |
+  | Skenario Q3 2026 | −27,4 juta USD | −27,6 juta USD |
+
+  - Tabel 4.7 sensitivitas: semua baris dihitung ulang dari CSV. Contoh: i 15 %: 619.348 → 425.056; α 0,50: 8.743.311 → 8.534.592.
+  - **Catatan penting: payback 5,2 tahun kini melewati target 5 tahun.**
+    - Tabel 4.6 ditulis "belum terpenuhi; lewat 0,2 tahun".
+    - `NPV-001` cek payback PASS → FAIL.
+    - NPV dan IRR tetap memenuhi syarat, jadi kesimpulan "layak bersyarat" tidak berubah.
+* **Masih tertinggal (tidak diminta)**:
+  - Tab Bab 1 laporan masih memuat salinan "isi lama" Bab 2–4 dengan angka Rev C. Tab Bab 4 asli sudah benar.
+  - Narasi Bab 2/3 (Tabel 3.x "S-101 T-101→P-101", "S-102 P-101→M-101", LIC-105 "aliran masuk dari tangki OSBL", FV-101 "di keluaran P-101") mengikuti Rev C.
+  - URS-015 dan URS-025 (Bab 1) masih menyebut drum atmosferik dan PT-106 0–4 bar(a).
+  - Tab IO_List di Sheets belum diubah.
+
+---
+
 ### [LOG-102] 2026-12-13 WIB — Rev D lanjutan: FIC-101 opsi B (S-102), LV-105 ke S-103, sizing loop 101/105 ulang, repo dibawa ke Rev D
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas keputusan PM Rahul 13 Des 2026 (opsi B).
 * **Dasar keputusan**:

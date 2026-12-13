@@ -2,7 +2,7 @@
 bab4_ekonomi.py - Model Bab 4 Kajian Tekno-Ekonomi Area 1 (WO-027, LOG-083).
 
 Dua lapis (keputusan PM 2026-11-12):
-  Lapis 1 (RFP §3.3.1): CAPEX & OPEX I&C, bottom-up dari Master Instrument Index Rev C.
+  Lapis 1 (RFP §3.3.1): CAPEX & OPEX I&C, bottom-up dari Master Instrument Index (Rev D, 57 tag; LOG-103).
   Lapis 2 (arahan Bimbingan 6): kelayakan Area 1 = porsi margin penjualan DME pabrik
           dikurangi OPEX Area 1, terhadap CAPEX Area 1 (faktorial peralatan + I&C bottom-up).
 
@@ -76,20 +76,25 @@ F_ENG = 0.15       # jasa rekayasa FEED/DED I&C
 F_CONT = 0.15      # kontingensi
 SPARE_IO = 0.20
 
-# Peta tag -> kategori harga (Index Rev C)
+# Peta tag -> kategori harga (Index Rev D, LOG-103: + PT-116, PV-116A/B, PI-108A/B; LV-105 kini 2" Kv 14,8 -> CV_S)
 CAT = {
     "FT-101": "TX_P", "PT-103": "TX_P", "PT-106": "TX_P", "PT-111": "TX_P", "PDT-112": "TX_P", "LT-105": "TX_P", "LT-113": "TX_P",
+    "PT-116": "TX_P",
     "TT-101": "TX_T_MULTI", "TT-104": "TX_T", "TT-109": "TX_T",
     "TE-102A": "TX_SIS", "TE-102B": "TX_SIS", "TE-102C": "TX_SIS",
     "FE-101": "FE",
-    "FV-101": "CV_S", "PV-111": "CV_S", "LV-113": "CV_S",
-    "LV-105": "CV_M", "PV-103": "CV_M", "TV-104": "CV_M",
+    "FV-101": "CV_S", "PV-111": "CV_S", "LV-113": "CV_S", "LV-105": "CV_S", "PV-116A": "CV_S", "PV-116B": "CV_S",
+    "PV-103": "CV_M", "TV-104": "CV_M",
     "TV-109": "CV_L",
     "XV-102": "ESDV",
     "PSV-101": "PSV", "PSV-102": "PSV",
-    "PI-107": "PI", "PI-108": "PI", "LG-105": "LG",
+    "PI-107": "PI", "PI-108A": "PI", "PI-108B": "PI", "LG-105": "LG",
 }
 # elemen yang harganya sudah termasuk di item lain: TE-101 (dalam TT-101), XY-102 (dalam ESDV); fungsi Soft = 0
+# HS/YL-115A/B: kontak MCC, biaya hanya I/O DCS (DI/DO) dan kabel tidak dihitung terpisah
+# T-101 Rev D (LOG-103): drum bertekanan, P desain 17 barg; holdup 10 menit S-103 (13,3 m3/jam) pada level 50 %
+T101_D, T101_L, T101_T = 1.4, 2.8, 0.014       # m, m (T/T), m: ASME VIII-1 t = PR/(SE-0,6P) = 10,2 mm + CA 3 mm -> 14 mm (SA-516-70, S 138 MPa, E 0,85)
+T101_MASS = round(1.1 * 7850 * T101_T * (math.pi * T101_D * T101_L + 2 * 1.084 * T101_D ** 2), -2)   # shell + 2 head 2:1 + 10 % nozzle
 
 
 def towler(a, b, n, s):
@@ -121,7 +126,7 @@ def main():
         add("CAPEX_IC", f"{c}: {', '.join(tags)}", cost, "USD", f"{len(tags)} × {price:,} USD; {src}", st)
     io_spare = math.ceil(n_io * (1 + SPARE_IO))
     dcs = UP["DCS_BASE"][0] + UP["DCS_IO"][0] * io_spare
-    add("CAPEX_IC", "DCS (dasar + I/O)", dcs, "USD", f"{UP['DCS_BASE'][0]:,} + {io_spare} I/O (22 + 20 % cadangan) × {UP['DCS_IO'][0]} USD; {UP['DCS_IO'][1]}", "ASUMSI")
+    add("CAPEX_IC", "DCS (dasar + I/O)", dcs, "USD", f"{UP['DCS_BASE'][0]:,} + {io_spare} I/O ({n_io} + 20 % cadangan) × {UP['DCS_IO'][0]} USD; {UP['DCS_IO'][1]}", "ASUMSI")
     sis = UP["SIS_LS"][0]
     add("CAPEX_IC", "Logic solver SIS", sis, "USD", UP["SIS_LS"][1], "ASUMSI")
     n_conn = sum(len(t) for c, t in boq.items() if c not in ("PSV", "PI", "LG", "FE"))
@@ -163,9 +168,10 @@ def main():
     a_e102 = q_e102 * 1e3 / (500 * lmtd(250 - 40, 89 - 30))
     a_r101 = q_r101 * 1e3 / (100 * (250 - 214.9))
     eq = [
-        ("P-101 pompa sentrifugal", towler(8000, 240, 0.9, flow_ls), f"S = {flow_ls:.2f} L/s; a=8.000 b=240 n=0,9"),
-        ("P-101 motor", towler(-1100, 2100, 0.6, 5.65), "S = 5,65 kW; a=-1.100 b=2.100 n=0,6"),
-        ("M-101 / T-101 pencampur-drum", towler(11600, 34, 0.85, 1500), "bejana vertikal CS, massa shell ±1.500 kg; a=11.600 b=34 n=0,85"),
+        ("P-101A/B pompa sentrifugal (2 unit)", 2 * towler(8000, 240, 0.9, flow_ls), f"2 × (S = {flow_ls:.2f} L/s; a=8.000 b=240 n=0,9); 1 operasi + 1 siaga"),
+        ("P-101A/B motor (2 unit)", 2 * towler(-1100, 2100, 0.6, 5.65), "2 × (S = 5,65 kW; a=-1.100 b=2.100 n=0,6)"),
+        ("T-101 drum pencampur bertekanan (= M-101)", towler(11600, 34, 0.85, T101_MASS),
+         f"bejana tekan vertikal CS SA-516-70, P desain 17 barg; D {T101_D} m × L {T101_L} m T/T, t {T101_T * 1000:.0f} mm; massa ±{T101_MASS:,.0f} kg; a=11.600 b=34 n=0,85"),
         ("E-101 U-tube", towler(24000, 46, 1.2, a_e101), f"A = {a_e101:.0f} m² (U 300 W/m²K, LMTD minyak panas 300/200 °C); a=24.000 b=46 n=1,2"),
         ("E-102 U-tube", towler(24000, 46, 1.2, a_e102), f"A = {a_e102:.0f} m² (U 500 W/m²K, CW 30/40 °C)"),
         ("R-101 multitubular", 1.5 * towler(24000, 46, 1.2, a_r101), f"A = {a_r101:.0f} m² (U 100 W/m²K, ΔT 35,1 K) × 1,5 konstruksi reaktor"),

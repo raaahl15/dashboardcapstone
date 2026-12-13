@@ -19,7 +19,7 @@ tags: ["Instrument Index", "IO List", "ISA-5.1"]
 
 # Panduan Penggunaan: Master_Instrument_Index_DME.csv
 
-> ⚠️ **Rev D repo (2026-12-13, LOG-102), mendahului Google Sheets.** CSV ini berisi **57 tag** sesuai P&ID DME-PID-002 Rev D (keputusan PM). **Sheets (master) belum diubah** sampai PNG Rev D disetujui, jadi jangan jalankan `pull:sheets` sebelum Sheets disamakan; bila dijalankan, perubahan di bawah tertimpa.
+> ✅ **Rev D (2026-12-13, LOG-102/LOG-103).** CSV ini berisi **57 tag** sesuai P&ID DME-PID-002 Rev D (disetujui PM 13 Des 2026). Tab `Instrument_Index` di Google Sheets sudah disamakan dengan CSV ini (A1:O58, LOG-103), jadi `pull:sheets` kembali aman.
 > - Topologi: P-101A/B → T-101 drum bertekanan.
 > - FIC-101 opsi B: FE/FT/FIC/FV-101 di S-102 (line 1002), range 0–11.000 kg/h ≙ 0–43,8 kPa, Kv 9,4/11,7.
 > - LV-105 di S-103 (line 1003), Kv 11,9/14,8.
@@ -68,3 +68,4 @@ tags: ["Instrument Index", "IO List", "ISA-5.1"]
 | 0.9 | 2026-12-13 | Claude Code (AI) | `TAL-101` L 250 → 240 °C (disetujui dosen PSTF 1, 13 Des 2026; WO-031) dan keterangan `TT-101`, disalin dari Sheets ke CSV hanya untuk dua baris itu (LOG-100). Baris loop 101 lain di Sheets sudah berisi nilai LOG-098 dan belum disinkron ke CSV. |
 
 | 1.0 | 2026-12-13 | Claude Code (AI) | Rev D (repo saja, Sheets belum): 46 → 57 tag; loop 101 ke S-102 (opsi B, CALC rev 1.3), LV-105 ke S-103, PT-106/PSV-102 untuk drum bertekanan, PI-108A/B, loop 115 (HS/YL P-101A/B) dan 116 (PT/PIC/PV-116A/B blanket N2) (LOG-102). |
+| 1.1 | 2026-12-13 | Claude Code (AI) | Sheets `Instrument_Index` disamakan dengan CSV Rev D 57 tag setelah PNG Rev D disetujui PM (LOG-103). |

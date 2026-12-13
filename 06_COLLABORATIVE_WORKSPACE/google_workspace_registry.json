@@ -443,8 +443,8 @@
       "target_folder": "04_INSTRUMENT_INDEX_SHEETS",
       "pic": "Jonathan Pangihutan Michael Siahaan",
       "status": "Draft",
-      "data_status": "REV C (ASUMSI)",
-      "note": "46 tag, 22 I/O; TAL/TAH/TAHH-101 = 250/360/400 C (LOG-086)"
+      "data_status": "REV D (ASUMSI)",
+      "note": "57 tag, 29 I/O, Rev D disamakan dari repo (LOG-103); TAL/TAH/TAHH-101 = 240/360/400 C (LOG-099)"
     },
     {
       "key": "fds",
