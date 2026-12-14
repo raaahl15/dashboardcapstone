@@ -293,6 +293,24 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-113] 2026-12-14 WIB — Folder 1 Drive (01_PROJECT_WORKSPACE) dirapikan: berkas usang/duplikat ke 99_ARSIP, berkas lepas ke 08, nama tak jelas diganti
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("rapikan gdrive folder 1, pastikan tidak double, dokumen tidak diperlukan ke folder arsip, rename yang perlu"). Lewat Drive connector + Claude in Chrome (Drive UI). **Tidak ada berkas yang dihapus atau ditimpa**; semua ID/tautan tetap.
+* **Folder arsip baru**: `01_PROJECT_WORKSPACE/99_ARSIP` (`1MC7USDMiuphJ5wvH6Ibt34bG9S8hy0LP`) dengan subfolder `03_CAD_DWG_RevA-D_usang` (`1G6vAZoJzhe_dN7rRyltdpQiQ3St4vJeH`), `07_FINAL_DELIVERABLES_versi_LOG-110` (`1KzE1AAgX0zXTdie3ubm_t7ygd3tqHUxP`), `10_COCKPIT_UI_versi_lama` (`1eawSqTokUjUfMJHwCdUNBYZWUrdZZMhD`), `LAIN-LAIN_usang` (`1LYwx2bCsxWsnbn8i2unlLLKEEar2kZTG`, kosong, cadangan).
+* **Dipindah (lama → baru)**:
+  - `03_CAD_DWG` → `99_ARSIP/03_CAD_DWG_RevA-D_usang`: 25 berkas Rev A/B/C/D (PDF/DXF/PNG PFD & P&ID, termasuk review PNG v2–v4 dan 2 berkas `USANG_…tanpa-T-101`). `03_CAD_DWG` kini hanya Rev E (PDF/DXF/PNG PFD & P&ID), BFD draf, `templates`, `symbol_libraries`.
+  - `03_CAD_DWG/symbol_libraries/DME_PID_Master_Legend.dxf` (duplikat lama dari `…_Rev1.dxf`) → arsip 03.
+  - Root folder 1 `F4336068.pdf` → **diganti nama** `USANG_DME-PID-002_Draft_PID_Area1_plot_2026-11-12 (ex F4336068).pdf` (isi: plot draf P&ID Area 1 12 Nov) → arsip 03.
+  - `07_FINAL_DELIVERABLES_PDF` → `99_ARSIP/07_FINAL_DELIVERABLES_versi_LOG-110`: Laporan PDF 63 hlm (`1U3B_G5LZ…`), FDS Master PDF LOG-110 (`1_c1aFf…`), folder `LaTeX_Sources_PSTF1` (LOG-110; versi LOG-111 ada sebagai zip di folder 02/04_PENDUKUNG), 4 PDF LOG-110 URS/FDS/IDX/EST dari folder lampiran, folder kosong `PSTF1_FINAL_LaTeX_2026-12-14` (diganti nama `… (LOG-111, kosong - isi pindah ke folder 02)`). Versi final semua berkas ini ada di folder 02 (LOG-111/112).
+  - `10_COCKPIT_UI_DESIGN/2026-11-11_cockpit-ui-v2.0` → `99_ARSIP/10_COCKPIT_UI_versi_lama`: `LAMA_02_cockpit-mobile (3 layar).pdf`, `LAMA_00_cover-design-system (TOC 21 layar).pdf`, `LAMA_00_cover-design-system (TOC 17 layar).pdf`, `99_arsip-v1.pdf`.
+  - Root folder 1 → `08_WORK_ORDERS_EVIDENCE` (sebelumnya kosong): `Bimbingan6_Area1_DME.pdf`, `Bimbingan7_Area1_DME.pdf`, `Tabel_L_H_HH_Indikator_Suhu_Reaktor.csv` (milik Ihsaan, bukti WO-031), shortcut "lakukan verifikasi perhitungan nilai L/H/HH…".
+* **Diganti nama**: folder `07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1` → `SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1` (kini hanya 4 Google Docs sumber URS/FDS/IDX/EST, supaya tidak tertukar dengan lampiran PDF final di folder 02).
+* **Cek duplikat**: tidak ada lagi duplikat aktif di folder 1. Yang sengaja tetap dua tempat: Laporan GDoc (06, kerja) vs PDF final (02); CALC xlsx (06, kerja) vs salinan C6 (02/03_NATIVE); Gambar Rev E (03) vs salinan C3/C4 & DXF (02). `09_STAGE_GATES_SUBMISSIONS` dibiarkan kosong (untuk G2). `templates/plot.log` dibiarkan.
+* **Root folder 1 kini**: 00, 03, 04, 06, 07, 08, 09, 10, 99_ARSIP; tidak ada berkas lepas (diperiksa di Drive UI).
+* **Registry JSON** (cadangan `D:\rahul\CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\google_workspace_registry_preLOG113.json`): folder `99_ARSIP` ditambah; 32 entri `folder` diperbarui (arsip → `archived: true`); judul F4336068 & folder lampiran diganti; catatan `project_workspace` diperbarui.
+* **Insiden kecil**: saat memilih menu di folder 07, posisi menu bergeser dan dialog "Pindahkan ke sampah" muncul; dibatalkan (Batal), tidak ada berkas yang terhapus.
+
+---
+
 ### [LOG-112] 2026-12-14 WIB — Drive CAPSTONE_DME_AREA1 dirapikan menjadi 2 folder besar; folder serahan PSTF 1 Kelompok 1 Area 1 diisi
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("rapikan gdrive CAPSTONE-nya, 2 folder besar: 1 core guidelines dll, 2 PSTF1 Serahan Kelompok 1 Area 1"). Tidak ada berkas yang dihapus atau ditimpa.
 * **Folder besar baru di root**: `01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)` (`18EJLorqfkDBKHHsp0D3rM-T4skYIAR3z`) dan `02_PSTF1_SERAHAN_KELOMPOK1_AREA1` (`1Gj_akVxYnhTwDK7HrIoYwjw0r648JffN`), dengan subfolder `01_LAPORAN`, `02_LAMPIRAN_PDF`, `03_NATIVE (DOCX, XLSX, DWG-DXF)`, `04_PENDUKUNG`, `05_PRESENTASI` dan Google Doc `00_DAFTAR_ISI_SERAHAN_PSTF1`.

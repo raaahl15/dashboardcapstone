@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T11:45:00+07:00",
- "updated_by": "Claude Code (Rakai), LOG-112",
+ "updated_at": "2026-12-14T11:55:00+07:00",
+ "updated_by": "Claude Code (Rakai), LOG-113",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -71,7 +71,7 @@
     "title": "01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)",
     "id": "18EJLorqfkDBKHHsp0D3rM-T4skYIAR3z",
     "url": "https://drive.google.com/drive/folders/18EJLorqfkDBKHHsp0D3rM-T4skYIAR3z",
-    "note": "Folder besar 1 (LOG-112): berisi 00_CORE_GUIDELINES, 03_CAD_DWG, 04_INSTRUMENT_INDEX_SHEETS, 06_LIVING_REPORTS_GDOCS, 07_FINAL_DELIVERABLES_PDF, 08_WORK_ORDERS_EVIDENCE, 09_STAGE_GATES_SUBMISSIONS, 10_COCKPIT_UI_DESIGN + berkas lepas (Bimbingan6/7, F4336068, CSV L/H/HH, shortcut). Dipindah 14 Des 2026 lewat Drive UI (Claude in Chrome); ID tetap. Path folder di entri lain relatif terhadap folder ini."
+    "note": "Folder besar 1 (LOG-112, dirapikan LOG-113): 00_CORE_GUIDELINES, 03_CAD_DWG (hanya Rev E + BFD + templates + symbol_libraries), 04_INSTRUMENT_INDEX_SHEETS, 06_LIVING_REPORTS_GDOCS, 07_FINAL_DELIVERABLES_PDF (SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1), 08_WORK_ORDERS_EVIDENCE (Bimbingan6/7, CSV L/H/HH, shortcut WO), 09_STAGE_GATES_SUBMISSIONS, 10_COCKPIT_UI_DESIGN, 99_ARSIP. Tidak ada berkas lepas di root. ID semua berkas tetap. Path folder di entri lain relatif terhadap folder ini."
    },
    {
     "key": "pstf1_serahan",
@@ -79,6 +79,14 @@
     "id": "1Gj_akVxYnhTwDK7HrIoYwjw0r648JffN",
     "url": "https://drive.google.com/drive/folders/1Gj_akVxYnhTwDK7HrIoYwjw0r648JffN",
     "note": "Folder besar 2: serahan PSTF 1 untuk Google Form dosen (LOG-112); subfolder 01_LAPORAN, 02_LAMPIRAN_PDF, 03_NATIVE, 04_PENDUKUNG, 05_PRESENTASI"
+   },
+   {
+    "key": "arsip",
+    "title": "99_ARSIP",
+    "id": "1MC7USDMiuphJ5wvH6Ibt34bG9S8hy0LP",
+    "url": "https://drive.google.com/drive/folders/1MC7USDMiuphJ5wvH6Ibt34bG9S8hy0LP",
+    "parent": "01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)",
+    "note": "LOG-113: berkas usang/duplikat (tidak dihapus). Subfolder: 03_CAD_DWG_RevA-D_usang (1G6vAZoJzhe_dN7rRyltdpQiQ3St4vJeH), 07_FINAL_DELIVERABLES_versi_LOG-110 (1KzE1AAgX0zXTdie3ubm_t7ygd3tqHUxP), 10_COCKPIT_UI_versi_lama (1eawSqTokUjUfMJHwCdUNBYZWUrdZZMhD), LAIN-LAIN_usang (1LYwx2bCsxWsnbn8i2unlLLKEEar2kZTG)"
    }
   ],
   "folders_pending": [],
@@ -194,7 +202,7 @@
     "title": "Laporan_PSTF1_FEED_DME_Area1.pdf",
     "id": "1U3B_G5LZ-aMczUFp4TbYQgnACXz__0GI",
     "url": "https://drive.google.com/file/d/1U3B_G5LZ-aMczUFp4TbYQgnACXz__0GI/view",
-    "folder": "07_FINAL_DELIVERABLES_PDF",
+    "folder": "99_ARSIP/07_FINAL_DELIVERABLES_versi_LOG-110",
     "group": "Lampiran Dokumen Terkendali",
     "note": "ARSIP (diganti build LOG-111 di folder PSTF1_FINAL_LaTeX_2026-12-14): Laporan PSTF 1 final hasil kompilasi LaTeX (63 hal., A4 + Lampiran A A3 vektor P&ID Rev E, Daftar Isi/Tabel/Gambar otomatis; LOG-110)",
     "sha256_16": "5ccd1d2a365ccd00",
@@ -205,7 +213,7 @@
     "title": "FDS-IC-DME-2026-001_Master_Rev0.5.4.pdf",
     "id": "1_c1aFfZmtD6SxxBRG-ca842rMtU7ypH7",
     "url": "https://drive.google.com/file/d/1_c1aFfZmtD6SxxBRG-ca842rMtU7ypH7/view",
-    "folder": "07_FINAL_DELIVERABLES_PDF",
+    "folder": "99_ARSIP/07_FINAL_DELIVERABLES_versi_LOG-110",
     "group": "Lampiran Dokumen Terkendali",
     "note": "ARSIP (diganti build LOG-111 di folder PSTF1_FINAL_LaTeX_2026-12-14): FDS Master Rev 0.5.4 hasil kompilasi LaTeX (10 hal., Daftar Isi & penomoran otomatis; LOG-110)",
     "sha256_16": "2c101a00c4227c77",
@@ -213,12 +221,13 @@
    },
    {
     "key": "folder_pstf1_final_latex_20261214",
-    "title": "PSTF1_FINAL_LaTeX_2026-12-14 (LOG-111) (folder)",
+    "title": "PSTF1_FINAL_LaTeX_2026-12-14 (LOG-111, kosong - isi pindah ke folder 02) (folder)",
     "id": "1unblZq5of3a9lCYsKxojo6fbla2iukav",
     "url": "https://drive.google.com/drive/folders/1unblZq5of3a9lCYsKxojo6fbla2iukav",
-    "folder": "07_FINAL_DELIVERABLES_PDF/PSTF1_FINAL_LaTeX_2026-12-14",
+    "folder": "99_ARSIP/07_FINAL_DELIVERABLES_versi_LOG-110",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Kosong sejak LOG-112 (isi dipindah ke 02_PSTF1_SERAHAN_KELOMPOK1_AREA1); boleh dihapus PM"
+    "note": "Kosong sejak LOG-112 (isi dipindah ke 02_PSTF1_SERAHAN_KELOMPOK1_AREA1); boleh dihapus PM",
+    "archived": true
    },
    {
     "key": "laporan_pstf1_pdf_log111",
@@ -285,16 +294,17 @@
     "title": "LaTeX_Sources_PSTF1 (folder)",
     "id": "1KRK3LNFlvcHFzesB-O2zZ6qm-cUq1NYc",
     "url": "https://drive.google.com/drive/folders/1KRK3LNFlvcHFzesB-O2zZ6qm-cUq1NYc",
-    "folder": "07_FINAL_DELIVERABLES_PDF/LaTeX_Sources_PSTF1",
+    "folder": "99_ARSIP/07_FINAL_DELIVERABLES_versi_LOG-110",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Arsip sumber LaTeX untuk 6 dokumen final PSTF 1 (LOG-110)"
+    "note": "Arsip sumber LaTeX untuk 6 dokumen final PSTF 1 (LOG-110)",
+    "archived": true
    },
    {
     "key": "folder_lampiran_dokumen_terkendali",
-    "title": "LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1 (folder)",
+    "title": "SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1 (folder)",
     "id": "19YNBDwUTP9_Hn8g5yAYLCn4PM8HVKaWS",
     "url": "https://drive.google.com/drive/folders/19YNBDwUTP9_Hn8g5yAYLCn4PM8HVKaWS",
-    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "folder": "07_FINAL_DELIVERABLES_PDF/SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1",
     "group": "Lampiran Dokumen Terkendali",
     "note": "Folder lampiran dokumen terkendali PSTF 1 (Lampiran C Laporan) (LOG-109/110)"
    },
@@ -303,7 +313,7 @@
     "title": "URS-IC-DME-REA-001_Rev0.pdf",
     "id": "1tEDDXpg2T9gIkk7OAMBQemMd46Xdv-x6",
     "url": "https://drive.google.com/file/d/1tEDDXpg2T9gIkk7OAMBQemMd46Xdv-x6/view",
-    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "folder": "99_ARSIP/07_FINAL_DELIVERABLES_versi_LOG-110",
     "group": "Lampiran Dokumen Terkendali",
     "note": "ARSIP (diganti build LOG-111 di folder PSTF1_FINAL_LaTeX_2026-12-14): URS Area 1 Rev 0 terkendali (Lampiran C.1), dikompilasi ulang dari LaTeX (11 hal., Daftar Isi & header/footer ISO; LOG-110)",
     "sha256_16": "3e029c306a0faa13",
@@ -314,7 +324,7 @@
     "title": "URS-IC-DME-REA-001 Rev 0 (Google Docs)",
     "id": "1wVMCjUf0FbZP_cxqLE5VHV7LDf1cPkXeJvry8roGBEg",
     "url": "https://docs.google.com/document/d/1wVMCjUf0FbZP_cxqLE5VHV7LDf1cPkXeJvry8roGBEg/edit",
-    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "folder": "07_FINAL_DELIVERABLES_PDF/SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1",
     "group": "Lampiran Dokumen Terkendali",
     "note": "Versi Google Docs dari URS terkendali (sumber PDF) (LOG-109)"
    },
@@ -323,7 +333,7 @@
     "title": "FDS-IC-DME-2026-001_Rev0.5.4.pdf",
     "id": "1vsYsoQtI7tQQturb13uhwlrpYjx9kM2v",
     "url": "https://drive.google.com/file/d/1vsYsoQtI7tQQturb13uhwlrpYjx9kM2v/view",
-    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "folder": "99_ARSIP/07_FINAL_DELIVERABLES_versi_LOG-110",
     "group": "Lampiran Dokumen Terkendali",
     "note": "ARSIP (diganti build LOG-111 di folder PSTF1_FINAL_LaTeX_2026-12-14): Salinan terkendali FDS Rev 0.5.4 (Lampiran C.2), dikompilasi ulang dari LaTeX (11 hal., Daftar Isi & header/footer ISO; LOG-110)",
     "sha256_16": "adec5254298b15b2",
@@ -334,7 +344,7 @@
     "title": "FDS-IC-DME-2026-001 Rev 0.5.4 salinan terkendali (Google Docs)",
     "id": "11xu46-sUSRcGhJn4pdar2oPNgRn4ELebSl1nAJUJZB8",
     "url": "https://docs.google.com/document/d/11xu46-sUSRcGhJn4pdar2oPNgRn4ELebSl1nAJUJZB8/edit",
-    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "folder": "07_FINAL_DELIVERABLES_PDF/SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1",
     "group": "Lampiran Dokumen Terkendali",
     "note": "Versi Google Docs salinan terkendali FDS (LOG-109)"
    },
@@ -343,7 +353,7 @@
     "title": "IDX-IC-DME-REA-001_RevD.pdf",
     "id": "1DXQ1atEtPMblEW2h1bqzDcEXZ79LdZmt",
     "url": "https://drive.google.com/file/d/1DXQ1atEtPMblEW2h1bqzDcEXZ79LdZmt/view",
-    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "folder": "99_ARSIP/07_FINAL_DELIVERABLES_versi_LOG-110",
     "group": "Lampiran Dokumen Terkendali",
     "note": "ARSIP (diganti build LOG-111 di folder PSTF1_FINAL_LaTeX_2026-12-14): Master Instrument Index Rev D terkendali, 57 tag, A4 landscape (Lampiran C.5), dikompilasi ulang dari LaTeX (6 hal.; LOG-110)",
     "sha256_16": "3495c338e395ec6d",
@@ -354,7 +364,7 @@
     "title": "IDX-IC-DME-REA-001 Rev D (Google Docs)",
     "id": "1ox7B5MsjgSEPSHq0ifB3sFRl8iKeQk6vf6ayfKW5ZOA",
     "url": "https://docs.google.com/document/d/1ox7B5MsjgSEPSHq0ifB3sFRl8iKeQk6vf6ayfKW5ZOA/edit",
-    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "folder": "07_FINAL_DELIVERABLES_PDF/SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1",
     "group": "Lampiran Dokumen Terkendali",
     "note": "Versi Google Docs Index terkendali; sumber data tetap Google Sheets (LOG-109)"
    },
@@ -363,7 +373,7 @@
     "title": "EST-IC-DME-REA-001_Rev0.pdf",
     "id": "14fAQ8mbBVHUDM79xdLsq5o-UmNYpukCL",
     "url": "https://drive.google.com/file/d/14fAQ8mbBVHUDM79xdLsq5o-UmNYpukCL/view",
-    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "folder": "99_ARSIP/07_FINAL_DELIVERABLES_versi_LOG-110",
     "group": "Lampiran Dokumen Terkendali",
     "note": "ARSIP (diganti build LOG-111 di folder PSTF1_FINAL_LaTeX_2026-12-14): Estimasi CAPEX-OPEX I&C Rev 0 terkendali (Lampiran C.6), dikompilasi ulang dari LaTeX (6 hal., Daftar Isi & persamaan; LOG-110)",
     "sha256_16": "1d7ae9c5bcaa3ed2",
@@ -374,7 +384,7 @@
     "title": "EST-IC-DME-REA-001 Rev 0 (Google Docs)",
     "id": "1x8Wg0QSXKntIUfBUeGy6GLZCcLz7-R212YSzas9t5_A",
     "url": "https://docs.google.com/document/d/1x8Wg0QSXKntIUfBUeGy6GLZCcLz7-R212YSzas9t5_A/edit",
-    "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
+    "folder": "07_FINAL_DELIVERABLES_PDF/SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1",
     "group": "Lampiran Dokumen Terkendali",
     "note": "Versi Google Docs estimasi terkendali (LOG-109)"
    },
@@ -383,7 +393,7 @@
     "title": "DME-PFD-001_RevD_REVIEW_preview_300dpi.png",
     "id": "1TwRibPqRL1BQFJW_MOR22tMVP-2rIUv1",
     "url": "https://drive.google.com/file/d/1TwRibPqRL1BQFJW_MOR22tMVP-2rIUv1/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Gambar Teknik (PFD & P&ID)",
     "note": "ARSIP: pratinjau review PFD Rev D (LOG-101/103; PDF/DXF Rev D tidak diunggah). Terkini Rev E",
     "archived": true
@@ -393,7 +403,7 @@
     "title": "DME-PID-002_RevD_REVIEW_preview_300dpi_v2.png",
     "id": "1YvvDfLaR92CgMPYmaSnlwE8YvwF8kRk8",
     "url": "https://drive.google.com/file/d/1YvvDfLaR92CgMPYmaSnlwE8YvwF8kRk8/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Gambar Teknik (PFD & P&ID)",
     "note": "ARSIP: pratinjau review P&ID Rev D v2 opsi B (LOG-102/103; v1 1_fuualYDwP28A7Obc9bv7q7mA7LKggmY). Terkini Rev E",
     "archived": true
@@ -403,7 +413,7 @@
     "title": "DME-PFD-001_PFD_Area1_RevC_A3.pdf",
     "id": "1NfzzqwH8ti67DhyIK4uiU6deARft70N0",
     "url": "https://drive.google.com/file/d/1NfzzqwH8ti67DhyIK4uiU6deARft70N0/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Gambar Teknik (PFD & P&ID)",
     "note": "ARSIP: PFD Rev C (LOG-093). Terkini Rev E",
     "archived": true
@@ -413,7 +423,7 @@
     "title": "DME-PFD-001_PFD_Area1_RevC_A3.dxf",
     "id": "19d7xjFse9f9tGaF9P30TcZ7oIKUjcFeb",
     "url": "https://drive.google.com/file/d/19d7xjFse9f9tGaF9P30TcZ7oIKUjcFeb/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Gambar Teknik (PFD & P&ID)",
     "note": "ARSIP: DXF PFD Rev C (LOG-093). Terkini Rev E",
     "archived": true
@@ -423,7 +433,7 @@
     "title": "DME-PFD-001_PFD_Area1_RevC_A3_preview_300dpi.png",
     "id": "13cZrqyFH-9LnyaSPMF2ioTbi2PMl-r4Z",
     "url": "https://drive.google.com/file/d/13cZrqyFH-9LnyaSPMF2ioTbi2PMl-r4Z/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Gambar Teknik (PFD & P&ID)",
     "note": "ARSIP: pratinjau PFD Rev C (LOG-093). Terkini Rev E",
     "archived": true
@@ -433,7 +443,7 @@
     "title": "DME-PID-002_RevC_REVIEW_preview_300dpi_v4.png",
     "id": "1M5fzC0H0QA_39bMUNYcvKbuHaZ9zlGaP",
     "url": "https://drive.google.com/file/d/1M5fzC0H0QA_39bMUNYcvKbuHaZ9zlGaP/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Gambar Teknik (PFD & P&ID)",
     "note": "ARSIP: pratinjau review P&ID Rev C v4 (LOG-094..097; PDF/DXF Rev C tidak diunggah). Terkini Rev E",
     "archived": true
@@ -443,7 +453,7 @@
     "title": "DME-PFD-001_PFD_Area1_RevB_A3.pdf",
     "id": "1Y-ymGilomzP5XTFISfIF1HwuiLT828hA",
     "url": "https://drive.google.com/file/d/1Y-ymGilomzP5XTFISfIF1HwuiLT828hA/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Gambar Teknik (PFD & P&ID)",
     "note": "ARSIP: PFD Area 1 Rev B (T-101 feed vessel, simbol HX tim; LOG-089). Digantikan Rev C/D, terkini Rev E (LOG-106)",
     "sha256_16": "51cb6dd076714526",
@@ -454,7 +464,7 @@
     "title": "DME-PFD-001_PFD_Area1_RevB_A3_preview.png",
     "id": "1f1O5B41S7387Z8U9gwc8MnF3bjINIx58",
     "url": "https://drive.google.com/file/d/1f1O5B41S7387Z8U9gwc8MnF3bjINIx58/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Gambar Teknik (PFD & P&ID)",
     "note": "ARSIP: pratinjau PNG PFD Rev B. Terkini Rev E (LOG-106)",
     "sha256_16": "1c29e90e6a39bf54",
@@ -465,7 +475,7 @@
     "title": "DME-PFD-001_PFD_Area1_RevB_A3.dxf",
     "id": "1RXFA-pqTqDdpj5Wr5hT4Wg1iipZO4lMa",
     "url": "https://drive.google.com/file/d/1RXFA-pqTqDdpj5Wr5hT4Wg1iipZO4lMa/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Gambar Teknik (PFD & P&ID)",
     "note": "ARSIP: DXF PFD Rev B. Terkini Rev E (LOG-106)",
     "sha256_16": "279e877ac70e55f9",
@@ -476,7 +486,7 @@
     "title": "DME-PFD-001_PFD_Area1_RevA_A3.pdf",
     "id": "1HISWg19ijyfHglzKjLr5c8dcThzrPuxg",
     "url": "https://drive.google.com/file/d/1HISWg19ijyfHglzKjLr5c8dcThzrPuxg/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Gambar Teknik (PFD & P&ID)",
     "note": "ARSIP: PFD Rev A (digantikan Rev B; terkini Rev E)",
     "archived": true
@@ -486,7 +496,7 @@
     "title": "DME-PFD-001_PFD_Area1_RevA_A3_preview.png",
     "id": "1C8_sFM4sh_SWQhN3un43LkQ2L3SysLk5",
     "url": "https://drive.google.com/file/d/1C8_sFM4sh_SWQhN3un43LkQ2L3SysLk5/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Gambar Teknik (PFD & P&ID)",
     "note": "ARSIP: pratinjau PFD Rev A (terkini Rev E)",
     "archived": true
@@ -496,7 +506,7 @@
     "title": "DME-PID-002_Draft_PID_Area1_RevB_A3-Model.pdf",
     "id": "1ZiTbj2EO0v7hV0v2dJdpymXqxd894Mh8",
     "url": "https://drive.google.com/file/d/1ZiTbj2EO0v7hV0v2dJdpymXqxd894Mh8/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Gambar Teknik (PFD & P&ID)",
     "note": "ARSIP: PDF Draf P&ID Area 1 Rev B A3. Digantikan Rev C/D, terkini Rev E (LOG-106)",
     "archived": true
@@ -506,7 +516,7 @@
     "title": "DME-PID-002_Draft_PID_Area1_RevB_A3.dxf",
     "id": "139mgb1OOiHVfaICTTI8mvU8B30UethwH",
     "url": "https://drive.google.com/file/d/139mgb1OOiHVfaICTTI8mvU8B30UethwH/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "sha256_16": "42972fbff65f11ca",
     "note": "ARSIP: Draf P&ID Area 1 Rev B pada DME_Master_Template A3 (LOG-055). Terkini Rev E (LOG-106)",
     "group": "Gambar Teknik (PFD & P&ID)",
@@ -517,7 +527,7 @@
     "title": "DME-PID-002_Draft_PID_Area1_RevB_A3_preview.png",
     "id": "17RGU8aGjvnmexQzAtmXyJBw53snWQsLU",
     "url": "https://drive.google.com/file/d/17RGU8aGjvnmexQzAtmXyJBw53snWQsLU/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "sha256_16": "165e03a959a4515b",
     "note": "ARSIP: pratinjau Draf P&ID Area 1 Rev B A3 (LOG-055). Terkini Rev E (LOG-106)",
     "group": "Gambar Teknik (PFD & P&ID)",
@@ -528,7 +538,7 @@
     "title": "DME-PID-002_Draft_PID_Area1_RevB.dxf",
     "id": "1qdbzklqY3AtoZBy6To6xCuslK_2FyGZR",
     "url": "https://drive.google.com/file/d/1qdbzklqY3AtoZBy6To6xCuslK_2FyGZR/view",
-    "folder": "03_CAD_DWG",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "sha256_16": "92135c824e85225c",
     "note": "ARSIP: Draf P&ID Area 1 Rev B (LOG-036); Rev A 1BVOyqj0szbffzpYt4y1oWs68yRcwS96G di folder 'aa'. Terkini Rev E (LOG-106)",
     "group": "Gambar Teknik (PFD & P&ID)",
@@ -649,7 +659,7 @@
     "title": "DME_PID_Master_Legend.dxf",
     "id": "1DiefJLwTikEm81RciKIy-I2e88vyEy5Q",
     "url": "https://drive.google.com/file/d/1DiefJLwTikEm81RciKIy-I2e88vyEy5Q/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
     "group": "Template & Library CAD",
     "note": "ARSIP: Master Legend Rev 0 (digantikan Rev 1)",
     "archived": true
@@ -659,7 +669,7 @@
     "title": "Bimbingan6_Area1_DME.pdf",
     "id": "144BRGCkze0AOvGWkm2M_Fa2r9Wk9YMtU",
     "url": "https://drive.google.com/file/d/144BRGCkze0AOvGWkm2M_Fa2r9Wk9YMtU/view",
-    "folder": "(root, belum dipindah)",
+    "folder": "08_WORK_ORDERS_EVIDENCE",
     "group": "Bimbingan",
     "note": "Slide Bimbingan 6 (5 Nov 2026)"
    },
@@ -668,7 +678,7 @@
     "title": "Bimbingan7_Area1_DME.pdf",
     "id": "1Gc5YsZdFVSdXzciRszPfYdbrXR5Foead",
     "url": "https://drive.google.com/file/d/1Gc5YsZdFVSdXzciRszPfYdbrXR5Foead/view",
-    "folder": "(root, belum dipindah)",
+    "folder": "08_WORK_ORDERS_EVIDENCE",
     "group": "Bimbingan",
     "note": "Slide Bimbingan 7 (12 Nov 2026)"
    },
@@ -677,7 +687,7 @@
     "title": "Tabel_L_H_HH_Indikator_Suhu_Reaktor.csv",
     "id": "1b9M1oCXvzoCRWTfnBEzqOlQjtTa6ziki",
     "url": "https://drive.google.com/file/d/1b9M1oCXvzoCRWTfnBEzqOlQjtTa6ziki/view",
-    "folder": "(root, belum dipindah)",
+    "folder": "08_WORK_ORDERS_EVIDENCE",
     "group": "Bukti Work Order",
     "note": "WO-031 (Ihsan): tabel batas L/H/HH TT-101 = 240/360/400 C (L 250 -> 240 C disetujui dosen PSTF 1 13 Des 2026, LOG-099; H/HH diterima dosen B8)"
    },
