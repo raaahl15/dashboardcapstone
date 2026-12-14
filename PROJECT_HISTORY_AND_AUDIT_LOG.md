@@ -302,7 +302,8 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
   - Salinan baru: `C3_DME-PFD-001_RevE_A3.pdf`, `C4_DME-PID-002_RevE_A3.pdf` (02); DXF PFD/P&ID Rev E dan `C6_CALC_Bab4_Ekonomi_Area1_RevE.xlsx` (03); BFD draf PNG (04).
   - Unggahan baru: ekspor `C1_URS…Rev0.docx`, `C2_FDS…Rev0.5.4.docx` (penulis log revisi "(AI)" diganti "RG (PM)" pada salinan ini saja, 11 baris; Google Docs asli tidak diubah), `C5_Master_Instrument_Index_IO_List_RevD.xlsx` (ekspor Sheets) di 03; `DME.dwxmz` dari repo (sha256 `5a03365ee9fa2367`, tidak diubah) dan `Sumber_LaTeX_PSTF1_LOG-111.zip` di 04.
 * **Registry JSON**: 2 folder besar ditambah; 6 entri LOG-111 diperbarui folder/judulnya; 12 entri baru grup "Serahan PSTF 1".
-* **Terbuka**: PM memindah folder lama ke folder 01; DWG PFD/P&ID dari AutoCAD ke `03_NATIVE`; scan logbook berparaf; slide di `05_PRESENTASI`; bagikan folder 02 (link pembaca) untuk Google Form.
+* **Lanjutan (izin PM, Claude in Chrome aktif)**: 12 item root dipindah lewat Drive UI (Atur → Pindahkan) ke `01_PROJECT_WORKSPACE`: 7 folder (`00_CORE_GUIDELINES`, `03_CAD_DWG`, `04_INSTRUMENT_INDEX_SHEETS`, `06_LIVING_REPORTS_GDOCS`, `07_FINAL_DELIVERABLES_PDF`, `08_WORK_ORDERS_EVIDENCE`, `09_STAGE_GATES_SUBMISSIONS`) + 5 berkas (Bimbingan6/7 PDF, F4336068.pdf, CSV L/H/HH, shortcut verifikasi L/H/HH). Peringatan Drive "Ubah kepemilikan akses" dikonfirmasi; folder 01 ada di dalam root sehingga akses root tetap terwarisi. Root kini hanya berisi folder 01 dan 02 (diperiksa di Drive UI). ID dan tautan tetap; registry: 8 folder kerja diberi `parent` = folder 01.
+* **Terbuka**: DWG PFD/P&ID dari AutoCAD ke `03_NATIVE`; scan logbook berparaf; slide di `05_PRESENTASI`; bagikan folder 02 (link pembaca) untuk Google Form.
 
 ---
 

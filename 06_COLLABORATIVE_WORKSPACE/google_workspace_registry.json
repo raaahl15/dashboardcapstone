@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T11:25:00+07:00",
+  "updated_at": "2026-12-14T11:45:00+07:00",
   "updated_by": "Claude Code (Rakai), LOG-112",
   "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
   "drive": {
@@ -14,56 +14,64 @@
         "key": "core_guidelines",
         "title": "00_CORE_GUIDELINES",
         "id": "1yDYMVsBJB3qtGim9dEJzUR3VpZX-Am_y",
-        "url": "https://drive.google.com/drive/folders/1yDYMVsBJB3qtGim9dEJzUR3VpZX-Am_y"
+        "url": "https://drive.google.com/drive/folders/1yDYMVsBJB3qtGim9dEJzUR3VpZX-Am_y",
+        "parent": "01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)"
       },
       {
         "key": "cad_dwg",
         "title": "03_CAD_DWG",
         "id": "1Kri4FOP8JjNkdQP5sHrPKeI8lrOVDFgo",
-        "url": "https://drive.google.com/drive/folders/1Kri4FOP8JjNkdQP5sHrPKeI8lrOVDFgo"
+        "url": "https://drive.google.com/drive/folders/1Kri4FOP8JjNkdQP5sHrPKeI8lrOVDFgo",
+        "parent": "01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)"
       },
       {
         "key": "instrument_index_sheets",
         "title": "04_INSTRUMENT_INDEX_SHEETS",
         "id": "1uXARjW3nBoODCgDgHC_1VdKedFdl6S69",
-        "url": "https://drive.google.com/drive/folders/1uXARjW3nBoODCgDgHC_1VdKedFdl6S69"
+        "url": "https://drive.google.com/drive/folders/1uXARjW3nBoODCgDgHC_1VdKedFdl6S69",
+        "parent": "01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)"
       },
       {
         "key": "living_reports_gdocs",
         "title": "06_LIVING_REPORTS_GDOCS",
         "id": "1nl1e3H4gAGeRiC6vv6_3nTkHMGwS7z16",
-        "url": "https://drive.google.com/drive/folders/1nl1e3H4gAGeRiC6vv6_3nTkHMGwS7z16"
+        "url": "https://drive.google.com/drive/folders/1nl1e3H4gAGeRiC6vv6_3nTkHMGwS7z16",
+        "parent": "01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)"
       },
       {
         "key": "final_deliverables_pdf",
         "title": "07_FINAL_DELIVERABLES_PDF",
         "id": "1v1KKSNmUZYS8Hzq0pMecC59NF2YBf_sF",
-        "url": "https://drive.google.com/drive/folders/1v1KKSNmUZYS8Hzq0pMecC59NF2YBf_sF"
+        "url": "https://drive.google.com/drive/folders/1v1KKSNmUZYS8Hzq0pMecC59NF2YBf_sF",
+        "parent": "01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)"
       },
       {
         "key": "work_orders_evidence",
         "title": "08_WORK_ORDERS_EVIDENCE",
         "id": "1358fFhWSzj3rdswxzz3njcibp_dKppoA",
-        "url": "https://drive.google.com/drive/folders/1358fFhWSzj3rdswxzz3njcibp_dKppoA"
+        "url": "https://drive.google.com/drive/folders/1358fFhWSzj3rdswxzz3njcibp_dKppoA",
+        "parent": "01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)"
       },
       {
         "key": "stage_gates_submissions",
         "title": "09_STAGE_GATES_SUBMISSIONS",
         "id": "1frAZJSCsraZmYRPmekWcYXEvvpHv4zdf",
-        "url": "https://drive.google.com/drive/folders/1frAZJSCsraZmYRPmekWcYXEvvpHv4zdf"
+        "url": "https://drive.google.com/drive/folders/1frAZJSCsraZmYRPmekWcYXEvvpHv4zdf",
+        "parent": "01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)"
       },
       {
         "key": "cockpit_ui_design",
         "title": "10_COCKPIT_UI_DESIGN",
         "id": "1gWvDMUOcmObnI68peel3kfaPGfhrUTDb",
-        "url": "https://drive.google.com/drive/folders/1gWvDMUOcmObnI68peel3kfaPGfhrUTDb"
+        "url": "https://drive.google.com/drive/folders/1gWvDMUOcmObnI68peel3kfaPGfhrUTDb",
+        "parent": "01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)"
       },
       {
         "key": "project_workspace",
         "title": "01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)",
         "id": "18EJLorqfkDBKHHsp0D3rM-T4skYIAR3z",
         "url": "https://drive.google.com/drive/folders/18EJLorqfkDBKHHsp0D3rM-T4skYIAR3z",
-        "note": "Folder besar 1: tempat 00_CORE_GUIDELINES, 03-09 folder kerja (dipindah manual oleh PM; connector tidak bisa memindah folder lama). 10_COCKPIT_UI_DESIGN sudah di dalam (LOG-112)"
+        "note": "Folder besar 1 (LOG-112): berisi 00_CORE_GUIDELINES, 03_CAD_DWG, 04_INSTRUMENT_INDEX_SHEETS, 06_LIVING_REPORTS_GDOCS, 07_FINAL_DELIVERABLES_PDF, 08_WORK_ORDERS_EVIDENCE, 09_STAGE_GATES_SUBMISSIONS, 10_COCKPIT_UI_DESIGN + berkas lepas (Bimbingan6/7, F4336068, CSV L/H/HH, shortcut). Dipindah 14 Des 2026 lewat Drive UI (Claude in Chrome); ID tetap. Path folder di entri lain relatif terhadap folder ini."
       },
       {
         "key": "pstf1_serahan",
