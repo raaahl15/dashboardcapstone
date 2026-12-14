@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T23:30:00+07:00",
- "updated_by": "Claude Code (Rakai), LOG-109",
+ "updated_at": "2026-12-13T22:38:00+07:00",
+ "updated_by": "Antigravity (Raven), LOG-110",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -168,13 +168,42 @@
     "sha256_16": "be158a703272e932"
    },
    {
+    "key": "laporan_pstf1_final_pdf",
+    "title": "Laporan_PSTF1_FEED_DME_Area1.pdf",
+    "id": "1U3B_G5LZ-aMczUFp4TbYQgnACXz__0GI",
+    "url": "https://drive.google.com/file/d/1U3B_G5LZ-aMczUFp4TbYQgnACXz__0GI/view",
+    "folder": "07_FINAL_DELIVERABLES_PDF",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "Laporan PSTF 1 final hasil kompilasi LaTeX (63 hal., A4 + Lampiran A A3 vektor P&ID Rev E, Daftar Isi/Tabel/Gambar otomatis; LOG-110)",
+    "sha256_16": "5ccd1d2a365ccd00"
+   },
+   {
+    "key": "fds_master_rev054_pdf",
+    "title": "FDS-IC-DME-2026-001_Master_Rev0.5.4.pdf",
+    "id": "1_c1aFfZmtD6SxxBRG-ca842rMtU7ypH7",
+    "url": "https://drive.google.com/file/d/1_c1aFfZmtD6SxxBRG-ca842rMtU7ypH7/view",
+    "folder": "07_FINAL_DELIVERABLES_PDF",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "FDS Master Rev 0.5.4 hasil kompilasi LaTeX (10 hal., Daftar Isi & penomoran otomatis; LOG-110)",
+    "sha256_16": "2c101a00c4227c77"
+   },
+   {
+    "key": "folder_latex_sources_pstf1",
+    "title": "LaTeX_Sources_PSTF1 (folder)",
+    "id": "1KRK3LNFlvcHFzesB-O2zZ6qm-cUq1NYc",
+    "url": "https://drive.google.com/drive/folders/1KRK3LNFlvcHFzesB-O2zZ6qm-cUq1NYc",
+    "folder": "07_FINAL_DELIVERABLES_PDF/LaTeX_Sources_PSTF1",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "Arsip sumber LaTeX untuk 6 dokumen final PSTF 1 (LOG-110)"
+   },
+   {
     "key": "folder_lampiran_dokumen_terkendali",
     "title": "LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1 (folder)",
     "id": "19YNBDwUTP9_Hn8g5yAYLCn4PM8HVKaWS",
     "url": "https://drive.google.com/drive/folders/19YNBDwUTP9_Hn8g5yAYLCn4PM8HVKaWS",
     "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Folder lampiran dokumen terkendali PSTF 1 (Lampiran C Laporan) (LOG-109)"
+    "note": "Folder lampiran dokumen terkendali PSTF 1 (Lampiran C Laporan) (LOG-109/110)"
    },
    {
     "key": "urs_ic_dme_rea_001_rev0_pdf",
@@ -183,8 +212,8 @@
     "url": "https://drive.google.com/file/d/1tEDDXpg2T9gIkk7OAMBQemMd46Xdv-x6/view",
     "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "URS Area 1 Rev 0, dokumen terkendali (Lampiran C.1), dari Laporan subbab 1.3; struktur templat URS bersama Area 1-3 (LOG-109)",
-    "sha256_16": "a69f7f8da18445f2"
+    "note": "URS Area 1 Rev 0 terkendali (Lampiran C.1), dikompilasi ulang dari LaTeX (11 hal., Daftar Isi & header/footer ISO; LOG-110)",
+    "sha256_16": "3e029c306a0faa13"
    },
    {
     "key": "urs_ic_dme_rea_001_rev0_gdoc",
@@ -202,8 +231,8 @@
     "url": "https://drive.google.com/file/d/1vsYsoQtI7tQQturb13uhwlrpYjx9kM2v/view",
     "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Salinan terkendali FDS Rev 0.5.4 (Lampiran C.2); master tetap Google Docs FDS (LOG-109)",
-    "sha256_16": "e813c03c2bfb27a9"
+    "note": "Salinan terkendali FDS Rev 0.5.4 (Lampiran C.2), dikompilasi ulang dari LaTeX (11 hal., Daftar Isi & header/footer ISO; LOG-110)",
+    "sha256_16": "adec5254298b15b2"
    },
    {
     "key": "fds_rev054_controlled_gdoc",
@@ -221,8 +250,8 @@
     "url": "https://drive.google.com/file/d/1DXQ1atEtPMblEW2h1bqzDcEXZ79LdZmt/view",
     "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Master Instrument Index Rev D terkendali, 57 tag, landscape (Lampiran C.5) (LOG-109)",
-    "sha256_16": "e4115ab93ee9cb29"
+    "note": "Master Instrument Index Rev D terkendali, 57 tag, A4 landscape (Lampiran C.5), dikompilasi ulang dari LaTeX (6 hal.; LOG-110)",
+    "sha256_16": "3495c338e395ec6d"
    },
    {
     "key": "idx_ic_dme_rea_001_revD_gdoc",
@@ -240,8 +269,8 @@
     "url": "https://drive.google.com/file/d/14fAQ8mbBVHUDM79xdLsq5o-UmNYpukCL/view",
     "folder": "07_FINAL_DELIVERABLES_PDF/LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Estimasi CAPEX-OPEX I&C Rev 0 terkendali (Lampiran C.6), isi = Bab 4; batas atas BoM PSTF 2 USD 643.092 (LOG-109)",
-    "sha256_16": "4ab29844fbcdba10"
+    "note": "Estimasi CAPEX-OPEX I&C Rev 0 terkendali (Lampiran C.6), dikompilasi ulang dari LaTeX (6 hal., Daftar Isi & persamaan; LOG-110)",
+    "sha256_16": "1d7ae9c5bcaa3ed2"
    },
    {
     "key": "est_ic_dme_rea_001_rev0_gdoc",

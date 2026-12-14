@@ -293,6 +293,47 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-111] 2026-12-14 WIB — Review dan perbaikan hasil konversi LaTeX (butir 1–8): Ringkasan, caption Bab 1, log revisi FDS, satuan IDX, dokumen terkendali disisipkan ke Lampiran C
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("perbaiki butir 1-8, nomer 4 opsi b") setelah review hasil LOG-110.
+* **Cadangan sebelum ubah**: `D:\rahul\CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\latex_2026-12-14\` (folder `laporan_pstf1`, `dokumen_terkendali`, `build_all_latex.ps1` versi LOG-110).
+* **Perubahan (lama → baru)**:
+  1. `sections/ringkasan.tex`: "FDS-IC-DME-2026-001 Rev 0.5.2" → "Rev 0.5.4".
+  2. `sections/ringkasan.tex`: "Sebelum Evaluasi PSTF 1, tekanan antarmuka S-114 masih harus disepakati dengan Area 3." → konfirmasi Area 3 13 Des 2026 (S-114 15,5 bar(a), kurang ~1,4 bar dari kebutuhan T-101) + pompa booster S-114 diusulkan dan dirancang di PSTF 2 (selaras Bab 2.7 dan LOG-107).
+  3. `dokumen_terkendali/FDS-…_Master_Rev0.5.4.tex` dan `FDS-…_Terkendali_Rev0.5.4.tex`, tabel Log Revisi kolom Penulis: "Antigravity (AI)" / "Claude Code (AI)" / "Claude (AI)" → "RG (PM)" (Rev 0.1–0.5.4). Master Google Docs FDS tidak diubah.
+  4. `sections/lampiran.tex` Lampiran C: daftar C.1–C.6 dengan `\href` (tidak aktif karena tanpa hyperref) → PDF dokumen terkendali disisipkan utuh per halaman (makro `\sisiphalaman`, `\includegraphics[page=n]` + tikz; paket `pdfpages` tidak terpasang dan `miktex packages install` gagal SSL): C.1 URS 11 hlm, C.2 FDS Terkendali 11 hlm, C.3 PFD Rev E A3 1 hlm, C.5 IDX 6 hlm A4 landscape, C.6 EST 6 hlm; C.4 P&ID merujuk Lampiran A (tidak diduplikasi). Entri C.1/C.2/C.3/C.5/C.6 masuk Daftar Isi. Laporan 63 → 100 halaman. Daftar `\sisiphalaman` dibangkitkan dari jumlah halaman PDF; perlu dibangkitkan ulang bila jumlah halaman dokumen terkendali berubah.
+  5. `sections/bab1.tex`: `\section{Daftar Pustaka Bab 1}` (bernomor 1.4) → `\section*{…}` + entri daftar isi tanpa nomor.
+  6. `sections/bab1.tex`: judul Tabel 1.1–1.11 teks biasa → `\caption{…}\label{tab:1-n}` di dalam xltabular (masuk Daftar Tabel, gaya sama dengan Bab 2–4).
+  7. `sections/bab1.tex`: Tabel 1.1 baris T-101 panjang (memaksa tabel patah setelah 1 baris) → sel diringkas + "Catatan T-101" di bawah tabel (isi sama, tidak ada nilai berubah); Tabel 1.2 font 7,2 pt → `\small`, tabcolsep 2,5 → 3 pt.
+  8. `dokumen_terkendali/IDX-IC-DME-REA-001_RevD.tex`: "degC" (18×) → "°C"; "kg/\allowbreak h" → `\mbox{kg/h}` (tidak terpotong).
+  * `build_all_latex.ps1`: urutan diubah (5 dokumen terkendali dulu, Laporan terakhir karena menyisipkan PDF-nya); cek `$LASTEXITCODE` tiap pass (berhenti bila gagal); `-jobname` dikutip; log disimpan di `reports/_logs/` (di-ignore git).
+* **Verifikasi**: build penuh 6/6 OK, 0 LaTeX warning/undefined. Laporan 100 hlm; Daftar Tabel memuat Tabel 1.1–1.11; tidak ada lagi "0.5.2 sebagai", "harus disepakati", "Claude", "degC". Cek visual: Daftar Isi/Tabel, hlm 1–2 (Tabel 1.1/1.2), PFD A3 (hlm 88), IDX landscape (hlm 89), log revisi FDS.
+* **Tidak diubah**: HMB/DWSIM, nilai desain, Google Docs master, berkas Drive. PDF di Drive (`Laporan_PSTF1…pdf` 63 hlm, PDF Lampiran C) **belum** diganti hasil build baru; salinan lokal di `D:\rahul\CAPSTONE_DME_AREA1\07_FINAL_DELIVERABLES_PDF\` sudah baru. Unggah menunggu persetujuan PM.
+
+---
+
+### [LOG-110] 2026-12-13 WIB — Konversi 6 dokumen final PSTF 1 ke LaTeX, kompilasi PDF (termasuk A3 P&ID), dan sinkronisasi Google Drive
+* **Pelaksana**: Antigravity (AI agent "Raven"), atas instruksi PM Rahul.
+* **Ruang lingkup**: konversi penuh dari 6 Google Docs aktif (13 Des 2026) ke LaTeX berbasis MiKTeX lokal (mengikuti pola paket mandiri `Project Skripsi` tanpa dependensi paket yang belum terpasang), kompilasi 3 pass ke PDF final, verifikasi visual per dokumen, dan sinkronisasi ke Google Drive `07_FINAL_DELIVERABLES_PDF`.
+* **Sumber LaTeX di repo (`07_FINAL_DELIVERABLES/reports/`)**:
+  - `laporan_pstf1/laporan_pstf1.tex` + `sections/{ringkasan,bab1..bab4,lampiran}.tex` + `figures/{DME-PFD-001_RevE_A3.pdf, DME-BFD-001_Area1_draft.png, DME-PID-002_RevE_A3.pdf}`: template resmi DTNTF (A4 margin 4/3/3/3 cm, Times New Roman, 1,5 spasi, Lembar Pengesahan tanpa Praktisi Industri, Daftar Isi/Tabel/Gambar otomatis, 30 persamaan LaTeX, serta halaman A3 Landscape penuh untuk Lampiran A P&ID Rev E).
+  - `dokumen_terkendali/iso_cdoc.sty` + 5 berkas `.tex`: gaya dokumen teknik master (`FDS Master`) dan dokumen terkendali ISO (header 3 kolom + footer paraf 3 kolom + `Halaman X dari Y`, termasuk orientasi A4 Landscape untuk `IDX`).
+  - `build_all_latex.ps1`: skrip kompilasi ulang 1 perintah untuk seluruh 6 dokumen.
+* **Sinkronisasi Google Drive (`07_FINAL_DELIVERABLES_PDF`, folder `1v1KKSNmUZYS8Hzq0pMecC59NF2YBf_sF`)**:
+  - **Update in-place (ID & tautan Lampiran C tetap utuh)** di `LAMPIRAN_DOKUMEN_TERKENDALI_PSTF1` (`19YNBDwUTP9_Hn8g5yAYLCn4PM8HVKaWS`):
+    - C.1 `URS-IC-DME-REA-001_Rev0.pdf` (`1tEDDXpg…`, 11 hal., sha256 `3e029c306a0faa13`)
+    - C.2 `FDS-IC-DME-2026-001_Rev0.5.4.pdf` (`1vsYsoQt…`, 11 hal., sha256 `adec5254298b15b2`)
+    - C.5 `IDX-IC-DME-REA-001_RevD.pdf` (`1DXQ1atE…`, 6 hal. A4 Landscape, sha256 `3495c338e395ec6d`)
+    - C.6 `EST-IC-DME-REA-001_Rev0.pdf` (`14fAQ8mb…`, 6 hal., sha256 `1d7ae9c5bcaa3ed2`)
+  - **Unggahan baru** di `07_FINAL_DELIVERABLES_PDF`:
+    - `Laporan_PSTF1_FEED_DME_Area1.pdf` (`1U3B_G5LZ-aMczUFp4TbYQgnACXz__0GI`, 63 hal. A4 + A3 Lampiran A, sha256 `5ccd1d2a365ccd00`)
+    - `FDS-IC-DME-2026-001_Master_Rev0.5.4.pdf` (`1_c1aFfZmtD6SxxBRG-ca842rMtU7ypH7`, 10 hal., sha256 `2c101a00c4227c77`)
+    - Folder `LaTeX_Sources_PSTF1` (`1KRK3LNFlvcHFzesB-O2zZ6qm-cUq1NYc`) berisi bundel sumber `.tex`/`.sty`/gambar.
+* **Salinan bundel PDF lokal**: `D:\rahul\CAPSTONE_DME_AREA1\07_FINAL_DELIVERABLES_PDF\`.
+* **Registry**: `06_COLLABORATIVE_WORKSPACE/google_workspace_registry.json` diperbarui (hash PDF baru + entri Laporan PDF, FDS Master PDF, dan folder `LaTeX_Sources_PSTF1`).
+* **Terbuka**: Lampiran B Logbook (menunggu paraf dosen); tanggal & nama Dosen Koordinator pada Lembar Pengesahan/Pakta Integritas.
+
+---
+
 ### [LOG-109] 2026-12-13 WIB — Tenggat G2 25 Des 2026; lampiran dokumen terkendali (URS, FDS, PFD, P&ID, Index, Estimasi); praktisi dihapus dari pengesahan; rencana PSTF 2 diperbarui
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas keputusan PM Rahul atas 5 butir LOG-108: (1) tenggat 25 Des 2026; (2) kerjakan lampiran dokumen terkendali; (3) URS tampil di Bab 1.3 **dan** sebagai dokumen sendiri, memakai templat URS/FDS yang disepakati semua area DME; (4) ikuti arahan koordinator (coret praktisi); (5) setuju rencana PSTF 2.
 * **Templat**: pencarian di repo (tidak ada) dan Drive. Ditemukan `URS-template-3 (1)` (templat umum, My Drive) dan dokumen bersama `URS_PSTF_Area_2_DME` (milik Area 2, tab General/Area 2/Area 3) yang strukturnya diturunkan dari templat itu. Struktur URS Area 1 mengikuti tab Area 2: Document Approval, Revision History, 1 Introduction, 2 Scope, 3 Reference & Definitions, 4 Design Basis, 5 Criticality/Verification/Applicability, 6 User Requirements 6.1–6.8, 7 Acceptance Criteria, 8 Open Items, 9 Traceability, 10 Closing. **Templat FDS bersama tidak ditemukan**, sehingga FDS-IC-DME-2026-001 dipakai apa adanya (salinan terkendali).

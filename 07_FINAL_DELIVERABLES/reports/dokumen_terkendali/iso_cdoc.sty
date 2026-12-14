@@ -1,0 +1,222 @@
+% =====================================================================
+% iso_cdoc.sty — Style Dokumen Teknik & Dokumen Terkendali ISO
+% Proyek Capstone FEED Pabrik DME Area 1 (DTNTF FT UGM)
+% Menggunakan paket MiKTeX bawaan tanpa dependensi eksternal.
+% =====================================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{iso_cdoc}[2026/12/13 ISO Controlled Engineering Document Style]
+
+\newif\ifcdoc@landscape
+\newif\ifcdoc@controlled
+\cdoc@landscapefalse
+\cdoc@controlledtrue
+
+\DeclareOption{landscape}{\cdoc@landscapetrue}
+\DeclareOption{portrait}{\cdoc@landscapefalse}
+\DeclareOption{controlled}{\cdoc@controlledtrue}
+\DeclareOption{master}{\cdoc@controlledfalse}
+\ProcessOptions\relax
+
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\RequirePackage[indonesian]{babel}
+\RequirePackage{amsmath,amssymb}
+\RequirePackage{graphicx}
+\RequirePackage[dvipsnames]{xcolor}
+\RequirePackage{array,tabularx,longtable,xltabular,multirow}
+\RequirePackage{ragged2e}
+\RequirePackage{enumitem}
+\RequirePackage{setspace}
+\RequirePackage{parskip}
+\RequirePackage{xurl}
+\RequirePackage{tikz}
+\providecommand{\phantomsection}{}
+\providecommand{\href}[2]{#2}
+
+% Warna aksen profesional
+\definecolor{cdocNavy}{HTML}{0B3F6B}
+\definecolor{cdocShade}{HTML}{E5E9F0}
+\definecolor{cdocBorder}{HTML}{334155}
+\definecolor{cdocMuted}{HTML}{475569}
+
+% Pengaturan tipografi & pencegahan overflow
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000
+\clubpenalty=10000
+\setlist{nosep, leftmargin=1.6em, itemsep=2pt, topsep=3pt}
+\renewcommand{\arraystretch}{1.22}
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{6pt}
+
+% Metadata dokumen
+\newcommand{\cdoc@firm}{Firma I\&C Area 1 (Kelompok PSTF Area 1)\\Pabrik DME Dehidrasi Metanol\\KAK-IC-DME-2026-001}
+\newcommand{\cdoc@title}{JUDUL DOKUMEN}
+\newcommand{\cdoc@docno}{DOC-001}
+\newcommand{\cdoc@rev}{0}
+\newcommand{\cdoc@date}{13 Desember 2026}
+\newcommand{\cdoc@prepared}{-}
+\newcommand{\cdoc@checked}{Rahul Ghulam Hidayatulloh (PM)}
+\newcommand{\cdoc@approved}{Dosen Pembimbing}
+
+\newcommand{\cdocTitle}[1]{\renewcommand{\cdoc@title}{#1}}
+\newcommand{\cdocDocNo}[1]{\renewcommand{\cdoc@docno}{#1}}
+\newcommand{\cdocRev}[1]{\renewcommand{\cdoc@rev}{#1}}
+\newcommand{\cdocDate}[1]{\renewcommand{\cdoc@date}{#1}}
+\newcommand{\cdocPrepared}[1]{\renewcommand{\cdoc@prepared}{#1}}
+\newcommand{\cdocChecked}[1]{\renewcommand{\cdoc@checked}{#1}}
+\newcommand{\cdocApproved}[1]{\renewcommand{\cdoc@approved}{#1}}
+
+% Geometri halaman presisi (tanpa paket geometry)
+\ifcdoc@landscape
+  \paperwidth=297mm
+  \paperheight=210mm
+  \AtBeginDocument{\pdfpagewidth=297mm\pdfpageheight=210mm}
+  \setlength{\oddsidemargin}{-10.4mm}  % margin kiri 15mm
+  \setlength{\evensidemargin}{-10.4mm}
+  \setlength{\textwidth}{267mm}        % margin kanan 15mm
+  \setlength{\topmargin}{-17.4mm}      % margin atas 8mm
+  \setlength{\headheight}{22mm}
+  \setlength{\headsep}{4mm}
+  \setlength{\footskip}{23mm}
+  \setlength{\textheight}{144mm}
+\else
+  \paperwidth=210mm
+  \paperheight=297mm
+  \AtBeginDocument{\pdfpagewidth=210mm\pdfpageheight=297mm}
+  \ifcdoc@controlled
+    \setlength{\oddsidemargin}{-7.4mm}  % margin kiri 18mm
+    \setlength{\evensidemargin}{-7.4mm}
+    \setlength{\textwidth}{174mm}       % margin kanan 18mm
+    \setlength{\topmargin}{-15.4mm}     % margin atas 10mm
+    \setlength{\headheight}{25mm}
+    \setlength{\headsep}{5mm}
+    \setlength{\footskip}{25mm}
+    \setlength{\textheight}{220mm}
+  \else
+    \setlength{\oddsidemargin}{-5.4mm}  % margin kiri 20mm
+    \setlength{\evensidemargin}{-5.4mm}
+    \setlength{\textwidth}{170mm}       % margin kanan 20mm
+    \setlength{\topmargin}{-13.4mm}     % margin atas 12mm
+    \setlength{\headheight}{12mm}
+    \setlength{\headsep}{6mm}
+    \setlength{\footskip}{12mm}
+    \setlength{\textheight}{241mm}
+  \fi
+\fi
+
+% Gaya heading bersih & terstruktur
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-12pt \@plus -2pt \@minus -2pt}%
+  {5pt \@plus 1pt}%
+  {\normalfont\large\bfseries\color{cdocNavy}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-9pt \@plus -2pt \@minus -1pt}%
+  {3pt \@plus 1pt}%
+  {\normalfont\normalsize\bfseries\color{cdocNavy}}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}%
+  {-6pt \@plus -1pt \@minus -1pt}%
+  {2pt \@plus 1pt}%
+  {\normalfont\small\bfseries\color{black}}}
+
+% Header & Footer ISO terkendali (digambar dengan TikZ tunggal tanpa nesting)
+\newcommand{\cdoc@drawHeader}{%
+  \begin{tikzpicture}[baseline=0pt]
+    \pgfmathsetmacro{\W}{\textwidth/1mm}
+    \pgfmathsetmacro{\wA}{0.315*\W}
+    \pgfmathsetmacro{\wB}{0.395*\W}
+    \pgfmathsetmacro{\Hh}{20.5}
+    \fill[cdocShade!45] (0,0) rectangle (\wA mm,\Hh mm);
+    \draw[line width=0.6pt, draw=cdocBorder] (0,0) rectangle (\W mm,\Hh mm);
+    \draw[line width=0.6pt, draw=cdocBorder] (\wA mm,0) -- (\wA mm,\Hh mm);
+    \draw[line width=0.6pt, draw=cdocBorder] (\wA mm + \wB mm,0) -- (\wA mm + \wB mm,\Hh mm);
+    \node[anchor=west, text width=\dimexpr 0.30\textwidth\relax, align=left, font=\fontsize{7.1}{9.2}\selectfont]
+      at (1.8mm, 0.5*\Hh mm) {\cdoc@firm};
+    \node[anchor=center, text width=\dimexpr 0.38\textwidth\relax, align=center, font=\fontsize{9.2}{11.2}\selectfont\bfseries\color{cdocNavy}]
+      at (\wA mm + 0.5*\wB mm, 0.5*\Hh mm) {\cdoc@title};
+    \node[anchor=west, text width=\dimexpr 0.275\textwidth\relax, align=left, font=\fontsize{7.2}{9.4}\selectfont]
+      at (\wA mm + \wB mm + 1.8mm, 0.5*\Hh mm) {%
+        \textbf{No. Dokumen:} \cdoc@docno\\
+        \textbf{Revisi:} \cdoc@rev\\
+        \textbf{Tanggal:} \cdoc@date\\
+        \textbf{Halaman:} \thepage{} dari \pageref{LastPage}};
+  \end{tikzpicture}%
+}
+
+\newcommand{\cdoc@drawFooter}{%
+  \begin{tikzpicture}[baseline=0pt]
+    \pgfmathsetmacro{\W}{\textwidth/1mm}
+    \pgfmathsetmacro{\cW}{\W/3.0}
+    \pgfmathsetmacro{\hTop}{4.8}
+    \pgfmathsetmacro{\hBot}{11.2}
+    \pgfmathsetmacro{\hTot}{\hTop+\hBot}
+    \fill[cdocShade] (0,\hBot mm) rectangle (\W mm,\hTot mm);
+    \draw[line width=0.6pt, draw=cdocBorder] (0,0) rectangle (\W mm,\hTot mm);
+    \draw[line width=0.5pt, draw=cdocBorder] (0,\hBot mm) -- (\W mm,\hBot mm);
+    \draw[line width=0.5pt, draw=cdocBorder] (\cW mm,0) -- (\cW mm,\hTot mm);
+    \draw[line width=0.5pt, draw=cdocBorder] (2*\cW mm,0) -- (2*\cW mm,\hTot mm);
+    \node[font=\fontsize{7.5}{8.5}\selectfont\bfseries] at (0.5*\cW mm, \hBot mm + 0.5*\hTop mm) {Disusun oleh};
+    \node[font=\fontsize{7.5}{8.5}\selectfont\bfseries] at (1.5*\cW mm, \hBot mm + 0.5*\hTop mm) {Diperiksa oleh};
+    \node[font=\fontsize{7.5}{8.5}\selectfont\bfseries] at (2.5*\cW mm, \hBot mm + 0.5*\hTop mm) {Disetujui oleh};
+    \node[align=center, text width=\dimexpr 0.31\textwidth\relax, font=\fontsize{7.2}{9.2}\selectfont]
+      at (0.5*\cW mm, 0.5*\hBot mm) {\cdoc@prepared\\[-1pt]{\color{cdocMuted}Paraf/Tgl: \dotfill}};
+    \node[align=center, text width=\dimexpr 0.31\textwidth\relax, font=\fontsize{7.2}{9.2}\selectfont]
+      at (1.5*\cW mm, 0.5*\hBot mm) {\cdoc@checked\\[-1pt]{\color{cdocMuted}Paraf/Tgl: \dotfill}};
+    \node[align=center, text width=\dimexpr 0.31\textwidth\relax, font=\fontsize{7.2}{9.2}\selectfont]
+      at (2.5*\cW mm, 0.5*\hBot mm) {\cdoc@approved\\[-1pt]{\color{cdocMuted}Paraf/Tgl: \dotfill}};
+    \node[anchor=north, font=\fontsize{6.5}{8}\selectfont\itshape\color{cdocMuted}]
+      at (0.5*\W mm, -0.8mm) {Dokumen terkendali. Salinan cetak tidak terkendali; versi berlaku ada di folder Google Drive proyek.};
+  \end{tikzpicture}%
+}
+
+\newcommand{\cdoc@drawMasterHeader}{%
+  \parbox{\textwidth}{%
+    \fontsize{8}{10}\selectfont\color{cdocMuted}%
+    \textbf{\color{cdocNavy}\cdoc@docno} \hfill \cdoc@title\par
+    \vspace{2pt}\color{cdocNavy}\hrule height 0.8pt
+  }%
+}
+
+\newcommand{\cdoc@drawMasterFooter}{%
+  \parbox{\textwidth}{%
+    \color{cdocBorder}\hrule height 0.4pt\vspace{3pt}%
+    \fontsize{8}{10}\selectfont\color{cdocMuted}%
+    Pabrik DME Area 1 (DTNTF FT UGM) \textbullet{} Revisi \cdoc@rev{} (\cdoc@date) \hfill Halaman \thepage{} dari \pageref{LastPage}%
+  }%
+}
+
+\def\ps@cdocpage{%
+  \ifcdoc@controlled
+    \def\@oddhead{\cdoc@drawHeader}%
+    \def\@oddfoot{\cdoc@drawFooter}%
+  \else
+    \def\@oddhead{\cdoc@drawMasterHeader}%
+    \def\@oddfoot{\cdoc@drawMasterFooter}%
+  \fi
+  \let\@evenhead\@oddhead
+  \let\@evenfoot\@oddfoot
+}
+\pagestyle{cdocpage}
+
+% Judul banner dokumen di awal halaman 1
+\newcommand{\cdocDocBanner}[2]{%
+  \begin{center}
+    \vspace*{2pt}
+    {\Large\bfseries\color{cdocNavy} #1\par}
+    \vspace{3pt}
+    {\normalsize\bfseries\color{cdocMuted} #2\par}
+    \vspace{4pt}
+    {\color{cdocNavy}\hrule height 1.2pt}
+  \end{center}
+  \vspace{4pt}
+}
+
+% Label halaman terakhir (dipanggil tepat sebelum \end{document})
+\newcommand{\cdocFinish}{\label{LastPage}}
+
+% Caption tabel untuk dokumen teknik (di luar float)
+\newcommand{\cdocTableTitle}[1]{\par\vspace{4pt}\noindent\textit{\small\textbf{#1}}\par\nopagebreak\vspace{2pt}}
+
+\endinput
