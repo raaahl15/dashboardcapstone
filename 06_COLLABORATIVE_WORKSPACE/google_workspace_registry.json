@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:40:00+07:00",
-  "updated_by": "Claude Code (Rakai), LOG-111",
+  "updated_at": "2026-12-14T11:25:00+07:00",
+  "updated_by": "Claude Code (Rakai), LOG-112",
   "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
   "drive": {
     "root": {
@@ -57,6 +57,20 @@
         "title": "10_COCKPIT_UI_DESIGN",
         "id": "1gWvDMUOcmObnI68peel3kfaPGfhrUTDb",
         "url": "https://drive.google.com/drive/folders/1gWvDMUOcmObnI68peel3kfaPGfhrUTDb"
+      },
+      {
+        "key": "project_workspace",
+        "title": "01_PROJECT_WORKSPACE (Core Guidelines & Kerja Proyek)",
+        "id": "18EJLorqfkDBKHHsp0D3rM-T4skYIAR3z",
+        "url": "https://drive.google.com/drive/folders/18EJLorqfkDBKHHsp0D3rM-T4skYIAR3z",
+        "note": "Folder besar 1: tempat 00_CORE_GUIDELINES, 03-09 folder kerja (dipindah manual oleh PM; connector tidak bisa memindah folder lama). 10_COCKPIT_UI_DESIGN sudah di dalam (LOG-112)"
+      },
+      {
+        "key": "pstf1_serahan",
+        "title": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1",
+        "id": "1Gj_akVxYnhTwDK7HrIoYwjw0r648JffN",
+        "url": "https://drive.google.com/drive/folders/1Gj_akVxYnhTwDK7HrIoYwjw0r648JffN",
+        "note": "Folder besar 2: serahan PSTF 1 untuk Google Form dosen (LOG-112); subfolder 01_LAPORAN, 02_LAMPIRAN_PDF, 03_NATIVE, 04_PENDUKUNG, 05_PRESENTASI"
       }
     ],
     "folders_pending": [],
@@ -196,36 +210,36 @@
         "url": "https://drive.google.com/drive/folders/1unblZq5of3a9lCYsKxojo6fbla2iukav",
         "folder": "07_FINAL_DELIVERABLES_PDF/PSTF1_FINAL_LaTeX_2026-12-14",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "Bundel 6 PDF final PSTF 1 hasil build LOG-111 (terkini)"
+        "note": "Kosong sejak LOG-112 (isi dipindah ke 02_PSTF1_SERAHAN_KELOMPOK1_AREA1); boleh dihapus PM"
       },
       {
         "key": "laporan_pstf1_pdf_log111",
         "title": "Laporan_PSTF1_FEED_DME_Area1.pdf",
         "id": "1T77MA8k2dnzW-jCwMSDxD-ql5QOCMbw-",
         "url": "https://drive.google.com/file/d/1T77MA8k2dnzW-jCwMSDxD-ql5QOCMbw-/view",
-        "folder": "07_FINAL_DELIVERABLES_PDF/PSTF1_FINAL_LaTeX_2026-12-14",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/01_LAPORAN",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "Laporan PSTF 1 final, 100 hlm; Lampiran C memuat utuh URS, FDS Terkendali, PFD A3, IDX, EST (LOG-111)",
+        "note": "Laporan PSTF 1 final, 100 hlm; Lampiran C memuat utuh URS, FDS Terkendali, PFD A3, IDX, EST (LOG-111); dipindah ke folder serahan (LOG-112)",
         "sha256_16": "73c75f2d9a416245"
       },
       {
         "key": "urs_rev0_pdf_log111",
-        "title": "URS-IC-DME-REA-001_Rev0.pdf",
+        "title": "C1_URS-IC-DME-REA-001_Rev0.pdf",
         "id": "1H72njwug6apXr1tNRb6mktt9jvypiZyc",
         "url": "https://drive.google.com/file/d/1H72njwug6apXr1tNRb6mktt9jvypiZyc/view",
-        "folder": "07_FINAL_DELIVERABLES_PDF/PSTF1_FINAL_LaTeX_2026-12-14",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "URS Rev 0 terkendali, 11 hlm (LOG-111)",
+        "note": "URS Rev 0 terkendali, 11 hlm (LOG-111); dipindah ke folder serahan (LOG-112)",
         "sha256_16": "9bf5288ec0c70eee"
       },
       {
         "key": "fds_rev054_terkendali_pdf_log111",
-        "title": "FDS-IC-DME-2026-001_Terkendali_Rev0.5.4.pdf",
+        "title": "C2_FDS-IC-DME-2026-001_Rev0.5.4.pdf",
         "id": "1FuTB2lIxleM_bA3OJ00-hRXuNTX4icni",
         "url": "https://drive.google.com/file/d/1FuTB2lIxleM_bA3OJ00-hRXuNTX4icni/view",
-        "folder": "07_FINAL_DELIVERABLES_PDF/PSTF1_FINAL_LaTeX_2026-12-14",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "FDS Rev 0.5.4 salinan terkendali, 11 hlm; log revisi penulis RG (PM) (LOG-111)",
+        "note": "FDS Rev 0.5.4 salinan terkendali, 11 hlm; log revisi penulis RG (PM) (LOG-111); dipindah ke folder serahan (LOG-112)",
         "sha256_16": "a827ba584c29f3ff"
       },
       {
@@ -233,29 +247,29 @@
         "title": "FDS-IC-DME-2026-001_Master_Rev0.5.4.pdf",
         "id": "1nCAhqPAT4TiKBQHigargfleK6oJDltjw",
         "url": "https://drive.google.com/file/d/1nCAhqPAT4TiKBQHigargfleK6oJDltjw/view",
-        "folder": "07_FINAL_DELIVERABLES_PDF/PSTF1_FINAL_LaTeX_2026-12-14",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/04_PENDUKUNG",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "FDS Master Rev 0.5.4, 10 hlm (LOG-111)",
+        "note": "FDS Master Rev 0.5.4, 10 hlm (LOG-111); dipindah ke folder serahan (LOG-112)",
         "sha256_16": "e0e611a5175428fb"
       },
       {
         "key": "idx_revD_pdf_log111",
-        "title": "IDX-IC-DME-REA-001_RevD.pdf",
+        "title": "C5_IDX-IC-DME-REA-001_RevD.pdf",
         "id": "1ojjH3vCphc5Lwn5425O_JzSSKNfqMr0V",
         "url": "https://drive.google.com/file/d/1ojjH3vCphc5Lwn5425O_JzSSKNfqMr0V/view",
-        "folder": "07_FINAL_DELIVERABLES_PDF/PSTF1_FINAL_LaTeX_2026-12-14",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "Instrument Index Rev D terkendali, 6 hlm A4 landscape, satuan derajat C (LOG-111)",
+        "note": "Instrument Index Rev D terkendali, 6 hlm A4 landscape, satuan derajat C (LOG-111); dipindah ke folder serahan (LOG-112)",
         "sha256_16": "3463de9474a24bbe"
       },
       {
         "key": "est_rev0_pdf_log111",
-        "title": "EST-IC-DME-REA-001_Rev0.pdf",
+        "title": "C6_EST-IC-DME-REA-001_Rev0.pdf",
         "id": "14kh2imPipauM5sk7OYx-nRvHv_5GbIkc",
         "url": "https://drive.google.com/file/d/14kh2imPipauM5sk7OYx-nRvHv_5GbIkc/view",
-        "folder": "07_FINAL_DELIVERABLES_PDF/PSTF1_FINAL_LaTeX_2026-12-14",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "Estimasi CAPEX/OPEX I&C Rev 0 terkendali, 6 hlm (LOG-111)",
+        "note": "Estimasi CAPEX/OPEX I&C Rev 0 terkendali, 6 hlm (LOG-111); dipindah ke folder serahan (LOG-112)",
         "sha256_16": "ff36cb9bbd5127db"
       },
       {
@@ -730,6 +744,114 @@
         "folder": "10_COCKPIT_UI_DESIGN",
         "group": "Desain Cockpit",
         "note": "Modal, form & state"
+      },
+      {
+        "key": "serahan_daftar_isi",
+        "title": "00_DAFTAR_ISI_SERAHAN_PSTF1 (Google Docs)",
+        "id": "1AOkV12PNfw5DAfTBaPeOpX6bpb6NaZ6l4DCIbFW0F9I",
+        "url": "https://docs.google.com/document/d/1AOkV12PNfw5DAfTBaPeOpX6bpb6NaZ6l4DCIbFW0F9I/edit",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1",
+        "group": "Serahan PSTF 1",
+        "note": "Daftar isi folder serahan (LOG-112)"
+      },
+      {
+        "key": "serahan_pfd_pdf",
+        "title": "C3_DME-PFD-001_RevE_A3.pdf",
+        "id": "1raAlI7UJaPkREDW_KhQeOLsZajE8jVFC",
+        "url": "https://drive.google.com/file/d/1raAlI7UJaPkREDW_KhQeOLsZajE8jVFC/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
+        "group": "Serahan PSTF 1",
+        "note": "Salinan PFD Rev E A3 PDF dari 03_CAD_DWG (LOG-112)"
+      },
+      {
+        "key": "serahan_pid_pdf",
+        "title": "C4_DME-PID-002_RevE_A3.pdf",
+        "id": "1u-Sn2OcFTRxIvhWiksClyMokR0RQKuJQ",
+        "url": "https://drive.google.com/file/d/1u-Sn2OcFTRxIvhWiksClyMokR0RQKuJQ/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
+        "group": "Serahan PSTF 1",
+        "note": "Salinan P&ID Rev E A3 PDF dari 03_CAD_DWG (LOG-112)"
+      },
+      {
+        "key": "serahan_pfd_dxf",
+        "title": "DME-PFD-001_RevE_A3.dxf",
+        "id": "1X-pE1SW53E3-OvkvHs4K3APLLC0850zr",
+        "url": "https://drive.google.com/file/d/1X-pE1SW53E3-OvkvHs4K3APLLC0850zr/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
+        "group": "Serahan PSTF 1",
+        "note": "Salinan DXF PFD Rev E; DWG menyusul dari AutoCAD (LOG-112)"
+      },
+      {
+        "key": "serahan_pid_dxf",
+        "title": "DME-PID-002_RevE_A3.dxf",
+        "id": "1-aj9POoLWDitotD9TJkSNJANhf9T4eUu",
+        "url": "https://drive.google.com/file/d/1-aj9POoLWDitotD9TJkSNJANhf9T4eUu/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
+        "group": "Serahan PSTF 1",
+        "note": "Salinan DXF P&ID Rev E; DWG menyusul dari AutoCAD (LOG-112)"
+      },
+      {
+        "key": "serahan_calc_xlsx",
+        "title": "C6_CALC_Bab4_Ekonomi_Area1_RevE.xlsx",
+        "id": "1vcK4XSJpptxI1Meh1aGeukOF-iXA9K03",
+        "url": "https://drive.google.com/file/d/1vcK4XSJpptxI1Meh1aGeukOF-iXA9K03/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
+        "group": "Serahan PSTF 1",
+        "note": "Salinan lembar hitung ekonomi Rev E (LOG-112)"
+      },
+      {
+        "key": "serahan_urs_docx",
+        "title": "C1_URS-IC-DME-REA-001_Rev0.docx",
+        "id": "1jJw4vs2gEvftf-t2B4m9Sd30rrIhKtv3",
+        "url": "https://drive.google.com/file/d/1jJw4vs2gEvftf-t2B4m9Sd30rrIhKtv3/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
+        "group": "Serahan PSTF 1",
+        "note": "Ekspor Word dari Google Docs URS terkendali (LOG-112)"
+      },
+      {
+        "key": "serahan_fds_docx",
+        "title": "C2_FDS-IC-DME-2026-001_Rev0.5.4.docx",
+        "id": "1wflmA36lTL2bI02QdiihXqWkxfuPoUdN",
+        "url": "https://drive.google.com/file/d/1wflmA36lTL2bI02QdiihXqWkxfuPoUdN/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
+        "group": "Serahan PSTF 1",
+        "note": "Ekspor Word dari Google Docs FDS terkendali; penulis log revisi (AI) diganti RG (PM) di salinan ini saja (LOG-112)"
+      },
+      {
+        "key": "serahan_idx_xlsx",
+        "title": "C5_Master_Instrument_Index_IO_List_RevD.xlsx",
+        "id": "14xUAjj7nnIPJBIOJgxHm8_lEDDiEUoL3",
+        "url": "https://drive.google.com/file/d/14xUAjj7nnIPJBIOJgxHm8_lEDDiEUoL3/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
+        "group": "Serahan PSTF 1",
+        "note": "Ekspor Excel dari Google Sheets Master Instrument Index (14 Des 2026) (LOG-112)"
+      },
+      {
+        "key": "serahan_dwsim",
+        "title": "DME.dwxmz",
+        "id": "17D-dWWwlDbO9vGXBkdHZsmMhaSVPyFlE",
+        "url": "https://drive.google.com/file/d/17D-dWWwlDbO9vGXBkdHZsmMhaSVPyFlE/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/04_PENDUKUNG",
+        "group": "Serahan PSTF 1",
+        "note": "Model DWSIM sumber HMB, salinan dari repo (tidak diubah), sha256 5a03365ee9fa2367 (LOG-112)"
+      },
+      {
+        "key": "serahan_bfd_png",
+        "title": "DME-BFD-001_Area1_draft.png",
+        "id": "1iKfnPZp7AFhZCRlD-RyYPrWqLi4KcNrv",
+        "url": "https://drive.google.com/file/d/1iKfnPZp7AFhZCRlD-RyYPrWqLi4KcNrv/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/04_PENDUKUNG",
+        "group": "Serahan PSTF 1",
+        "note": "Salinan BFD draf (LOG-112)"
+      },
+      {
+        "key": "serahan_latex_zip",
+        "title": "Sumber_LaTeX_PSTF1_LOG-111.zip",
+        "id": "16bxyUE_YoUzM2HLa7kMHw8GrRJpjj2CT",
+        "url": "https://drive.google.com/file/d/16bxyUE_YoUzM2HLa7kMHw8GrRJpjj2CT/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/04_PENDUKUNG",
+        "group": "Serahan PSTF 1",
+        "note": "Sumber LaTeX laporan + dokumen terkendali versi LOG-111 (LOG-112)"
       }
     ],
     "file_groups": [
@@ -739,7 +861,8 @@
       "Bimbingan",
       "Bukti Work Order",
       "Desain Cockpit",
-      "Lampiran Dokumen Terkendali"
+      "Lampiran Dokumen Terkendali",
+      "Serahan PSTF 1"
     ]
   },
   "documents": [
