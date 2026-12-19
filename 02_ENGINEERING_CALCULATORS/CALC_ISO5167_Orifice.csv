@@ -7,11 +7,11 @@ FE-101,INPUT,Densitas cairan,rho,791.72,kg/m3,"hmb_streams.json (extracted_at 20
 FE-101,INPUT,Viskositas cairan,mu,0.55065,cP,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.props_by_phase.liquid.mu",HMB
 FE-101,INPUT,Fase fluida,,liquid,-,hmb_streams.json S-102 vapor_fraction = 0,HMB
 FE-101,INPUT,Diameter dalam pipa,D,52.51,mm,"CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2""-ME-10-1002 (P&ID Rev D)",ASUMSI
-FE-101,INPUT,Beda tekanan desain pada skala penuh q_m_FS,dP,25,kPa,"FDS-IC-DME-2026-001 §1.1 (disetujui PM 13-12-26): 25 kPa pada skala penuh 11.000 kg/h, konvensi rentang DP 0-100 inH2O (0-25 kPa); beta 0,2-0,7. Dulu 25 kPa pada laju normal (LOG-102)",ASUMSI
-FE-101,INPUT,Basis dP desain,,full_scale,-,FDS-IC-DME-2026-001 §1.1 (LOG-105): dP desain dinyatakan pada batas atas range transmitter,ASUMSI
+FE-101,INPUT,Beda tekanan desain pada skala penuh q_m_FS,dP,25,kPa,"FDS-IC-DME-REA-001 §1.1 (disetujui PM 13-12-26): 25 kPa pada skala penuh 11.000 kg/h, konvensi rentang DP 0-100 inH2O (0-25 kPa); beta 0,2-0,7. Dulu 25 kPa pada laju normal (LOG-102)",ASUMSI
+FE-101,INPUT,Basis dP desain,,full_scale,-,FDS-IC-DME-REA-001 §1.1 (LOG-105): dP desain dinyatakan pada batas atas range transmitter,ASUMSI
 FE-101,INPUT,Jenis pengambilan tekanan,,flange,-,ISO 5167-2 §5.2.1 (flange taps umum di industri); konfirmasi dengan spesifikasi orifice flange,ASUMSI
-FE-101,INPUT,Faktor laju desain maksimum terhadap normal,,1.25,-,"FDS-IC-DME-2026-001 §1.1: maks. 1,25 x normal (keputusan proyek, sama dengan FV-101.yaml)",ASUMSI
-FE-101,INPUT,Faktor laju desain minimum terhadap normal,,0.5,-,"FDS-IC-DME-2026-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",ASUMSI
+FE-101,INPUT,Faktor laju desain maksimum terhadap normal,,1.25,-,"FDS-IC-DME-REA-001 §1.1: maks. 1,25 x normal (keputusan proyek, sama dengan FV-101.yaml)",ASUMSI
+FE-101,INPUT,Faktor laju desain minimum terhadap normal,,0.5,-,"FDS-IC-DME-REA-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",ASUMSI
 FE-101,INPUT,Batas atas range FT-101/FIC-101,q_m_FS,11000,kg/h,"Usulan LOG-102: angka bulat, laju normal ~75 % span dan laju maks < 100 % span (LOG-098: 14000 untuk S-103)",ASUMSI
 FE-101,HASIL,Basis dP desain,,skala penuh,-,dP 25 kPa pada 11000 kg/h (q_m_FS),ASUMSI
 FE-101,HASIL,Diameter bore orifice,d,30.8242,mm,"ISO 5167-2:2022 pers. (1), diselesaikan iteratif",ASUMSI

@@ -48,7 +48,7 @@ tags: ["Bab 4", "CAPEX", "OPEX", "I&C", "NPV", "IRR", "Sensitivitas", "WO-027"]
 
 Perubahan Rev D (P&ID Rev D disetujui PM 13 Des 2026): T-101 bejana tekan desain 17 barg (D 1,4 m × L 2,8 m, t 14 mm, ±2.000 kg; sebelumnya drum atmosferik ±1.500 kg), P-101A/B 2 unit, + PT-116, PV-116A/B, PI-108A/B, HS/YL-115A/B (I/O), LV-105 pindah ke kelompok ≤ 2" (line 2" S-103, Kv 14,8; FV-101 Kv 11,7). Payback 5,2 tahun dilaporkan sebagai informasi (RFP dan Panduan tidak menetapkan batas); naik dari 4,7 tahun pada Rev C karena P-101B dan T-101 bejana tekan 17 barg.
 
-Perubahan Rev E (basis sizing instrumen FDS-IC-DME-2026-001 §1.1, disetujui PM 13 Des 2026, LOG-105): T-101 desain 19 barg (UG-27: t = 11,4 mm + CA 3 mm → pelat 16 mm, dulu 14 mm; massa ±2.300 kg, dulu ±2.000 kg), motor P-101A/B 6,6 kW (dP pompa ±17,0 bar; DWSIM 5,65 kW / 14,5 bar). Item I&C tidak berubah (tag dan jumlah I/O sama). Payback sederhana 5,18 → 5,26 tahun (dibulatkan 5,3; terdiskonto 7,66 → 7,84 tahun), tetap dilaporkan sebagai informasi.
+Perubahan Rev E (basis sizing instrumen FDS-IC-DME-REA-001 §1.1, disetujui PM 13 Des 2026, LOG-105): T-101 desain 19 barg (UG-27: t = 11,4 mm + CA 3 mm → pelat 16 mm, dulu 14 mm; massa ±2.300 kg, dulu ±2.000 kg), motor P-101A/B 6,6 kW (dP pompa ±17,0 bar; DWSIM 5,65 kW / 14,5 bar). Item I&C tidak berubah (tag dan jumlah I/O sama). Payback sederhana 5,18 → 5,26 tahun (dibulatkan 5,3; terdiskonto 7,66 → 7,84 tahun), tetap dilaporkan sebagai informasi.
 
 Kesimpulan: **layak bersyarat**; risiko dominan adalah selisih harga DME–metanol, bukan suku bunga atau biaya I&C.
 

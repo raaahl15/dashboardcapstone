@@ -1,6 +1,6 @@
 ---
-id: "MIRROR-FDS-IC-DME-2026-001"
-title: "Mirror teks FDS-IC-DME-2026-001 (dari Google Docs)"
+id: "MIRROR-FDS-IC-DME-REA-001"
+title: "Mirror teks FDS-IC-DME-REA-001 (dari Google Docs)"
 category: "Mirror"
 standard: "ISA-5.06.01 / NAMUR NA 35"
 target_files: []
@@ -21,7 +21,7 @@ tags: ["Mirror", "FDS", "Generated"]
 
 **Proyek:** Pabrik Dimethyl Ether (DME) Berbasis Dehidrasi Metanol, Area 1
 
-**No. Dokumen:** FDS-IC-DME-2026-001
+**No. Dokumen:** FDS-IC-DME-REA-001
 
 **Standar acuan:** ISA-5.06.01 / NAMUR NA 35
 
@@ -33,7 +33,7 @@ tags: ["Mirror", "FDS", "Generated"]
 
 **Revisi: 0.5.4 (2026-12-13)**
 
-**Status isi:** **DRAF UNTUK REVIEW PM.** Isi diselaraskan dengan PFD DME-PFD-001 Rev E, Draf P&ID DME-PID-002 Rev E, dan Master Instrument Index (57 tag, LOG-105). Setpoint mengikuti HMB DWSIM (model DME.dwxmz tidak diubah). Nilai bertanda [TBD] belum boleh dikutip sebagai hasil desain. Label [TBD PSTF 2] menandai butir yang memang masuk lingkup PSTF 2 (data vendor katalis, disiplin proses, HAZOP/LOPA, atau komisioning), sedangkan [TBD sebelum G2] menandai butir yang masih harus ditutup tim sebelum Evaluasi PSTF 1. Batas alarm dan toleransi loop ditetapkan PM pada Rev 0.5.1 sebagai keputusan proyek dan diverifikasi ulang pada rasionalisasi alarm PSTF 2. Panduan Capstone (BAB III §3.1, Lampiran 3A Bab 2) mewajibkan FDS menjelaskan urutan start-up, operasi normal, dan shutdown secara sekuensial; bagian itu ada di Bab 5 sampai 7, sedangkan daftar loop dengan CV, MV, dan DV ada di Tabel 2.1.
+**Status isi:** **DRAF UNTUK REVIEW PM.** Isi diselaraskan dengan PFD PFD-IC-DME-REA-001 Rev E, Draf P&ID PID-IC-DME-REA-001 Rev E, dan Master Instrument Index (57 tag, LOG-105). Setpoint mengikuti HMB DWSIM (model DME.dwxmz tidak diubah). Nilai bertanda [TBD] belum boleh dikutip sebagai hasil desain. Label [TBD PSTF 2] menandai butir yang memang masuk lingkup PSTF 2 (data vendor katalis, disiplin proses, HAZOP/LOPA, atau komisioning), sedangkan [TBD sebelum G2] menandai butir yang masih harus ditutup tim sebelum Evaluasi PSTF 1. Batas alarm dan toleransi loop ditetapkan PM pada Rev 0.5.1 sebagai keputusan proyek dan diverifikasi ulang pada rasionalisasi alarm PSTF 2. Panduan Capstone (BAB III §3.1, Lampiran 3A Bab 2) mewajibkan FDS menjelaskan urutan start-up, operasi normal, dan shutdown secara sekuensial; bagian itu ada di Bab 5 sampai 7, sedangkan daftar loop dengan CV, MV, dan DV ada di Tabel 2.1.
 
 ## 1. Ruang Lingkup & Rujukan
 
@@ -41,7 +41,7 @@ tags: ["Mirror", "FDS", "Generated"]
 
 **Sinyal dan aliran antarmuka.** Ke Area 2: S-107 (89 °C, 10,4 bar(a)) setelah katup tekanan balik PV-103. Dari Area 3: S-114 (2.234,7 kg/jam, 25,3 °C) yang harus tiba pada tekanan minimal sekitar 16,9 bar(a) agar dapat masuk T-101 (Bab 1.1). Firma Area 3 mengonfirmasi tekanan kirim 15,5 bar(a) (13 Des 2026), sehingga diusulkan pompa booster daur ulang pada S-114 (Bab 4). Utilitas: minyak panas 300/200 °C untuk E-101, air umpan ketel dan kukus 21 bar(a) untuk R-101, air pendingin 30/40 °C untuk E-102, N2 untuk blanket T-101, serta flare untuk PSV-101, PSV-102, dan PV-116B.
 
-**Dokumen rujukan:** RFP KAK-IC-DME-2026-001; Laporan PSTF 1 Bab 1 (URS-011 sampai URS-054 dan Tabel 1.10 TBD); PFD DME-PFD-001 Rev E; Draf P&ID DME-PID-002 Rev E; Master Instrument Index & IO List (Google Sheets, 57 tag); HMB DWSIM DME.dwxmz; ANSI/ISA-5.06.01, ISA-5.1, ISA-18.2, ISA-101.01, dan IEC 61511.
+**Dokumen rujukan:** RFP KAK-IC-DME-2026-001; Laporan PSTF 1 Bab 1 (URS-011 sampai URS-054 dan Tabel 1.10 TBD); PFD PFD-IC-DME-REA-001 Rev E; Draf P&ID PID-IC-DME-REA-001 Rev E; Master Instrument Index & IO List (Google Sheets, 57 tag); HMB DWSIM DME.dwxmz; ANSI/ISA-5.06.01, ISA-5.1, ISA-18.2, ISA-101.01, dan IEC 61511.
 
 **Singkatan:** AUTO/MAN/CAS = mode otomatis/manual/kaskade; BFW = air umpan ketel; CV = variabel terkendali; MV = variabel termanipulasi; DV = variabel gangguan; FC/FO = fail-closed/fail-open; HMB = neraca massa dan energi; OSBL = di luar batas unit; SP = setpoint; SIS = sistem instrumentasi keselamatan; TBD = belum ditetapkan.
 
@@ -234,11 +234,11 @@ Logika SIS, matriks Cause & Effect, dan alarm trip dirinci pada PSTF 2 (HAZOP da
 | 0.1 | 2026-11-02 | Antigravity (AI) | Draf awal. |
 | 0.2 | 2026-11-03 | Claude Code (AI) | Status Draft dan catatan inkonsistensi (LOG-004). |
 | 0.3 | 2026-11-03 | Claude Code (AI) | Dipindah dari repo ke Google Docs sebagai master; ditambah kerangka Bab 1 dan Bab 5 sampai 7 (LOG-010). |
-| 0.4 | 2026-11-04 | Claude Code (AI) | Tag Bab 2-3 diselaraskan dengan Draf P&ID DME-PID-002 Rev B dan Master Instrument Index: FCV-101 jadi FV-101, TSHH-101 jadi TSHH-102 (TE-102A/B/C 2oo3), ESDV-101 jadi XV-102/XY-102/XA-102; setpoint trip 320 °C diganti TBD (HAZOP/LOPA); Bab 4 diubah menjadi deskripsi antarmuka Area 2 (LOG-036). Perlu review PIC (AL). |
+| 0.4 | 2026-11-04 | Claude Code (AI) | Tag Bab 2-3 diselaraskan dengan Draf P&ID PID-IC-DME-REA-001 Rev B dan Master Instrument Index: FCV-101 jadi FV-101, TSHH-101 jadi TSHH-102 (TE-102A/B/C 2oo3), ESDV-101 jadi XV-102/XY-102/XA-102; setpoint trip 320 °C diganti TBD (HAZOP/LOPA); Bab 4 diubah menjadi deskripsi antarmuka Area 2 (LOG-036). Perlu review PIC (AL). |
 | 0.4.1 | 2026-11-26 | Claude Code (AI) | Bab 6.2: batas suhu bed R-101 TAL/TAH/TAHH-101 = 250/360/400 °C dari WO-031 (Ihsan), diterima dosen pada Bimbingan 8 (19 Nov 2026). Batas lain tetap [TBD] (LOG-086). Perubahan Bab 5–7 oleh AL (WO-024) dicatat PIC pada Rev 0.5. |
 | 0.4.2 | 2026-12-13 | Claude (AI) | Bab 1.1 Basis Sizing Instrumen ditambahkan (faktor laju, basis dP orifice dan katup, Kv FV-101/LV-105, aturan rentang transmitter) dengan nilai lama dan baru. T-101: desain dan set PSV-102 19 barg, operasi sekitar 16,7 bar(a); Bab 5 langkah 2 diubah dari 15,5 ke 16,7 bar(a). Disetujui PM. |
 | 0.5 | 2026-12-13 | Claude (AI) | Rev 0.5 untuk review PM, diselaraskan dengan PFD/P&ID Rev E dan Master Instrument Index 57 tag (LOG-105). Bab 1: batas sistem, antarmuka, rujukan, dan singkatan diisi. Bab 2: TIC-104 dipisah dari TIC-101 dan ditambah Tabel 2.1 daftar loop (CV, MV, DV). Bab 3 dan 7: pompa menjadi P-101A/B. Bab 4: ditambah antarmuka Area 3 (S-114). Bab 5: start-up diperbarui (XV-102 dibuka sebelum LV-105 mengalir, PIC-111 dan LIC-113, laju minimum 0,5 × normal). Bab 6: ditambah PIC-116, PIC-111, LIC-113, alarm PAH-106, PDAH-112, LAL-113, serta gangguan pompa, tekanan T-101, air ketel, dan fouling. Bab 7.3: ditambah posisi aman TV-104, PV-103, PV-111, LV-113, PV-116A/B. Bab 8: status Rev 0.5 dan daftar hal terbuka. Isi Bab 5 sampai 7 dari AL (WO-024) dipertahankan dan diperbarui. Perlu review PM. |
 | 0.5.1 | 2026-12-13 | Claude (AI) | Batas alarm dan toleransi yang semula TBD ditetapkan (keputusan PM): Tabel 6.1 toleransi TIC-104 ±2,0 °C, LIC-105 ±10 %, PIC-116 ±0,5 bar, PIC-111 ±0,3 bar, LIC-113 ±5 %; Bab 6.2 TAL/TAH-104 240/260 °C, LAL/LAH-105 25/75 %, alarm H PT-103 15,5 bar(a) (syarat set PSV-101 TBD-01), PAH-106 17,5 bar(a), LAL-113 30 %, beserta dasarnya. Bab 5: permissive LAL-105/LAL-113, langkah kenaikan laju 10 % laju normal, kriteria stabilisasi 3 × konstanta waktu termal (angka menunggu TBD-05). Bab 8 butir 6: status Rev 0.5.1 dan sisa hal terbuka. Instrument Index kolom SETPOINT_ALARM disamakan. |
 | 0.5.2 | 2026-12-13 | Claude (AI) | Penandaan TBD dipisah menjadi [TBD sebelum G2] dan [TBD PSTF 2], selaras dengan Laporan PSTF 1 Bab 2; status di Bab 8 butir 7. Tidak ada nilai desain yang berubah. |
 | 0.5.3 | 2026-12-13 | Claude (AI) | Bab 5 langkah 7: durasi stabilisasi start-up (TBD-05) diisi perkiraan awal sekitar 95 menit (3 × τth, τth ≈ 31 menit; unggun ±32,5 m³, ±28,6 t katalis; Laporan PSTF 1 subbab 1.2.5), ditandai asumsi yang dikonfirmasi vendor katalis di PSTF 2. Bab 8 butir 8 ditambahkan. Nilai desain lain tidak berubah. |
-| 0.5.4 | 2026-12-13 | Claude (AI) | Konfirmasi Area 3 dicatat di Bab 1, 1.1 dan 4: S-114 dikirim pada 1.550 kPa (15,5 bar(a)), 25,3 °C, 2.234,73 kg/jam, sama dengan HMB, kurang sekitar 1,4 bar dari kebutuhan T-101 (16,9 bar(a)). Keputusan PM: pompa booster daur ulang pada S-114 diusulkan dan dirancang di PSTF 2. Butir [TBD sebelum G2] habis (Bab 8 butir 8). Nilai desain lain tidak berubah. |
+| 0.5.4 | 2026-12-13 | Claude (AI) | Konfirmasi Area 3 dicatat di Bab 1, 1.1 dan 4: S-114 dikirim pada 1.550 kPa (15,5 bar(a)), 25,3 °C, 2.234,73 kg/jam, sama dengan HMB, kurang sekitar 1,4 bar dari kebutuhan T-101 (16,9 bar(a)). Keputusan PM: pompa booster daur ulang pada S-114 diusulkan dan dirancang di PSTF 2. Butir [TBD sebelum G2] habis (Bab 8 butir 8). Nilai desain lain tidak berubah. Editorial 19-12-2026 (LOG-117): nomor dokumen diganti dari FDS-IC-DME-2026-001 menjadi FDS-IC-DME-REA-001 dan rujukan gambar menjadi PFD-IC-DME-REA-001 dan PID-IC-DME-REA-001 sesuai aturan penomoran PRO-IC-DME-GEN-001; isi teknis tidak berubah. |

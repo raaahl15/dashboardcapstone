@@ -29,10 +29,10 @@ tags: ["Control Valve", "Cv", "Area-100", "Instrumentation"]
 > - Angka LOG-098 untuk FV-101 di S-103 (Kv 11,87/14,84) kini menjadi angka LV-105.
 > - Faktor laju maksimum tetap 1,25.
 >
-> 🔁 **LOG-105 (2026-12-13, basis sizing disetujui PM, FDS-IC-DME-2026-001 §1.1):** faktor laju 1,25 / 0,5 (maks./min.); ΔP katup normal 1,0 bar, ΔP maks./min. dari hidraulik jalur (FV-101 0,87/1,18 bar; LV-105 0,42/1,78 bar); P1 LV-105 = 16,73 bar(a) (T-101, SP PIC-116). Kv FV-101 9,36/11,70 → **9,36/12,57/4,30**; LV-105 11,87/14,84 → **11,87/22,93/4,45** (normal/maks./min.).
+> 🔁 **LOG-105 (2026-12-13, basis sizing disetujui PM, FDS-IC-DME-REA-001 §1.1):** faktor laju 1,25 / 0,5 (maks./min.); ΔP katup normal 1,0 bar, ΔP maks./min. dari hidraulik jalur (FV-101 0,87/1,18 bar; LV-105 0,42/1,78 bar); P1 LV-105 = 16,73 bar(a) (T-101, SP PIC-116). Kv FV-101 9,36/11,70 → **9,36/12,57/4,30**; LV-105 11,87/14,84 → **11,87/22,93/4,45** (normal/maks./min.).
 
 ## 1. Cakupan
-Menghitung $K_v$/$C_v$ pada laju normal, maksimum, dan minimum (sejak LOG-105), serta memeriksa choked flow, laminar, dan flashing untuk katup kendali cair **Area 1**: **FV-101** (umpan metanol segar, discharge P-101A/B, S-102; dulu bertag FCV-101, diganti mengikuti P&ID DME-PID-002, LOG-036). **LV-105** (level T-101, di S-103 sejak LOG-102) juga dihitung. Tag Area 2/3 di CSV lama (PCV-201, LCV-202) bukan lingkup firma Area 1 dan sudah dikeluarkan. TCV-102 (steam pemanas) belum dihitung karena utilitas steam belum ada di model DWSIM. Pemilihan ukuran bodi, trim, dan fail action tetap dari katalog vendor.
+Menghitung $K_v$/$C_v$ pada laju normal, maksimum, dan minimum (sejak LOG-105), serta memeriksa choked flow, laminar, dan flashing untuk katup kendali cair **Area 1**: **FV-101** (umpan metanol segar, discharge P-101A/B, S-102; dulu bertag FCV-101, diganti mengikuti P&ID PID-IC-DME-REA-001, LOG-036). **LV-105** (level T-101, di S-103 sejak LOG-102) juga dihitung. Tag Area 2/3 di CSV lama (PCV-201, LCV-202) bukan lingkup firma Area 1 dan sudah dikeluarkan. TCV-102 (steam pemanas) belum dihitung karena utilitas steam belum ada di model DWSIM. Pemilihan ukuran bodi, trim, dan fail action tetap dari katalog vendor.
 
 ## 2. Standar Acuan
 - **ISA-75.01.01 / IEC 60534-2-1** — persamaan aliran untuk sizing control valve.

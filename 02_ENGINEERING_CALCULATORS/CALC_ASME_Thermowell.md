@@ -28,7 +28,7 @@ tags: ["Temperature", "Thermowell", "Vibration", "Area-100"]
 ## 1. Cakupan
 Memverifikasi thermowell terhadap: (1) **batas frekuensi** akibat *vortex shedding* (§6-8.2/§6-8.3) dan **pita operasi** §6-8.4, (2) **tegangan tunak** von Mises di titik tumpu, (3) **tegangan dinamis** terhadap batas fatik, (4) **rating tekanan eksternal**, dan (5) **batas dimensi** Tabel 4-1-1/4-2-1, sesuai ASME PTC 19.3 TW-2016 Section 4 dan 6–7.
 
-Yang dihitung: **TW-104**, thermowell untuk **TT-104** (suhu keluaran E-101, aliran S-104, line 6"-P-104 di Draf P&ID DME-PID-002). TW-103 (S-105) dihapus pada LOG-036 karena P&ID tidak punya elemen suhu di S-105.
+Yang dihitung: **TW-104**, thermowell untuk **TT-104** (suhu keluaran E-101, aliran S-104, line 6"-P-104 di Draf P&ID PID-IC-DME-REA-001). TW-103 (S-105) dihapus pada LOG-036 karena P&ID tidak punya elemen suhu di S-105.
 
 Tidak dihitung, dengan alasan:
 - **TE-101, TE-102A/B/C** (di dalam bed katalis R-101): standar memodelkan thermowell dalam aliran bebas tegak lurus di pipa, bukan di dalam unggun katalis. Rancangan mengikuti data vendor reaktor.

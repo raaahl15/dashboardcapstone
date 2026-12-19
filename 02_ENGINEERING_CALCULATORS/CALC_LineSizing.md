@@ -31,7 +31,7 @@ tags: ["Piping", "Line Sizing", "Area-100", "Hydraulics"]
 > ⚠️ **Status data: ASUMSI.** Data proses dari HMB, dimensi pipa dari ASME B36.10M, tetapi batas kecepatan isap, batas ΔP, dan pilihan Sch 40 adalah aturan praktis usulan agent. Konfirmasi JN (line list, kelas pipa A1A) sebelum dikutip.
 
 ## 1. Cakupan
-Menentukan ukuran nominal pipa (NPS) setiap line proses Area 1 dari HMB DWSIM, sebagai dasar nomor line di P&ID `DME-PID-002` dan input kalkulator instrumen (orifice FE-101, control valve FV-101, thermowell TW-104). Ukuran terpilih = **NPS terkecil yang lolos semua kriteria**. Ukuran tidak lazim (1-1/4", 2-1/2", 3-1/2", 5") dilewati.
+Menentukan ukuran nominal pipa (NPS) setiap line proses Area 1 dari HMB DWSIM, sebagai dasar nomor line di P&ID `PID-IC-DME-REA-001` dan input kalkulator instrumen (orifice FE-101, control valve FV-101, thermowell TW-104). Ukuran terpilih = **NPS terkecil yang lolos semua kriteria**. Ukuran tidak lazim (1-1/4", 2-1/2", 3-1/2", 5") dilewati.
 
 Tidak dicakup: NPSH pompa (perlu tata letak & elevasi), panjang ekuivalen nyata (fitting), rating kelas pipa/tebal minimum B31.3, dan surge.
 
@@ -60,7 +60,7 @@ Dua fase (S-107) memakai **model homogen**: $\rho_m$ dari HMB, kualitas massa $x
 | S-107 | P-107 | dua fase (x = 0,096) | **3"** | 4,63 | 0,330 | 3" | V_e = 10,6 m/s |
 | S-114 | – (belum bernomor) | cair | **1-1/2"** | 0,60 | 0,088 | – | 1" ditolak (ΔP) |
 
-Ukuran ini sudah diterapkan ke nomor line Draf P&ID **DME-PID-002 Rev B** (P-102/P-103 → 2", P-104/P-105 → 6").
+Ukuran ini sudah diterapkan ke nomor line Draf P&ID **PID-IC-DME-REA-001 Rev B** (P-102/P-103 → 2", P-104/P-105 → 6").
 
 ## 5. Verifikasi (tools/calc/test_verification.py)
 | Uji | Hasil |

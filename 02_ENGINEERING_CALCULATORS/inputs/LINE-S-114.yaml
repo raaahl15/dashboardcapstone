@@ -1,4 +1,4 @@
-# Line sizing S-114 (recycle masuk battery limit; belum bernomor line di DME-PID-002), LOG-036.
+# Line sizing S-114 (recycle masuk battery limit; belum bernomor line di PID-IC-DME-REA-001), LOG-036.
 tag: S-114
 calculator: line_sizing
 description: "Recycle metanol dari Area 3 masuk battery limit Area 1 (cair 25 °C, 15,5 bar)"

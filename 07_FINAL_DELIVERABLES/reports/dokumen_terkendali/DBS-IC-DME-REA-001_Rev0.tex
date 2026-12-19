@@ -1,7 +1,7 @@
 % =====================================================================
 % DBS-IC-DME-REA-001 (0) — I&C DESIGN BASIS SEKSI REAKTOR (AREA 1)
 % Disusun 19 Desember 2026 (LOG-115) dari URS-IC-DME-REA-001 Rev 0,
-% FDS-IC-DME-2026-001 Rev 0.5.4, IDX-IC-DME-REA-001 Rev D, dan
+% FDS-IC-DME-REA-001 Rev 0.5.4, IDX-IC-DME-REA-001 Rev D, dan
 % EST-IC-DME-REA-001 Rev 0. Tidak ada nilai desain baru.
 % =====================================================================
 \documentclass[10pt, a4paper]{article}
@@ -42,8 +42,8 @@
 Nomor dokumen & DBS-IC-DME-REA-001 \\ \hline
 Versi / status & Rev 0 / Diterbitkan untuk Evaluasi PSTF 1 \\ \hline
 Dasar & RFP KAK-IC-DME-2026-001 Tabel 3 No. 3 (I\&C Design Basis, Control Narrative \& Philosophy) \\ \hline
-Sumber isi & URS-IC-DME-REA-001 Rev 0; FDS-IC-DME-2026-001 Rev 0.5.4 (\S1, \S1.1, \S6.2, \S7.3); IDX-IC-DME-REA-001 Rev D; EST-IC-DME-REA-001 Rev 0 \\ \hline
-Pasangan & Control narrative dan filosofi operasi ada di FDS-IC-DME-2026-001 (Lampiran A.2). Dokumen ini memuat dasar desain yang dipakai FDS, P\&ID, Instrument Index, dan estimasi biaya. \\ \hline
+Sumber isi & URS-IC-DME-REA-001 Rev 0; FDS-IC-DME-REA-001 Rev 0.5.4 (\S1, \S1.1, \S6.2, \S7.3); IDX-IC-DME-REA-001 Rev D; EST-IC-DME-REA-001 Rev 0 \\ \hline
+Pasangan & Control narrative dan filosofi operasi ada di FDS-IC-DME-REA-001 (Lampiran A.2). Dokumen ini memuat dasar desain yang dipakai FDS, P\&ID, Instrument Index, dan estimasi biaya. \\ \hline
 \end{xltabular}
 \tabelselesai
 
@@ -101,8 +101,8 @@ Lingkup mencakup umpan metanol segar S-101 dari tangki OSBL sampai efluen S-107 
 \multicolumn{2}{|l|}{\textbf{Dokumen proyek}} \\ \hline
 RFP KAK-IC-DME-2026-001 & Lingkup, persyaratan proses dan I\&C, serahan \\ \hline
 URS-IC-DME-REA-001 Rev 0 (A.1) & Persyaratan pengguna URS-011 sampai URS-054 \\ \hline
-FDS-IC-DME-2026-001 Rev 0.5.4 (A.2) & Control narrative, setpoint, batas alarm, posisi aman, basis sizing (\S1.1) \\ \hline
-DME-PFD-001 Rev E (A.3), DME-PID-002 Rev E (A.4) & Konfigurasi proses, nomor jalur, tag instrumen \\ \hline
+FDS-IC-DME-REA-001 Rev 0.5.4 (A.2) & Control narrative, setpoint, batas alarm, posisi aman, basis sizing (\S1.1) \\ \hline
+PFD-IC-DME-REA-001 Rev E (A.3), PID-IC-DME-REA-001 Rev E (A.4) & Konfigurasi proses, nomor jalur, tag instrumen \\ \hline
 IDX-IC-DME-REA-001 Rev D (A.5) & 57 tag, jenis I/\allowbreak{}O, rentang \\ \hline
 EST-IC-DME-REA-001 Rev 0 (A.6) & Jumlah I/\allowbreak{}O, cadangan, biaya sistem kendali \\ \hline
 HMB DWSIM (DME.dwxmz) & Kondisi aliran normal (model referensi RFP, tidak diubah) \\ \hline
@@ -126,7 +126,7 @@ IEC 60079; IEC 60529 & Area berbahaya; proteksi selungkup \\ \hline
   \item \textbf{Satuan:} laju massa kg/\allowbreak{}jam; tekanan bar(a) atau barg (selalu disebut), kPa untuk beda tekanan; suhu $^\circ$C; level dalam \% rentang transmitter; koefisien katup Kv (m$^3$/\allowbreak{}jam pada 1 bar).
   \item \textbf{Tag instrumen:} ANSI/\allowbreak{}ISA-5.1, nomor loop seri 1xx untuk area 100 (Area 1). Tag peralatan mengikuti tag pabrik pada RFP \S4 (R-101, E-101, P-101, dan seterusnya).
   \item \textbf{Nomor jalur pipa:} format enam segmen, contoh 6"-ME-10-1004-A3A-IH (ukuran, fluida, area, nomor urut, kelas pipa, isolasi).
-  \item \textbf{Nomor dokumen:} jenis-disiplin-proyek-area-nomor, misalnya URS-IC-DME-REA-001; gambar memakai DME-PFD-001 dan DME-PID-002.
+  \item \textbf{Nomor dokumen:} jenis-disiplin-proyek-area-nomor, misalnya URS-IC-DME-REA-001; gambar memakai PFD-IC-DME-REA-001 dan PID-IC-DME-REA-001.
   \item \textbf{Butir terbuka:} [TBD PSTF 2] menandai nilai yang ditetapkan pada tahap DED dan belum boleh dikutip sebagai hasil desain.
 \end{itemize}
 

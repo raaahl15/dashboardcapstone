@@ -2,7 +2,7 @@
 # Nilai bersumber HMB diambil otomatis; nilai lain WAJIB punya sumber + status (Blueprint §1.3).
 # LOG-102 (PM 13-12-26, opsi B): basis kembali ke S-102 (umpan segar, discharge P-101A/B sebelum T-101; RFP 2.1
 # "FC pada pompa umpan PUMP-01"; DWSIM hanya menetapkan S-01 261,65 kmol/h). Sebelumnya S-103 (LOG-098, PFD Rev C).
-# LOG-105 (PM 13-12-26, FDS-IC-DME-2026-001 §1.1): dP 25 kPa pada skala penuh 11.000 kg/h (dulu pada laju normal), faktor min. 0,5.
+# LOG-105 (PM 13-12-26, FDS-IC-DME-REA-001 §1.1): dP 25 kPa pada skala penuh 11.000 kg/h (dulu pada laju normal), faktor min. 0,5.
 tag: FE-101
 calculator: orifice
 description: Orifice plate FE-101 untuk FT-101/FIC-101, umpan metanol segar cair di discharge P-101A/B sebelum T-101 (line 2"-ME-10-1002-A1A-NI, S-102)
@@ -18,19 +18,19 @@ inputs:
           source: "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev D)",
           status: ASUMSI}
   dP:    {value: 25.0, unit: kPa, symbol: dP, label: Beda tekanan desain pada skala penuh q_m_FS,
-          source: "FDS-IC-DME-2026-001 §1.1 (disetujui PM 13-12-26): 25 kPa pada skala penuh 11.000 kg/h, konvensi rentang DP 0-100 inH2O (0-25 kPa); beta 0,2-0,7. Dulu 25 kPa pada laju normal (LOG-102)",
+          source: "FDS-IC-DME-REA-001 §1.1 (disetujui PM 13-12-26): 25 kPa pada skala penuh 11.000 kg/h, konvensi rentang DP 0-100 inH2O (0-25 kPa); beta 0,2-0,7. Dulu 25 kPa pada laju normal (LOG-102)",
           status: ASUMSI}
   dP_basis: {value: full_scale, unit: "-", label: Basis dP desain,
-          source: "FDS-IC-DME-2026-001 §1.1 (LOG-105): dP desain dinyatakan pada batas atas range transmitter",
+          source: "FDS-IC-DME-REA-001 §1.1 (LOG-105): dP desain dinyatakan pada batas atas range transmitter",
           status: ASUMSI}
   taps:  {value: flange, unit: "-", label: Jenis pengambilan tekanan,
           source: "ISO 5167-2 §5.2.1 (flange taps umum di industri); konfirmasi dengan spesifikasi orifice flange",
           status: ASUMSI}
   flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju desain maksimum terhadap normal,
-          source: "FDS-IC-DME-2026-001 §1.1: maks. 1,25 x normal (keputusan proyek, sama dengan FV-101.yaml)",
+          source: "FDS-IC-DME-REA-001 §1.1: maks. 1,25 x normal (keputusan proyek, sama dengan FV-101.yaml)",
           status: ASUMSI}
   flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju desain minimum terhadap normal,
-          source: "FDS-IC-DME-2026-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
+          source: "FDS-IC-DME-REA-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
           status: ASUMSI}
   q_m_range: {value: 11000.0, unit: kg/h, symbol: q_m_FS, label: Batas atas range FT-101/FIC-101,
           source: "Usulan LOG-102: angka bulat, laju normal ~75 % span dan laju maks < 100 % span (LOG-098: 14000 untuk S-103)",

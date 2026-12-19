@@ -13,7 +13,7 @@ reviewer: "Rahul Ghulam Hidayatulloh"
 status: "WIP"
 review_evidence: ""
 google_ref: "https://drive.google.com/drive/folders/1aV2msrsmDPdYxKelZ3UlncmAsO6kmKod"
-last_updated: "2026-12-13"
+last_updated: "2026-12-19"
 tags: ["Google Workspace", "Registry", "Drive", "Sheets", "Docs"]
 ---
 
@@ -31,12 +31,14 @@ Daftar ID dan URL folder Drive serta dokumen Google (Sheets/Docs) proyek. File i
 | Key | Jenis | Judul | Folder target | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | `instrument_index` | Sheets | Master Instrument Index & IO List DME Area 1 | `04_INSTRUMENT_INDEX_SHEETS` | Draft, data PLACEHOLDER |
-| `fds` | Docs | FDS-IC-DME-2026-001 | `06_LIVING_REPORTS_GDOCS` | Draft, isi PLACEHOLDER |
+| `fds` | Docs | FDS-IC-DME-REA-001 (dulu FDS-IC-DME-2026-001) | `06_LIVING_REPORTS_GDOCS` | Draft, isi PLACEHOLDER |
 | `laporan_pstf1` | Docs | Laporan PSTF 1 FEED (Draf) | `06_LIVING_REPORTS_GDOCS` | Draft, kerangka |
 
 Ketiga dokumen sudah berada di folder targetnya (dipindah Antigravity, LOG-011). Seluruh 7 folder Blueprint §3.3 tercatat di `drive.folders`; `folders_pending` kosong.
 
 **Gambar teknik (LOG-106, 2026-12-13):** revisi terkini PFD DME-PFD-001 dan Draf P&ID DME-PID-002 adalah **Rev E** (PDF, DXF dan PNG review 300 dpi di `03_CAD_DWG`). Rev A/B/C/D tetap tercatat sebagai `archived: true` dan tidak dihapus. Batas alarm TT-101 di catatan WO-031 = 240/360/400 °C (L 240 disetujui dosen PSTF 1 13 Des 2026, LOG-099).
+
+**Nomor diseragamkan (LOG-117, 2026-12-19):** sesuai aturan PRO-IC-DME-GEN-001 (pola JENIS-IC-DME-SEKSI-NNN, Google Docs + PDF di `00_CORE_GUIDELINES`), DME-PFD-001 menjadi PFD-IC-DME-REA-001, DME-PID-002 menjadi PID-IC-DME-REA-001, DME-BFD-001 menjadi BFD-IC-DME-REA-001, FDS-IC-DME-2026-001 menjadi FDS-IC-DME-REA-001, INST-IDX-DME-001 menjadi IDX-IC-DME-REA-001. Gambar tetap Rev E (nomor lama di tabel REFERENCE DWG sebagai FORMER DWG NO.). Berkas lama diberi akhiran `_preLOG117` dan dipindah ke `99_ARSIP` (entri `archived: true`); entri pengganti berakhiran `_log117`.
 
 **Rev E disetujui PM (LOG-107, 2026-12-13):** PNG review PFD/P&ID Rev E, BFD draf dan salinan logo UGM (`logoUGM_laporan_PSTF1.png`, folder `06_LIVING_REPORTS_GDOCS`) dibagikan "siapa saja dengan tautan" (pembaca) atas izin PM, karena Google Docs hanya bisa menyisipkan gambar dari URL publik. Keempat gambar sudah tertanam di Laporan PSTF 1 (sampul, Gambar 3.1, 3.2, A.1). FDS master naik ke Rev 0.5.4 (konfirmasi Area 3 untuk S-114).
 

@@ -7,7 +7,7 @@ target_files:
   - "tag_validation_report.json"
 generated_by: "tools/validate_tags.py (npm run validate:tags)"
 source_data:
-  - "Master_Instrument_Index_DME.csv, ../tag_map.csv (FINAL), Cause_and_Effect_Matrix_ESD.csv, Master_Alarm_Database_ISA182.csv, mirrors/FDS-IC-DME-2026-001.md"
+  - "Master_Instrument_Index_DME.csv, ../tag_map.csv (FINAL), Cause_and_Effect_Matrix_ESD.csv, Master_Alarm_Database_ISA182.csv, mirrors/FDS-IC-DME-REA-001.md"
   - "Draf P&ID DME-PID-002_Draft_PID_Area1_RevB.dxf (sha256 92135c824e85225c), 2026-11-04 (LOG-036); Rev A: DME-PID-002_Draft_PID_Area1.dxf (sha256 5eaa85cdc0103348)"
 author: "Jonathan Pangihutan Michael Siahaan (PIC tag); validator oleh Claude Code (AI)"
 reviewer: "Ihsaan Zauhair Tsaqif Prawira"
@@ -93,5 +93,5 @@ Pembanding: Rev A diperiksa ulang dengan index dan validator baru → 8 ERROR (`
 | Rev | Tanggal | Penulis | Deskripsi |
 | :--- | :--- | :--- | :--- |
 | 0.1 | 2026-11-03 | Claude Code (AI) | Validator + laporan pertama lintas dokumen (LOG-021). |
-| 0.2 | 2026-11-04 | Claude Code (AI) | Dijalankan pada Draf P&ID asli `DME-PID-002` (56 ERROR, 40 WARNING); laporan mencatat nama file + sha256, bukan path absolut (LOG-034). |
+| 0.2 | 2026-11-04 | Claude Code (AI) | Dijalankan pada Draf P&ID asli `PID-IC-DME-REA-001` (56 ERROR, 40 WARNING); laporan mencatat nama file + sha256, bukan path absolut (LOG-034). |
 | 0.3 | 2026-11-04 | Claude Code (AI) | Draf P&ID Rev B + index dari gambar → 0 ERROR, 1 WARNING; validator: gelembung dua teks, singkatan A/B/C, item perpipaan (LOG-036). |

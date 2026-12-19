@@ -1,4 +1,4 @@
-# Line sizing S-105 (line P-105 di DME-PID-002), LOG-036.
+# Line sizing S-105 (line P-105 di PID-IC-DME-REA-001), LOG-036.
 tag: S-105
 calculator: line_sizing
 description: "Line P-105: efluen uap R-101 ke E-102 (uap 250 °C, 14,7 bar)"

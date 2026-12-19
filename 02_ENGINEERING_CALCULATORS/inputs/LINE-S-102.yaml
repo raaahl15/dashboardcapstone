@@ -1,4 +1,4 @@
-# Line sizing S-102 (line P-102 di DME-PID-002), LOG-036.
+# Line sizing S-102 (line P-102 di PID-IC-DME-REA-001), LOG-036.
 tag: S-102
 calculator: line_sizing
 description: "Line P-102: discharge P-101 (cair 25 °C, 15,5 bar)"

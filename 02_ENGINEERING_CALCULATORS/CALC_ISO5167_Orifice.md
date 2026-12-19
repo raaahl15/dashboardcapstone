@@ -31,7 +31,7 @@ tags: ["Flow", "Orifice", "Area-100", "Instrumentation"]
 >
 > LOG-098 (basis S-103, 10.553,2 kg/h; β 0,577; range 0–14.000 kg/h) tidak berlaku lagi.
 >
-> 🔁 **LOG-105 (2026-12-13, basis sizing disetujui PM, FDS-IC-DME-2026-001 §1.1):** ΔP desain 25 kPa kini pada **skala penuh 11.000 kg/h** (dulu pada laju normal), faktor laju min. 0,5. Hasil: β 0,518 → **0,587**, d 27,21 → **30,82 mm**, range 0–43,8 → **0–25 kPa**, ΔP normal 25,0 → **14,3 kPa**, rugi permanen 17,8 → **9,1 kPa**.
+> 🔁 **LOG-105 (2026-12-13, basis sizing disetujui PM, FDS-IC-DME-REA-001 §1.1):** ΔP desain 25 kPa kini pada **skala penuh 11.000 kg/h** (dulu pada laju normal), faktor laju min. 0,5. Hasil: β 0,518 → **0,587**, d 27,21 → **30,82 mm**, range 0–43,8 → **0–25 kPa**, ΔP normal 25,0 → **14,3 kPa**, rugi permanen 17,8 → **9,1 kPa**.
 
 ## 1. Tujuan & Ruang Lingkup
 Menghitung diameter bore orifice ($d$), rasio diameter ($\beta = d/D$), koefisien debit ($C$), faktor ekspansi ($\varepsilon$), dan rugi tekanan permanen untuk **FE-101** (loop FIC-101), yaitu pengukuran laju umpan metanol segar **cair** di discharge pompa P-101A/B sebelum T-101 (aliran **S-102**, line 2"-ME-10-1002-A1A-NI; transmitter FT-101). Sejak LOG-098 juga dihitung ΔP pada laju maksimum dan pada batas atas range FT-101, dengan bore tetap. CSV lama memakai uap 250 °C di S-01, padahal FIC-101 menurut index berada di discharge pompa (cair); hal ini sudah dikoreksi.

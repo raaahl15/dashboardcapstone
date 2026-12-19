@@ -1,4 +1,4 @@
-# Input kalkulator TW-104: thermowell untuk TT-104 (suhu keluaran E-101, aliran S-104, line P-104 DME-PID-002),
+# Input kalkulator TW-104: thermowell untuk TT-104 (suhu keluaran E-101, aliran S-104, line P-104 PID-IC-DME-REA-001),
 # ASME PTC 19.3 TW-2016. Menggantikan TW-103 (S-105) karena P&ID tidak punya elemen suhu di S-105 (LOG-036).
 # Geometri = desain agent dari sweep L/A/B (LOG-036); konfirmasi dengan datasheet vendor oleh JN.
 tag: TW-104

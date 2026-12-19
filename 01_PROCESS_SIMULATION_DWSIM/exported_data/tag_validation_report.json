@@ -26,8 +26,8 @@
         "tags_found": 25
       },
       {
-        "source": "Mirror FDS-IC-DME-2026-001",
-        "path": "06_COLLABORATIVE_WORKSPACE\\mirrors\\FDS-IC-DME-2026-001.md",
+        "source": "Mirror FDS-IC-DME-REA-001",
+        "path": "06_COLLABORATIVE_WORKSPACE\\mirrors\\FDS-IC-DME-REA-001.md",
         "sha256": "acf84a7db4f2",
         "tags_found": 73
       }
@@ -42,14 +42,14 @@
       "level": "WARNING",
       "code": "LOOP_FUNCTION_NOT_LISTED",
       "tag": "LAH-105",
-      "source": "Mirror FDS-IC-DME-2026-001",
+      "source": "Mirror FDS-IC-DME-REA-001",
       "message": "Loop ada di index (LAL-105, LG-105, LIC-105, LT-105, LV-105), tetapi LAH-105 tidak terdaftar sebagai tag sendiri"
     },
     {
       "level": "WARNING",
       "code": "LOOP_FUNCTION_NOT_LISTED",
       "tag": "TAL-104",
-      "source": "Mirror FDS-IC-DME-2026-001",
+      "source": "Mirror FDS-IC-DME-REA-001",
       "message": "Loop ada di index (TAH-104, TIC-104, TT-104, TV-104), tetapi TAL-104 tidak terdaftar sebagai tag sendiri"
     }
   ]

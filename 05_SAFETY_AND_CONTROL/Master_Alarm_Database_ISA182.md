@@ -7,7 +7,7 @@ target_files:
   - "Master_Alarm_Database_ISA182.csv"
 generated_by: ""
 source_data:
-  - "Alarm dari Draf P&ID DME-PID-002 Rev B (LOG-036) + Instrument Index Rev C (LOG-082); TAL/TAH/TAHH-101 dari WO-031 (diterima dosen Bimbingan 8; L 240 °C disetujui dosen 13 Des 2026); setpoint lain PLACEHOLDER (TBD) sampai rasionalisasi alarm"
+  - "Alarm dari Draf P&ID PID-IC-DME-REA-001 Rev B (LOG-036) + Instrument Index Rev C (LOG-082); TAL/TAH/TAHH-101 dari WO-031 (diterima dosen Bimbingan 8; L 240 °C disetujui dosen 13 Des 2026); setpoint lain PLACEHOLDER (TBD) sampai rasionalisasi alarm"
 author: "Altaf Ramadhan Parvez (PIC)"
 reviewer: ""
 status: "Draft"
@@ -48,6 +48,6 @@ Daftar alarm hasil rasionalisasi ISA-18.2: tag, tipe (L/H/LL/HH), setpoint, prio
 | :--- | :--- | :--- | :--- |
 | 0.1 | 2026-11-02 | Antigravity (AI) | Draf awal. |
 | 0.2 | 2026-11-03 | Claude Code (AI) | Status → Draft; catatan inkonsistensi (LOG-004). |
-| 0.3 | 2026-11-04 | Claude Code (AI) | Diganti dengan alarm yang digambar di P&ID DME-PID-002 Rev B (`TAH-104`, `LAL-105`, `XA-102`), setpoint `TBD`; alarm Area 2 dikeluarkan; catatan inkonsistensi 1–4 tidak berlaku lagi (LOG-036). Perlu review PIC (AL). |
+| 0.3 | 2026-11-04 | Claude Code (AI) | Diganti dengan alarm yang digambar di P&ID PID-IC-DME-REA-001 Rev B (`TAH-104`, `LAL-105`, `XA-102`), setpoint `TBD`; alarm Area 2 dikeluarkan; catatan inkonsistensi 1–4 tidak berlaku lagi (LOG-036). Perlu review PIC (AL). |
 | 0.4 | 2026-11-26 | Claude Code (AI) | + `TAL/TAH/TAHH-101` = 250/360/400 °C (WO-031, diterima dosen Bimbingan 8), + `PDAH-112` (+25 kPa) dan `LAL-113` (TBD) dari Instrument Index Rev C; prioritas usulan diperbarui (LOG-086). Perlu review PIC (AL). |
 | 0.5 | 2026-12-13 | Claude Code (AI) | `TAL-101` L 250 → 240 °C, disetujui dosen PSTF 1 13 Des 2026 (WO-031); H/HH tetap 360/400 °C (LOG-100). |

@@ -1,0 +1,175 @@
+---
+id: "PRO-IC-DME-GEN-001"
+title: "Aturan Penomoran Dokumen dan Gambar Proyek Sistem I&C Pabrik DME (Area 1-3)"
+category: "Reference Document"
+standard: "Arahan Dosen Koordinator P13; RFP KAK-IC-DME-2026-001 Tabel 3"
+target_files: []
+external_files:
+  - path: "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES/PRO-IC-DME-GEN-001_RevA.pdf (Google Drive)"
+    sha256: "33c4013bd40866ae"
+    size: "193626 B, 4 halaman"
+generated_by: "build_cdoc.py (CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/controlled_docs_2026-12-13)"
+source_data:
+  - "LOG-117: pemetaan nomor lama ke pola JENIS-IC-DME-SEKSI-NNN, pilihan PM 19-12-2026"
+author: "Claude Code (Rakai) untuk PM Area 1"
+reviewer: "Rahul Ghulam Hidayatulloh"
+status: "Draft"
+review_evidence: ""
+google_ref: "https://docs.google.com/document/d/1mgClHjjooalg-X53ZeWGfNe38QcHdf0oUrV_7hI3t3A/edit"
+last_updated: "2026-12-19"
+tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
+---
+
+# ATURAN PENOMORAN DOKUMEN DAN GAMBAR
+## PROYEK SISTEM I&C PABRIK DME (AREA 1-3), RFP KAK-IC-DME-2026-001
+
+| Informasi dokumen | Keterangan |
+| :- | :- |
+| Nomor dokumen | PRO-IC-DME-GEN-001 |
+| Versi / status | Rev A / Draf untuk disepakati PM Area 1, 2, dan 3 |
+| Berlaku untuk | Semua dokumen terkendali, gambar, dan berkas serahan PSTF 1 dan PSTF 2 |
+| Dasar | Arahan Dosen Koordinator P13 (lampiran berupa dokumen terkendali bergaya ISO); RFP KAK-IC-DME-2026-001 Tabel 3; template bersama TEMPLATE_Dokumen_Terkendali (00_CORE_GUIDELINES) |
+| Penerapan pertama | Area 1: LOG-117, 19 Desember 2026 |
+
+## Document Approval
+
+| Peran | Nama | Tanda tangan | Tanggal |
+| :- | :- | :- | :- |
+| Penyusun | Rahul Ghulam Hidayatulloh (PM Area 1) |  |  |
+| Pemeriksa | PM Area 2 dan PM Area 3 |  |  |
+| Dosen Pembimbing (approver) |  |  |  |
+
+## Revision History
+
+| Versi | Tanggal | Uraian perubahan | Penyusun |
+| :- | :- | :- | :- |
+| Rev A | 19 Desember 2026 | Draf pertama. Pola nomor tunggal untuk dokumen dan gambar, kode jenis, kode seksi, skema revisi, pola nama berkas, dan pemetaan nomor lama Area 1. | RG (PM) |
+
+# 1. Tujuan dan Ruang Lingkup
+
+Aturan ini menetapkan satu pola nomor untuk semua dokumen terkendali dan gambar proyek sistem I&C Pabrik DME, supaya nomor di kop dokumen, title block gambar, rujukan silang, nama berkas di Google Drive, dan daftar lampiran Laporan selalu sama.
+
+Aturan berlaku untuk dokumen terkendali (URS, FDS, Design Basis, Instrument Index, estimasi biaya, dan sejenisnya), gambar (BFD, PFD, P&ID, dan gambar PSTF 2), serta nama berkas serahan. Catatan kerja internal (LOG, MoM, logbook, work order) tidak diberi nomor dokumen dan tidak ditulis ulang. Nomor tag instrumen, nomor jalur pipa, dan tag peralatan diatur di I&C Design Basis tiap area (Area 1: DBS-IC-DME-REA-001 §3), bukan di sini.
+
+# 2. Pola Nomor
+
+Semua dokumen dan gambar memakai pola lima segmen:
+
+**JENIS-IC-DME-SEKSI-NNN**
+
+| Segmen | Arti | Nilai |
+| :- | :- | :- |
+| JENIS | Jenis dokumen atau gambar | Kode tiga huruf dari Tabel 1 |
+| IC | Disiplin | Tetap IC (Instrumentasi dan Kendali) |
+| DME | Proyek | Tetap DME (Pabrik Dimetil Eter) |
+| SEKSI | Seksi pabrik atau lintas area | Kode tiga huruf dari Tabel 2 |
+| NNN | Nomor urut | 001, 002, dan seterusnya, per pasangan JENIS dan SEKSI |
+
+Contoh: URS-IC-DME-REA-001 adalah URS pertama seksi reaktor (Area 1). PID-IC-DME-REA-001 adalah P&ID pertama seksi yang sama.
+
+Ketentuan:
+
+- Huruf kapital semua, pemisah tanda hubung, tanpa spasi.
+- Revisi tidak masuk ke nomor. Revisi ditulis terpisah (kop dokumen, title block, nama berkas).
+- Nomor urut tidak dipakai ulang. Dokumen yang dibatalkan tetap memegang nomornya.
+- Gambar beberapa lembar memakai satu nomor; lembar ditulis di title block (SHEET 1 OF 2, SHEET 2 OF 2).
+- Nomor tidak memuat tahun. Tahun dan tanggal ada di kop dokumen dan tabel revisi.
+
+# 3. Kode Jenis
+
+Tabel 1. Kode jenis dokumen dan gambar
+
+| Kode | Jenis | Format serahan | Dipakai |
+| :- | :- | :- | :- |
+| URS | User Requirements Specification | PDF dan Word | PSTF 1 |
+| FDS | Functional Design Specification dan Control Narrative (ISA-5.06.01) | PDF dan Word | PSTF 1 |
+| DBS | I&C Design Basis | PDF dan Word | PSTF 1 |
+| IDX | Master Instrument Index dan IO List | PDF dan Excel | PSTF 1 |
+| EST | Estimasi CAPEX dan OPEX | PDF dan Excel | PSTF 1 |
+| BFD | Block Flow Diagram | PDF atau PNG | PSTF 1 |
+| PFD | Process Flow Diagram dengan neraca massa dan energi | PDF dan DWG | PSTF 1 |
+| PID | Piping and Instrumentation Diagram (ISA-5.1) | PDF dan DWG | PSTF 1 dan 2 |
+| LEG | Legenda simbol P&ID | PDF dan DWG | PSTF 1 dan 2 |
+| PRO | Prosedur dan aturan proyek | PDF dan Google Docs | Lintas area |
+| HAZ | Tabel HAZOP | PDF dan Excel | PSTF 2 |
+| SRS | Safety Requirements Specification / daftar SIF | PDF dan Word | PSTF 2 (SIL opsional) |
+| DAT | Lembar data instrumen (ISA-20) | PDF dan Excel | PSTF 2 |
+| CAL | Lembar perhitungan sizing | PDF dan Excel | PSTF 2 |
+| ILD | Instrument Loop Diagram | PDF dan DWG | PSTF 2 |
+| NET | Diagram jaringan sistem kendali | PDF dan DWG | PSTF 2 |
+| HMI | Spesifikasi dan tangkapan layar HMI (CODESYS) | PDF | PSTF 2 |
+| BOM | Bill of Materials | PDF dan Excel | PSTF 2 |
+
+Kode baru boleh ditambah lewat revisi aturan ini. Kode tidak boleh bentrok dengan kode yang sudah ada.
+
+# 4. Kode Seksi
+
+Tabel 2. Kode seksi
+
+| Kode | Seksi | Area | Status |
+| :- | :- | :- | :- |
+| REA | Seksi reaktor (P-101A/B, T-101, E-101, R-101, E-102) | Area 1 (area 100) | Dipakai sejak LOG-117 |
+| (diisi PM Area 2) | Seksi kolom distilasi 1 | Area 2 | Menunggu PM Area 2 |
+| (diisi PM Area 3) | Seksi kolom distilasi 2 dan daur ulang metanol | Area 3 | Menunggu PM Area 3 |
+| GEN | Umum / lintas area (aturan, legenda bersama, dokumen satu pabrik) | Semua | Dipakai sejak LOG-117 |
+
+Kode seksi Area 2 dan 3 dipilih PM masing-masing (tiga huruf, tidak sama dengan REA atau GEN), lalu dicatat di revisi berikut aturan ini.
+
+# 5. Skema Revisi (usulan)
+
+| Tahap | Penanda revisi | Contoh |
+| :- | :- | :- |
+| Draf kerja dan tinjauan internal sebelum terbit | Huruf A, B, C, dan seterusnya | PFD Rev A sampai Rev E |
+| Terbit untuk evaluasi (serahan PSTF) | Angka mulai 0 | URS Rev 0 |
+| Perubahan setelah terbit | Angka naik 1, 2, dan seterusnya | Rev 1 |
+
+Ketentuan:
+
+- Setiap revisi dicatat di tabel Revision History (dokumen) atau tabel revisi title block (gambar): penanda, tanggal, uraian, inisial penyusun (BY), pemeriksa (CHK'D), dan penyetuju (APP'D).
+- Inisial ditulis inisial orang, bukan nama alat bantu.
+- Perubahan editorial yang tidak mengubah isi teknis (misalnya penggantian nomor dokumen) dicatat sebagai catatan pada baris revisi yang berlaku, tanpa menaikkan revisi.
+- Penanda revisi yang sudah ada sebelum aturan ini (IDX Rev D, gambar Rev E, FDS Rev 0.5.4) tetap dipakai sampai terbitan berikut. Penyesuaian ke skema ini diputuskan PM pada terbitan berikut.
+
+# 6. Pola Nama Berkas
+
+| Pemakaian | Pola | Contoh |
+| :- | :- | :- |
+| Lampiran PDF serahan | Ln_NOMOR_RevR[_UKURAN].pdf | A1_URS-IC-DME-REA-001_Rev0.pdf; A4_PID-IC-DME-REA-001_RevE_A3.pdf |
+| Berkas native serahan | Ln_NOMOR_RevR[_UKURAN].ext | A2_FDS-IC-DME-REA-001_Rev0.5.4.docx; A3_PFD-IC-DME-REA-001_RevE_A3.dxf |
+| Berkas kerja | NOMOR_Deskripsi_RevR[_UKURAN].ext | PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.pdf |
+| Pratinjau tinjauan | NOMOR_RevR_REVIEW_preview_300dpi.png | PFD-IC-DME-REA-001_RevE_REVIEW_preview_300dpi.png |
+| Berkas yang digantikan | nama lama + _preLOGnnn, dipindah ke 99_ARSIP | A3_DME-PFD-001_RevE_A3_preLOG117.pdf |
+
+Ln adalah kode lampiran di Laporan (A1 sampai A7 untuk Lampiran A). Judul Google Docs diawali nomor dokumen, misalnya "URS-IC-DME-REA-001 ...". Berkas lama tidak dihapus; berkas dipindah ke folder 99_ARSIP dengan catatan pengganti di kolom deskripsi.
+
+# 7. Pemetaan Nomor Lama Area 1
+
+Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117, 19 Desember 2026)
+
+| Nomor lama | Nomor baru | Revisi berlaku | Keterangan |
+| :- | :- | :- | :- |
+| FDS-IC-DME-2026-001 | FDS-IC-DME-REA-001 | Rev 0.5.4 | Catatan editorial di baris revisi 0.5.4; isi teknis tetap |
+| DME-PFD-001 | PFD-IC-DME-REA-001 | Rev E | Nomor lama ditulis di tabel REFERENCE DWG sebagai FORMER DWG NO.; geometri tetap |
+| DME-PID-002 | PID-IC-DME-REA-001 | Rev E | Idem |
+| DME-BFD-001 | BFD-IC-DME-REA-001 | Draf | Idem |
+| INST-IDX-DME-001 | IDX-IC-DME-REA-001 | Rev D | Nomor di Google Sheets Instrument Index diganti |
+| URS-IC-DME-REA-001 | Tetap | Rev 0 | Sudah sesuai pola |
+| IDX-IC-DME-REA-001 | Tetap | Rev D | Sudah sesuai pola |
+| EST-IC-DME-REA-001 | Tetap | Rev 0 | Sudah sesuai pola |
+| DBS-IC-DME-REA-001 | Tetap | Rev 0 | Sudah sesuai pola |
+
+# 8. Pengecualian dan Hal yang Belum Diputuskan
+
+| Nomor | Status | Alasan / tindak lanjut |
+| :- | :- | :- |
+| KAK-IC-DME-2026-001 | Tidak diubah | Nomor RFP dari pemberi tugas, bukan dokumen proyek |
+| DME-LEG-001 | Menunggu | Legenda bersama Area 1-3. Usulan nomor LEG-IC-DME-GEN-001, diputuskan bersama PM Area 2 dan 3 |
+| DME-PFD-004 dan nomor lama di catatan sejarah | Tidak diubah | Rujukan sejarah (Bab 3 Laporan, LOG, MoM, logbook) dibiarkan sesuai aslinya |
+| Kode seksi Area 2 dan 3 | Menunggu | Diisi PM Area 2 dan 3 (Tabel 2) |
+
+# 9. Penerapan
+
+- Dokumen dan gambar baru memakai pola ini sejak terbit pertama.
+- Dokumen yang sudah ada diganti nomornya tanpa menaikkan revisi, dengan catatan editorial (dokumen) atau baris FORMER DWG NO. (gambar).
+- Setelah nomor diganti, perbarui rujukan silang di dokumen lain, Instrument Index, Laporan, daftar isi serahan, dan Matrix Kelengkapan Dokumen dalam satu putaran kerja.
+- Aturan ini berlaku penuh setelah disetujui PM Area 1-3 dan Dosen Pembimbing (Rev 0).

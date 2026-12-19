@@ -1,7 +1,7 @@
 \chapter{BASIC ENGINEERING}
 
 \section{Process Flow Diagram (PFD, ISO 10628)}
-PFD Area 1 menggambarkan seksi reaktor dari batas umpan metanol segar sampai efluen yang dikirim ke Area 2. Konfigurasi peralatan dan nilai aliran mengikuti model DWSIM DME.dwxmz (paket properti NRTL) dengan tag pabrik dari peta tag proyek. Gambar PFD adalah DME-PFD-001 Rev E (Gambar 3.1), digambar pada template gambar proyek dengan simbol ISO 10628 dan dilengkapi tabel neraca massa dan energi untuk setiap aliran. Tabel 3.1 merangkum setiap aliran beserta asal dan tujuannya. Instrumentasi tidak digambar pada PFD; simpul kontrol utama dirangkum pada Tabel 3.2 dan digambar pada Draf P\&ID DME-PID-002.
+PFD Area 1 menggambarkan seksi reaktor dari batas umpan metanol segar sampai efluen yang dikirim ke Area 2. Konfigurasi peralatan dan nilai aliran mengikuti model DWSIM DME.dwxmz (paket properti NRTL) dengan tag pabrik dari peta tag proyek. Gambar PFD adalah PFD-IC-DME-REA-001 Rev E (Gambar 3.1), digambar pada template gambar proyek dengan simbol ISO 10628 dan dilengkapi tabel neraca massa dan energi untuk setiap aliran. Tabel 3.1 merangkum setiap aliran beserta asal dan tujuannya. Instrumentasi tidak digambar pada PFD; simpul kontrol utama dirangkum pada Tabel 3.2 dan digambar pada Draf P\&ID PID-IC-DME-REA-001.
 
 Metanol segar S-101 (25 $^\circ$C, 1,0 bar(a), 8.321,3 kg/\allowbreak{}jam) dari tangki di luar batas dipompa P-101A/\allowbreak{}B (satu operasi, satu siaga) hingga 15,5 bar(a) menjadi S-102. Laju S-102 diatur FIC-101 melalui FV-101 di keluaran pompa. S-102 masuk ke drum pencampur bertekanan T-101 bersama metanol daur ulang S-114 dari Area 3 (2.234,7 kg/\allowbreak{}jam), sehingga terbentuk umpan gabungan S-103 sebesar 10.553,2 kg/\allowbreak{}jam yang keluar melalui LV-105 menuju E-101. T-101 adalah bentuk fisik blok pencampur MIX-01 (M-101) pada DWSIM. Pada HMB tekanannya 15,5 bar(a); untuk memberi beda tekanan pada LV-105, T-101 dioperasikan sekitar 16,7 bar(a) dengan blanket N2 (PIC-116) dan didesain 19 barg dengan PSV-102 (FDS \S1.1).
 
@@ -11,8 +11,8 @@ Aliran S-106 adalah keluaran kedua blok reaktor konversi pada DWSIM dengan laju 
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{figures/DME-PFD-001_RevE_A3.pdf}
-\caption{PFD Area 1 DME-PFD-001 Rev E (ISO 10628) dengan tabel neraca massa dan energi}\label{fig:3-1}
+\includegraphics[width=\textwidth]{figures/PFD-IC-DME-REA-001_RevE_A3.pdf}
+\caption{PFD Area 1 PFD-IC-DME-REA-001 Rev E (ISO 10628) dengan tabel neraca massa dan energi}\label{fig:3-1}
 \end{figure}
 \nopagebreak[4]{
 \setstretch{1.08}\small
@@ -44,11 +44,11 @@ S-107 & E-102 & Area 2 (kolom distilasi 1) & Dua fase & Efluen ke Area 2 (keluar
 \setstretch{1.08}\small
 \setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\textwidth}{|>{\hsize=0.606\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.068\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.863\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.463\hsize\RaggedRight\arraybackslash}X|}
-\caption{Simpul kontrol utama Area 1 (digambar pada Draf P\&ID DME-PID-002 Rev E)}\label{tab:3-2} \\
+\caption{Simpul kontrol utama Area 1 (digambar pada Draf P\&ID PID-IC-DME-REA-001 Rev E)}\label{tab:3-2} \\
 \hline
 \textbf{Loop} & \textbf{Variabel proses} & \textbf{Pengukuran} & \textbf{Elemen akhir / aksi} \\ \hline\hline
 \endfirsthead
-\multicolumn{4}{l}{\textit{\small Lanjutan Simpul kontrol utama Area 1 (digambar pada Draf P\&ID DME-PID-002 Rev E)}} \\
+\multicolumn{4}{l}{\textit{\small Lanjutan Simpul kontrol utama Area 1 (digambar pada Draf P\&ID PID-IC-DME-REA-001 Rev E)}} \\
 \hline
 \textbf{Loop} & \textbf{Variabel proses} & \textbf{Pengukuran} & \textbf{Elemen akhir / aksi} \\ \hline\hline
 \endhead
@@ -68,7 +68,7 @@ TSHH-102 (SIS) & Suhu unggun R-101 & TE-102A/\allowbreak{}B/\allowbreak{}C, voti
 }
 
 \subsection{Kesesuaian PFD, HMB, dan Draf P\&ID}
-Pemeriksaan silang dilakukan terhadap HMB (Tabel 3.4), gambar PFD DME-PFD-004 (23 Okt 2026), Draf P\&ID DME-PID-002 Rev B, dan Master Instrument Index. Hasilnya dirangkum pada Tabel 3.3. Untuk setiap butir yang belum sesuai, firma menetapkan keputusan desain pada kolom Status. Keputusan ini menutup TBD-06 dan TBD-07 serta mekanisme pembuangan panas pada TBD-05 (Tabel 1.10). Perubahan gambar diterapkan pada PFD DME-PFD-001 Rev A dan diteruskan ke Draf P\&ID Rev C (WO-026). Keputusan titik campur umpan kemudian direvisi pada PFD dan P\&ID Rev D, lalu tekanan desain T-101 ditetapkan pada Rev E (13 Des 2026).
+Pemeriksaan silang dilakukan terhadap HMB (Tabel 3.4), gambar PFD DME-PFD-004 (23 Okt 2026), Draf P\&ID PID-IC-DME-REA-001 Rev B, dan Master Instrument Index. Hasilnya dirangkum pada Tabel 3.3. Untuk setiap butir yang belum sesuai, firma menetapkan keputusan desain pada kolom Status. Keputusan ini menutup TBD-06 dan TBD-07 serta mekanisme pembuangan panas pada TBD-05 (Tabel 1.10). Perubahan gambar diterapkan pada PFD PFD-IC-DME-REA-001 Rev A dan diteruskan ke Draf P\&ID Rev C (WO-026). Keputusan titik campur umpan kemudian direvisi pada PFD dan P\&ID Rev D, lalu tekanan desain T-101 ditetapkan pada Rev E (13 Des 2026).
 
 \nopagebreak[4]{
 \setstretch{1.08}\small
@@ -301,7 +301,7 @@ Listrik & P-101 & Motor pompa & 5,65 & -- \\ \hline
 }
 
 \section{Penjelasan Alur Draf P\&ID (ISA-5.1)}
-Draf P\&ID Area 1 (DME-PID-002 Rev E, format A3, status IFR) dilampirkan pada Lampiran A.4. Simbol dan penandaan instrumen mengikuti ISA-5.1 sampai ISA-5.5, sedangkan tag peralatan dan nomor aliran mengikuti PFD DME-PFD-001 Rev E. Gambar memuat 57 tag instrumen yang sama dengan Master Instrument Index; 29 di antaranya merupakan titik I/\allowbreak{}O ke DCS/\allowbreak{}SIS (14 AI, 9 AO, 3 DI, dan 3 DO) dan 8 merupakan item mekanis tanpa I/\allowbreak{}O. Penomoran loop 1xx menandai Area 1. Nomor jalur memuat ukuran, kode fluida, area, nomor urut, kelas pipa, dan kode insulasi, misalnya 3"-ME-10-1001-A1A-NI untuk S-101; kelas pipa dan insulasi masih bersifat awal. Simpul kontrol utama dirangkum pada Tabel 3.2, dan uraian berikut mengikuti urutan aliran proses.
+Draf P\&ID Area 1 (PID-IC-DME-REA-001 Rev E, format A3, status IFR) dilampirkan pada Lampiran A.4. Simbol dan penandaan instrumen mengikuti ISA-5.1 sampai ISA-5.5, sedangkan tag peralatan dan nomor aliran mengikuti PFD PFD-IC-DME-REA-001 Rev E. Gambar memuat 57 tag instrumen yang sama dengan Master Instrument Index; 29 di antaranya merupakan titik I/\allowbreak{}O ke DCS/\allowbreak{}SIS (14 AI, 9 AO, 3 DI, dan 3 DO) dan 8 merupakan item mekanis tanpa I/\allowbreak{}O. Penomoran loop 1xx menandai Area 1. Nomor jalur memuat ukuran, kode fluida, area, nomor urut, kelas pipa, dan kode insulasi, misalnya 3"-ME-10-1001-A1A-NI untuk S-101; kelas pipa dan insulasi masih bersifat awal. Simpul kontrol utama dirangkum pada Tabel 3.2, dan uraian berikut mengikuti urutan aliran proses.
 
 Metanol segar S-101 dari tangki OSBL masuk ke pompa P-101A/\allowbreak{}B (satu beroperasi, satu siaga) melalui katup isolasi HV-103A/\allowbreak{}B dan saringan ST-101A/\allowbreak{}B. Tekanan hisap dibaca PI-107 dan tekanan buang dibaca PI-108A/\allowbreak{}B. Pada sisi buang terpasang katup searah NRV-101A/\allowbreak{}B dan katup isolasi HV-104A/\allowbreak{}B. Pompa dijalankan dan dihentikan dari DCS melalui HS-115A/\allowbreak{}B, dan status jalannya ditampilkan oleh YL-115A/\allowbreak{}B.
 
@@ -318,11 +318,11 @@ Efluen reaktor didinginkan di E-102 dengan air pendingin 30/\allowbreak{}40 $^\c
 Sebagai draf, P\&ID Rev E belum menampilkan venting, drain, dan bypass katup kendali. Ukuran katup PV-103, TV-104, PV-111, LV-113, dan PV-116A/\allowbreak{}B masih [TBD] menurut ISA-75, sedangkan pompa booster daur ulang pada S-114 (tekanan kirim Area 3 15,5 bar(a), kurang sekitar 1,4 bar dari kebutuhan T-101) belum digambar. Ukuran katup, pompa booster S-114, serta venting, drain, dan bypass diselesaikan pada PSTF 2.
 
 \section{Diagram Alir Blok (BFD)}
-Gambar 3.2 menyajikan diagram alir blok (BFD) pabrik DME yang dibagi menjadi tiga area. Area 1 (seksi reaktor, lingkup firma) terdiri atas pemompaan umpan P-101A/\allowbreak{}B, pencampuran umpan segar dengan metanol daur ulang di T-101, penguapan dan pemanasan umpan di E-101, reaksi dehidrasi metanol di R-101, serta pendinginan efluen di E-102. Area 2 (kolom distilasi 1) memurnikan DME, sedangkan Area 3 (kolom distilasi 2) memulihkan metanol yang tidak bereaksi dan mengembalikannya ke T-101 sebagai S-114. Nilai aliran pada gambar mengikuti HMB DWSIM pada Tabel 3.4 dan PFD DME-PFD-001 Rev E.
+Gambar 3.2 menyajikan diagram alir blok (BFD) pabrik DME yang dibagi menjadi tiga area. Area 1 (seksi reaktor, lingkup firma) terdiri atas pemompaan umpan P-101A/\allowbreak{}B, pencampuran umpan segar dengan metanol daur ulang di T-101, penguapan dan pemanasan umpan di E-101, reaksi dehidrasi metanol di R-101, serta pendinginan efluen di E-102. Area 2 (kolom distilasi 1) memurnikan DME, sedangkan Area 3 (kolom distilasi 2) memulihkan metanol yang tidak bereaksi dan mengembalikannya ke T-101 sebagai S-114. Nilai aliran pada gambar mengikuti HMB DWSIM pada Tabel 3.4 dan PFD PFD-IC-DME-REA-001 Rev E.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{figures/DME-BFD-001_Area1_draft.png}
+\includegraphics[width=\textwidth]{figures/BFD-IC-DME-REA-001_Area1_draft.png}
 \caption{Diagram alir blok pabrik DME dan batas Area 1 (draf)}\label{fig:3-2}
 \end{figure}
 Batas Area 1 dimulai dari metanol segar S-101 (8.321,3 kg/\allowbreak{}jam, 25 $^\circ$C, 1,0 bar(a)) yang diambil dari tangki di luar batas (OSBL) dan berakhir pada efluen dua fase S-107 (89 $^\circ$C, 10,4 bar(a)) yang dikirim ke Area 2. Aliran masuk lainnya adalah metanol daur ulang S-114 (2.234,7 kg/\allowbreak{}jam) dari Area 3. Utilitas yang melintasi batas Area 1 adalah minyak panas 300/\allowbreak{}200 $^\circ$C untuk E-101, air pendingin 30/\allowbreak{}40 $^\circ$C untuk E-102, serta BFW 105 $^\circ$C yang keluar dari R-101 sebagai kukus MP 21 bar(a). Firma Area 3 mengonfirmasi S-114 dikirim pada 15,5 bar(a) dan 25,3 $^\circ$C (13 Des 2026); karena T-101 membutuhkan sekitar 16,9 bar(a), pompa booster daur ulang pada S-114 diusulkan untuk PSTF 2.

@@ -54,7 +54,7 @@ tags: ["Timeline", "Gantt", "Work Order", "Rekonstruksi"]
 | 8 | 5 Okt | – | UTS | Penyempurnaan website dashboard |
 | 9 | 12 Okt | – | UTS | Penyempurnaan website dashboard |
 | 10 | 19 Okt | 22 Okt | **Bimbingan 4** | P&ID terbaru; fiksasi PFD; lanjut draf Bab 1 |
-| 11 | 26 Okt | 29 Okt | **Bimbingan 5** | Fiksasi Bab 1; revisi P&ID (DME-PID-002 Rev A bertanggal 29-10-26); template/legend AutoCAD; dashboard; himpun dokumen acuan |
+| 11 | 26 Okt | 29 Okt | **Bimbingan 5** | Fiksasi Bab 1; revisi P&ID (PID-IC-DME-REA-001 Rev A bertanggal 29-10-26); template/legend AutoCAD; dashboard; himpun dokumen acuan |
 | 12 | 2 Nov | **5 Nov** | **Bimbingan 6** | (hari ini) pekerjaan W12 di §3 |
 | 13 | 9 Nov | 12 Nov | Bimbingan 7 | rencana §5 |
 | 14 | 16 Nov | 19 Nov | Bimbingan 8 | rencana §5 |
@@ -90,7 +90,7 @@ Kode: RG Rahul (PM), IH Ihsaan, AL Altaf, JN Jonathan, HD Heidi (kode cockpit).
 | WO-013 | Revisi P&ID (paparan Bimbingan 4) | JN | W7 | Kam 22 Okt | 22 Okt | Selesai |
 | WO-014 | Fiksasi PFD | IH | W10 | Kam 29 Okt | 29 Okt | Selesai |
 | WO-015 | Fiksasi Bab 1 | RG, IH | W10 | Kam 29 Okt | 29 Okt | Selesai |
-| WO-016 | Revisi P&ID → DME-PID-002 Rev A (29-10-26) | JN | W10 | Kam 29 Okt | 29 Okt | Selesai |
+| WO-016 | Revisi P&ID → PID-IC-DME-REA-001 Rev A (29-10-26) | JN | W10 | Kam 29 Okt | 29 Okt | Selesai |
 | WO-017 | Template acuan, legend & simbol AutoCAD | JN | W10 | Kam 29 Okt | 29 Okt | Selesai |
 | WO-018 | Himpun dokumen acuan sesuai Panduan (00_CORE_GUIDELINES) | RG | W10 | Kam 29 Okt | 29 Okt | Selesai |
 | WO-019 | Ekstraksi HMB DWSIM, tag_map FINAL, validasi neraca (LOG-016/019) | RG (+IH, JN) | W12 | Kam 5 Nov | 3 Nov | Selesai |

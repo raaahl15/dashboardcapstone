@@ -9,7 +9,7 @@ source_data:
   - "BAB 1.pdf Rev 0 (Ihsaan Zauhair Tsaqif Prawira, diterima PM 2026-11-05)"
   - "01_PROCESS_SIMULATION_DWSIM/exported_data/hmb_streams.json (DME.dwxmz, ekstraksi 2026-11-03)"
   - "KAK-IC-DME-2026-001_RFP.pdf (PDF asli, 7 halaman)"
-  - "04_INSTRUMENTATION_ISA20/Master_Instrument_Index_DME.csv; Draf P&ID DME-PID-002 Rev B"
+  - "04_INSTRUMENTATION_ISA20/Master_Instrument_Index_DME.csv; Draf P&ID PID-IC-DME-REA-001 Rev B"
 author: "Ihsaan Zauhair Tsaqif Prawira (penulis Rev 0); revisi Rev 1 oleh Claude Code (AI) atas permintaan PM, WO-029"
 reviewer: "Rahul Ghulam Hidayatulloh (PM); reviewer bagian: 1.1 Heidi Falina Brilian, 1.2 Altaf Ramadhan Parvez, 1.3 Jonathan Pangihutan Michael Siahaan"
 status: "WIP"
@@ -281,7 +281,7 @@ c. Parameter $K_p$, $\tau$, dan $\theta$ akhir diidentifikasi pada simulasi dina
 
 ## 1.3 Spesifikasi Kebutuhan Pengguna (*User Requirement Specification*, URS)
 
-URS ini disusun mengacu pada ANSI/ISA-5.06.01-2007 dan memenuhi RFP Pasal 3.1.1. Pasal tersebut mewajibkan URS memuat kualifikasi fungsional, standar industri, kriteria keandalan, redundansi *hardware*, dan persyaratan performa HMI. Setiap persyaratan dapat diukur, diverifikasi, dan ditelusuri ke tag instrumen pada Master Instrument Index dan Draf P&ID DME-PID-002.
+URS ini disusun mengacu pada ANSI/ISA-5.06.01-2007 dan memenuhi RFP Pasal 3.1.1. Pasal tersebut mewajibkan URS memuat kualifikasi fungsional, standar industri, kriteria keandalan, redundansi *hardware*, dan persyaratan performa HMI. Setiap persyaratan dapat diukur, diverifikasi, dan ditelusuri ke tag instrumen pada Master Instrument Index dan Draf P&ID PID-IC-DME-REA-001.
 
 **Tabel 1.4** Identifikasi dokumen URS
 
@@ -291,7 +291,7 @@ URS ini disusun mengacu pada ANSI/ISA-5.06.01-2007 dan memenuhi RFP Pasal 3.1.1.
 | Nama paket pekerjaan | Sistem Instrumentasi dan Kontrol Seksi Reaktor Dehidrasi Metanol (Area 1) |
 | Peralatan terkait | T-101, P-101, M-101, E-101, R-101, E-102 |
 | Batas aliran proses | S-101 sampai S-107, termasuk daur ulang masuk S-114 |
-| Dokumen acuan | KAK-IC-DME-2026-001; HMB DWSIM `DME.dwxmz`; Draf P&ID DME-PID-002 |
+| Dokumen acuan | KAK-IC-DME-2026-001; HMB DWSIM `DME.dwxmz`; Draf P&ID PID-IC-DME-REA-001 |
 | Kategori perangkat lunak | GAMP Category 4 (DCS/SIS berbasis modul fungsi terkonfigurasi) |
 | Tahap siklus desain | FEED (NAMUR Phase 1–2) |
 

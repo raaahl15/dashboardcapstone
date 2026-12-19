@@ -7,7 +7,7 @@ target_files:
   - "Cause_and_Effect_Matrix_ESD.csv"
 generated_by: ""
 source_data:
-  - "Fungsi SIS dari Draf P&ID DME-PID-002 Rev B (LOG-036); setpoint & SIL PLACEHOLDER sampai HAZOP + LOPA"
+  - "Fungsi SIS dari Draf P&ID PID-IC-DME-REA-001 Rev B (LOG-036); setpoint & SIL PLACEHOLDER sampai HAZOP + LOPA"
 author: "Altaf Ramadhan Parvez (PIC)"
 reviewer: ""
 status: "Draft"
@@ -19,7 +19,7 @@ tags: ["SIS", "ESD", "SIL", "Cause & Effect"]
 
 # Panduan Penggunaan: Cause_and_Effect_Matrix_ESD.csv
 
-> ⚠️ **SETPOINT & SIL = PLACEHOLDER.** Sejak LOG-036 tag mengikuti Draf P&ID `DME-PID-002` Rev B dan Master Instrument Index. Setpoint trip dan target SIL **belum ditentukan** lewat HAZOP + LOPA sesuai IEC 61511 (RFP §3.1.2, PSTF 2), jadi tertulis `TBD` dan tidak boleh dikutip.
+> ⚠️ **SETPOINT & SIL = PLACEHOLDER.** Sejak LOG-036 tag mengikuti Draf P&ID `PID-IC-DME-REA-001` Rev B dan Master Instrument Index. Setpoint trip dan target SIL **belum ditentukan** lewat HAZOP + LOPA sesuai IEC 61511 (RFP §3.1.2, PSTF 2), jadi tertulis `TBD` dan tidak boleh dikutip.
 
 ## 1. Fungsi Dokumen
 Memetakan setiap pemicu (*cause*: sensor trip) ke aksi keselamatan (*effect*: katup/motor), lengkap dengan target SIL dan waktu respons. Panduan Capstone (BAB IV §4.3) mewajibkan SIL ditentukan dari evaluasi probabilitas kegagalan, bukan ditetapkan langsung.
@@ -42,4 +42,4 @@ Fungsi kolom distilasi (`PSHH-201`, `LSHH-202`, `LSLL-202`, `ESDV-201`, `FCV-202
 | :--- | :--- | :--- | :--- |
 | 0.1 | 2026-11-02 | Antigravity (AI) | Draf awal dari skrip bootstrap. |
 | 0.2 | 2026-11-03 | Claude Code (AI) | Status → Draft; catatan inkonsistensi (LOG-004). |
-| 0.3 | 2026-11-04 | Claude Code (AI) | Diselaraskan dengan P&ID DME-PID-002 Rev B: `TSHH-101`/`ESDV-101`/`PUMP-01` → `TSHH-102`/`XV-102`/`P-101`, tambah `XA-102`; setpoint 320 °C dan SIL-3 contoh diganti `TBD`; baris Area 2 dikeluarkan. Catatan inkonsistensi 1–2 selesai, butir 3 terjawab oleh TBD (LOG-036). Perlu review PIC (AL). |
+| 0.3 | 2026-11-04 | Claude Code (AI) | Diselaraskan dengan P&ID PID-IC-DME-REA-001 Rev B: `TSHH-101`/`ESDV-101`/`PUMP-01` → `TSHH-102`/`XV-102`/`P-101`, tambah `XA-102`; setpoint 320 °C dan SIL-3 contoh diganti `TBD`; baris Area 2 dikeluarkan. Catatan inkonsistensi 1–2 selesai, butir 3 terjawab oleh TBD (LOG-036). Perlu review PIC (AL). |

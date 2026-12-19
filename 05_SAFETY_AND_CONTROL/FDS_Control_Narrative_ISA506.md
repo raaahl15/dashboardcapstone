@@ -1,5 +1,5 @@
 ---
-id: "FDS-IC-DME-2026-001"
+id: "FDS-IC-DME-REA-001"
 title: "Functional Design Specification (FDS) & Control Narrative"
 category: "Control Philosophy"
 standard: "ISA-5.06.01 / NAMUR NA 35"
@@ -19,9 +19,9 @@ tags: ["FDS", "Control Narrative", "ISA-5.06"]
 # Functional Design Specification (FDS) & Control Narrative
 **Standar Acuan:** ISA-5.06.01 / NAMUR NA 35  
 **Proyek:** Pabrik Dimethyl Ether (DME) Berbasis Dehidrasi Metanol  
-**No. Dokumen:** FDS-IC-DME-2026-001
+**No. Dokumen:** FDS-IC-DME-REA-001
 
-> 📄 **Master sekarang di Google Docs** (2026-11-03, LOG-010): [FDS-IC-DME-2026-001](https://docs.google.com/document/d/1PFiIfHzHZzQxRegLekQ-NUGTXEvloy-lQOi0O3T34wg/edit). Isi di bawah adalah **arsip Rev 0.2** dan tidak diperbarui lagi; semua perubahan FDS ditulis di Google Docs. Rev 0.3 di Docs menambah kerangka Bab 1 (ruang lingkup) dan Bab 5–7 (start-up, operasi normal, shutdown).
+> 📄 **Master sekarang di Google Docs** (2026-11-03, LOG-010): [FDS-IC-DME-REA-001](https://docs.google.com/document/d/1PFiIfHzHZzQxRegLekQ-NUGTXEvloy-lQOi0O3T34wg/edit). Isi di bawah adalah **arsip Rev 0.2** dan tidak diperbarui lagi; semua perubahan FDS ditulis di Google Docs. Rev 0.3 di Docs menambah kerangka Bab 1 (ruang lingkup) dan Bab 5–7 (start-up, operasi normal, shutdown).
 >
 > ⚠️ **DRAF KERANGKA (PLACEHOLDER).** Isi di bawah adalah contoh awal, belum diturunkan dari URS dan Draf P&ID. Mulai **Fase 2**, master FDS ditulis di **Google Docs**. Panduan Capstone (BAB III §3.1, Lampiran 3A Bab 2) mewajibkan FDS menjelaskan urutan **start-up, operasi normal, dan shutdown otomatis** secara sekuensial; bagian start-up/shutdown belum ada.
 

@@ -1,5 +1,5 @@
 # Input kalkulator control valve FV-101 (loop FIC-101, umpan metanol cair di discharge P-101).
-# Tag mengikuti DME-PID-002 (ISA-5.1: FV = katup kendali aliran); dulu FCV-101 (LOG-036).
+# Tag mengikuti PID-IC-DME-REA-001 (ISA-5.1: FV = katup kendali aliran); dulu FCV-101 (LOG-036).
 # LOG-102 (PM 13-12-26, opsi B): basis S-102 (umpan segar, discharge P-101A/B sebelum T-101); LOG-098 memakai S-103.
 # LOG-105 (FDS §1.1, PM 13-12-26): dP 1,0/0,87/1,18 bar (normal/maks./min.), faktor 1,25/0,5.
 tag: FV-101
@@ -13,19 +13,19 @@ inputs:
   T1:  {stream: S-102, field: T, symbol: T1, label: Suhu}
   P1:  {stream: S-102, field: P, symbol: P1, label: Tekanan hulu (discharge P-101)}
   dP:  {value: 1.0, unit: bar, symbol: dP, label: Beda tekanan katup pada laju normal,
-        source: "FDS-IC-DME-2026-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",
+        source: "FDS-IC-DME-REA-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",
         status: ASUMSI}
   dP_max: {value: 0.866, unit: bar, symbol: dP_max, label: Beda tekanan katup pada laju maksimum,
-        source: "FDS-IC-DME-2026-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",
+        source: "FDS-IC-DME-REA-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",
         status: ASUMSI}
   dP_min: {value: 1.185, unit: bar, symbol: dP_min, label: Beda tekanan katup pada laju minimum,
-        source: "FDS-IC-DME-2026-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max)",
+        source: "FDS-IC-DME-REA-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max)",
         status: ASUMSI}
   flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju desain maksimum terhadap normal,
-        source: "FDS-IC-DME-2026-001 §1.1: maks. 1,25 x normal (keputusan proyek)",
+        source: "FDS-IC-DME-REA-001 §1.1: maks. 1,25 x normal (keputusan proyek)",
         status: ASUMSI}
   flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju desain minimum terhadap normal,
-        source: "FDS-IC-DME-2026-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
+        source: "FDS-IC-DME-REA-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
         status: ASUMSI}
   antoine_A: {value: 5.20409, unit: "-", label: Antoine A metanol,
         source: "NIST Chemistry WebBook, methanol, log10(P/bar)=A-B/(T+C), 288-357 K; dipakai sebagai pendekatan Pv campuran (x MeOH 0,983 di S-102)",

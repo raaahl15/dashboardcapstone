@@ -5,11 +5,11 @@ FV-101,INPUT,Densitas cairan,rho,791.72,kg/m3,"hmb_streams.json (extracted_at 20
 FV-101,INPUT,Viskositas cairan,mu,0.55065,cP,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.props_by_phase.liquid.mu",HMB
 FV-101,INPUT,Suhu,T1,25.3345,degC,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.T",HMB
 FV-101,INPUT,Tekanan hulu (discharge P-101),P1,15.5,bar(a),"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-102.P",HMB
-FV-101,INPUT,Beda tekanan katup pada laju normal,dP,1,bar,"FDS-IC-DME-2026-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",ASUMSI
-FV-101,INPUT,Beda tekanan katup pada laju maksimum,dP_max,0.866,bar,"FDS-IC-DME-2026-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",ASUMSI
-FV-101,INPUT,Beda tekanan katup pada laju minimum,dP_min,1.185,bar,FDS-IC-DME-2026-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max),ASUMSI
-FV-101,INPUT,Faktor laju desain maksimum terhadap normal,,1.25,-,"FDS-IC-DME-2026-001 §1.1: maks. 1,25 x normal (keputusan proyek)",ASUMSI
-FV-101,INPUT,Faktor laju desain minimum terhadap normal,,0.5,-,"FDS-IC-DME-2026-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",ASUMSI
+FV-101,INPUT,Beda tekanan katup pada laju normal,dP,1,bar,"FDS-IC-DME-REA-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",ASUMSI
+FV-101,INPUT,Beda tekanan katup pada laju maksimum,dP_max,0.866,bar,"FDS-IC-DME-REA-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",ASUMSI
+FV-101,INPUT,Beda tekanan katup pada laju minimum,dP_min,1.185,bar,FDS-IC-DME-REA-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max),ASUMSI
+FV-101,INPUT,Faktor laju desain maksimum terhadap normal,,1.25,-,"FDS-IC-DME-REA-001 §1.1: maks. 1,25 x normal (keputusan proyek)",ASUMSI
+FV-101,INPUT,Faktor laju desain minimum terhadap normal,,0.5,-,"FDS-IC-DME-REA-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",ASUMSI
 FV-101,INPUT,Antoine A metanol,,5.20409,-,"NIST Chemistry WebBook, methanol, log10(P/bar)=A-B/(T+C), 288-357 K; dipakai sebagai pendekatan Pv campuran (x MeOH 0,983 di S-102)",LITERATUR
 FV-101,INPUT,Antoine B metanol,,1581.34,K,"NIST Chemistry WebBook, methanol",LITERATUR
 FV-101,INPUT,Antoine C metanol,,-33.5,K,"NIST Chemistry WebBook, methanol",LITERATUR
@@ -50,12 +50,12 @@ LV-105,INPUT,Laju alir massa normal,q_m,10553.2,kg/h,"hmb_streams.json (extracte
 LV-105,INPUT,Densitas cairan,rho,790.73,kg/m3,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.props_by_phase.liquid.rho",HMB
 LV-105,INPUT,Viskositas cairan,mu,0.547583,cP,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.props_by_phase.liquid.mu",HMB
 LV-105,INPUT,Suhu,T1,25.3064,degC,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.T",HMB
-LV-105,INPUT,Tekanan hulu (T-101),P1,16.73,bar(a),"FDS-IC-DME-2026-001 §1.1 (PM 13-12-26): T-101 operasi ~16,7 bar(a) = SP PIC-116, dari hidraulik LV-105/E-101/line S-103 (HMB S-103 15,5 bar(a) tidak memberi dP katup)",ASUMSI
-LV-105,INPUT,Beda tekanan katup pada laju normal,dP,1,bar,"FDS-IC-DME-2026-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",ASUMSI
-LV-105,INPUT,Beda tekanan katup pada laju maksimum,dP_max,0.419,bar,"FDS-IC-DME-2026-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",ASUMSI
-LV-105,INPUT,Beda tekanan katup pada laju minimum,dP_min,1.78,bar,FDS-IC-DME-2026-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max),ASUMSI
-LV-105,INPUT,Faktor laju desain maksimum terhadap normal,,1.25,-,"FDS-IC-DME-2026-001 §1.1: maks. 1,25 x normal (keputusan proyek)",ASUMSI
-LV-105,INPUT,Faktor laju desain minimum terhadap normal,,0.5,-,"FDS-IC-DME-2026-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",ASUMSI
+LV-105,INPUT,Tekanan hulu (T-101),P1,16.73,bar(a),"FDS-IC-DME-REA-001 §1.1 (PM 13-12-26): T-101 operasi ~16,7 bar(a) = SP PIC-116, dari hidraulik LV-105/E-101/line S-103 (HMB S-103 15,5 bar(a) tidak memberi dP katup)",ASUMSI
+LV-105,INPUT,Beda tekanan katup pada laju normal,dP,1,bar,"FDS-IC-DME-REA-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",ASUMSI
+LV-105,INPUT,Beda tekanan katup pada laju maksimum,dP_max,0.419,bar,"FDS-IC-DME-REA-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",ASUMSI
+LV-105,INPUT,Beda tekanan katup pada laju minimum,dP_min,1.78,bar,FDS-IC-DME-REA-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max),ASUMSI
+LV-105,INPUT,Faktor laju desain maksimum terhadap normal,,1.25,-,"FDS-IC-DME-REA-001 §1.1: maks. 1,25 x normal (keputusan proyek)",ASUMSI
+LV-105,INPUT,Faktor laju desain minimum terhadap normal,,0.5,-,"FDS-IC-DME-REA-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",ASUMSI
 LV-105,INPUT,Antoine A metanol,,5.20409,-,"NIST Chemistry WebBook, methanol, log10(P/bar)=A-B/(T+C), 288-357 K; dipakai sebagai pendekatan Pv campuran (x MeOH 0,966 di S-103)",LITERATUR
 LV-105,INPUT,Antoine B metanol,,1581.34,K,"NIST Chemistry WebBook, methanol",LITERATUR
 LV-105,INPUT,Antoine C metanol,,-33.5,K,"NIST Chemistry WebBook, methanol",LITERATUR

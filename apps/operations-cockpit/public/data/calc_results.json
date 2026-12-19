@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:06:59.662Z",
+ "generated_at": "2026-12-19T13:34:58.606Z",
  "calculators": [
   {
    "file": "CALC_API520_PSV.csv",
@@ -1263,7 +1263,7 @@
        "symbol": "dP",
        "value": "1",
        "unit": "bar",
-       "source": "FDS-IC-DME-2026-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",
+       "source": "FDS-IC-DME-REA-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",
        "status": "ASUMSI"
       },
       {
@@ -1272,7 +1272,7 @@
        "symbol": "dP_max",
        "value": "0.866",
        "unit": "bar",
-       "source": "FDS-IC-DME-2026-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",
+       "source": "FDS-IC-DME-REA-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",
        "status": "ASUMSI"
       },
       {
@@ -1281,7 +1281,7 @@
        "symbol": "dP_min",
        "value": "1.185",
        "unit": "bar",
-       "source": "FDS-IC-DME-2026-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max)",
+       "source": "FDS-IC-DME-REA-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max)",
        "status": "ASUMSI"
       },
       {
@@ -1290,7 +1290,7 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "FDS-IC-DME-2026-001 §1.1: maks. 1,25 x normal (keputusan proyek)",
+       "source": "FDS-IC-DME-REA-001 §1.1: maks. 1,25 x normal (keputusan proyek)",
        "status": "ASUMSI"
       },
       {
@@ -1299,7 +1299,7 @@
        "symbol": "",
        "value": "0.5",
        "unit": "-",
-       "source": "FDS-IC-DME-2026-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
+       "source": "FDS-IC-DME-REA-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
        "status": "ASUMSI"
       },
       {
@@ -1676,7 +1676,7 @@
        "symbol": "P1",
        "value": "16.73",
        "unit": "bar(a)",
-       "source": "FDS-IC-DME-2026-001 §1.1 (PM 13-12-26): T-101 operasi ~16,7 bar(a) = SP PIC-116, dari hidraulik LV-105/E-101/line S-103 (HMB S-103 15,5 bar(a) tidak memberi dP katup)",
+       "source": "FDS-IC-DME-REA-001 §1.1 (PM 13-12-26): T-101 operasi ~16,7 bar(a) = SP PIC-116, dari hidraulik LV-105/E-101/line S-103 (HMB S-103 15,5 bar(a) tidak memberi dP katup)",
        "status": "ASUMSI"
       },
       {
@@ -1685,7 +1685,7 @@
        "symbol": "dP",
        "value": "1",
        "unit": "bar",
-       "source": "FDS-IC-DME-2026-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",
+       "source": "FDS-IC-DME-REA-001 §1.1 (PM 13-12-26): dP normal >= 0,7 bar dan >= 20 % dP sistem (Hall; Baumann; McCarty); 1,0 bar dipakai",
        "status": "ASUMSI"
       },
       {
@@ -1694,7 +1694,7 @@
        "symbol": "dP_max",
        "value": "0.419",
        "unit": "bar",
-       "source": "FDS-IC-DME-2026-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",
+       "source": "FDS-IC-DME-REA-001 §1.1: hidraulik jalur (panjang ekuivalen 50 m/line, dP E-101 0,8 bar, R-101 14,7 bar(a), dP bed dan elevasi diabaikan); rugi jalur ~ q^2. FDS menulis nilai bulat 2 desimal; nilai 3 desimal di sini diturunkan balik dari Kv FDS (FV-101 0,87/1,18; LV-105 0,42/1,78)",
        "status": "ASUMSI"
       },
       {
@@ -1703,7 +1703,7 @@
        "symbol": "dP_min",
        "value": "1.78",
        "unit": "bar",
-       "source": "FDS-IC-DME-2026-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max)",
+       "source": "FDS-IC-DME-REA-001 §1.1: hidraulik jalur (asumsi sama dengan dP_max)",
        "status": "ASUMSI"
       },
       {
@@ -1712,7 +1712,7 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "FDS-IC-DME-2026-001 §1.1: maks. 1,25 x normal (keputusan proyek)",
+       "source": "FDS-IC-DME-REA-001 §1.1: maks. 1,25 x normal (keputusan proyek)",
        "status": "ASUMSI"
       },
       {
@@ -1721,7 +1721,7 @@
        "symbol": "",
        "value": "0.5",
        "unit": "-",
-       "source": "FDS-IC-DME-2026-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
+       "source": "FDS-IC-DME-REA-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
        "status": "ASUMSI"
       },
       {
@@ -2130,7 +2130,7 @@
        "symbol": "dP",
        "value": "25",
        "unit": "kPa",
-       "source": "FDS-IC-DME-2026-001 §1.1 (disetujui PM 13-12-26): 25 kPa pada skala penuh 11.000 kg/h, konvensi rentang DP 0-100 inH2O (0-25 kPa); beta 0,2-0,7. Dulu 25 kPa pada laju normal (LOG-102)",
+       "source": "FDS-IC-DME-REA-001 §1.1 (disetujui PM 13-12-26): 25 kPa pada skala penuh 11.000 kg/h, konvensi rentang DP 0-100 inH2O (0-25 kPa); beta 0,2-0,7. Dulu 25 kPa pada laju normal (LOG-102)",
        "status": "ASUMSI"
       },
       {
@@ -2139,7 +2139,7 @@
        "symbol": "",
        "value": "full_scale",
        "unit": "-",
-       "source": "FDS-IC-DME-2026-001 §1.1 (LOG-105): dP desain dinyatakan pada batas atas range transmitter",
+       "source": "FDS-IC-DME-REA-001 §1.1 (LOG-105): dP desain dinyatakan pada batas atas range transmitter",
        "status": "ASUMSI"
       },
       {
@@ -2157,7 +2157,7 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "FDS-IC-DME-2026-001 §1.1: maks. 1,25 x normal (keputusan proyek, sama dengan FV-101.yaml)",
+       "source": "FDS-IC-DME-REA-001 §1.1: maks. 1,25 x normal (keputusan proyek, sama dengan FV-101.yaml)",
        "status": "ASUMSI"
       },
       {
@@ -2166,7 +2166,7 @@
        "symbol": "",
        "value": "0.5",
        "unit": "-",
-       "source": "FDS-IC-DME-2026-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
+       "source": "FDS-IC-DME-REA-001 §1.1: min. 0,5 x normal (keputusan proyek 13-12-26, LOG-105)",
        "status": "ASUMSI"
       },
       {

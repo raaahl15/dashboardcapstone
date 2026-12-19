@@ -15,7 +15,7 @@ def codes(report, tag=None):
 
 
 def test_ekstraksi_mengabaikan_nomor_jalur_dokumen_dan_standar():
-    text = 'FIC-101 di 6"-PL-101, gambar DWG-PID-001, FDS-IC-DME-2026-001, SIL-3, LOG-016, ISA-5.1, R-101, S-114'
+    text = 'FIC-101 di 6"-PL-101, gambar DWG-PID-001, FDS-IC-DME-REA-001, SIL-3, LOG-016, ISA-5.1, R-101, S-114'
     assert sorted(vt.extract_tags(text)) == ["FIC-101", "R-101", "S-114"]
 
 
