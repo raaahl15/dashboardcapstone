@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T22:00+07:00",
- "updated_by": "Claude Code (Rakai), LOG-119",
+ "updated_at": "2026-12-20T08:00+07:00",
+ "updated_by": "Claude Code (Rakai), LOG-120",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -142,13 +142,24 @@
    },
    {
     "key": "pfd_ic_dme_rea_001_revE_pdf_log118",
-    "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3.pdf",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3_preLOG120.pdf",
     "id": "1Q7hRcdbpdrhyeJHfoxqp5VGjaak158jn",
     "url": "https://drive.google.com/file/d/1Q7hRcdbpdrhyeJHfoxqp5VGjaak158jn/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP/03_CAD_DWG_RevA-D_usang",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-120 (digantikan pfd_ic_dme_rea_001_revE_pdf_log120): PFD Area 1 Rev E (terkini), nomor PFD-IC-DME-REA-001 (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
+    "sha256_16": "9531dbaa4ad2173a",
+    "archived": true
+   },
+   {
+    "key": "pfd_ic_dme_rea_001_revE_pdf_log120",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3.pdf",
+    "id": "1x9d7R-Ji2cWg0DsvEBqcp3J3q65is8iU",
+    "url": "https://drive.google.com/file/d/1x9d7R-Ji2cWg0DsvEBqcp3J3q65is8iU/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "PFD Area 1 Rev E (terkini), nomor PFD-IC-DME-REA-001 (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
-    "sha256_16": "9531dbaa4ad2173a"
+    "note": "PFD Area 1 Rev E (terkini), rujukan template TPL-IC-DME-GEN-001 dan legenda LEG-IC-DME-GEN-001 (LOG-120)",
+    "sha256_16": "22136eea7a6a349a"
    },
    {
     "key": "pfd_dme_pfd_001_revE_dxf",
@@ -174,13 +185,24 @@
    },
    {
     "key": "pfd_ic_dme_rea_001_revE_dxf_log119",
-    "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3.dxf",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3_preLOG120.dxf",
     "id": "17DTI3bViOhmI3PhPAhbmhW5MGcmnZ5-F",
     "url": "https://drive.google.com/file/d/17DTI3bViOhmI3PhPAhbmhW5MGcmnZ5-F/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP/03_CAD_DWG_RevA-D_usang",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-120 (digantikan pfd_ic_dme_rea_001_revE_dxf_log120): DXF PFD Rev E (terkini), tabel linetype diperbaiki LOG-119 sehingga bisa dibuka AutoCAD 2027; isi gambar sama dengan LOG-118",
+    "sha256_16": "877aeee8c0f38d08",
+    "archived": true
+   },
+   {
+    "key": "pfd_ic_dme_rea_001_revE_dxf_log120",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3.dxf",
+    "id": "1eePhPBv1J-a4TOlYCQq7QYyjrhWkaGl0",
+    "url": "https://drive.google.com/file/d/1eePhPBv1J-a4TOlYCQq7QYyjrhWkaGl0/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DXF PFD Rev E (terkini), tabel linetype diperbaiki LOG-119 sehingga bisa dibuka AutoCAD 2027; isi gambar sama dengan LOG-118",
-    "sha256_16": "877aeee8c0f38d08"
+    "note": "DXF PFD Rev E (terkini), rujukan TPL/LEG baru, linetype diperbaiki, terbuka di AutoCAD 2027 (LOG-120)",
+    "sha256_16": "e09bacd0a2b0a107"
    },
    {
     "key": "pfd_ic_dme_rea_001_revE_dxf_log118",
@@ -217,13 +239,24 @@
    },
    {
     "key": "pfd_ic_dme_rea_001_revE_png_log118",
-    "title": "PFD-IC-DME-REA-001_RevE_REVIEW_preview_300dpi.png",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3_preview_preLOG120.png",
     "id": "1D7RB73SO32GCFe2uM7zK2MzskZBjkCc2",
     "url": "https://drive.google.com/file/d/1D7RB73SO32GCFe2uM7zK2MzskZBjkCc2/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP/03_CAD_DWG_RevA-D_usang",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-120 (digantikan pfd_ic_dme_rea_001_revE_png_log120): Pratinjau PNG 300 dpi PFD Rev E (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
+    "sha256_16": "6291d3b60cc1c221",
+    "archived": true
+   },
+   {
+    "key": "pfd_ic_dme_rea_001_revE_png_log120",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3_preview.png",
+    "id": "1y_T49nPH35J7zQQWZ5fC7lW7X2D1nC3V",
+    "url": "https://drive.google.com/file/d/1y_T49nPH35J7zQQWZ5fC7lW7X2D1nC3V/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Pratinjau PNG 300 dpi PFD Rev E (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
-    "sha256_16": "6291d3b60cc1c221"
+    "note": "Pratinjau PNG PFD Rev E (LOG-120: rujukan TPL-IC-DME-GEN-001)",
+    "sha256_16": "daae36ed31768190"
    },
    {
     "key": "pid_dme_pid_002_revE_pdf",
@@ -249,13 +282,24 @@
    },
    {
     "key": "pid_ic_dme_rea_001_revE_pdf_log118",
-    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.pdf",
+    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3_preLOG120.pdf",
     "id": "1f2_n28an_l2MKwH3zhee8XuTK_fTrW5q",
     "url": "https://drive.google.com/file/d/1f2_n28an_l2MKwH3zhee8XuTK_fTrW5q/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP/03_CAD_DWG_RevA-D_usang",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-120 (digantikan pid_ic_dme_rea_001_revE_pdf_log120): Draf P&ID Area 1 Rev E (terkini), nomor PID-IC-DME-REA-001 (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
+    "sha256_16": "65bf891e1b9833e4",
+    "archived": true
+   },
+   {
+    "key": "pid_ic_dme_rea_001_revE_pdf_log120",
+    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.pdf",
+    "id": "17roM-WYR8d8DjKh-yfA2_lE7NCA9jLoO",
+    "url": "https://drive.google.com/file/d/17roM-WYR8d8DjKh-yfA2_lE7NCA9jLoO/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Draf P&ID Area 1 Rev E (terkini), nomor PID-IC-DME-REA-001 (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
-    "sha256_16": "65bf891e1b9833e4"
+    "note": "Draf P&ID Area 1 Rev E (terkini), rujukan template TPL-IC-DME-GEN-001 dan legenda LEG-IC-DME-GEN-001 (LOG-120)",
+    "sha256_16": "a801eabe31e2b9ff"
    },
    {
     "key": "pid_dme_pid_002_revE_dxf",
@@ -281,13 +325,24 @@
    },
    {
     "key": "pid_ic_dme_rea_001_revE_dxf_log119",
-    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.dxf",
+    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3_preLOG120.dxf",
     "id": "1Z80p7KHYXKQXnBbd6DPJ3xTT-VYF0nfL",
     "url": "https://drive.google.com/file/d/1Z80p7KHYXKQXnBbd6DPJ3xTT-VYF0nfL/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP/03_CAD_DWG_RevA-D_usang",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-120 (digantikan pid_ic_dme_rea_001_revE_dxf_log120): DXF P&ID Rev E (terkini), tabel linetype diperbaiki LOG-119 sehingga bisa dibuka AutoCAD 2027; isi gambar sama dengan LOG-118",
+    "sha256_16": "b9fb8d2595928c5f",
+    "archived": true
+   },
+   {
+    "key": "pid_ic_dme_rea_001_revE_dxf_log120",
+    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.dxf",
+    "id": "1pC0qaQkMVrM9cq5BOTaXuLNW2z31hu3Z",
+    "url": "https://drive.google.com/file/d/1pC0qaQkMVrM9cq5BOTaXuLNW2z31hu3Z/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DXF P&ID Rev E (terkini), tabel linetype diperbaiki LOG-119 sehingga bisa dibuka AutoCAD 2027; isi gambar sama dengan LOG-118",
-    "sha256_16": "b9fb8d2595928c5f"
+    "note": "DXF P&ID Rev E (terkini), rujukan TPL/LEG baru, linetype diperbaiki, terbuka di AutoCAD 2027 (LOG-120)",
+    "sha256_16": "c40a99517a6640f4"
    },
    {
     "key": "pid_ic_dme_rea_001_revE_dxf_log118",
@@ -324,13 +379,24 @@
    },
    {
     "key": "pid_ic_dme_rea_001_revE_png_log118",
-    "title": "PID-IC-DME-REA-001_RevE_REVIEW_preview_300dpi.png",
+    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3_preview_preLOG120.png",
     "id": "1YCwBlZ23wJcEzVIMx4LjSxmWirUrZGbv",
     "url": "https://drive.google.com/file/d/1YCwBlZ23wJcEzVIMx4LjSxmWirUrZGbv/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP/03_CAD_DWG_RevA-D_usang",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-120 (digantikan pid_ic_dme_rea_001_revE_png_log120): Pratinjau PNG 300 dpi P&ID Rev E (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
+    "sha256_16": "e54cee06e720a678",
+    "archived": true
+   },
+   {
+    "key": "pid_ic_dme_rea_001_revE_png_log120",
+    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3_preview.png",
+    "id": "1S_Jzw-C09Za9zWEE_fEH46E1ZaOPVEXB",
+    "url": "https://drive.google.com/file/d/1S_Jzw-C09Za9zWEE_fEH46E1ZaOPVEXB/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Pratinjau PNG 300 dpi P&ID Rev E (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
-    "sha256_16": "e54cee06e720a678"
+    "note": "Pratinjau PNG P&ID Rev E (LOG-120: rujukan TPL-IC-DME-GEN-001)",
+    "sha256_16": "a10d496c1481d918"
    },
    {
     "key": "bfd_dme_bfd_001_png",
@@ -418,13 +484,24 @@
    },
    {
     "key": "laporan_pstf1_pdf_log118",
-    "title": "Laporan_PSTF1_FEED_DME_Area1.pdf",
+    "title": "Laporan_PSTF1_FEED_DME_Area1_preLOG120.pdf",
     "id": "1UfuwYX_dFw-CRjwwIjsTNJ93ZjjUkat0",
     "url": "https://drive.google.com/file/d/1UfuwYX_dFw-CRjwwIjsTNJ93ZjjUkat0/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-120 (digantikan laporan_pstf1_pdf_log120): Laporan PSTF 1, 105 hlm; nomor seragam PRO-IC-DME-GEN-001, PFD/P&ID di Lampiran A.3/A.4 merujuk legenda LEG-IC-DME-GEN-001 (LOG-118)",
+    "sha256_16": "19d8f38e668ef725",
+    "archived": true
+   },
+   {
+    "key": "laporan_pstf1_pdf_log120",
+    "title": "Laporan_PSTF1_FEED_DME_Area1.pdf",
+    "id": "1HgUGvrLWBpV4uTdZkKppfN82xHyNbwKi",
+    "url": "https://drive.google.com/file/d/1HgUGvrLWBpV4uTdZkKppfN82xHyNbwKi/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/01_LAPORAN",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Laporan PSTF 1, 105 hlm; nomor seragam PRO-IC-DME-GEN-001, PFD/P&ID di Lampiran A.3/A.4 merujuk legenda LEG-IC-DME-GEN-001 (LOG-118)",
-    "sha256_16": "19d8f38e668ef725"
+    "note": "Laporan PSTF 1, 105 hlm; figur PFD/P&ID Lampiran A.3/A.4 merujuk template TPL-IC-DME-GEN-001 dan legenda LEG-IC-DME-GEN-001 (LOG-120)",
+    "sha256_16": "be6d2f4f7d183fcf"
    },
    {
     "key": "dbs_rev0_pdf_log115",
@@ -821,40 +898,84 @@
     "title": "DME_Master_Template_Rev1.dwt",
     "id": "1VCC2iM_v_vyKAUJMFV5YwICd9-KVjmXe",
     "url": "https://drive.google.com/file/d/1VCC2iM_v_vyKAUJMFV5YwICd9-KVjmXe/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-120 (digantikan tpl_ic_dme_gen_001_rev1_dwt): Template gambar A3 Rev 1 (LOG-119): kop gambar dan tabel revisi PFD/P&ID Rev E, disimpan AutoCAD 2027 (format 2018)",
+    "sha256_16": "4ca6f29066f5423e",
+    "archived": true
+   },
+   {
+    "key": "tpl_ic_dme_gen_001_rev1_dwt",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.dwt",
+    "id": "144ief7pvf1eIZgbZ3fWOtMbAA0Y9FR90",
+    "url": "https://drive.google.com/file/d/144ief7pvf1eIZgbZ3fWOtMbAA0Y9FR90/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Template gambar A3 Rev 1 (LOG-119): kop gambar dan tabel revisi PFD/P&ID Rev E, disimpan AutoCAD 2027 (format 2018)",
-    "sha256_16": "4ca6f29066f5423e"
+    "note": "Template gambar A3 bersama Area 1-3 Rev 1, nomor TPL-IC-DME-GEN-001 (PRO Rev C), disimpan AutoCAD 2027 (LOG-120)",
+    "sha256_16": "5ac3bce70da5b3ca"
    },
    {
     "key": "cad_master_template_rev1_dwg",
     "title": "DME_Master_Template_Rev1.dwg",
     "id": "1cdjXhHtAoELC-h6esRr9anqSqJgMBo3o",
     "url": "https://drive.google.com/file/d/1cdjXhHtAoELC-h6esRr9anqSqJgMBo3o/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-120 (digantikan tpl_ic_dme_gen_001_rev1_dwg): Template Rev 1 versi DWG (AutoCAD 2027)",
+    "sha256_16": "20efda82ae793fa5",
+    "archived": true
+   },
+   {
+    "key": "tpl_ic_dme_gen_001_rev1_dwg",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.dwg",
+    "id": "1qB0i_AJyogDGij6UaSiPtPXmB4HEq24Z",
+    "url": "https://drive.google.com/file/d/1qB0i_AJyogDGij6UaSiPtPXmB4HEq24Z/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Template Rev 1 versi DWG (AutoCAD 2027)",
-    "sha256_16": "20efda82ae793fa5"
+    "note": "Template A3 TPL-IC-DME-GEN-001 Rev 1, .dwg AutoCAD 2018 (LOG-120)",
+    "sha256_16": "c7523e60cde434e9"
    },
    {
     "key": "cad_master_template_rev1_dxf",
     "title": "DME_Master_Template_Rev1.dxf",
     "id": "1NGiFLtErgAsmWoLoHiZkoAXYaWDBsZc3",
     "url": "https://drive.google.com/file/d/1NGiFLtErgAsmWoLoHiZkoAXYaWDBsZc3/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-120 (digantikan tpl_ic_dme_gen_001_rev1_dxf): Template Rev 1 versi DXF (sumber, linetype diperbaiki)",
+    "sha256_16": "0d4b829f260c32e3",
+    "archived": true
+   },
+   {
+    "key": "tpl_ic_dme_gen_001_rev1_dxf",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.dxf",
+    "id": "1PkVZy5XcnUox9ry5gCxVpTWRg1pCFYzM",
+    "url": "https://drive.google.com/file/d/1PkVZy5XcnUox9ry5gCxVpTWRg1pCFYzM/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Template Rev 1 versi DXF (sumber, linetype diperbaiki)",
-    "sha256_16": "0d4b829f260c32e3"
+    "note": "Template A3 TPL-IC-DME-GEN-001 Rev 1, .dxf (LOG-120)",
+    "sha256_16": "4c4e5622f2749e06"
    },
    {
     "key": "cad_master_template_rev1_pdf",
     "title": "DME_Master_Template_Rev1_A3.pdf",
     "id": "1Sey_q9BD-ds7gJm_JN0CBloZrFeVVVCw",
     "url": "https://drive.google.com/file/d/1Sey_q9BD-ds7gJm_JN0CBloZrFeVVVCw/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-120 (digantikan tpl_ic_dme_gen_001_rev1_pdf): Plot PDF A3 template Rev 1 dari AutoCAD 2027",
+    "sha256_16": "ef5c9c58c08e27f1",
+    "archived": true
+   },
+   {
+    "key": "tpl_ic_dme_gen_001_rev1_pdf",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.pdf",
+    "id": "1aXRmMgfyvixAIW8K3pNz37bEFmFfIk5W",
+    "url": "https://drive.google.com/file/d/1aXRmMgfyvixAIW8K3pNz37bEFmFfIk5W/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Plot PDF A3 template Rev 1 dari AutoCAD 2027",
-    "sha256_16": "ef5c9c58c08e27f1"
+    "note": "Plot PDF A3 template TPL-IC-DME-GEN-001 Rev 1 dari AutoCAD (LOG-120)",
+    "sha256_16": "d207e31811c9c34e"
    },
    {
     "key": "cad_master_template_dwt",
@@ -1109,13 +1230,24 @@
    },
    {
     "key": "serahan_pfd_pdf_log118",
-    "title": "A3_PFD-IC-DME-REA-001_RevE_A3.pdf",
+    "title": "A3_PFD-IC-DME-REA-001_RevE_A3_preLOG120.pdf",
     "id": "1kGpITlNhQXBxTa_KyWWNCZK9BimZtTAf",
     "url": "https://drive.google.com/file/d/1kGpITlNhQXBxTa_KyWWNCZK9BimZtTAf/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-120 (digantikan serahan_pfd_pdf_log120): PFD Rev E A3 PDF (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
+    "sha256_16": "9531dbaa4ad2173a",
+    "archived": true
+   },
+   {
+    "key": "serahan_pfd_pdf_log120",
+    "title": "A3_PFD-IC-DME-REA-001_RevE_A3.pdf",
+    "id": "1bnWEV_iTCd-MXltxeXd3NaVU6rwIOQKF",
+    "url": "https://drive.google.com/file/d/1bnWEV_iTCd-MXltxeXd3NaVU6rwIOQKF/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Serahan PSTF 1",
-    "note": "PFD Rev E A3 PDF (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
-    "sha256_16": "9531dbaa4ad2173a"
+    "note": "PFD Rev E A3 PDF (LOG-120: rujukan TPL-IC-DME-GEN-001 / LEG-IC-DME-GEN-001, editorial tanpa naik revisi)",
+    "sha256_16": "22136eea7a6a349a"
    },
    {
     "key": "serahan_pid_pdf",
@@ -1140,13 +1272,24 @@
    },
    {
     "key": "serahan_pid_pdf_log118",
-    "title": "A4_PID-IC-DME-REA-001_RevE_A3.pdf",
+    "title": "A4_PID-IC-DME-REA-001_RevE_A3_preLOG120.pdf",
     "id": "1K8tuoIIaq9Vqp9bYlDjHBEAhr-CIdcls",
     "url": "https://drive.google.com/file/d/1K8tuoIIaq9Vqp9bYlDjHBEAhr-CIdcls/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-120 (digantikan serahan_pid_pdf_log120): P&ID Rev E A3 PDF (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
+    "sha256_16": "65bf891e1b9833e4",
+    "archived": true
+   },
+   {
+    "key": "serahan_pid_pdf_log120",
+    "title": "A4_PID-IC-DME-REA-001_RevE_A3.pdf",
+    "id": "1XIWjMmsnzp26NE9IfSYJqsGlyY07CIH2",
+    "url": "https://drive.google.com/file/d/1XIWjMmsnzp26NE9IfSYJqsGlyY07CIH2/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Serahan PSTF 1",
-    "note": "P&ID Rev E A3 PDF (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
-    "sha256_16": "65bf891e1b9833e4"
+    "note": "P&ID Rev E A3 PDF (LOG-120: rujukan TPL-IC-DME-GEN-001 / LEG-IC-DME-GEN-001, editorial tanpa naik revisi)",
+    "sha256_16": "a801eabe31e2b9ff"
    },
    {
     "key": "serahan_pfd_dxf",
@@ -1171,13 +1314,24 @@
    },
    {
     "key": "serahan_pfd_dxf_log119",
-    "title": "A3_PFD-IC-DME-REA-001_RevE_A3.dxf",
+    "title": "A3_PFD-IC-DME-REA-001_RevE_A3_preLOG120.dxf",
     "id": "1oF2wXXy_rQqzmaTw9KDnb0gUTbU_zee8",
     "url": "https://drive.google.com/file/d/1oF2wXXy_rQqzmaTw9KDnb0gUTbU_zee8/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-120 (digantikan serahan_pfd_dxf_log120): DXF PFD Rev E, linetype diperbaiki LOG-119 (bisa dibuka AutoCAD); DWG menyusul",
+    "sha256_16": "877aeee8c0f38d08",
+    "archived": true
+   },
+   {
+    "key": "serahan_pfd_dxf_log120",
+    "title": "A3_PFD-IC-DME-REA-001_RevE_A3.dxf",
+    "id": "1BUCkrP2OmsSQ0Mxc5n2B5C0ynF3nYzz0",
+    "url": "https://drive.google.com/file/d/1BUCkrP2OmsSQ0Mxc5n2B5C0ynF3nYzz0/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "DXF PFD Rev E, linetype diperbaiki LOG-119 (bisa dibuka AutoCAD); DWG menyusul",
-    "sha256_16": "877aeee8c0f38d08"
+    "note": "DXF PFD Rev E (LOG-120: rujukan TPL/LEG baru; linetype sudah diperbaiki, terbuka di AutoCAD 2027)",
+    "sha256_16": "e09bacd0a2b0a107"
    },
    {
     "key": "serahan_pfd_dxf_log118",
@@ -1213,13 +1367,24 @@
    },
    {
     "key": "serahan_pid_dxf_log119",
-    "title": "A4_PID-IC-DME-REA-001_RevE_A3.dxf",
+    "title": "A4_PID-IC-DME-REA-001_RevE_A3_preLOG120.dxf",
     "id": "1rYenuI0zy2ZckbhEp60Q-NfXwuw46E94",
     "url": "https://drive.google.com/file/d/1rYenuI0zy2ZckbhEp60Q-NfXwuw46E94/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-120 (digantikan serahan_pid_dxf_log120): DXF P&ID Rev E, linetype diperbaiki LOG-119 (bisa dibuka AutoCAD); DWG menyusul",
+    "sha256_16": "b9fb8d2595928c5f",
+    "archived": true
+   },
+   {
+    "key": "serahan_pid_dxf_log120",
+    "title": "A4_PID-IC-DME-REA-001_RevE_A3.dxf",
+    "id": "1k8PlXCdr4qUEPvRw8lAqZOQPCI06PzxX",
+    "url": "https://drive.google.com/file/d/1k8PlXCdr4qUEPvRw8lAqZOQPCI06PzxX/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "DXF P&ID Rev E, linetype diperbaiki LOG-119 (bisa dibuka AutoCAD); DWG menyusul",
-    "sha256_16": "b9fb8d2595928c5f"
+    "note": "DXF P&ID Rev E (LOG-120: rujukan TPL/LEG baru; linetype sudah diperbaiki, terbuka di AutoCAD 2027)",
+    "sha256_16": "c40a99517a6640f4"
    },
    {
     "key": "serahan_pid_dxf_log118",
@@ -1366,10 +1531,21 @@
     "title": "Sumber_LaTeX_PSTF1_LOG-118.zip",
     "id": "1W-j_a2IVfK9bklzhqOcgN9v1SgylwZxS",
     "url": "https://drive.google.com/file/d/1W-j_a2IVfK9bklzhqOcgN9v1SgylwZxS/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-120 (digantikan serahan_latex_zip_log120): Sumber LaTeX laporan + 7 dokumen terkendali versi LOG-118, termasuk PDF masukan kompilasi",
+    "sha256_16": "383566806b443b08",
+    "archived": true
+   },
+   {
+    "key": "serahan_latex_zip_log120",
+    "title": "Sumber_LaTeX_PSTF1_LOG-120.zip",
+    "id": "1xQ7qNzqBqKoX5AVEqE50ZYyzEyfPys6m",
+    "url": "https://drive.google.com/file/d/1xQ7qNzqBqKoX5AVEqE50ZYyzEyfPys6m/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/04_PENDUKUNG",
     "group": "Serahan PSTF 1",
-    "note": "Sumber LaTeX laporan + 7 dokumen terkendali versi LOG-118, termasuk PDF masukan kompilasi",
-    "sha256_16": "383566806b443b08"
+    "note": "Sumber LaTeX laporan + 7 dokumen terkendali versi LOG-120 (figur PFD/P&ID rujukan TPL-IC-DME-GEN-001), termasuk PDF masukan kompilasi",
+    "sha256_16": "48e84381e6245ab4"
    },
    {
     "key": "serahan_dbs_docx",
@@ -1406,9 +1582,19 @@
     "title": "PRO-IC-DME-GEN-001 Rev B Aturan Penomoran Dokumen dan Gambar",
     "id": "1_O6u_WiQ_y7lfOXU8WB1SMPDngz5yfkYJBHSkDC3XiQ",
     "url": "https://docs.google.com/document/d/1_O6u_WiQ_y7lfOXU8WB1SMPDngz5yfkYJBHSkDC3XiQ/edit",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-120 (digantikan pro_ic_dme_gen_001_revC_gdoc): Aturan penomoran Rev B: usulan kode seksi DS1 (Area 2) dan DS2 (Area 3), legenda LEG-IC-DME-GEN-001; draf menunggu PM Area 2/3 dan dosen (LOG-118)",
+    "archived": true
+   },
+   {
+    "key": "pro_ic_dme_gen_001_revC_gdoc",
+    "title": "PRO-IC-DME-GEN-001 Rev C Aturan Penomoran Dokumen dan Gambar",
+    "id": "1S_9k8E0uE38AyjcQIAX1L9_E0iGIHIoHa8k20oQkeqs",
+    "url": "https://docs.google.com/document/d/1S_9k8E0uE38AyjcQIAX1L9_E0iGIHIoHa8k20oQkeqs/edit",
     "folder": "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Aturan penomoran Rev B: usulan kode seksi DS1 (Area 2) dan DS2 (Area 3), legenda LEG-IC-DME-GEN-001; draf menunggu PM Area 2/3 dan dosen (LOG-118)"
+    "note": "Aturan penomoran Rev C: kode jenis TPL, template gambar A3 = TPL-IC-DME-GEN-001; draf menunggu PM Area 2/3 dan dosen (LOG-120)"
    },
    {
     "key": "pro_ic_dme_gen_001_pdf",
@@ -1426,40 +1612,84 @@
     "title": "PRO-IC-DME-GEN-001_RevB.pdf",
     "id": "1eBcI6dGmW6MvLWynFMBHq8ihi17Z6H5l",
     "url": "https://drive.google.com/file/d/1eBcI6dGmW6MvLWynFMBHq8ihi17Z6H5l/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-120 (digantikan pro_ic_dme_gen_001_revC_pdf): PDF Aturan Penomoran Rev B, 4 hlm (LOG-118)",
+    "sha256_16": "909fc017c97b5d7b",
+    "archived": true
+   },
+   {
+    "key": "pro_ic_dme_gen_001_revC_pdf",
+    "title": "PRO-IC-DME-GEN-001_RevC.pdf",
+    "id": "1hIYx61nHGyey6Zyqt9T6WHvGKCZEbWMv",
+    "url": "https://drive.google.com/file/d/1hIYx61nHGyey6Zyqt9T6WHvGKCZEbWMv/view",
     "folder": "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "PDF Aturan Penomoran Rev B, 4 hlm (LOG-118)",
-    "sha256_16": "909fc017c97b5d7b"
+    "note": "PDF Aturan Penomoran Rev C, 4 hlm (LOG-120)",
+    "sha256_16": "38408f2c705d4d9c"
    },
    {
     "key": "legend_leg_ic_dme_gen_001_rev1_dxf",
-    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preLOG120.dxf",
     "id": "1ffHZ8R4yj2E8N5I8GvmTB97Q5PSCXUAj",
     "url": "https://drive.google.com/file/d/1ffHZ8R4yj2E8N5I8GvmTB97Q5PSCXUAj/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-120 (digantikan legend_leg_ic_dme_gen_001_rev1_dxf_log120): Legenda P&ID/PFD bersama Area 1-3 Rev 1, nomor baru LEG-IC-DME-GEN-001 (dulu DME-LEG-001); hanya DRAWING NO. di title block yang berubah (LOG-118)",
+    "sha256_16": "2d1bd2b7af0c9e73",
+    "archived": true
+   },
+   {
+    "key": "legend_leg_ic_dme_gen_001_rev1_dxf_log120",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf",
+    "id": "1Dgysrf1tQCC1v8pZPhJITgI8Xp6wwFIu",
+    "url": "https://drive.google.com/file/d/1Dgysrf1tQCC1v8pZPhJITgI8Xp6wwFIu/view",
     "folder": "03_CAD_DWG/symbol_libraries",
     "group": "Template & Library CAD",
-    "note": "Legenda P&ID/PFD bersama Area 1-3 Rev 1, nomor baru LEG-IC-DME-GEN-001 (dulu DME-LEG-001); hanya DRAWING NO. di title block yang berubah (LOG-118)",
-    "sha256_16": "2d1bd2b7af0c9e73"
+    "note": "Legenda P&ID/PFD bersama Area 1-3 Rev 1 (LEG-IC-DME-GEN-001); rujukan template jadi TPL-IC-DME-GEN-001, linetype diperbaiki (LOG-120)",
+    "sha256_16": "92013c7853a389f5"
    },
    {
     "key": "legend_leg_ic_dme_gen_001_rev1_pdf",
-    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.pdf",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preLOG120.pdf",
     "id": "1zAPP4x1nZrbe4xOJH3Om3vzf-uuY4hi8",
     "url": "https://drive.google.com/file/d/1zAPP4x1nZrbe4xOJH3Om3vzf-uuY4hi8/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-120 (digantikan legend_leg_ic_dme_gen_001_rev1_pdf_log120): PDF legenda Rev 1 nomor baru (render ezdxf, font SHX AutoCAD) (LOG-118)",
+    "sha256_16": "0691d3cd2ceb218e",
+    "archived": true
+   },
+   {
+    "key": "legend_leg_ic_dme_gen_001_rev1_pdf_log120",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.pdf",
+    "id": "148kvfnKsleEQv3A_9NJrq1lem35FfuAf",
+    "url": "https://drive.google.com/file/d/148kvfnKsleEQv3A_9NJrq1lem35FfuAf/view",
     "folder": "03_CAD_DWG/symbol_libraries",
     "group": "Template & Library CAD",
-    "note": "PDF legenda Rev 1 nomor baru (render ezdxf, font SHX AutoCAD) (LOG-118)",
-    "sha256_16": "0691d3cd2ceb218e"
+    "note": "PDF legenda Rev 1, rujukan TPL-IC-DME-GEN-001 (LOG-120)",
+    "sha256_16": "2f2c0c0369cd5924"
    },
    {
     "key": "legend_leg_ic_dme_gen_001_rev1_png",
-    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preview.png",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preview_preLOG120.png",
     "id": "10okDdArFfEpoWW8KJY9kKuj7ey2uYbUZ",
     "url": "https://drive.google.com/file/d/10okDdArFfEpoWW8KJY9kKuj7ey2uYbUZ/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-120 (digantikan legend_leg_ic_dme_gen_001_rev1_png_log120): Pratinjau PNG legenda Rev 1 nomor baru (LOG-118)",
+    "sha256_16": "a2707744db32cfc3",
+    "archived": true
+   },
+   {
+    "key": "legend_leg_ic_dme_gen_001_rev1_png_log120",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preview.png",
+    "id": "1Bsc9H65cyDc2gN25L5mBCiE3JFU-ptiy",
+    "url": "https://drive.google.com/file/d/1Bsc9H65cyDc2gN25L5mBCiE3JFU-ptiy/view",
     "folder": "03_CAD_DWG/symbol_libraries",
     "group": "Template & Library CAD",
-    "note": "Pratinjau PNG legenda Rev 1 nomor baru (LOG-118)",
-    "sha256_16": "a2707744db32cfc3"
+    "note": "Pratinjau PNG legenda Rev 1 (LOG-120)",
+    "sha256_16": "f1b878ba66159f88"
    }
   ],
   "file_groups": [

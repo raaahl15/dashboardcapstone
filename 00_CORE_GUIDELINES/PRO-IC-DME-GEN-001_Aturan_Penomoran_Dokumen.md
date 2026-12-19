@@ -5,18 +5,19 @@ category: "Reference Document"
 standard: "Arahan Dosen Koordinator P13; RFP KAK-IC-DME-2026-001 Tabel 3"
 target_files: []
 external_files:
-  - path: "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES/PRO-IC-DME-GEN-001_RevB.pdf (Google Drive)"
-    sha256: "909fc017c97b5d7b"
-    size: "200161 B, 4 halaman"
+  - path: "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES/PRO-IC-DME-GEN-001_RevC.pdf (Google Drive)"
+    sha256: "38408f2c705d4d9c"
+    size: "206598 B, 4 halaman"
 generated_by: "build_cdoc.py (CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/controlled_docs_2026-12-13)"
 source_data:
   - "LOG-117: pemetaan nomor lama ke pola JENIS-IC-DME-SEKSI-NNN, pilihan PM 19-12-2026"
   - "LOG-118: usulan kode seksi DS1/DS2 dan legenda LEG-IC-DME-GEN-001 (keputusan PM 19-12-2026)"
+  - "LOG-120: kode jenis TPL, template gambar A3 menjadi TPL-IC-DME-GEN-001 (keputusan PM 19-12-2026)"
 author: "Claude Code (Rakai) untuk PM Area 1"
 reviewer: "Rahul Ghulam Hidayatulloh"
 status: "Draft"
 review_evidence: ""
-google_ref: "https://docs.google.com/document/d/1_O6u_WiQ_y7lfOXU8WB1SMPDngz5yfkYJBHSkDC3XiQ/edit"
+google_ref: "https://docs.google.com/document/d/1S_9k8E0uE38AyjcQIAX1L9_E0iGIHIoHa8k20oQkeqs/edit"
 last_updated: "2026-12-19"
 tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 ---
@@ -27,7 +28,7 @@ tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 | Informasi dokumen | Keterangan |
 | :- | :- |
 | Nomor dokumen | PRO-IC-DME-GEN-001 |
-| Versi / status | Rev B / Draf untuk disepakati PM Area 1, 2, dan 3 |
+| Versi / status | Rev C / Draf untuk disepakati PM Area 1, 2, dan 3 |
 | Berlaku untuk | Semua dokumen terkendali, gambar, dan berkas serahan PSTF 1 dan PSTF 2 |
 | Dasar | Arahan Dosen Koordinator P13 (lampiran berupa dokumen terkendali bergaya ISO); RFP KAK-IC-DME-2026-001 Tabel 3; template bersama TEMPLATE_Dokumen_Terkendali (00_CORE_GUIDELINES) |
 | Penerapan pertama | Area 1: LOG-117, 19 Desember 2026 |
@@ -46,6 +47,7 @@ tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 | :- | :- | :- | :- |
 | Rev A | 19 Desember 2026 | Draf pertama. Pola nomor tunggal untuk dokumen dan gambar, kode jenis, kode seksi, skema revisi, pola nama berkas, dan pemetaan nomor lama Area 1. | RG (PM) |
 | Rev B | 19 Desember 2026 | Usulan kode seksi DS1 (Area 2) dan DS2 (Area 3); kode seksi tiga karakter; legenda bersama DME-LEG-001 menjadi LEG-IC-DME-GEN-001. | RG (PM) |
+| Rev C | 19 Desember 2026 | Kode jenis baru TPL (template bersama); template gambar A3 DME_Master_Template menjadi TPL-IC-DME-GEN-001 Rev 1; di tabel REFERENCE DWG PFD/P&ID, nama berkas legenda diganti nomornya. | RG (PM) |
 
 # 1. Tujuan dan Ruang Lingkup
 
@@ -93,6 +95,7 @@ Tabel 1. Kode jenis dokumen dan gambar
 | PID | Piping and Instrumentation Diagram (ISA-5.1) | PDF dan DWG | PSTF 1 dan 2 |
 | LEG | Legenda simbol P&ID | PDF dan DWG | PSTF 1 dan 2 |
 | PRO | Prosedur dan aturan proyek | PDF dan Google Docs | Lintas area |
+| TPL | Template bersama (template gambar CAD, template dokumen) | DWT dan PDF (gambar); Google Docs (dokumen) | Lintas area |
 | HAZ | Tabel HAZOP | PDF dan Excel | PSTF 2 |
 | SRS | Safety Requirements Specification / daftar SIF | PDF dan Word | PSTF 2 (SIL opsional) |
 | DAT | Lembar data instrumen (ISA-20) | PDF dan Excel | PSTF 2 |
@@ -138,7 +141,7 @@ Ketentuan:
 | :- | :- | :- |
 | Lampiran PDF serahan | Ln_NOMOR_RevR[_UKURAN].pdf | A1_URS-IC-DME-REA-001_Rev0.pdf; A4_PID-IC-DME-REA-001_RevE_A3.pdf |
 | Berkas native serahan | Ln_NOMOR_RevR[_UKURAN].ext | A2_FDS-IC-DME-REA-001_Rev0.5.4.docx; A3_PFD-IC-DME-REA-001_RevE_A3.dxf |
-| Berkas kerja | NOMOR_Deskripsi_RevR[_UKURAN].ext | PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.pdf |
+| Berkas kerja | NOMOR_Deskripsi_RevR[_UKURAN].ext | PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.pdf; TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.dwt |
 | Pratinjau tinjauan | NOMOR_RevR_REVIEW_preview_300dpi.png | PFD-IC-DME-REA-001_RevE_REVIEW_preview_300dpi.png |
 | Berkas yang digantikan | nama lama + _preLOGnnn, dipindah ke 99_ARSIP | A3_DME-PFD-001_RevE_A3_preLOG117.pdf |
 
@@ -146,7 +149,7 @@ Ln adalah kode lampiran di Laporan (A1 sampai A7 untuk Lampiran A). Judul Google
 
 # 7. Pemetaan Nomor Lama Area 1
 
-Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117 dan LOG-118, 19 Desember 2026)
+Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117, LOG-118, dan LOG-120, 19 Desember 2026)
 
 | Nomor lama | Nomor baru | Revisi berlaku | Keterangan |
 | :- | :- | :- | :- |
@@ -156,6 +159,7 @@ Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117 dan LOG-118, 19 Desember 
 | DME-BFD-001 | BFD-IC-DME-REA-001 | Draf | Idem |
 | INST-IDX-DME-001 | IDX-IC-DME-REA-001 | Rev D | Nomor di Google Sheets Instrument Index diganti |
 | DME-LEG-001 | LEG-IC-DME-GEN-001 | Rev 1 | Legenda bersama Area 1-3; nomor diganti di title block legenda dan di tabel REFERENCE DWG PFD/P&ID (LOG-118) |
+| DME_Master_Template | TPL-IC-DME-GEN-001 | Rev 1 | Template gambar A3 bersama Area 1-3 (LOG-119/120); berkas TPL-IC-DME-GEN-001_Master_Template_Rev1_A3 (.dwt, .dwg, .dxf, .pdf); nomor diganti di tabel REFERENCE DWG PFD, P&ID, dan legenda |
 | URS-IC-DME-REA-001 | Tetap | Rev 0 | Sudah sesuai pola |
 | IDX-IC-DME-REA-001 | Tetap | Rev D | Sudah sesuai pola |
 | EST-IC-DME-REA-001 | Tetap | Rev 0 | Sudah sesuai pola |
@@ -168,6 +172,7 @@ Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117 dan LOG-118, 19 Desember 
 | KAK-IC-DME-2026-001 | Tidak diubah | Nomor RFP dari pemberi tugas, bukan dokumen proyek |
 | DME-LEG-001 | Diganti (LOG-118) | Legenda bersama Area 1-3 menjadi LEG-IC-DME-GEN-001 Rev 1 (Tabel 3) |
 | DME-PFD-004 dan nomor lama di catatan sejarah | Tidak diubah | Rujukan sejarah (Bab 3 Laporan, LOG, MoM, logbook) dibiarkan sesuai aslinya |
+| TEMPLATE_Dokumen_Terkendali_PSTF_DME (Google Docs) | Belum diberi nomor | Dapat menjadi TPL-IC-DME-GEN-002 bila PM setuju |
 | Kode seksi Area 2 dan 3 | Usulan | DS1 dan DS2 diusulkan PM Area 1, menunggu konfirmasi PM Area 2 dan 3 (Tabel 2) |
 
 # 9. Penerapan

@@ -36,14 +36,14 @@ external_files:
     sha256_prefix: "cb61e77cc425591e"
     size_kb: 616
   - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf"
-    sha256_prefix: "2d1bd2b7af0c9e73"
+    sha256_prefix: "92013c7853a389f5"
     size_kb: 4241
   - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.pdf"
-    sha256_prefix: "0691d3cd2ceb218e"
-    size_kb: 2339
+    sha256_prefix: "2f2c0c0369cd5924"
+    size_kb: 2337
   - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preview.png"
-    sha256_prefix: "a2707744db32cfc3"
-    size_kb: 713
+    sha256_prefix: "f1b878ba66159f88"
+    size_kb: 712
 generated_by: ""
 source_data: []
 author: "Jonathan Pangihutan Michael Siahaan (PIC)"
@@ -115,3 +115,4 @@ Format **6 segmen** `SIZE-FLUID-AREA-SEQ-CLASS-INSUL`, contoh `6"-EFF-10-1005-S3
 | 0.3 | 2026-11-05 | Claude Code (AI) | Legend Rev 1 (arahan dosen Bimbingan 6): seluruh teks ke bahasa Inggris, kunci penomoran jalur 6 segmen + arti tiap segmen, tag pabrik (R-101, E-101, E-102, P-101, T-101, CSCOL-01/02), area 10/20/30 = Area 1/2/3, item SIS diberi label PSTF 2 (LOG-059). |
 | 0.4 | 2026-11-05 | Antigravity (AI) | Unggah `DME_PID_Master_Legend_Rev1.dxf` & `_preview.png` ke Google Drive `03_CAD_DWG/symbol_libraries` (LOG-060). |
 | 0.5 | 2026-12-19 | Claude Code (Rakai) | Nomor legenda DME-LEG-001 diganti LEG-IC-DME-GEN-001 (aturan PRO-IC-DME-GEN-001, keputusan PM); berkas `LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf/.pdf/_preview.png` diunggah ke `03_CAD_DWG/symbol_libraries`; berkas lama tetap di Drive (konektor tidak bisa memindahkannya) (LOG-118). |
+| 0.6 | 2026-12-19 | Claude Code (Rakai) | Rujukan template di REFERENCE DWG legenda diganti `DME_Master_Template.dwg` -> TPL-IC-DME-GEN-001 dan linetype kompleks diperbaiki (kode 74) sehingga DXF terbuka di AutoCAD 2027; berkas diunggah ulang, versi LOG-118 dipindah ke 99_ARSIP (LOG-120). |
