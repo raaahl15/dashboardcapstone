@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "updated_at": "2026-12-20T09:00+07:00",
- "updated_by": "Claude Code (Rakai), LOG-122",
+ "updated_by": "Claude Code (Rakai), LOG-123",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -906,13 +906,24 @@
    },
    {
     "key": "tpl_ic_dme_gen_001_rev1_dwt",
-    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.dwt",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev1_A3_preLOG123.dwt",
     "id": "144ief7pvf1eIZgbZ3fWOtMbAA0Y9FR90",
     "url": "https://drive.google.com/file/d/144ief7pvf1eIZgbZ3fWOtMbAA0Y9FR90/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-123 (digantikan tpl_ic_dme_gen_001_rev2_dwt): Template gambar A3 bersama Area 1-3 Rev 1, nomor TPL-IC-DME-GEN-001 (PRO Rev C), disimpan AutoCAD 2027 (LOG-120)",
+    "sha256_16": "5ac3bce70da5b3ca",
+    "archived": true
+   },
+   {
+    "key": "tpl_ic_dme_gen_001_rev2_dwt",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.dwt",
+    "id": "1Pb3-plFXI8qJ5TbyWsRdo8X5SMA0GAHx",
+    "url": "https://drive.google.com/file/d/1Pb3-plFXI8qJ5TbyWsRdo8X5SMA0GAHx/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Template gambar A3 bersama Area 1-3 Rev 1, nomor TPL-IC-DME-GEN-001 (PRO Rev C), disimpan AutoCAD 2027 (LOG-120)",
-    "sha256_16": "5ac3bce70da5b3ca"
+    "note": "Template gambar A3 bersama Area 1-3 Rev 2: lineweight teks 0,18/0,25 mm, logo 0,00 mm, lineweight layer eksplisit, rujukan LIB-IC-DME-GEN-001/002; .dwt AutoCAD 2018 (LOG-123)",
+    "sha256_16": "887fdde8b3fc5b1e"
    },
    {
     "key": "cad_master_template_rev1_dwg",
@@ -927,13 +938,24 @@
    },
    {
     "key": "tpl_ic_dme_gen_001_rev1_dwg",
-    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.dwg",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev1_A3_preLOG123.dwg",
     "id": "1qB0i_AJyogDGij6UaSiPtPXmB4HEq24Z",
     "url": "https://drive.google.com/file/d/1qB0i_AJyogDGij6UaSiPtPXmB4HEq24Z/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-123 (digantikan tpl_ic_dme_gen_001_rev2_dwg): Template A3 TPL-IC-DME-GEN-001 Rev 1, .dwg AutoCAD 2018 (LOG-120)",
+    "sha256_16": "c7523e60cde434e9",
+    "archived": true
+   },
+   {
+    "key": "tpl_ic_dme_gen_001_rev2_dwg",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.dwg",
+    "id": "1MqhiF_9wel0bg0Uptq5o5242VJUfM5fx",
+    "url": "https://drive.google.com/file/d/1MqhiF_9wel0bg0Uptq5o5242VJUfM5fx/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Template A3 TPL-IC-DME-GEN-001 Rev 1, .dwg AutoCAD 2018 (LOG-120)",
-    "sha256_16": "c7523e60cde434e9"
+    "note": "Template A3 TPL-IC-DME-GEN-001 Rev 2, .dwg AutoCAD 2018 (LOG-123)",
+    "sha256_16": "e9d8a64b563b0ee9"
    },
    {
     "key": "cad_master_template_rev1_dxf",
@@ -948,13 +970,24 @@
    },
    {
     "key": "tpl_ic_dme_gen_001_rev1_dxf",
-    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.dxf",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev1_A3_preLOG123.dxf",
     "id": "1PkVZy5XcnUox9ry5gCxVpTWRg1pCFYzM",
     "url": "https://drive.google.com/file/d/1PkVZy5XcnUox9ry5gCxVpTWRg1pCFYzM/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-123 (digantikan tpl_ic_dme_gen_001_rev2_dxf): Template A3 TPL-IC-DME-GEN-001 Rev 1, .dxf (LOG-120)",
+    "sha256_16": "4c4e5622f2749e06",
+    "archived": true
+   },
+   {
+    "key": "tpl_ic_dme_gen_001_rev2_dxf",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.dxf",
+    "id": "1Ou-4kiqrT546IUdnc77ExRrPXytguVxA",
+    "url": "https://drive.google.com/file/d/1Ou-4kiqrT546IUdnc77ExRrPXytguVxA/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Template A3 TPL-IC-DME-GEN-001 Rev 1, .dxf (LOG-120)",
-    "sha256_16": "4c4e5622f2749e06"
+    "note": "Template A3 TPL-IC-DME-GEN-001 Rev 2, .dxf (LOG-123)",
+    "sha256_16": "23d294b948c6527e"
    },
    {
     "key": "cad_master_template_rev1_pdf",
@@ -969,13 +1002,24 @@
    },
    {
     "key": "tpl_ic_dme_gen_001_rev1_pdf",
-    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.pdf",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev1_A3_preLOG123.pdf",
     "id": "1aXRmMgfyvixAIW8K3pNz37bEFmFfIk5W",
     "url": "https://drive.google.com/file/d/1aXRmMgfyvixAIW8K3pNz37bEFmFfIk5W/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-123 (digantikan tpl_ic_dme_gen_001_rev2_pdf): Plot PDF A3 template TPL-IC-DME-GEN-001 Rev 1 dari AutoCAD (LOG-120)",
+    "sha256_16": "d207e31811c9c34e",
+    "archived": true
+   },
+   {
+    "key": "tpl_ic_dme_gen_001_rev2_pdf",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.pdf",
+    "id": "11Xx3QQGoBKTOnIhq9GWw8mRlwXTIupBz",
+    "url": "https://drive.google.com/file/d/11Xx3QQGoBKTOnIhq9GWw8mRlwXTIupBz/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Plot PDF A3 template TPL-IC-DME-GEN-001 Rev 1 dari AutoCAD (LOG-120)",
-    "sha256_16": "d207e31811c9c34e"
+    "note": "Plot PDF A3 template TPL-IC-DME-GEN-001 Rev 2 dari AutoCAD (LOG-123)",
+    "sha256_16": "cf43e4dd9969c43d"
    },
    {
     "key": "cad_master_template_dwt",
