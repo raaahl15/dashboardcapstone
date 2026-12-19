@@ -231,17 +231,38 @@
       },
       {
         "key": "laporan_pstf1_pdf_log111",
-        "title": "Laporan_PSTF1_FEED_DME_Area1.pdf",
+        "title": "Laporan_PSTF1_FEED_DME_Area1_LOG-111_100hlm_superseded.pdf",
         "id": "1T77MA8k2dnzW-jCwMSDxD-ql5QOCMbw-",
         "url": "https://drive.google.com/file/d/1T77MA8k2dnzW-jCwMSDxD-ql5QOCMbw-/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+        "group": "Lampiran Dokumen Terkendali",
+        "note": "Laporan PSTF 1 versi LOG-111, 100 hlm (Lampiran C = dokumen terkendali C.1-C.6); digantikan versi LOG-115, dipindah ke 99_ARSIP (LOG-115)",
+        "sha256_16": "73c75f2d9a416245",
+        "archived": true
+      },
+      {
+        "key": "laporan_pstf1_pdf_log115",
+        "title": "Laporan_PSTF1_FEED_DME_Area1.pdf",
+        "id": "1FgM_78v7HmbNnF51j96ipib3lOj-YTRY",
+        "url": "https://drive.google.com/file/d/1FgM_78v7HmbNnF51j96ipib3lOj-YTRY/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/01_LAPORAN",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "Laporan PSTF 1 final, 100 hlm; Lampiran C memuat utuh URS, FDS Terkendali, PFD A3, IDX, EST (LOG-111); dipindah ke folder serahan (LOG-112)",
-        "sha256_16": "73c75f2d9a416245"
+        "note": "Laporan PSTF 1, 105 hlm; Lampiran A dokumen terkendali A.1-A.7 (P&ID A3 = A.4), Lampiran B Logbook, Lampiran C Daftar Dokumen Native (LOG-115)",
+        "sha256_16": "7cb2bbf7b2c78357"
+      },
+      {
+        "key": "dbs_rev0_pdf_log115",
+        "title": "A7_DBS-IC-DME-REA-001_Rev0.pdf",
+        "id": "148RAcwrm1d2cB6OmeU39bNgME8tQixHe",
+        "url": "https://drive.google.com/file/d/148RAcwrm1d2cB6OmeU39bNgME8tQixHe/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
+        "group": "Lampiran Dokumen Terkendali",
+        "note": "I&C Design Basis Rev 0 terkendali, 5 hlm (RFP Tabel 3 no. 3); Laporan Lampiran A.7 (LOG-115)",
+        "sha256_16": "76e458e368cdffe5"
       },
       {
         "key": "urs_rev0_pdf_log111",
-        "title": "C1_URS-IC-DME-REA-001_Rev0.pdf",
+        "title": "A1_URS-IC-DME-REA-001_Rev0.pdf",
         "id": "1H72njwug6apXr1tNRb6mktt9jvypiZyc",
         "url": "https://drive.google.com/file/d/1H72njwug6apXr1tNRb6mktt9jvypiZyc/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
@@ -251,7 +272,7 @@
       },
       {
         "key": "fds_rev054_terkendali_pdf_log111",
-        "title": "C2_FDS-IC-DME-2026-001_Rev0.5.4.pdf",
+        "title": "A2_FDS-IC-DME-2026-001_Rev0.5.4.pdf",
         "id": "1FuTB2lIxleM_bA3OJ00-hRXuNTX4icni",
         "url": "https://drive.google.com/file/d/1FuTB2lIxleM_bA3OJ00-hRXuNTX4icni/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
@@ -271,7 +292,7 @@
       },
       {
         "key": "idx_revD_pdf_log111",
-        "title": "C5_IDX-IC-DME-REA-001_RevD.pdf",
+        "title": "A5_IDX-IC-DME-REA-001_RevD.pdf",
         "id": "1ojjH3vCphc5Lwn5425O_JzSSKNfqMr0V",
         "url": "https://drive.google.com/file/d/1ojjH3vCphc5Lwn5425O_JzSSKNfqMr0V/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
@@ -281,7 +302,7 @@
       },
       {
         "key": "est_rev0_pdf_log111",
-        "title": "C6_EST-IC-DME-REA-001_Rev0.pdf",
+        "title": "A6_EST-IC-DME-REA-001_Rev0.pdf",
         "id": "14kh2imPipauM5sk7OYx-nRvHv_5GbIkc",
         "url": "https://drive.google.com/file/d/14kh2imPipauM5sk7OYx-nRvHv_5GbIkc/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
@@ -774,7 +795,7 @@
       },
       {
         "key": "serahan_pfd_pdf",
-        "title": "C3_DME-PFD-001_RevE_A3.pdf",
+        "title": "A3_DME-PFD-001_RevE_A3.pdf",
         "id": "1raAlI7UJaPkREDW_KhQeOLsZajE8jVFC",
         "url": "https://drive.google.com/file/d/1raAlI7UJaPkREDW_KhQeOLsZajE8jVFC/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
@@ -783,7 +804,7 @@
       },
       {
         "key": "serahan_pid_pdf",
-        "title": "C4_DME-PID-002_RevE_A3.pdf",
+        "title": "A4_DME-PID-002_RevE_A3.pdf",
         "id": "1u-Sn2OcFTRxIvhWiksClyMokR0RQKuJQ",
         "url": "https://drive.google.com/file/d/1u-Sn2OcFTRxIvhWiksClyMokR0RQKuJQ/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
@@ -792,7 +813,7 @@
       },
       {
         "key": "serahan_pfd_dxf",
-        "title": "DME-PFD-001_RevE_A3.dxf",
+        "title": "A3_DME-PFD-001_RevE_A3.dxf",
         "id": "1X-pE1SW53E3-OvkvHs4K3APLLC0850zr",
         "url": "https://drive.google.com/file/d/1X-pE1SW53E3-OvkvHs4K3APLLC0850zr/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
@@ -801,7 +822,7 @@
       },
       {
         "key": "serahan_pid_dxf",
-        "title": "DME-PID-002_RevE_A3.dxf",
+        "title": "A4_DME-PID-002_RevE_A3.dxf",
         "id": "1-aj9POoLWDitotD9TJkSNJANhf9T4eUu",
         "url": "https://drive.google.com/file/d/1-aj9POoLWDitotD9TJkSNJANhf9T4eUu/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
@@ -810,7 +831,7 @@
       },
       {
         "key": "serahan_calc_xlsx",
-        "title": "C6_CALC_Bab4_Ekonomi_Area1_RevE.xlsx",
+        "title": "A6_CALC_Bab4_Ekonomi_Area1_RevE.xlsx",
         "id": "1vcK4XSJpptxI1Meh1aGeukOF-iXA9K03",
         "url": "https://drive.google.com/file/d/1vcK4XSJpptxI1Meh1aGeukOF-iXA9K03/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
@@ -819,7 +840,7 @@
       },
       {
         "key": "serahan_urs_docx",
-        "title": "C1_URS-IC-DME-REA-001_Rev0.docx",
+        "title": "A1_URS-IC-DME-REA-001_Rev0.docx",
         "id": "1jJw4vs2gEvftf-t2B4m9Sd30rrIhKtv3",
         "url": "https://drive.google.com/file/d/1jJw4vs2gEvftf-t2B4m9Sd30rrIhKtv3/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
@@ -828,7 +849,7 @@
       },
       {
         "key": "serahan_fds_docx",
-        "title": "C2_FDS-IC-DME-2026-001_Rev0.5.4.docx",
+        "title": "A2_FDS-IC-DME-2026-001_Rev0.5.4.docx",
         "id": "1wflmA36lTL2bI02QdiihXqWkxfuPoUdN",
         "url": "https://drive.google.com/file/d/1wflmA36lTL2bI02QdiihXqWkxfuPoUdN/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
@@ -837,7 +858,7 @@
       },
       {
         "key": "serahan_idx_xlsx",
-        "title": "C5_Master_Instrument_Index_IO_List_RevD.xlsx",
+        "title": "A5_Master_Instrument_Index_IO_List_RevD.xlsx",
         "id": "14xUAjj7nnIPJBIOJgxHm8_lEDDiEUoL3",
         "url": "https://drive.google.com/file/d/14xUAjj7nnIPJBIOJgxHm8_lEDDiEUoL3/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
@@ -867,9 +888,28 @@
         "title": "Sumber_LaTeX_PSTF1_LOG-111.zip",
         "id": "16bxyUE_YoUzM2HLa7kMHw8GrRJpjj2CT",
         "url": "https://drive.google.com/file/d/16bxyUE_YoUzM2HLa7kMHw8GrRJpjj2CT/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+        "group": "Serahan PSTF 1",
+        "note": "Sumber LaTeX versi LOG-111; digantikan versi LOG-115, dipindah ke 99_ARSIP (LOG-115)",
+        "archived": true
+      },
+      {
+        "key": "serahan_latex_zip_log115",
+        "title": "Sumber_LaTeX_PSTF1_LOG-115.zip",
+        "id": "1Z6uDKpewLwkZWO46BDf0kGbAQ1DrQZL6",
+        "url": "https://drive.google.com/file/d/1Z6uDKpewLwkZWO46BDf0kGbAQ1DrQZL6/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/04_PENDUKUNG",
         "group": "Serahan PSTF 1",
-        "note": "Sumber LaTeX laporan + dokumen terkendali versi LOG-111 (LOG-112)"
+        "note": "Sumber LaTeX laporan + 7 dokumen terkendali versi LOG-115, termasuk PDF masukan kompilasi (LOG-115)"
+      },
+      {
+        "key": "serahan_dbs_docx",
+        "title": "A7_DBS-IC-DME-REA-001_Rev0.docx",
+        "id": "1ekInageRTpY8eBbLMPc53ndkID2ITy5S",
+        "url": "https://drive.google.com/file/d/1ekInageRTpY8eBbLMPc53ndkID2ITy5S/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
+        "group": "Serahan PSTF 1",
+        "note": "Word I&C Design Basis Rev 0, dibangun build_cdoc.py dari DBS-IC-DME-REA-001.md (LOG-115)"
       }
     ],
     "file_groups": [

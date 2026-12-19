@@ -293,6 +293,24 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-115] 2026-12-19 WIB — Lampiran Laporan disusun ulang (A dokumen terkendali A.1–A.7, B Logbook, C Daftar Dokumen Native) dan I&C Design Basis DBS-IC-DME-REA-001 Rev 0 dibuat
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul (usul gabung Lampiran A dan C karena Draf P&ID muncul dua kali; PM: "1. pakai usulan mu kai, 2. A7 bener I&C Design Basis").
+* **Susunan lampiran baru (Laporan 100 → 105 hlm)**:
+  - **Lampiran A Dokumen Terkendali**: A.1 URS Rev 0, A.2 FDS Terkendali Rev 0.5.4, A.3 PFD Rev E A3, **A.4 Draf P&ID Rev E A3** (memenuhi Panduan Lampiran 3A; `\label{fig:A-1}` tetap), A.5 IDX Rev D, A.6 EST Rev 0, **A.7 DBS Rev 0 (baru)**. P&ID kini hanya sekali.
+  - **Lampiran B Logbook**: tetap (Panduan Lampiran 2), masih placeholder sampai logbook berparaf.
+  - **Lampiran C Daftar Dokumen Native**: Tabel C.1, 8 berkas (A1–A7 .docx/.dwg/.dxf/.xlsx + DME.dwxmz) dengan pasangan PDF dan dasar aturan (RFP Tabel 3, Koordinator P14).
+* **Dokumen baru `DBS-IC-DME-REA-001` Rev 0 (I&C Design Basis, RFP Tabel 3 no. 3)**: `07_FINAL_DELIVERABLES/reports/dokumen_terkendali/DBS-IC-DME-REA-001_Rev0.tex` (iso_cdoc, 5 hlm) + Word dari `D:\rahul\CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\controlled_docs_2026-12-13\DBS-IC-DME-REA-001.md` (build_cdoc.py). Isi 9 bagian: tujuan/lingkup, rujukan standar, satuan/penomoran, utilitas, arsitektur kendali (DCS redundan, SIS terpisah, FGS, AMS; 29 I/O + 20 % = 35), kriteria instrumen lapangan (HART, IP-65, Zone 1/2 IIB T3, posisi gagal), basis sizing (= FDS §1.1), filosofi alarm (TT-101 L/H/HH 240/360/400 °C), 7 butir terbuka PSTF 2. **Tidak ada nilai desain baru**; semua diambil dari A.1, A.2, A.5, A.6. Status Review Internal; penyusun RG (PM), pemeriksa Altaf, persetujuan Dosen Pembimbing, **menunggu konfirmasi PM**.
+* **Repo**: `lampiran.tex` ditulis ulang; rujukan `bab1.tex` (C.1 → A.1), `bab3.tex` (Lampiran A → A.4), `bab2.tex` (kalimat rujukan DBS A.7); `build_all_latex.ps1` 7 dokumen; `laporan_pstf1.md` butir 2a + log revisi 0.2; `google_workspace_registry.json` (judul A1–A7, Laporan/zip baru, entri arsip). Build: 7/7 OK, 0 warning; halaman 7 (daftar isi), 52 (Lampiran A), A3 P&ID, 95 (Tabel C.1) dicek visual (nama berkas panjang di Tabel C.1 diberi `\allowbreak`). PDF lama dicadangkan di `D:\rahul\CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\latex_2026-12-19_preLOG115\`.
+* **Drive folder 02 (ID dan tautan tetap, tidak ada yang dihapus)**:
+  - Diganti nama: `02_LAMPIRAN_PDF` C1–C6 → A1–A6; `03_NATIVE` C1/C2/C5/C6 → A1/A2/A5/A6, DXF → `A3_DME-PFD-001_RevE_A3.dxf`, `A4_DME-PID-002_RevE_A3.dxf`.
+  - Diunggah: `A7_DBS-IC-DME-REA-001_Rev0.pdf` (`148RAcwrm1d2cB6OmeU39bNgME8tQixHe`), `A7_DBS-IC-DME-REA-001_Rev0.docx` (`1ekInageRTpY8eBbLMPc53ndkID2ITy5S`), Laporan 105 hlm (`1FgM_78v7HmbNnF51j96ipib3lOj-YTRY`, sha256 7cb2bbf7b2c78357), `Sumber_LaTeX_PSTF1_LOG-115.zip` (`1Z6uDKpewLwkZWO46BDf0kGbAQ1DrQZL6`, termasuk PDF masukan kompilasi).
+  - Ke `01_PROJECT_WORKSPACE/99_ARSIP`: Laporan lama (diganti nama `…_LOG-111_100hlm_superseded.pdf`) dan zip LOG-111. **Tautan Laporan berubah** (connector tidak bisa mengganti isi berkas).
+* **Google Sheets Matrix Kelengkapan**: tab `Daftar Dokumen` label C → A, judul bagian II/III merujuk Lampiran A/C, no. 8 dan 15 (I&C Design Basis) Ya/Lengkap + tautan, Laporan 105 hlm + tautan baru, zip LOG-115, no. 25 Lengkap → ringkasan Lengkap 16, Belum 7, **wajib 12/20 = 60 %**. Tab `Template Bersama A-D`: rujukan C.x → A.x, I&C Design Basis 20 → 60 % → C 71 %, **total A-D 71 %**.
+* **Google Doc `00_DAFTAR_ISI_SERAHAN_PSTF1`**: disamakan dengan susunan A1–A7 (replaceAllText 13 butir); .dwg dan slide ditandai "menyusul".
+* **Terbuka**: konfirmasi PM penyusun/pemeriksa DBS; .dwg PFD/P&ID; slide; logbook berparaf + Lembar Pengesahan/e-meterai; akses link folder 02; tautan Laporan di Google Form nanti memakai berkas baru.
+
+---
+
 ### [LOG-114] 2026-12-19 WIB — Cek progres proyek, cek serahan RFP/Panduan/koordinator, dan tab "Template Bersama A-D" di Matrix Kelengkapan
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek pekerjaan sudah sampai mana dan berapa persen"; "cek tahap 0 no. 1 dan 2"; "poin a-d buatkan jadi sheet di sheet matrix kelengkapan, tambahkan persen pengerjaan").
 * **Progres per 19 Des 2026 (dibaca dari repo, log, dan Drive)**: fase ekosistem 5/5; gate 1/4 (G1 lewat, G2 tenggat 25 Des); berkas G2 10/14 (Matrix Kelengkapan 10/13 lengkap + slide belum ada, folder `02/05_PRESENTASI` kosong); serahan wajib PSTF 2 0/9. Estimasi keseluruhan ±45 % dengan asumsi bobot PSTF 1 = PSTF 2 (asumsi agent, bukan aturan Panduan).

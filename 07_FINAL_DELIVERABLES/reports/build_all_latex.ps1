@@ -1,8 +1,8 @@
 ﻿# =====================================================================
-# build_all_latex.ps1 — Kompilasi seluruh 6 dokumen final PSTF 1 (LaTeX -> PDF)
+# build_all_latex.ps1 — Kompilasi seluruh 7 dokumen final PSTF 1 (LaTeX -> PDF)
 # Jalankan dari mana saja: powershell -ExecutionPolicy Bypass -File .\build_all_latex.ps1
-# Urutan: 5 dokumen terkendali dulu, lalu Laporan (Lampiran C menyisipkan PDF
-# dokumen terkendali via pdfpages). Skrip berhenti bila pdflatex gagal;
+# Urutan: 6 dokumen terkendali dulu, lalu Laporan (Lampiran A menyisipkan PDF
+# dokumen terkendali per halaman, makro \sisiphalaman). Skrip berhenti bila pdflatex gagal;
 # log kompilasi disimpan di folder _logs (tidak dihapus).
 # =====================================================================
 $ErrorActionPreference = "Stop"
@@ -30,13 +30,14 @@ $docs = @(
   "URS-IC-DME-REA-001_Rev0",
   "FDS-IC-DME-2026-001_Terkendali_Rev0.5.4",
   "IDX-IC-DME-REA-001_RevD",
-  "EST-IC-DME-REA-001_Rev0"
+  "EST-IC-DME-REA-001_Rev0",
+  "DBS-IC-DME-REA-001_Rev0"
 )
 Push-Location (Join-Path $root "dokumen_terkendali")
 try {
   $idx = 1
   foreach ($d in $docs) {
-    Write-Host "=== [$idx/6] Mengompilasi $d ===" -ForegroundColor Cyan
+    Write-Host "=== [$idx/7] Mengompilasi $d ===" -ForegroundColor Cyan
     Invoke-Pdflatex $d "$d.tex"
     Copy-Item -Force "$d.pdf" (Join-Path $dest "$d.pdf")
     Remove-Item -Force "$d.aux","$d.log","$d.toc","$d.out" -ErrorAction SilentlyContinue
@@ -44,8 +45,8 @@ try {
   }
 } finally { Pop-Location }
 
-# 6. Laporan PSTF 1 (menyisipkan PDF dokumen terkendali di Lampiran C)
-Write-Host "=== [6/6] Mengompilasi Laporan PSTF 1 ===" -ForegroundColor Cyan
+# 7. Laporan PSTF 1 (menyisipkan PDF dokumen terkendali di Lampiran A)
+Write-Host "=== [7/7] Mengompilasi Laporan PSTF 1 ===" -ForegroundColor Cyan
 Push-Location (Join-Path $root "laporan_pstf1")
 try {
   Invoke-Pdflatex "Laporan_PSTF1_FEED_DME_Area1" "laporan_pstf1.tex"
@@ -53,5 +54,5 @@ try {
   Remove-Item -Force *.aux,*.log,*.toc,*.lof,*.lot,*.out -ErrorAction SilentlyContinue
 } finally { Pop-Location }
 
-Write-Host "`nSelesai! Seluruh 6 PDF final tersimpan di: $dest" -ForegroundColor Green
+Write-Host "`nSelesai! Seluruh 7 PDF final tersimpan di: $dest" -ForegroundColor Green
 Get-ChildItem $dest -Filter *.pdf | Select-Object Name, Length, LastWriteTime | Format-Table -AutoSize
