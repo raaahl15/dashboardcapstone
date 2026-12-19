@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T21:00:00+07:00",
- "updated_by": "Claude Code (Rakai), LOG-118",
+ "updated_at": "2026-12-19T22:00+07:00",
+ "updated_by": "Claude Code (Rakai), LOG-119",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -173,14 +173,25 @@
     "archived": true
    },
    {
-    "key": "pfd_ic_dme_rea_001_revE_dxf_log118",
+    "key": "pfd_ic_dme_rea_001_revE_dxf_log119",
     "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3.dxf",
-    "id": "1ZdxV8AKQSGXX81cB-5fEvAx6OXBkNuf3",
-    "url": "https://drive.google.com/file/d/1ZdxV8AKQSGXX81cB-5fEvAx6OXBkNuf3/view",
+    "id": "17DTI3bViOhmI3PhPAhbmhW5MGcmnZ5-F",
+    "url": "https://drive.google.com/file/d/17DTI3bViOhmI3PhPAhbmhW5MGcmnZ5-F/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DXF PFD Rev E (terkini); simpan sebagai DWG native di AutoCAD (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
-    "sha256_16": "9f46f530865b3a06"
+    "note": "DXF PFD Rev E (terkini), tabel linetype diperbaiki LOG-119 sehingga bisa dibuka AutoCAD 2027; isi gambar sama dengan LOG-118",
+    "sha256_16": "877aeee8c0f38d08"
+   },
+   {
+    "key": "pfd_ic_dme_rea_001_revE_dxf_log118",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3_preLOG119.dxf",
+    "id": "1ZdxV8AKQSGXX81cB-5fEvAx6OXBkNuf3",
+    "url": "https://drive.google.com/file/d/1ZdxV8AKQSGXX81cB-5fEvAx6OXBkNuf3/view",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-119: tabel LTYPE rusak (AutoCAD menolak DXF); diganti pfd_ic_dme_rea_001_revE_dxf_log119",
+    "sha256_16": "9f46f530865b3a06",
+    "archived": true
    },
    {
     "key": "pfd_dme_pfd_001_revE_png",
@@ -269,14 +280,25 @@
     "archived": true
    },
    {
-    "key": "pid_ic_dme_rea_001_revE_dxf_log118",
+    "key": "pid_ic_dme_rea_001_revE_dxf_log119",
     "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.dxf",
-    "id": "18ldvE3rkkQTPYhiwfRrwO5I9GIyIPaTE",
-    "url": "https://drive.google.com/file/d/18ldvE3rkkQTPYhiwfRrwO5I9GIyIPaTE/view",
+    "id": "1Z80p7KHYXKQXnBbd6DPJ3xTT-VYF0nfL",
+    "url": "https://drive.google.com/file/d/1Z80p7KHYXKQXnBbd6DPJ3xTT-VYF0nfL/view",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DXF P&ID Rev E (terkini); DWG native menyusul (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
-    "sha256_16": "08aeabe79f8bebcb"
+    "note": "DXF P&ID Rev E (terkini), tabel linetype diperbaiki LOG-119 sehingga bisa dibuka AutoCAD 2027; isi gambar sama dengan LOG-118",
+    "sha256_16": "b9fb8d2595928c5f"
+   },
+   {
+    "key": "pid_ic_dme_rea_001_revE_dxf_log118",
+    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3_preLOG119.dxf",
+    "id": "18ldvE3rkkQTPYhiwfRrwO5I9GIyIPaTE",
+    "url": "https://drive.google.com/file/d/18ldvE3rkkQTPYhiwfRrwO5I9GIyIPaTE/view",
+    "folder": "99_ARSIP/03_CAD_DWG_RevA-D_usang",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-119: tabel LTYPE rusak (AutoCAD menolak DXF); diganti pid_ic_dme_rea_001_revE_dxf_log119",
+    "sha256_16": "08aeabe79f8bebcb",
+    "archived": true
    },
    {
     "key": "pid_dme_pid_002_revE_png",
@@ -795,13 +817,54 @@
     "archived": true
    },
    {
+    "key": "cad_master_template_rev1_dwt",
+    "title": "DME_Master_Template_Rev1.dwt",
+    "id": "1VCC2iM_v_vyKAUJMFV5YwICd9-KVjmXe",
+    "url": "https://drive.google.com/file/d/1VCC2iM_v_vyKAUJMFV5YwICd9-KVjmXe/view",
+    "folder": "03_CAD_DWG/templates",
+    "group": "Template & Library CAD",
+    "note": "Template gambar A3 Rev 1 (LOG-119): kop gambar dan tabel revisi PFD/P&ID Rev E, disimpan AutoCAD 2027 (format 2018)",
+    "sha256_16": "4ca6f29066f5423e"
+   },
+   {
+    "key": "cad_master_template_rev1_dwg",
+    "title": "DME_Master_Template_Rev1.dwg",
+    "id": "1cdjXhHtAoELC-h6esRr9anqSqJgMBo3o",
+    "url": "https://drive.google.com/file/d/1cdjXhHtAoELC-h6esRr9anqSqJgMBo3o/view",
+    "folder": "03_CAD_DWG/templates",
+    "group": "Template & Library CAD",
+    "note": "Template Rev 1 versi DWG (AutoCAD 2027)",
+    "sha256_16": "20efda82ae793fa5"
+   },
+   {
+    "key": "cad_master_template_rev1_dxf",
+    "title": "DME_Master_Template_Rev1.dxf",
+    "id": "1NGiFLtErgAsmWoLoHiZkoAXYaWDBsZc3",
+    "url": "https://drive.google.com/file/d/1NGiFLtErgAsmWoLoHiZkoAXYaWDBsZc3/view",
+    "folder": "03_CAD_DWG/templates",
+    "group": "Template & Library CAD",
+    "note": "Template Rev 1 versi DXF (sumber, linetype diperbaiki)",
+    "sha256_16": "0d4b829f260c32e3"
+   },
+   {
+    "key": "cad_master_template_rev1_pdf",
+    "title": "DME_Master_Template_Rev1_A3.pdf",
+    "id": "1Sey_q9BD-ds7gJm_JN0CBloZrFeVVVCw",
+    "url": "https://drive.google.com/file/d/1Sey_q9BD-ds7gJm_JN0CBloZrFeVVVCw/view",
+    "folder": "03_CAD_DWG/templates",
+    "group": "Template & Library CAD",
+    "note": "Plot PDF A3 template Rev 1 dari AutoCAD 2027",
+    "sha256_16": "ef5c9c58c08e27f1"
+   },
+   {
     "key": "cad_master_template_dwt",
     "title": "DME_Master_Template.dwt",
     "id": "119ylKMcvZiXHmLsD3nAxv0qeNrUKm2q4",
     "url": "https://drive.google.com/file/d/119ylKMcvZiXHmLsD3nAxv0qeNrUKm2q4/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Template gambar proyek (bingkai A3, blok judul, logo UGM)"
+    "note": "Rev 0 USANG (LOG-119): diganti DME_Master_Template_Rev1; berkas di Drive tidak bisa dipindah konektor, menunggu PM pindahkan ke 99_ARSIP",
+    "archived": true
    },
    {
     "key": "cad_master_template_dxf",
@@ -810,7 +873,8 @@
     "url": "https://drive.google.com/file/d/1SfjuTmC0G9lAbNKEiVFFiA8QgJzx3MB1/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Template gambar proyek versi DXF"
+    "note": "Rev 0 USANG (LOG-119): diganti DME_Master_Template_Rev1; berkas di Drive tidak bisa dipindah konektor, menunggu PM pindahkan ke 99_ARSIP",
+    "archived": true
    },
    {
     "key": "legend_dme_pid_master_legend_rev1",
@@ -1106,14 +1170,25 @@
     "archived": true
    },
    {
-    "key": "serahan_pfd_dxf_log118",
+    "key": "serahan_pfd_dxf_log119",
     "title": "A3_PFD-IC-DME-REA-001_RevE_A3.dxf",
-    "id": "1Cjuga4gbwz5CuFa6QQPVfU1L6xq9XqLe",
-    "url": "https://drive.google.com/file/d/1Cjuga4gbwz5CuFa6QQPVfU1L6xq9XqLe/view",
+    "id": "1oF2wXXy_rQqzmaTw9KDnb0gUTbU_zee8",
+    "url": "https://drive.google.com/file/d/1oF2wXXy_rQqzmaTw9KDnb0gUTbU_zee8/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "DXF PFD Rev E; DWG menyusul (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
-    "sha256_16": "9f46f530865b3a06"
+    "note": "DXF PFD Rev E, linetype diperbaiki LOG-119 (bisa dibuka AutoCAD); DWG menyusul",
+    "sha256_16": "877aeee8c0f38d08"
+   },
+   {
+    "key": "serahan_pfd_dxf_log118",
+    "title": "A3_PFD-IC-DME-REA-001_RevE_A3_preLOG119.dxf",
+    "id": "1Cjuga4gbwz5CuFa6QQPVfU1L6xq9XqLe",
+    "url": "https://drive.google.com/file/d/1Cjuga4gbwz5CuFa6QQPVfU1L6xq9XqLe/view",
+    "folder": "99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-119: tabel LTYPE rusak (AutoCAD menolak DXF); diganti serahan_pfd_dxf_log119",
+    "sha256_16": "9f46f530865b3a06",
+    "archived": true
    },
    {
     "key": "serahan_pid_dxf",
@@ -1137,14 +1212,25 @@
     "archived": true
    },
    {
-    "key": "serahan_pid_dxf_log118",
+    "key": "serahan_pid_dxf_log119",
     "title": "A4_PID-IC-DME-REA-001_RevE_A3.dxf",
-    "id": "18RqvQSnCIPXf4fbTO4MtMzJEEL0M1Upi",
-    "url": "https://drive.google.com/file/d/18RqvQSnCIPXf4fbTO4MtMzJEEL0M1Upi/view",
+    "id": "1rYenuI0zy2ZckbhEp60Q-NfXwuw46E94",
+    "url": "https://drive.google.com/file/d/1rYenuI0zy2ZckbhEp60Q-NfXwuw46E94/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "DXF P&ID Rev E; DWG menyusul (LOG-118: rujukan legenda LEG-IC-DME-GEN-001)",
-    "sha256_16": "08aeabe79f8bebcb"
+    "note": "DXF P&ID Rev E, linetype diperbaiki LOG-119 (bisa dibuka AutoCAD); DWG menyusul",
+    "sha256_16": "b9fb8d2595928c5f"
+   },
+   {
+    "key": "serahan_pid_dxf_log118",
+    "title": "A4_PID-IC-DME-REA-001_RevE_A3_preLOG119.dxf",
+    "id": "18RqvQSnCIPXf4fbTO4MtMzJEEL0M1Upi",
+    "url": "https://drive.google.com/file/d/18RqvQSnCIPXf4fbTO4MtMzJEEL0M1Upi/view",
+    "folder": "99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-119: tabel LTYPE rusak (AutoCAD menolak DXF); diganti serahan_pid_dxf_log119",
+    "sha256_16": "08aeabe79f8bebcb",
+    "archived": true
    },
    {
     "key": "serahan_calc_xlsx",
