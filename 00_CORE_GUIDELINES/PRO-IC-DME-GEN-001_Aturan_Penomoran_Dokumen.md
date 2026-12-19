@@ -5,17 +5,18 @@ category: "Reference Document"
 standard: "Arahan Dosen Koordinator P13; RFP KAK-IC-DME-2026-001 Tabel 3"
 target_files: []
 external_files:
-  - path: "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES/PRO-IC-DME-GEN-001_RevA.pdf (Google Drive)"
-    sha256: "33c4013bd40866ae"
-    size: "193626 B, 4 halaman"
+  - path: "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES/PRO-IC-DME-GEN-001_RevB.pdf (Google Drive)"
+    sha256: "909fc017c97b5d7b"
+    size: "200161 B, 4 halaman"
 generated_by: "build_cdoc.py (CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/controlled_docs_2026-12-13)"
 source_data:
   - "LOG-117: pemetaan nomor lama ke pola JENIS-IC-DME-SEKSI-NNN, pilihan PM 19-12-2026"
+  - "LOG-118: usulan kode seksi DS1/DS2 dan legenda LEG-IC-DME-GEN-001 (keputusan PM 19-12-2026)"
 author: "Claude Code (Rakai) untuk PM Area 1"
 reviewer: "Rahul Ghulam Hidayatulloh"
 status: "Draft"
 review_evidence: ""
-google_ref: "https://docs.google.com/document/d/1mgClHjjooalg-X53ZeWGfNe38QcHdf0oUrV_7hI3t3A/edit"
+google_ref: "https://docs.google.com/document/d/1_O6u_WiQ_y7lfOXU8WB1SMPDngz5yfkYJBHSkDC3XiQ/edit"
 last_updated: "2026-12-19"
 tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 ---
@@ -26,7 +27,7 @@ tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 | Informasi dokumen | Keterangan |
 | :- | :- |
 | Nomor dokumen | PRO-IC-DME-GEN-001 |
-| Versi / status | Rev A / Draf untuk disepakati PM Area 1, 2, dan 3 |
+| Versi / status | Rev B / Draf untuk disepakati PM Area 1, 2, dan 3 |
 | Berlaku untuk | Semua dokumen terkendali, gambar, dan berkas serahan PSTF 1 dan PSTF 2 |
 | Dasar | Arahan Dosen Koordinator P13 (lampiran berupa dokumen terkendali bergaya ISO); RFP KAK-IC-DME-2026-001 Tabel 3; template bersama TEMPLATE_Dokumen_Terkendali (00_CORE_GUIDELINES) |
 | Penerapan pertama | Area 1: LOG-117, 19 Desember 2026 |
@@ -44,6 +45,7 @@ tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 | Versi | Tanggal | Uraian perubahan | Penyusun |
 | :- | :- | :- | :- |
 | Rev A | 19 Desember 2026 | Draf pertama. Pola nomor tunggal untuk dokumen dan gambar, kode jenis, kode seksi, skema revisi, pola nama berkas, dan pemetaan nomor lama Area 1. | RG (PM) |
+| Rev B | 19 Desember 2026 | Usulan kode seksi DS1 (Area 2) dan DS2 (Area 3); kode seksi tiga karakter; legenda bersama DME-LEG-001 menjadi LEG-IC-DME-GEN-001. | RG (PM) |
 
 # 1. Tujuan dan Ruang Lingkup
 
@@ -62,7 +64,7 @@ Semua dokumen dan gambar memakai pola lima segmen:
 | JENIS | Jenis dokumen atau gambar | Kode tiga huruf dari Tabel 1 |
 | IC | Disiplin | Tetap IC (Instrumentasi dan Kendali) |
 | DME | Proyek | Tetap DME (Pabrik Dimetil Eter) |
-| SEKSI | Seksi pabrik atau lintas area | Kode tiga huruf dari Tabel 2 |
+| SEKSI | Seksi pabrik atau lintas area | Kode tiga karakter dari Tabel 2 |
 | NNN | Nomor urut | 001, 002, dan seterusnya, per pasangan JENIS dan SEKSI |
 
 Contoh: URS-IC-DME-REA-001 adalah URS pertama seksi reaktor (Area 1). PID-IC-DME-REA-001 adalah P&ID pertama seksi yang sama.
@@ -109,11 +111,11 @@ Tabel 2. Kode seksi
 | Kode | Seksi | Area | Status |
 | :- | :- | :- | :- |
 | REA | Seksi reaktor (P-101A/B, T-101, E-101, R-101, E-102) | Area 1 (area 100) | Dipakai sejak LOG-117 |
-| (diisi PM Area 2) | Seksi kolom distilasi 1 | Area 2 | Menunggu PM Area 2 |
-| (diisi PM Area 3) | Seksi kolom distilasi 2 dan daur ulang metanol | Area 3 | Menunggu PM Area 3 |
+| DS1 (usulan) | Seksi distilasi 1 (kolom DME, CSCOL-01) | Area 2 (area 200) | Usulan PM Area 1, menunggu PM Area 2 |
+| DS2 (usulan) | Seksi distilasi 2 (kolom pemulihan metanol, CSCOL-02, dan daur ulang) | Area 3 (area 300) | Usulan PM Area 1, menunggu PM Area 3 |
 | GEN | Umum / lintas area (aturan, legenda bersama, dokumen satu pabrik) | Semua | Dipakai sejak LOG-117 |
 
-Kode seksi Area 2 dan 3 dipilih PM masing-masing (tiga huruf, tidak sama dengan REA atau GEN), lalu dicatat di revisi berikut aturan ini.
+Kode seksi terdiri dari tiga karakter (huruf, boleh diakhiri angka) dan tidak boleh sama dengan kode lain. DS1 dan DS2 diusulkan karena mengikuti nama yang sudah dipakai semua kelompok (Distilasi 1 dan Distilasi 2), urutannya sama dengan nomor area, dan tidak tertukar dengan segmen DME. Contoh bila disetujui: URS-IC-DME-DS1-001 (URS Area 2), PID-IC-DME-DS2-001 (P&ID Area 3). Alternatif berbasis fungsi kolom: DMC (DME column) untuk Area 2 dan MRC (methanol recovery column) untuk Area 3. Keputusan akhir ada pada PM Area 2 dan 3, lalu dicatat di revisi berikut aturan ini.
 
 # 5. Skema Revisi (usulan)
 
@@ -144,7 +146,7 @@ Ln adalah kode lampiran di Laporan (A1 sampai A7 untuk Lampiran A). Judul Google
 
 # 7. Pemetaan Nomor Lama Area 1
 
-Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117, 19 Desember 2026)
+Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117 dan LOG-118, 19 Desember 2026)
 
 | Nomor lama | Nomor baru | Revisi berlaku | Keterangan |
 | :- | :- | :- | :- |
@@ -153,6 +155,7 @@ Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117, 19 Desember 2026)
 | DME-PID-002 | PID-IC-DME-REA-001 | Rev E | Idem |
 | DME-BFD-001 | BFD-IC-DME-REA-001 | Draf | Idem |
 | INST-IDX-DME-001 | IDX-IC-DME-REA-001 | Rev D | Nomor di Google Sheets Instrument Index diganti |
+| DME-LEG-001 | LEG-IC-DME-GEN-001 | Rev 1 | Legenda bersama Area 1-3; nomor diganti di title block legenda dan di tabel REFERENCE DWG PFD/P&ID (LOG-118) |
 | URS-IC-DME-REA-001 | Tetap | Rev 0 | Sudah sesuai pola |
 | IDX-IC-DME-REA-001 | Tetap | Rev D | Sudah sesuai pola |
 | EST-IC-DME-REA-001 | Tetap | Rev 0 | Sudah sesuai pola |
@@ -163,9 +166,9 @@ Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117, 19 Desember 2026)
 | Nomor | Status | Alasan / tindak lanjut |
 | :- | :- | :- |
 | KAK-IC-DME-2026-001 | Tidak diubah | Nomor RFP dari pemberi tugas, bukan dokumen proyek |
-| DME-LEG-001 | Menunggu | Legenda bersama Area 1-3. Usulan nomor LEG-IC-DME-GEN-001, diputuskan bersama PM Area 2 dan 3 |
+| DME-LEG-001 | Diganti (LOG-118) | Legenda bersama Area 1-3 menjadi LEG-IC-DME-GEN-001 Rev 1 (Tabel 3) |
 | DME-PFD-004 dan nomor lama di catatan sejarah | Tidak diubah | Rujukan sejarah (Bab 3 Laporan, LOG, MoM, logbook) dibiarkan sesuai aslinya |
-| Kode seksi Area 2 dan 3 | Menunggu | Diisi PM Area 2 dan 3 (Tabel 2) |
+| Kode seksi Area 2 dan 3 | Usulan | DS1 dan DS2 diusulkan PM Area 1, menunggu konfirmasi PM Area 2 dan 3 (Tabel 2) |
 
 # 9. Penerapan
 
