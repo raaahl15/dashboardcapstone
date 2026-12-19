@@ -302,7 +302,11 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 * **Perubahan (Google Sheets `Matrix Kelengkapan Serahan PSTF 1 - Kelompok 1 Area 1`, `1H4Gyll_FIXzj9RAhsrRNW1gVHlSk6kWxdyLSyhY7seE`)**: tab baru `Template Bersama A-D` (sheetId 2), 21 template dalam 4 kategori (A Kerangka 5, B Gambar CAD 3, C Dokumen teknis PSTF 1 8, D Administrasi 5). Kolom: Bersama Area 1-3, Progres (input PM, biru, 0–100 %), Status (rumus: 100 % Lengkap, 0 % Belum, selain itu Sebagian), Bukti/lokasi, Yang masih kurang. Ringkasan J4:M9 memakai rumus AVERAGE/COUNTIF. Tab `Daftar Dokumen` tidak diubah. Kategori E (PSTF 2) ditunda atas permintaan PM.
 * **Hasil (get_values setelah tulis)**: A 58 %, B 77 %, C 66 %, D 80 %, **total A-D 69 %** (8/21 lengkap). Nilai progres adalah penilaian agent dari bukti di repo/Drive, perlu dicek PM.
 * **Temuan utama**: nomor dokumen belum seragam (`FDS-IC-DME-2026-001` vs `URS/IDX/EST-IC-DME-REA-001` vs `DME-PFD-001`); template bersama FDS, I&C Design Basis, slide, dan laporan PSTF 2 belum ada.
-* **Terbuka**: kategori E (PSTF 2); keputusan PM soal tambahan Rencana PSTF 2; aturan penomoran dokumen bersama Area 2/3.
+* **Lanjutan (PM: "perbarui isi tab daftar dokumen sesuai serahan dan formatnya")**: tab `Daftar Dokumen` (sheetId 1) diperbarui. Kolom baru D "Format wajib (aturan)" (sisip kolom; rumus ringkasan dan format bersyarat ikut bergeser ke kolom F). Isi dicek ulang ke folder 02 (17 berkas). 13 → 25 item dalam 5 bagian:
+  - I Laporan (1), II Lampiran PDF (C1–C6 + **I&C Design Basis**, RFP no. 3), III Native (6 + **I&C Design Basis .docx**), **IV Presentasi dan administrasi** (slide tender, logbook berparaf, Lembar Pengesahan/Pakta + e-meterai, akses link folder 02, pengisian Google Form), **V Pendukung** (FDS Master, DME.dwxmz, BFD, zip LaTeX, `00_DAFTAR_ISI_SERAHAN_PSTF1`).
+  - Ringkasan J4:K11: Lengkap 14, Perlu revisi 2, Belum 9, total 25; **wajib (I–IV) 10/20 = 50 %**. Angka ini lebih rendah dari 10/14 di atas karena penyebut kini memuat butir administrasi dan I&C Design Basis.
+  - Temuan baru: folder 02 hanya dibagikan ke 5 anggota (belum ada akses link); Google Doc `00_DAFTAR_ISI_SERAHAN_PSTF1` menyebut .dwg dan slide yang belum ada (ditandai Perlu revisi, tidak diubah).
+* **Terbuka**: kategori E (PSTF 2); keputusan PM soal tambahan Rencana PSTF 2; aturan penomoran dokumen bersama Area 2/3; keputusan I&C Design Basis (dokumen sendiri atau tercakup di FDS).
 
 ---
 
