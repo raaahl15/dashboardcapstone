@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "updated_at": "2026-12-20T09:00+07:00",
- "updated_by": "Claude Code (Rakai), LOG-121",
+ "updated_by": "Claude Code (Rakai), LOG-122",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -1599,12 +1599,22 @@
    },
    {
     "key": "pro_ic_dme_gen_001_revD_gdoc",
-    "title": "PRO-IC-DME-GEN-001 Rev D Aturan Penomoran Dokumen dan Gambar",
+    "title": "PRO-IC-DME-GEN-001 Rev D Aturan Penomoran Dokumen dan Gambar_preLOG122",
     "id": "1-diQAXxzufAuTMBeZ3DsW2MlAnrwGq-czBAa1NWRc1k",
     "url": "https://docs.google.com/document/d/1-diQAXxzufAuTMBeZ3DsW2MlAnrwGq-czBAa1NWRc1k/edit",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-122 (digantikan pro_ic_dme_gen_001_revE_gdoc): Aturan penomoran Rev D: pola nama dokumen eksternal STD_/REF_ dengan nomor penerbit (LOG-121)",
+    "archived": true
+   },
+   {
+    "key": "pro_ic_dme_gen_001_revE_gdoc",
+    "title": "PRO-IC-DME-GEN-001 Aturan Penomoran Dokumen dan Gambar Rev E",
+    "id": "1NynD1fhud6nJbtbRJ1SoLI4rlVOGQaHXGTNXkFBOvGo",
+    "url": "https://docs.google.com/document/d/1NynD1fhud6nJbtbRJ1SoLI4rlVOGQaHXGTNXkFBOvGo/edit",
     "folder": "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Aturan penomoran Rev D: pola nama dokumen eksternal STD_/REF_ dengan nomor penerbit; draf menunggu PM Area 2/3 dan dosen (LOG-121)"
+    "note": "Aturan penomoran Rev E: kode jenis LIB, tujuh library simbol DXF = LIB-IC-DME-GEN-001..007; draf menunggu PM Area 2/3 dan dosen (LOG-122)"
    },
    {
     "key": "pro_ic_dme_gen_001_pdf",
@@ -1641,13 +1651,24 @@
    },
    {
     "key": "pro_ic_dme_gen_001_revD_pdf",
-    "title": "PRO-IC-DME-GEN-001_RevD.pdf",
+    "title": "PRO-IC-DME-GEN-001_RevD_preLOG122.pdf",
     "id": "1lF8YKM2d23pZHQTc53G7wbGHZE6sLyLs",
     "url": "https://drive.google.com/file/d/1lF8YKM2d23pZHQTc53G7wbGHZE6sLyLs/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-122 (digantikan pro_ic_dme_gen_001_revE_pdf): PDF Aturan Penomoran Rev D, 5 hlm (LOG-121)",
+    "sha256_16": "5d8e09d42d21db79",
+    "archived": true
+   },
+   {
+    "key": "pro_ic_dme_gen_001_revE_pdf",
+    "title": "PRO-IC-DME-GEN-001_RevE.pdf",
+    "id": "1o-dkgBEgXjIWR0ZAa7MttiHjulS--hpf",
+    "url": "https://drive.google.com/file/d/1o-dkgBEgXjIWR0ZAa7MttiHjulS--hpf/view",
     "folder": "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "PDF Aturan Penomoran Rev D, 5 hlm (LOG-121)",
-    "sha256_16": "5d8e09d42d21db79"
+    "note": "PDF Aturan Penomoran Rev E, 5 hlm (LOG-122)",
+    "sha256_16": "5196c7dd1104bd6d"
    },
    {
     "key": "legend_leg_ic_dme_gen_001_rev1_dxf",

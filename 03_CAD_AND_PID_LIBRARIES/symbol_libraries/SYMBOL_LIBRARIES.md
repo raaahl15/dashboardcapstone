@@ -51,7 +51,7 @@ reviewer: ""
 status: "WIP"
 review_evidence: ""
 google_ref: "https://drive.google.com/drive/folders/1mjqrYazKd5EayS3p7Ney5ejfR8fEvyMl"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 tags: ["AutoCAD", "Symbol Library", "Block"]
 ---
 
@@ -63,16 +63,18 @@ tags: ["AutoCAD", "Symbol Library", "Block"]
 
 | File | Standar | Isi (berdasarkan nama & draf awal) |
 | :--- | :--- | :--- |
-| `ISO10628_Equipment.dxf` | ISO 10628 | Simbol peralatan: reaktor fixed bed, kolom distilasi, heat exchanger, pompa sentrifugal |
-| `ISA51_Instruments.dxf` | ISA-5.1 | Bubble field/DCS/SIS, control valve, ESDV, PSV |
-| `ISA52_LogicGates.dxf` | ISA-5.2 | Gerbang AND, OR, NOT, time delay |
-| `ISA54_LoopDiagrams.dxf` | ISA-5.4 | Elemen loop diagram (terminal, marshalling) |
-| `APIRP551_Hookup.dxf` | API RP 551 | Hook-up transmitter tekanan (root valve, manifold, pipe stand) |
-| `ISA101_HMI.dxf` | ISA-101.01 | Elemen grafis HMI |
-| `ISA62443_Security.dxf` | ISA/IEC 62443 | Diagram zona & conduit keamanan siber |
+| `ISO10628_Equipment.dxf` → **LIB-IC-DME-GEN-001** | ISO 10628 | Simbol peralatan: reaktor fixed bed, kolom distilasi, heat exchanger, pompa sentrifugal |
+| `ISA51_Instruments.dxf` → **LIB-IC-DME-GEN-002** | ISA-5.1 | Bubble field/DCS/SIS, control valve, ESDV, PSV |
+| `ISA52_LogicGates.dxf` → **LIB-IC-DME-GEN-003** | ISA-5.2 | Gerbang AND, OR, NOT, time delay |
+| `ISA54_LoopDiagrams.dxf` → **LIB-IC-DME-GEN-004** | ISA-5.4 | Elemen loop diagram (terminal, marshalling) |
+| `APIRP551_Hookup.dxf` → **LIB-IC-DME-GEN-005** | API RP 551 | Hook-up transmitter tekanan (root valve, manifold, pipe stand) |
+| `ISA101_HMI.dxf` → **LIB-IC-DME-GEN-006** | ISA-101.01 | Elemen grafis HMI |
+| `ISA62443_Security.dxf` → **LIB-IC-DME-GEN-007** | ISA/IEC 62443 | Diagram zona & conduit keamanan siber |
 | `DME_PID_Master_Legend.dxf` | ISA-5.1 / ISO 10628 | Lembar legenda P&ID (DME-LEG-001) **Rev 0** — arsip, digantikan Rev 1 |
 | `DME_PID_Master_Legend_Rev1.dxf` (+ `_preview.png`) | ISA-5.1 / ISO 10628 | Legenda P&ID **Rev 1 (IFR, 05-11-26)**: bahasa Inggris + kunci penomoran jalur 6 segmen (lihat §1a). Digantikan berkas bernomor baru di bawah (isi sama) |
 | `LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf` (+ `.pdf`, `_preview.png`) | ISA-5.1 / ISO 10628 | Legenda Rev 1 yang sama dengan nomor gambar baru **LEG-IC-DME-GEN-001** (dulu DME-LEG-001; aturan PRO-IC-DME-GEN-001, LOG-118). Hanya teks DRAWING NO. di title block yang berubah. Contoh off-page "DME-PID-201" di lembar legenda masih pola lama, disesuaikan setelah kode seksi Area 2 disepakati |
+
+Nomor library mengikuti PRO-IC-DME-GEN-001 Rev E (kode jenis LIB, LOG-122). Pola nama berkas: `LIB-IC-DME-GEN-00n_Standar_Isi_RevR` (contoh `LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA`). LIB-001 sudah dibuat PM dengan nama baru (`LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevA` .dxf/.dwg/.pdf, 20-12-2026, belum diunggah lewat konektor; hasil tinjauan LOG-122). LIB-002 sampai 007 diganti namanya saat revisi berikut tiap library.
 
 ### 1b. PDF Standar Rujukan (dokumen eksternal)
 
@@ -136,3 +138,4 @@ Format **6 segmen** `SIZE-FLUID-AREA-SEQ-CLASS-INSUL`, contoh `6"-EFF-10-1005-S3
 | 0.5 | 2026-12-19 | Claude Code (Rakai) | Nomor legenda DME-LEG-001 diganti LEG-IC-DME-GEN-001 (aturan PRO-IC-DME-GEN-001, keputusan PM); berkas `LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf/.pdf/_preview.png` diunggah ke `03_CAD_DWG/symbol_libraries`; berkas lama tetap di Drive (konektor tidak bisa memindahkannya) (LOG-118). |
 | 0.6 | 2026-12-19 | Claude Code (Rakai) | Rujukan template di REFERENCE DWG legenda diganti `DME_Master_Template.dwg` -> TPL-IC-DME-GEN-001 dan linetype kompleks diperbaiki (kode 74) sehingga DXF terbuka di AutoCAD 2027; berkas diunggah ulang, versi LOG-118 dipindah ke 99_ARSIP (LOG-120). |
 | 0.7 | 2026-12-20 | Claude Code (Rakai) | 10 PDF standar rujukan (ISO 10628-1/-2, ISA-5.1 2009/2024, ISA-5.2, ISA-5.4, ISA-101, API RP 551, 2 panduan ISAGCA 62443) diganti nama ke pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D); tabel §1b (LOG-121). |
+| 0.8 | 2026-12-20 | Claude Code (Rakai) | Tujuh library DXF diberi nomor LIB-IC-DME-GEN-001 sampai 007 (PRO-IC-DME-GEN-001 Rev E, kode jenis LIB); §1 tabel + paragraf pola nama (LOG-122). |

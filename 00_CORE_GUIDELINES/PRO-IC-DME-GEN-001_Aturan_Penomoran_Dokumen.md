@@ -5,20 +5,21 @@ category: "Reference Document"
 standard: "Arahan Dosen Koordinator P13; RFP KAK-IC-DME-2026-001 Tabel 3"
 target_files: []
 external_files:
-  - path: "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES/PRO-IC-DME-GEN-001_RevD.pdf (Google Drive)"
-    sha256: "5d8e09d42d21db79"
-    size: "218038 B, 5 halaman"
+  - path: "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES/PRO-IC-DME-GEN-001_RevE.pdf (Google Drive)"
+    sha256: "5196c7dd1104bd6d"
+    size: "230729 B, 5 halaman"
 generated_by: "build_cdoc.py (CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/controlled_docs_2026-12-13)"
 source_data:
   - "LOG-117: pemetaan nomor lama ke pola JENIS-IC-DME-SEKSI-NNN, pilihan PM 19-12-2026"
   - "LOG-118: usulan kode seksi DS1/DS2 dan legenda LEG-IC-DME-GEN-001 (keputusan PM 19-12-2026)"
   - "LOG-120: kode jenis TPL, template gambar A3 menjadi TPL-IC-DME-GEN-001 (keputusan PM 19-12-2026)"
   - "LOG-121: pola nama dokumen eksternal STD_/REF_ dengan nomor penerbit (keputusan PM 20-12-2026)"
+  - "LOG-122: kode jenis LIB, nomor tujuh library simbol DXF LIB-IC-DME-GEN-001..007 (permintaan PM 20-12-2026)"
 author: "Claude Code (Rakai) untuk PM Area 1"
 reviewer: "Rahul Ghulam Hidayatulloh"
 status: "Draft"
 review_evidence: ""
-google_ref: "https://docs.google.com/document/d/1-diQAXxzufAuTMBeZ3DsW2MlAnrwGq-czBAa1NWRc1k/edit"
+google_ref: "https://docs.google.com/document/d/1NynD1fhud6nJbtbRJ1SoLI4rlVOGQaHXGTNXkFBOvGo/edit"
 last_updated: "2026-12-20"
 tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 ---
@@ -29,7 +30,7 @@ tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 | Informasi dokumen | Keterangan |
 | :- | :- |
 | Nomor dokumen | PRO-IC-DME-GEN-001 |
-| Versi / status | Rev D / Draf untuk disepakati PM Area 1, 2, dan 3 |
+| Versi / status | Rev E / Draf untuk disepakati PM Area 1, 2, dan 3 |
 | Berlaku untuk | Semua dokumen terkendali, gambar, dan berkas serahan PSTF 1 dan PSTF 2 |
 | Dasar | Arahan Dosen Koordinator P13 (lampiran berupa dokumen terkendali bergaya ISO); RFP KAK-IC-DME-2026-001 Tabel 3; template bersama TEMPLATE_Dokumen_Terkendali (00_CORE_GUIDELINES) |
 | Penerapan pertama | Area 1: LOG-117, 19 Desember 2026 |
@@ -50,6 +51,7 @@ tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 | Rev B | 19 Desember 2026 | Usulan kode seksi DS1 (Area 2) dan DS2 (Area 3); kode seksi tiga karakter; legenda bersama DME-LEG-001 menjadi LEG-IC-DME-GEN-001. | RG (PM) |
 | Rev C | 19 Desember 2026 | Kode jenis baru TPL (template bersama); template gambar A3 DME_Master_Template menjadi TPL-IC-DME-GEN-001 Rev 1; di tabel REFERENCE DWG PFD/P&ID, nama berkas legenda diganti nomornya. | RG (PM) |
 | Rev D | 20 Desember 2026 | Pola nama berkas dokumen eksternal (standar STD_, panduan REF_) dengan nomor asli penerbit; diterapkan pada 10 PDF rujukan di 03_CAD_DWG/symbol_libraries. | RG (PM) |
+| Rev E | 20 Desember 2026 | Kode jenis baru LIB (library simbol CAD); tujuh library DXF di 03_CAD_DWG/symbol_libraries diberi nomor LIB-IC-DME-GEN-001 sampai 007 (Tabel 3); baris library simbol di Bagian 8 diperbarui. | RG (PM) |
 
 # 1. Tujuan dan Ruang Lingkup
 
@@ -98,6 +100,7 @@ Tabel 1. Kode jenis dokumen dan gambar
 | LEG | Legenda simbol P&ID | PDF dan DWG | PSTF 1 dan 2 |
 | PRO | Prosedur dan aturan proyek | PDF dan Google Docs | Lintas area |
 | TPL | Template bersama (template gambar CAD, template dokumen) | DWT dan PDF (gambar); Google Docs (dokumen) | Lintas area |
+| LIB | Library simbol CAD (kumpulan blok simbol per standar, dipakai saat menggambar) | DXF, DWG, dan PDF | Lintas area |
 | HAZ | Tabel HAZOP | PDF dan Excel | PSTF 2 |
 | SRS | Safety Requirements Specification / daftar SIF | PDF dan Word | PSTF 2 (SIL opsional) |
 | DAT | Lembar data instrumen (ISA-20) | PDF dan Excel | PSTF 2 |
@@ -143,7 +146,7 @@ Ketentuan:
 | :- | :- | :- |
 | Lampiran PDF serahan | Ln_NOMOR_RevR[_UKURAN].pdf | A1_URS-IC-DME-REA-001_Rev0.pdf; A4_PID-IC-DME-REA-001_RevE_A3.pdf |
 | Berkas native serahan | Ln_NOMOR_RevR[_UKURAN].ext | A2_FDS-IC-DME-REA-001_Rev0.5.4.docx; A3_PFD-IC-DME-REA-001_RevE_A3.dxf |
-| Berkas kerja | NOMOR_Deskripsi_RevR[_UKURAN].ext | PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.pdf; TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.dwt |
+| Berkas kerja | NOMOR_Deskripsi_RevR[_UKURAN].ext | PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.pdf; TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.dwt; LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevA.dxf |
 | Pratinjau tinjauan | NOMOR_RevR_REVIEW_preview_300dpi.png | PFD-IC-DME-REA-001_RevE_REVIEW_preview_300dpi.png |
 | Berkas yang digantikan | nama lama + _preLOGnnn, dipindah ke 99_ARSIP | A3_DME-PFD-001_RevE_A3_preLOG117.pdf |
 | Standar eksternal | STD_PENERBIT-NOMOR-TAHUN[-Rtahun]_Judul_Singkat.pdf | STD_ANSI-ISA-5.1-2009_Instrumentation_Symbols_and_Identification.pdf; STD_BS-EN-ISO-10628-2-2012_Graphical_Symbols.pdf |
@@ -153,7 +156,7 @@ Ln adalah kode lampiran di Laporan (A1 sampai A7 untuk Lampiran A). Dokumen ekst
 
 # 7. Pemetaan Nomor Lama Area 1
 
-Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117, LOG-118, dan LOG-120, 19 Desember 2026)
+Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117, LOG-118, LOG-120, dan LOG-122, 19-20 Desember 2026)
 
 | Nomor lama | Nomor baru | Revisi berlaku | Keterangan |
 | :- | :- | :- | :- |
@@ -164,6 +167,13 @@ Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117, LOG-118, dan LOG-120, 19
 | INST-IDX-DME-001 | IDX-IC-DME-REA-001 | Rev D | Nomor di Google Sheets Instrument Index diganti |
 | DME-LEG-001 | LEG-IC-DME-GEN-001 | Rev 1 | Legenda bersama Area 1-3; nomor diganti di title block legenda dan di tabel REFERENCE DWG PFD/P&ID (LOG-118) |
 | DME_Master_Template | TPL-IC-DME-GEN-001 | Rev 1 | Template gambar A3 bersama Area 1-3 (LOG-119/120); berkas TPL-IC-DME-GEN-001_Master_Template_Rev1_A3 (.dwt, .dwg, .dxf, .pdf); nomor diganti di tabel REFERENCE DWG PFD, P&ID, dan legenda |
+| ISO10628_Equipment | LIB-IC-DME-GEN-001 | Rev A | Simbol peralatan BS EN ISO 10628-2:2012; berkas LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevA (.dxf, .dwg, .pdf) sudah dibuat PM 20-12-2026; nomor lama ditulis di tabel REFERENCE DWG sebagai FORMER |
+| ISA51_Instruments | LIB-IC-DME-GEN-002 | Rev A | Simbol instrumen ANSI/ISA-5.1-2009; nama berkas LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA |
+| ISA52_LogicGates | LIB-IC-DME-GEN-003 | Rev A | Simbol logika biner ISA-5.2; nama berkas LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_RevA |
+| ISA54_LoopDiagrams | LIB-IC-DME-GEN-004 | Rev A | Elemen loop diagram ISA-5.4; nama berkas LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA |
+| APIRP551_Hookup | LIB-IC-DME-GEN-005 | Rev A | Detail hook-up API RP 551; nama berkas LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_RevA |
+| ISA101_HMI | LIB-IC-DME-GEN-006 | Rev A | Elemen HMI ANSI/ISA-101.01; nama berkas LIB-IC-DME-GEN-006_ISA101_HMI_Elements_RevA |
+| ISA62443_Security | LIB-IC-DME-GEN-007 | Rev A | Simbol zona dan conduit ISA/IEC 62443; nama berkas LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Symbols_RevA |
 | URS-IC-DME-REA-001 | Tetap | Rev 0 | Sudah sesuai pola |
 | IDX-IC-DME-REA-001 | Tetap | Rev D | Sudah sesuai pola |
 | EST-IC-DME-REA-001 | Tetap | Rev 0 | Sudah sesuai pola |
@@ -175,7 +185,7 @@ Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117, LOG-118, dan LOG-120, 19
 | :- | :- | :- |
 | KAK-IC-DME-2026-001 | Tidak diubah | Nomor RFP dari pemberi tugas, bukan dokumen proyek |
 | Standar dan panduan eksternal (ISO, ISA, API, ISAGCA) | Nomor penerbit tetap | Nama berkas memakai pola STD_ / REF_ (Bagian 6); 10 PDF rujukan library simbol diganti namanya (LOG-121) |
-| Library simbol DXF (ISO10628_Equipment, ISA51_Instruments, dan lainnya) | Belum diberi nomor | Berkas lama tidak bisa diganti nama lewat konektor Drive; penamaan diputuskan bersama Area 2 dan 3 |
+| Library simbol DXF (tujuh berkas di 03_CAD_DWG/symbol_libraries) | Diberi nomor LIB-IC-DME-GEN-001 sampai 007 (Rev E, Tabel 3) | LIB-001 sudah memakai nama baru. LIB-002 sampai 007 diganti namanya saat revisi berikut tiap library. Berkas lama di Drive tidak bisa diganti nama atau dipindah lewat konektor, jadi PM memindahkannya ke 99_ARSIP secara manual |
 | DME-LEG-001 | Diganti (LOG-118) | Legenda bersama Area 1-3 menjadi LEG-IC-DME-GEN-001 Rev 1 (Tabel 3) |
 | DME-PFD-004 dan nomor lama di catatan sejarah | Tidak diubah | Rujukan sejarah (Bab 3 Laporan, LOG, MoM, logbook) dibiarkan sesuai aslinya |
 | TEMPLATE_Dokumen_Terkendali_PSTF_DME (Google Docs) | Belum diberi nomor | Dapat menjadi TPL-IC-DME-GEN-002 bila PM setuju |
