@@ -293,6 +293,19 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-114] 2026-12-19 WIB — Cek progres proyek, cek serahan RFP/Panduan/koordinator, dan tab "Template Bersama A-D" di Matrix Kelengkapan
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek pekerjaan sudah sampai mana dan berapa persen"; "cek tahap 0 no. 1 dan 2"; "poin a-d buatkan jadi sheet di sheet matrix kelengkapan, tambahkan persen pengerjaan").
+* **Progres per 19 Des 2026 (dibaca dari repo, log, dan Drive)**: fase ekosistem 5/5; gate 1/4 (G1 lewat, G2 tenggat 25 Des); berkas G2 10/14 (Matrix Kelengkapan 10/13 lengkap + slide belum ada, folder `02/05_PRESENTASI` kosong); serahan wajib PSTF 2 0/9. Estimasi keseluruhan ±45 % dengan asumsi bobot PSTF 1 = PSTF 2 (asumsi agent, bukan aturan Panduan).
+* **Cek serahan (RFP KAK-IC-DME-2026-001, Panduan, Arahan Koordinator P13/P14)**:
+  - PSTF 1: I&C Design Basis (RFP Tabel 3 no. 3) belum jadi dokumen sendiri; DWG PFD/P&ID Rev E belum ada; slide belum ada. Payback dan sensitivitas suku bunga sudah ada di Bab 4.
+  - PSTF 2: Rencana PSTF 2 (Blueprint §1.7) belum memuat Virtual FAT (Panduan Bab 5, 30 % nilai koordinator), SOP (Bab 6), alarm ISA-18.2, siber IEC 62443, C&E reaktor (RFP), dan sizing thermowell/PSV (rubrik). Usul: tambahkan dan konfirmasi ke dosen. **Belum diputuskan PM**; Blueprint tidak diubah.
+* **Perubahan (Google Sheets `Matrix Kelengkapan Serahan PSTF 1 - Kelompok 1 Area 1`, `1H4Gyll_FIXzj9RAhsrRNW1gVHlSk6kWxdyLSyhY7seE`)**: tab baru `Template Bersama A-D` (sheetId 2), 21 template dalam 4 kategori (A Kerangka 5, B Gambar CAD 3, C Dokumen teknis PSTF 1 8, D Administrasi 5). Kolom: Bersama Area 1-3, Progres (input PM, biru, 0–100 %), Status (rumus: 100 % Lengkap, 0 % Belum, selain itu Sebagian), Bukti/lokasi, Yang masih kurang. Ringkasan J4:M9 memakai rumus AVERAGE/COUNTIF. Tab `Daftar Dokumen` tidak diubah. Kategori E (PSTF 2) ditunda atas permintaan PM.
+* **Hasil (get_values setelah tulis)**: A 58 %, B 77 %, C 66 %, D 80 %, **total A-D 69 %** (8/21 lengkap). Nilai progres adalah penilaian agent dari bukti di repo/Drive, perlu dicek PM.
+* **Temuan utama**: nomor dokumen belum seragam (`FDS-IC-DME-2026-001` vs `URS/IDX/EST-IC-DME-REA-001` vs `DME-PFD-001`); template bersama FDS, I&C Design Basis, slide, dan laporan PSTF 2 belum ada.
+* **Terbuka**: kategori E (PSTF 2); keputusan PM soal tambahan Rencana PSTF 2; aturan penomoran dokumen bersama Area 2/3.
+
+---
+
 ### [LOG-113] 2026-12-14 WIB — Folder 1 Drive (01_PROJECT_WORKSPACE) dirapikan: berkas usang/duplikat ke 99_ARSIP, berkas lepas ke 08, nama tak jelas diganti
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("rapikan gdrive folder 1, pastikan tidak double, dokumen tidak diperlukan ke folder arsip, rename yang perlu"). Lewat Drive connector + Claude in Chrome (Drive UI). **Tidak ada berkas yang dihapus atau ditimpa**; semua ID/tautan tetap.
 * **Folder arsip baru**: `01_PROJECT_WORKSPACE/99_ARSIP` (`1MC7USDMiuphJ5wvH6Ibt34bG9S8hy0LP`) dengan subfolder `03_CAD_DWG_RevA-D_usang` (`1G6vAZoJzhe_dN7rRyltdpQiQ3St4vJeH`), `07_FINAL_DELIVERABLES_versi_LOG-110` (`1KzE1AAgX0zXTdie3ubm_t7ygd3tqHUxP`), `10_COCKPIT_UI_versi_lama` (`1eawSqTokUjUfMJHwCdUNBYZWUrdZZMhD`), `LAIN-LAIN_usang` (`1LYwx2bCsxWsnbn8i2unlLLKEEar2kZTG`, kosong, cadangan).
