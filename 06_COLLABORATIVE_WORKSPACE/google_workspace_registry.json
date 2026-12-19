@@ -261,6 +261,15 @@
         "sha256_16": "76e458e368cdffe5"
       },
       {
+        "key": "template_dokumen_terkendali_gdocs",
+        "title": "TEMPLATE_Dokumen_Terkendali_PSTF_DME",
+        "id": "13M6UAPyfrIQFnNtN2uCvlp8Esw2oQN7-IgJq33LwSds",
+        "url": "https://docs.google.com/document/d/13M6UAPyfrIQFnNtN2uCvlp8Esw2oQN7-IgJq33LwSds/edit",
+        "folder": "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES",
+        "group": "Lampiran Dokumen Terkendali",
+        "note": "Template Google Docs dokumen terkendali gaya ISO bersama Area 1-3 (header, Halaman x dari y, persetujuan, riwayat revisi, kerangka bab, petunjuk pemakaian); dibangun build_cdoc.py dari TEMPLATE_Dokumen_Terkendali.md (LOG-116)"
+      },
+      {
         "key": "urs_rev0_pdf_log111",
         "title": "A1_URS-IC-DME-REA-001_Rev0.pdf",
         "id": "1H72njwug6apXr1tNRb6mktt9jvypiZyc",

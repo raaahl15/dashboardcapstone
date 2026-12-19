@@ -293,6 +293,16 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-116] 2026-12-19 WIB — Template Google Docs dokumen terkendali bersama (Matrix Template A no. 1)
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("okeey buatkan template gdocs nya", setelah tanya kenapa A no. 1 baru 80 %).
+* **Berkas baru**: Google Docs `TEMPLATE_Dokumen_Terkendali_PSTF_DME` (`13M6UAPyfrIQFnNtN2uCvlp8Esw2oQN7-IgJq33LwSds`) di `01_PROJECT_WORKSPACE/00_CORE_GUIDELINES`. Sumber: `D:\rahul\CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\controlled_docs_2026-12-13\TEMPLATE_Dokumen_Terkendali.md` → `build_cdoc.py` (docx) → konversi Google Docs. `build_cdoc.py` kini menerima kunci spec opsional `firm` (default tetap Firma I&C Area 1).
+* **Isi template**: header 3 kolom (firma/area, judul, nomor/revisi/tanggal/Halaman x dari y otomatis), footer Disusun/Diperiksa/Disetujui + catatan dokumen terkendali, tabel informasi dokumen, Persetujuan Dokumen, Riwayat Revisi, kerangka bab 1–5 + Lampiran, dan bagian "Petunjuk pemakaian" (hapus sebelum terbit). Semua isian dalam kurung siku. Aturan revisi dan pola nomor `[KODE]-IC-DME-[SEKSI]-[NNN]` ditulis sebagai **usulan** (belum disepakati Area 2/3).
+* **Cek**: ekspor PDF dari Google Docs dirender, 2 halaman; header, nomor halaman otomatis ("Halaman 1 dari 2"), footer, dan semua tabel tampil benar.
+* **Matrix Kelengkapan** tab `Template Bersama A-D`: A no. 1 80 → 90 %, bukti dan kekurangan diperbarui → A 60 %, total A-D 71 %.
+* **Terbuka**: PM membagikan template ke PM Area 2 dan 3 dan meminta konfirmasi pemakaian (sisa 10 %); aturan penomoran/revisi bersama (A no. 2).
+
+---
+
 ### [LOG-115] 2026-12-19 WIB — Lampiran Laporan disusun ulang (A dokumen terkendali A.1–A.7, B Logbook, C Daftar Dokumen Native) dan I&C Design Basis DBS-IC-DME-REA-001 Rev 0 dibuat
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul (usul gabung Lampiran A dan C karena Draf P&ID muncul dua kali; PM: "1. pakai usulan mu kai, 2. A7 bener I&C Design Basis").
 * **Susunan lampiran baru (Laporan 100 → 105 hlm)**:
