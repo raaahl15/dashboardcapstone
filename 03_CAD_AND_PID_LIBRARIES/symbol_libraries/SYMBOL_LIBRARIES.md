@@ -74,6 +74,25 @@ tags: ["AutoCAD", "Symbol Library", "Block"]
 | `DME_PID_Master_Legend_Rev1.dxf` (+ `_preview.png`) | ISA-5.1 / ISO 10628 | Legenda P&ID **Rev 1 (IFR, 05-11-26)**: bahasa Inggris + kunci penomoran jalur 6 segmen (lihat §1a). Digantikan berkas bernomor baru di bawah (isi sama) |
 | `LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf` (+ `.pdf`, `_preview.png`) | ISA-5.1 / ISO 10628 | Legenda Rev 1 yang sama dengan nomor gambar baru **LEG-IC-DME-GEN-001** (dulu DME-LEG-001; aturan PRO-IC-DME-GEN-001, LOG-118). Hanya teks DRAWING NO. di title block yang berubah. Contoh off-page "DME-PID-201" di lembar legenda masih pola lama, disesuaikan setelah kode seksi Area 2 disepakati |
 
+### 1b. PDF Standar Rujukan (dokumen eksternal)
+
+Diunggah PM ke folder yang sama (19-12-2026) dan diganti namanya dengan pola `STD_` (standar) / `REF_` (panduan non-standar) + nomor penerbit, sesuai PRO-IC-DME-GEN-001 Rev D §6 (LOG-121). Dokumen eksternal tidak diberi nomor proyek. Hanya untuk rujukan internal tim (hak cipta penerbit), tidak ikut serahan.
+
+| Berkas | Rujukan untuk library | Nama sebelumnya |
+| :--- | :--- | :--- |
+| `STD_BS-EN-ISO-10628-1-2015_Specification_of_Diagrams.pdf` | `ISO10628_Equipment.dxf` (aturan diagram PFD/P&ID) | `BS-EN-ISO-10628-1-2015_Specification_of_diagrams.pdf` |
+| `STD_BS-EN-ISO-10628-2-2012_Graphical_Symbols.pdf` | `ISO10628_Equipment.dxf` (simbol peralatan) | `BS-EN-ISO-10628-2-2012_Graphical_symbols.pdf` |
+| `STD_ANSI-ISA-5.1-2009_Instrumentation_Symbols_and_Identification.pdf` | `ISA51_Instruments.dxf` | `ANSI_ISA-5.1-2009_Instrumentation_Symbols_and_Identification.pdf` |
+| `STD_ANSI-ISA-5.1-2024_Instrumentation_and_Control_Symbols.pdf` | `ISA51_Instruments.dxf` (edisi terbaru) | `ANSI_ISA-5.1-2024_Instrumentation_and_Control_Symbols.pdf` |
+| `STD_ISA-5.2-1976-R1992_Binary_Logic_Diagrams.pdf` | `ISA52_LogicGates.dxf` | `ISA-5.2-1976_R1992_Binary_Logic_Diagrams.pdf` |
+| `STD_ISA-5.4-1991_Instrument_Loop_Diagrams.pdf` | `ISA54_LoopDiagrams.dxf` | `ISA-5.4-1991_Instrument_Loop_Diagrams.pdf` |
+| `STD_ANSI-ISA-101.01-2015_HMI_for_Process_Automation.pdf` | `ISA101_HMI.dxf` | `ANSI_ISA-101.01-2015_HMI_for_Process_Automation.pdf` |
+| `STD_API-RP-551-1993-R2007_Process_Measurement_Instrumentation.pdf` | `APIRP551_Hookup.dxf` | `API_RP_551-1993_R2007_Process_Measurement_Instrumentation.pdf` |
+| `REF_ISAGCA-ISA-IEC-62443_Quick_Start_Guide.pdf` | `ISA62443_Security.dxf` | `ISAGCA_Quick_Start_Guide_ISA-IEC_62443.pdf` |
+| `REF_ISAGCA-ISA-IEC-62443_Security_Lifecycles.pdf` | `ISA62443_Security.dxf` | `ISAGCA_Security_Lifecycles_in_ISA-IEC_62443.pdf` |
+
+Library DXF (`ISO10628_Equipment.dxf`, dst.) belum diganti nama: berkas lama itu tidak bisa diubah lewat konektor Drive, dan penamaannya menunggu kesepakatan Area 2 dan 3.
+
 ### 1a. Penomoran Jalur Pipa (Legend Rev 1, keputusan PM 2026-11-05)
 
 Format **6 segmen** `SIZE-FLUID-AREA-SEQ-CLASS-INSUL`, contoh `6"-EFF-10-1005-S3A-IH`:
@@ -116,3 +135,4 @@ Format **6 segmen** `SIZE-FLUID-AREA-SEQ-CLASS-INSUL`, contoh `6"-EFF-10-1005-S3
 | 0.4 | 2026-11-05 | Antigravity (AI) | Unggah `DME_PID_Master_Legend_Rev1.dxf` & `_preview.png` ke Google Drive `03_CAD_DWG/symbol_libraries` (LOG-060). |
 | 0.5 | 2026-12-19 | Claude Code (Rakai) | Nomor legenda DME-LEG-001 diganti LEG-IC-DME-GEN-001 (aturan PRO-IC-DME-GEN-001, keputusan PM); berkas `LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf/.pdf/_preview.png` diunggah ke `03_CAD_DWG/symbol_libraries`; berkas lama tetap di Drive (konektor tidak bisa memindahkannya) (LOG-118). |
 | 0.6 | 2026-12-19 | Claude Code (Rakai) | Rujukan template di REFERENCE DWG legenda diganti `DME_Master_Template.dwg` -> TPL-IC-DME-GEN-001 dan linetype kompleks diperbaiki (kode 74) sehingga DXF terbuka di AutoCAD 2027; berkas diunggah ulang, versi LOG-118 dipindah ke 99_ARSIP (LOG-120). |
+| 0.7 | 2026-12-20 | Claude Code (Rakai) | 10 PDF standar rujukan (ISO 10628-1/-2, ISA-5.1 2009/2024, ISA-5.2, ISA-5.4, ISA-101, API RP 551, 2 panduan ISAGCA 62443) diganti nama ke pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D); tabel §1b (LOG-121). |

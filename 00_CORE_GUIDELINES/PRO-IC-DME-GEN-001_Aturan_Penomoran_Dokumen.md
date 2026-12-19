@@ -5,20 +5,21 @@ category: "Reference Document"
 standard: "Arahan Dosen Koordinator P13; RFP KAK-IC-DME-2026-001 Tabel 3"
 target_files: []
 external_files:
-  - path: "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES/PRO-IC-DME-GEN-001_RevC.pdf (Google Drive)"
-    sha256: "38408f2c705d4d9c"
-    size: "206598 B, 4 halaman"
+  - path: "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES/PRO-IC-DME-GEN-001_RevD.pdf (Google Drive)"
+    sha256: "5d8e09d42d21db79"
+    size: "218038 B, 5 halaman"
 generated_by: "build_cdoc.py (CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/controlled_docs_2026-12-13)"
 source_data:
   - "LOG-117: pemetaan nomor lama ke pola JENIS-IC-DME-SEKSI-NNN, pilihan PM 19-12-2026"
   - "LOG-118: usulan kode seksi DS1/DS2 dan legenda LEG-IC-DME-GEN-001 (keputusan PM 19-12-2026)"
   - "LOG-120: kode jenis TPL, template gambar A3 menjadi TPL-IC-DME-GEN-001 (keputusan PM 19-12-2026)"
+  - "LOG-121: pola nama dokumen eksternal STD_/REF_ dengan nomor penerbit (keputusan PM 20-12-2026)"
 author: "Claude Code (Rakai) untuk PM Area 1"
 reviewer: "Rahul Ghulam Hidayatulloh"
 status: "Draft"
 review_evidence: ""
-google_ref: "https://docs.google.com/document/d/1S_9k8E0uE38AyjcQIAX1L9_E0iGIHIoHa8k20oQkeqs/edit"
-last_updated: "2026-12-19"
+google_ref: "https://docs.google.com/document/d/1-diQAXxzufAuTMBeZ3DsW2MlAnrwGq-czBAa1NWRc1k/edit"
+last_updated: "2026-12-20"
 tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 ---
 
@@ -28,7 +29,7 @@ tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 | Informasi dokumen | Keterangan |
 | :- | :- |
 | Nomor dokumen | PRO-IC-DME-GEN-001 |
-| Versi / status | Rev C / Draf untuk disepakati PM Area 1, 2, dan 3 |
+| Versi / status | Rev D / Draf untuk disepakati PM Area 1, 2, dan 3 |
 | Berlaku untuk | Semua dokumen terkendali, gambar, dan berkas serahan PSTF 1 dan PSTF 2 |
 | Dasar | Arahan Dosen Koordinator P13 (lampiran berupa dokumen terkendali bergaya ISO); RFP KAK-IC-DME-2026-001 Tabel 3; template bersama TEMPLATE_Dokumen_Terkendali (00_CORE_GUIDELINES) |
 | Penerapan pertama | Area 1: LOG-117, 19 Desember 2026 |
@@ -48,6 +49,7 @@ tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 | Rev A | 19 Desember 2026 | Draf pertama. Pola nomor tunggal untuk dokumen dan gambar, kode jenis, kode seksi, skema revisi, pola nama berkas, dan pemetaan nomor lama Area 1. | RG (PM) |
 | Rev B | 19 Desember 2026 | Usulan kode seksi DS1 (Area 2) dan DS2 (Area 3); kode seksi tiga karakter; legenda bersama DME-LEG-001 menjadi LEG-IC-DME-GEN-001. | RG (PM) |
 | Rev C | 19 Desember 2026 | Kode jenis baru TPL (template bersama); template gambar A3 DME_Master_Template menjadi TPL-IC-DME-GEN-001 Rev 1; di tabel REFERENCE DWG PFD/P&ID, nama berkas legenda diganti nomornya. | RG (PM) |
+| Rev D | 20 Desember 2026 | Pola nama berkas dokumen eksternal (standar STD_, panduan REF_) dengan nomor asli penerbit; diterapkan pada 10 PDF rujukan di 03_CAD_DWG/symbol_libraries. | RG (PM) |
 
 # 1. Tujuan dan Ruang Lingkup
 
@@ -144,8 +146,10 @@ Ketentuan:
 | Berkas kerja | NOMOR_Deskripsi_RevR[_UKURAN].ext | PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.pdf; TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.dwt |
 | Pratinjau tinjauan | NOMOR_RevR_REVIEW_preview_300dpi.png | PFD-IC-DME-REA-001_RevE_REVIEW_preview_300dpi.png |
 | Berkas yang digantikan | nama lama + _preLOGnnn, dipindah ke 99_ARSIP | A3_DME-PFD-001_RevE_A3_preLOG117.pdf |
+| Standar eksternal | STD_PENERBIT-NOMOR-TAHUN[-Rtahun]_Judul_Singkat.pdf | STD_ANSI-ISA-5.1-2009_Instrumentation_Symbols_and_Identification.pdf; STD_BS-EN-ISO-10628-2-2012_Graphical_Symbols.pdf |
+| Panduan atau bahan rujukan eksternal (bukan standar) | REF_PENERBIT-Topik_Judul_Singkat.pdf | REF_ISAGCA-ISA-IEC-62443_Quick_Start_Guide.pdf |
 
-Ln adalah kode lampiran di Laporan (A1 sampai A7 untuk Lampiran A). Judul Google Docs diawali nomor dokumen, misalnya "URS-IC-DME-REA-001 ...". Berkas lama tidak dihapus; berkas dipindah ke folder 99_ARSIP dengan catatan pengganti di kolom deskripsi.
+Ln adalah kode lampiran di Laporan (A1 sampai A7 untuk Lampiran A). Dokumen eksternal tidak diberi nomor proyek: identitasnya tetap nomor dari penerbit (praktik ISO untuk dokumen asal luar). Penerbit, nomor, dan tahun ditulis dengan tanda hubung; tahun penegasan ulang (reaffirmed) ditulis -Rtahun; judul singkat dalam bahasa aslinya, kata dipisah garis bawah. Judul Google Docs diawali nomor dokumen, misalnya "URS-IC-DME-REA-001 ...". Berkas lama tidak dihapus; berkas dipindah ke folder 99_ARSIP dengan catatan pengganti di kolom deskripsi.
 
 # 7. Pemetaan Nomor Lama Area 1
 
@@ -170,6 +174,8 @@ Tabel 3. Nomor lama dan nomor baru (diterapkan LOG-117, LOG-118, dan LOG-120, 19
 | Nomor | Status | Alasan / tindak lanjut |
 | :- | :- | :- |
 | KAK-IC-DME-2026-001 | Tidak diubah | Nomor RFP dari pemberi tugas, bukan dokumen proyek |
+| Standar dan panduan eksternal (ISO, ISA, API, ISAGCA) | Nomor penerbit tetap | Nama berkas memakai pola STD_ / REF_ (Bagian 6); 10 PDF rujukan library simbol diganti namanya (LOG-121) |
+| Library simbol DXF (ISO10628_Equipment, ISA51_Instruments, dan lainnya) | Belum diberi nomor | Berkas lama tidak bisa diganti nama lewat konektor Drive; penamaan diputuskan bersama Area 2 dan 3 |
 | DME-LEG-001 | Diganti (LOG-118) | Legenda bersama Area 1-3 menjadi LEG-IC-DME-GEN-001 Rev 1 (Tabel 3) |
 | DME-PFD-004 dan nomor lama di catatan sejarah | Tidak diubah | Rujukan sejarah (Bab 3 Laporan, LOG, MoM, logbook) dibiarkan sesuai aslinya |
 | TEMPLATE_Dokumen_Terkendali_PSTF_DME (Google Docs) | Belum diberi nomor | Dapat menjadi TPL-IC-DME-GEN-002 bila PM setuju |

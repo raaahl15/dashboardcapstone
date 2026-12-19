@@ -293,6 +293,16 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-121] 2026-12-20 WIB — 10 PDF standar rujukan di symbol_libraries diganti nama (STD_/REF_ + nomor penerbit), PRO-IC-DME-GEN-001 Rev D
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("di symbol library ada PDF rujukan membuat AutoCAD ISO 10628, ISA-5.1, dan lainnya, coba rename"). Pilihan PM: standar eksternal **tetap memakai nomor penerbit** dengan awalan `STD_` (standar) / `REF_` (panduan bukan standar), bukan nomor proyek.
+* **Drive `03_CAD_DWG/symbol_libraries` (ID tetap, deskripsi mencatat nama lama)**: BS EN ISO 10628-1:2015 dan -2:2012, ANSI/ISA-5.1-2009 dan -2024, ISA-5.2-1976 (R1992), ISA-5.4-1991, ANSI/ISA-101.01-2015, API RP 551 (1993, R2007) → `STD_…`; dua panduan ISAGCA ISA/IEC 62443 → `REF_ISAGCA-ISA-IEC-62443_…`. Daftar lengkap nama lama/baru di `SYMBOL_LIBRARIES.md` §1b. 7 library DXF (berkas lama, tidak bisa diubah konektor) belum diganti nama.
+* **PRO-IC-DME-GEN-001 Rev D**: Bagian 6 dua baris pola nama dokumen eksternal + ketentuan (nomor penerbit tetap, `-Rtahun` untuk reaffirmed), Bagian 8 dua baris (standar eksternal; library DXF belum diberi nomor), riwayat revisi Rev D. Google Docs `1-diQAXxzufAuTMBeZ3DsW2MlAnrwGq-czBAa1NWRc1k` + PDF 5 hlm `1lF8YKM2d23pZHQTc53G7wbGHZE6sLyLs` (dicek visual); Rev C (Docs + PDF) ke 99_ARSIP.
+* **Matrix**: Template Bersama A no. 2 dan B no. 7 (bukti). Persentase tetap.
+* **Repo**: PRO `.md` (Rev D + frontmatter), `SYMBOL_LIBRARIES.md` (§1b + rev 0.7), registry (2 entri PRO arsip + pengganti, 10 entri dokumen eksternal).
+* **Terbuka**: penamaan 7 library DXF (sepakati dengan Area 2/3, lalu PM ganti nama manual atau unggah ulang); PDF standar hanya rujukan internal (hak cipta penerbit), jangan ikut serahan.
+
+---
+
 ### [LOG-120] 2026-12-19/20 WIB — Template gambar A3 diberi nomor TPL-IC-DME-GEN-001 (PRO-IC-DME-GEN-001 Rev C), rujukan di PFD/P&ID/legenda diganti, Laporan dibangun ulang
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("rename nama templatenya sesuai aturan penamaan yang udah dibuat"). Pilihan PM: kode jenis **TPL** (aturan naik ke Rev C); rujukan di PFD/P&ID/legenda **diganti sekarang** (editorial, tanpa naik revisi) dan Laporan dibangun ulang.
 * **PRO-IC-DME-GEN-001 Rev C**: kode jenis TPL ditambahkan di Tabel 1, baris pemetaan `DME_Master_Template` → TPL-IC-DME-GEN-001 Rev 1, Bagian 8 (TEMPLATE_Dokumen_Terkendali kelak bisa TPL-IC-DME-GEN-002), contoh nama berkas, riwayat revisi Rev C. Google Docs baru `1S_9k8E0uE38AyjcQIAX1L9_E0iGIHIoHa8k20oQkeqs` + PDF 4 hlm `1hIYx61nHGyey6Zyqt9T6WHvGKCZEbWMv` (sha256 38408f2c705d4d9c); Rev B (Docs + PDF) dipindah ke 99_ARSIP.

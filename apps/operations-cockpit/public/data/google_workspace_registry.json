@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T08:00+07:00",
- "updated_by": "Claude Code (Rakai), LOG-120",
+ "updated_at": "2026-12-20T09:00+07:00",
+ "updated_by": "Claude Code (Rakai), LOG-121",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -1592,9 +1592,19 @@
     "title": "PRO-IC-DME-GEN-001 Rev C Aturan Penomoran Dokumen dan Gambar",
     "id": "1S_9k8E0uE38AyjcQIAX1L9_E0iGIHIoHa8k20oQkeqs",
     "url": "https://docs.google.com/document/d/1S_9k8E0uE38AyjcQIAX1L9_E0iGIHIoHa8k20oQkeqs/edit",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-121 (digantikan pro_ic_dme_gen_001_revD_gdoc): Aturan penomoran Rev C: kode jenis TPL, template gambar A3 = TPL-IC-DME-GEN-001; draf menunggu PM Area 2/3 dan dosen (LOG-120)",
+    "archived": true
+   },
+   {
+    "key": "pro_ic_dme_gen_001_revD_gdoc",
+    "title": "PRO-IC-DME-GEN-001 Rev D Aturan Penomoran Dokumen dan Gambar",
+    "id": "1-diQAXxzufAuTMBeZ3DsW2MlAnrwGq-czBAa1NWRc1k",
+    "url": "https://docs.google.com/document/d/1-diQAXxzufAuTMBeZ3DsW2MlAnrwGq-czBAa1NWRc1k/edit",
     "folder": "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Aturan penomoran Rev C: kode jenis TPL, template gambar A3 = TPL-IC-DME-GEN-001; draf menunggu PM Area 2/3 dan dosen (LOG-120)"
+    "note": "Aturan penomoran Rev D: pola nama dokumen eksternal STD_/REF_ dengan nomor penerbit; draf menunggu PM Area 2/3 dan dosen (LOG-121)"
    },
    {
     "key": "pro_ic_dme_gen_001_pdf",
@@ -1623,10 +1633,21 @@
     "title": "PRO-IC-DME-GEN-001_RevC.pdf",
     "id": "1hIYx61nHGyey6Zyqt9T6WHvGKCZEbWMv",
     "url": "https://drive.google.com/file/d/1hIYx61nHGyey6Zyqt9T6WHvGKCZEbWMv/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-121 (digantikan pro_ic_dme_gen_001_revD_pdf): PDF Aturan Penomoran Rev C, 4 hlm (LOG-120)",
+    "sha256_16": "38408f2c705d4d9c",
+    "archived": true
+   },
+   {
+    "key": "pro_ic_dme_gen_001_revD_pdf",
+    "title": "PRO-IC-DME-GEN-001_RevD.pdf",
+    "id": "1lF8YKM2d23pZHQTc53G7wbGHZE6sLyLs",
+    "url": "https://drive.google.com/file/d/1lF8YKM2d23pZHQTc53G7wbGHZE6sLyLs/view",
     "folder": "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "PDF Aturan Penomoran Rev C, 4 hlm (LOG-120)",
-    "sha256_16": "38408f2c705d4d9c"
+    "note": "PDF Aturan Penomoran Rev D, 5 hlm (LOG-121)",
+    "sha256_16": "5d8e09d42d21db79"
    },
    {
     "key": "legend_leg_ic_dme_gen_001_rev1_dxf",
@@ -1690,6 +1711,96 @@
     "group": "Template & Library CAD",
     "note": "Pratinjau PNG legenda Rev 1 (LOG-120)",
     "sha256_16": "f1b878ba66159f88"
+   },
+   {
+    "key": "std_iso_10628_1_2015",
+    "title": "STD_BS-EN-ISO-10628-1-2015_Specification_of_Diagrams.pdf",
+    "id": "1rq_jyhFf9WgEUxzhophkFZ7tIFxrSNP9",
+    "url": "https://drive.google.com/file/d/1rq_jyhFf9WgEUxzhophkFZ7tIFxrSNP9/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "Dokumen eksternal rujukan library ISO10628_Equipment (aturan diagram); diunggah PM, diganti nama pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D, LOG-121). Hak cipta penerbit, hanya rujukan internal"
+   },
+   {
+    "key": "std_iso_10628_2_2012",
+    "title": "STD_BS-EN-ISO-10628-2-2012_Graphical_Symbols.pdf",
+    "id": "1z3VYkUIdOm00jwh0flWNZtGoLCLa4tgY",
+    "url": "https://drive.google.com/file/d/1z3VYkUIdOm00jwh0flWNZtGoLCLa4tgY/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "Dokumen eksternal rujukan library ISO10628_Equipment (simbol); diunggah PM, diganti nama pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D, LOG-121). Hak cipta penerbit, hanya rujukan internal"
+   },
+   {
+    "key": "std_isa_5_1_2009",
+    "title": "STD_ANSI-ISA-5.1-2009_Instrumentation_Symbols_and_Identification.pdf",
+    "id": "1fKirmFDWcAGepjeNtB9wve0qsIBvEl1Y",
+    "url": "https://drive.google.com/file/d/1fKirmFDWcAGepjeNtB9wve0qsIBvEl1Y/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "Dokumen eksternal rujukan library ISA51_Instruments; diunggah PM, diganti nama pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D, LOG-121). Hak cipta penerbit, hanya rujukan internal"
+   },
+   {
+    "key": "std_isa_5_1_2024",
+    "title": "STD_ANSI-ISA-5.1-2024_Instrumentation_and_Control_Symbols.pdf",
+    "id": "1fnc3cZV5qf2vYXoXINZTKVejZpGKKzR5",
+    "url": "https://drive.google.com/file/d/1fnc3cZV5qf2vYXoXINZTKVejZpGKKzR5/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "Dokumen eksternal rujukan library ISA51_Instruments (edisi terbaru); diunggah PM, diganti nama pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D, LOG-121). Hak cipta penerbit, hanya rujukan internal"
+   },
+   {
+    "key": "std_isa_5_2_1976",
+    "title": "STD_ISA-5.2-1976-R1992_Binary_Logic_Diagrams.pdf",
+    "id": "1RgbIwWFLkf5BZ74iLCNGwvEjYeyCltQQ",
+    "url": "https://drive.google.com/file/d/1RgbIwWFLkf5BZ74iLCNGwvEjYeyCltQQ/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "Dokumen eksternal rujukan library ISA52_LogicGates; diunggah PM, diganti nama pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D, LOG-121). Hak cipta penerbit, hanya rujukan internal"
+   },
+   {
+    "key": "std_isa_5_4_1991",
+    "title": "STD_ISA-5.4-1991_Instrument_Loop_Diagrams.pdf",
+    "id": "1UFRF1BsUhoufH-OhiAAN3VO-FjWnJTIy",
+    "url": "https://drive.google.com/file/d/1UFRF1BsUhoufH-OhiAAN3VO-FjWnJTIy/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "Dokumen eksternal rujukan library ISA54_LoopDiagrams; diunggah PM, diganti nama pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D, LOG-121). Hak cipta penerbit, hanya rujukan internal"
+   },
+   {
+    "key": "std_isa_101_01_2015",
+    "title": "STD_ANSI-ISA-101.01-2015_HMI_for_Process_Automation.pdf",
+    "id": "102WT6ICuBv911crZwXexHg50YnBrjejE",
+    "url": "https://drive.google.com/file/d/102WT6ICuBv911crZwXexHg50YnBrjejE/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "Dokumen eksternal rujukan library ISA101_HMI; diunggah PM, diganti nama pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D, LOG-121). Hak cipta penerbit, hanya rujukan internal"
+   },
+   {
+    "key": "std_api_rp_551_1993",
+    "title": "STD_API-RP-551-1993-R2007_Process_Measurement_Instrumentation.pdf",
+    "id": "1gJjxAVMmRkHL1RlcRv0J0oCgnhqUevqQ",
+    "url": "https://drive.google.com/file/d/1gJjxAVMmRkHL1RlcRv0J0oCgnhqUevqQ/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "Dokumen eksternal rujukan library APIRP551_Hookup; diunggah PM, diganti nama pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D, LOG-121). Hak cipta penerbit, hanya rujukan internal"
+   },
+   {
+    "key": "ref_isagca_62443_quickstart",
+    "title": "REF_ISAGCA-ISA-IEC-62443_Quick_Start_Guide.pdf",
+    "id": "1OyYUWn_FZ06VSwMR_Uwv3U3U9rmSGiSp",
+    "url": "https://drive.google.com/file/d/1OyYUWn_FZ06VSwMR_Uwv3U3U9rmSGiSp/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "Dokumen eksternal rujukan library ISA62443_Security (panduan); diunggah PM, diganti nama pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D, LOG-121). Hak cipta penerbit, hanya rujukan internal"
+   },
+   {
+    "key": "ref_isagca_62443_lifecycles",
+    "title": "REF_ISAGCA-ISA-IEC-62443_Security_Lifecycles.pdf",
+    "id": "1RpFi1oyczuXw2tqWSoNTCB9g1gI6SnDt",
+    "url": "https://drive.google.com/file/d/1RpFi1oyczuXw2tqWSoNTCB9g1gI6SnDt/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "Dokumen eksternal rujukan library ISA62443_Security (panduan); diunggah PM, diganti nama pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D, LOG-121). Hak cipta penerbit, hanya rujukan internal"
    }
   ],
   "file_groups": [
