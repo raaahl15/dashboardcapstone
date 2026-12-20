@@ -92,19 +92,19 @@ external_files:
   - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/DME_PID_Master_Legend.dxf"
     sha256_prefix: "bfeec58dd8355ff4"
     size_kb: 4230
-  - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/DME_PID_Master_Legend_Rev1.dxf"
+  - path: "DRIVE_ROOT/03_CAD_DWG/legend/_arsip/DME_PID_Master_Legend_Rev1.dxf"
     sha256_prefix: "eb57e78bc4461434"
     size_kb: 4241
-  - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/DME_PID_Master_Legend_Rev1_preview.png"
+  - path: "DRIVE_ROOT/03_CAD_DWG/legend/_arsip/DME_PID_Master_Legend_Rev1_preview.png"
     sha256_prefix: "cb61e77cc425591e"
     size_kb: 616
-  - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf"
+  - path: "DRIVE_ROOT/03_CAD_DWG/legend/LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf"
     sha256_prefix: "92013c7853a389f5"
     size_kb: 4241
-  - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.pdf"
+  - path: "DRIVE_ROOT/03_CAD_DWG/legend/LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.pdf"
     sha256_prefix: "2f2c0c0369cd5924"
     size_kb: 2337
-  - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preview.png"
+  - path: "DRIVE_ROOT/03_CAD_DWG/legend/LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preview.png"
     sha256_prefix: "f1b878ba66159f88"
     size_kb: 712
 generated_by: ""
@@ -213,3 +213,4 @@ Format **6 segmen** `SIZE-FLUID-AREA-SEQ-CLASS-INSUL`, contoh `6"-EFF-10-1005-S3
 | 1.5 | 2026-12-20 | Claude Code (Rakai) | LIB-IC-DME-GEN-007 Rev A (digambar ulang Antigravity per ISA/IEC 62443 berdasar panduan ISAGCA, diperiksa Rakai: 30 SEC62443 + 5 PRJ_SEC, 5 lembar, kode part + konsep tanpa SR/CR, tabel SL 1–4 cocok dengan Tabel 3 panduan, lineweight TPL Rev 2, polyline width 0, tanpa duplikat, tanpa tag/vendor/SIL/Purdue; 72 blok lama dihapus) diunggah .dxf/.dwg/.pdf ke `symbol_libraries`; external_files dan paragraf §1 diperbarui (LOG-130). |
 | 1.6 | 2026-12-20 | Claude Code (Rakai) | LIB-IC-DME-GEN-004 Rev A: baris revisi A dilengkapi `OK OK` di kolom CHK'D/APP'D kedua (permintaan PM, disamakan dengan LIB lain). Teks disalin dari kolom RH lewat AutoCAD COM (`_backup\fix_LIB-004_RevA_OK_2026-12-20.py`), PDF diplot ulang dari Model space per jendela lembar (`plot_LIB-004_RevA_2026-12-20.py`), geometri lain tidak berubah. Berkas lama Drive ke 99_ARSIP `_preLOG131`; external_files diperbarui (LOG-131). |
 | 1.7 | 2026-12-20 | Claude Code (Rakai) | LIB-IC-DME-GEN-001 s.d. 007 terbit **Rev 0 (IFU)** setelah disetujui dosen. Finalisasi Antigravity diperiksa Rakai: kop seragam, baris Rev 0 RH RH RH OK OK, tag proyek dihapus dari Eng. Ref D LIB-001/002, SOLID→HATCH, teks Indonesia diterjemahkan, blok/geometri tidak berubah, PDF 54 halaman tanpa halaman kosong. Unggah .dxf/.dwg/.pdf Rev 0; berkas lama Drive ke 99_ARSIP `_preLOG132`; external_files dan paragraf §1 diperbarui (LOG-132). |
+| 1.8 | 2026-12-20 | Claude Code (Rakai) | Folder `03_CAD_DWG` dipisah per jenis: `templates`, `symbol_libraries`, `legend`, `pfd`, `pid` (permintaan PM). Legenda LEG-IC-DME-GEN-001 dipindah dari `symbol_libraries` ke `legend` (Drive dan staging lokal), jadi `symbol_libraries` hanya berisi LIB Rev 0 dan PDF standar STD_/REF_. DXF library lama, legenda lama dan LIB-001 Rev A dipindah ke 99_ARSIP lewat UI Drive. external_files legenda diperbarui (LOG-133). |

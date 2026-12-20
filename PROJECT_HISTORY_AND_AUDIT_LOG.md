@@ -293,6 +293,33 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-133] 2026-12-20 WIB — Folder 03_CAD_DWG dipisah per jenis (templates, symbol_libraries, legend, pfd, pid)
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("leg nya dipindah, jadi di folder cad dwg itu ada folder template, symbol library, legend, pfd, dan pid supaya tidak bercampur").
+* **Drive** (`01_PROJECT_WORKSPACE/03_CAD_DWG`):
+  * Tiga subfolder baru dibuat lewat konektor: `legend` (`1tIzQRzBzIGyM40DzRVtUTnl0Rm2xXc4W`), `pfd` (`1m8TXBXzccrZ4xmBIQ9_ampFDr9DDxPJg`) dan `pid` (`1qD0HnmSFkoU6ijrjI3TREOrjllyMO-47`).
+  * Sembilan berkas dipindah lewat konektor dengan ID tetap:
+    * LEG-IC-DME-GEN-001 Rev 1 .dxf/.pdf/_preview.png dari `symbol_libraries` ke `legend`;
+    * PFD-IC-DME-REA-001 Rev E .dxf/.pdf/_preview.png ke `pfd`;
+    * PID-IC-DME-REA-001 Rev E .dxf/.pdf/_preview.png ke `pid`.
+  * Sepuluh berkas lama yang tidak bisa dipindah konektor dipindah ke `99_ARSIP` lewat UI Drive (Claude in Chrome) tanpa ganti nama:
+    * DXF library lama `ISA51_Instruments`, `ISA52_LogicGates`, `ISA54_LoopDiagrams`, `APIRP551_Hookup`, `ISA101_HMI`, `ISA62443_Security`;
+    * legenda lama `DME_PID_Master_Legend_Rev1.dxf`;
+    * `LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevA` .dxf/.dwg/.pdf.
+    * Drive menampilkan peringatan perubahan akses karena berkas mewarisi izin folder 99_ARSIP. Peringatan ini sama seperti pada pemindahan arsip sebelumnya.
+  * Tidak ada berkas yang dihapus. Kini `symbol_libraries` hanya berisi 21 berkas LIB Rev 0 dan 10 PDF standar STD_/REF_.
+  * Belum dipindah: `DME-BFD-001_Area1_draft.png` (BFD, tidak termasuk kelima jenis, tetap di akar 03_CAD_DWG) dan `templates/plot.log` lama (tidak bisa dipindah konektor).
+* **Staging lokal** (`D:\rahul\CAPSTONE_DME_AREA1\03_CAD_DWG`):
+  * Folder `legend`, `pfd` dan `pid` dibuat, masing-masing berisi berkas terkini (disalin dari `_renumber_tpl_2026-12-19`, hash sama dengan Drive).
+  * Berkas lama dipindah ke `<jenis>\_arsip`: DME-PFD-001 Rev A–E, DME-PID-002 Rev B–E, legenda lama, dan salinan LEG sebelum TPL.
+  * `ISO10628_Equipment.dxf` lama dipindah ke `symbol_libraries\_arsip_LIB_preLOG132`.
+  * Skrip lama di `_backup` yang merujuk path akar (mis. build PFD/P&ID Rev C) perlu disesuaikan path-nya bila dijalankan ulang.
+* **Berkas repo**:
+  * `google_workspace_registry.json`: kolom `folder` 16 entri diperbarui. Sembilan berkas pindah ke legend/pfd/pid, tujuh berkas lama ke 99_ARSIP. Entri LIB-001 Rev A tidak ada di registry.
+  * `SYMBOL_LIBRARIES.md`: path external_files legenda dan revisi 1.8.
+* **Matrix Kelengkapan** tab Template Bersama A-D: H13 diperbarui, tugas pindah manual PM dihapus.
+
+---
+
 ### [LOG-132] 2026-12-20 WIB — LIB-IC-DME-GEN-001..007 terbit Rev 0 (IFU), diperiksa dan diunggah ke Drive
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul. Ketujuh library sudah disetujui dosen dan siap dipakai untuk PSTF 1 dan PSTF 2, sehingga diterbitkan sebagai Rev 0. Finalisasi digambar Antigravity dari prompt Rakai (`PROMPT_LIB-001-007_Rev0_Finalisasi_Antigravity.md`). Rakai memeriksa hasilnya, mengunggah, dan mencatat.
 * **Keputusan PM (20-12-26)**: kode STATUS dokumen memakai empat kode: IFR (Issued for Review), IFA (Issued for Approval), IFC (Issued for Construction) dan IFU (Issued for Use). LIB Rev 0 = IFU. Aturan ditulis di `TPL-IC-DME-GEN-001_Master_Template.md` (revisi 0.6).

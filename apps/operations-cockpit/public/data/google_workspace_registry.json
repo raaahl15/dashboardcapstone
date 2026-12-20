@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T15:00+07:00",
- "updated_by": "Claude Code (Rakai), LOG-132",
+ "updated_at": "2026-12-20T15:30:00+07:00",
+ "updated_by": "Claude Code (Rakai), LOG-133",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -156,9 +156,9 @@
     "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3.pdf",
     "id": "1x9d7R-Ji2cWg0DsvEBqcp3J3q65is8iU",
     "url": "https://drive.google.com/file/d/1x9d7R-Ji2cWg0DsvEBqcp3J3q65is8iU/view",
-    "folder": "03_CAD_DWG",
+    "folder": "03_CAD_DWG/pfd",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "PFD Area 1 Rev E (terkini), rujukan template TPL-IC-DME-GEN-001 dan legenda LEG-IC-DME-GEN-001 (LOG-120)",
+    "note": "PFD Area 1 Rev E (terkini), rujukan template TPL-IC-DME-GEN-001 dan legenda LEG-IC-DME-GEN-001 (LOG-120); dipindah ke 03_CAD_DWG/pfd (LOG-133)",
     "sha256_16": "22136eea7a6a349a"
    },
    {
@@ -199,9 +199,9 @@
     "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3.dxf",
     "id": "1eePhPBv1J-a4TOlYCQq7QYyjrhWkaGl0",
     "url": "https://drive.google.com/file/d/1eePhPBv1J-a4TOlYCQq7QYyjrhWkaGl0/view",
-    "folder": "03_CAD_DWG",
+    "folder": "03_CAD_DWG/pfd",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DXF PFD Rev E (terkini), rujukan TPL/LEG baru, linetype diperbaiki, terbuka di AutoCAD 2027 (LOG-120)",
+    "note": "DXF PFD Rev E (terkini), rujukan TPL/LEG baru, linetype diperbaiki, terbuka di AutoCAD 2027 (LOG-120); dipindah ke 03_CAD_DWG/pfd (LOG-133)",
     "sha256_16": "e09bacd0a2b0a107"
    },
    {
@@ -253,9 +253,9 @@
     "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3_preview.png",
     "id": "1y_T49nPH35J7zQQWZ5fC7lW7X2D1nC3V",
     "url": "https://drive.google.com/file/d/1y_T49nPH35J7zQQWZ5fC7lW7X2D1nC3V/view",
-    "folder": "03_CAD_DWG",
+    "folder": "03_CAD_DWG/pfd",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Pratinjau PNG PFD Rev E (LOG-120: rujukan TPL-IC-DME-GEN-001)",
+    "note": "Pratinjau PNG PFD Rev E (LOG-120: rujukan TPL-IC-DME-GEN-001); dipindah ke 03_CAD_DWG/pfd (LOG-133)",
     "sha256_16": "daae36ed31768190"
    },
    {
@@ -296,9 +296,9 @@
     "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.pdf",
     "id": "17roM-WYR8d8DjKh-yfA2_lE7NCA9jLoO",
     "url": "https://drive.google.com/file/d/17roM-WYR8d8DjKh-yfA2_lE7NCA9jLoO/view",
-    "folder": "03_CAD_DWG",
+    "folder": "03_CAD_DWG/pid",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Draf P&ID Area 1 Rev E (terkini), rujukan template TPL-IC-DME-GEN-001 dan legenda LEG-IC-DME-GEN-001 (LOG-120)",
+    "note": "Draf P&ID Area 1 Rev E (terkini), rujukan template TPL-IC-DME-GEN-001 dan legenda LEG-IC-DME-GEN-001 (LOG-120); dipindah ke 03_CAD_DWG/pid (LOG-133)",
     "sha256_16": "a801eabe31e2b9ff"
    },
    {
@@ -339,9 +339,9 @@
     "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.dxf",
     "id": "1pC0qaQkMVrM9cq5BOTaXuLNW2z31hu3Z",
     "url": "https://drive.google.com/file/d/1pC0qaQkMVrM9cq5BOTaXuLNW2z31hu3Z/view",
-    "folder": "03_CAD_DWG",
+    "folder": "03_CAD_DWG/pid",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DXF P&ID Rev E (terkini), rujukan TPL/LEG baru, linetype diperbaiki, terbuka di AutoCAD 2027 (LOG-120)",
+    "note": "DXF P&ID Rev E (terkini), rujukan TPL/LEG baru, linetype diperbaiki, terbuka di AutoCAD 2027 (LOG-120); dipindah ke 03_CAD_DWG/pid (LOG-133)",
     "sha256_16": "c40a99517a6640f4"
    },
    {
@@ -393,9 +393,9 @@
     "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3_preview.png",
     "id": "1S_Jzw-C09Za9zWEE_fEH46E1ZaOPVEXB",
     "url": "https://drive.google.com/file/d/1S_Jzw-C09Za9zWEE_fEH46E1ZaOPVEXB/view",
-    "folder": "03_CAD_DWG",
+    "folder": "03_CAD_DWG/pid",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Pratinjau PNG P&ID Rev E (LOG-120: rujukan TPL-IC-DME-GEN-001)",
+    "note": "Pratinjau PNG P&ID Rev E (LOG-120: rujukan TPL-IC-DME-GEN-001); dipindah ke 03_CAD_DWG/pid (LOG-133)",
     "sha256_16": "a10d496c1481d918"
    },
    {
@@ -1046,9 +1046,9 @@
     "title": "DME_PID_Master_Legend_Rev1.dxf",
     "id": "1hnvC0CsV48WBpg0njxHQGbFbc3ahjBfR",
     "url": "https://drive.google.com/file/d/1hnvC0CsV48WBpg0njxHQGbFbc3ahjBfR/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "eb57e78bc4461434",
-    "note": "Master Legend P&ID Rev 1 (bahasa Inggris, penomoran jalur 6 segmen, title block IFR, LOG-059/060); nomor lama DME-LEG-001, digantikan legend_leg_ic_dme_gen_001_rev1_dxf (berkas lama tidak bisa dipindah konektor; PM pindahkan manual ke 99_ARSIP) (LOG-118)",
+    "note": "Master Legend P&ID Rev 1 (bahasa Inggris, penomoran jalur 6 segmen, title block IFR, LOG-059/060); nomor lama DME-LEG-001, digantikan legend_leg_ic_dme_gen_001_rev1_dxf (berkas lama tidak bisa dipindah konektor; PM pindahkan manual ke 99_ARSIP) (LOG-118); ARSIP: dipindah ke 99_ARSIP lewat UI Drive (LOG-133)",
     "group": "Template & Library CAD"
    },
    {
@@ -1144,9 +1144,9 @@
     "title": "ISA51_Instruments.dxf",
     "id": "1hSTaN6nW_X02KxZrdQYIyGfp05-Y6pZE",
     "url": "https://drive.google.com/file/d/1hSTaN6nW_X02KxZrdQYIyGfp05-Y6pZE/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "group": "Template & Library CAD",
-    "note": "Library simbol instrumen ISA-5.1, nama lama (DWG-LIB-ISA51-001); digantikan lib_ic_dme_gen_002_reva_* (LOG-125). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
+    "note": "Library simbol instrumen ISA-5.1, nama lama (DWG-LIB-ISA51-001); digantikan lib_ic_dme_gen_002_reva_* (LOG-125). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP; ARSIP: dipindah ke 99_ARSIP lewat UI Drive (LOG-133)"
    },
    {
     "key": "lib_ic_dme_gen_002_rev0_dxf",
@@ -1213,9 +1213,9 @@
     "title": "ISA52_LogicGates.dxf",
     "id": "1BEyYrEWk8mPYs-yr59qeO2xPt_jYsClf",
     "url": "https://drive.google.com/file/d/1BEyYrEWk8mPYs-yr59qeO2xPt_jYsClf/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "group": "Template & Library CAD",
-    "note": "Library gerbang logika ISA-5.2, nama lama (DWG-LIB-ISA52-001); digantikan lib_ic_dme_gen_003_reva_* (LOG-126). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
+    "note": "Library gerbang logika ISA-5.2, nama lama (DWG-LIB-ISA52-001); digantikan lib_ic_dme_gen_003_reva_* (LOG-126). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP; ARSIP: dipindah ke 99_ARSIP lewat UI Drive (LOG-133)"
    },
    {
     "key": "lib_ic_dme_gen_003_rev0_dxf",
@@ -1282,9 +1282,9 @@
     "title": "ISA54_LoopDiagrams.dxf",
     "id": "1hWYy009QOvGYLx6jG3PL118XEMinbA_Z",
     "url": "https://drive.google.com/file/d/1hWYy009QOvGYLx6jG3PL118XEMinbA_Z/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "group": "Template & Library CAD",
-    "note": "Library diagram loop ISA-5.4, nama lama (DWG-LIB-ISA54-001); digantikan lib_ic_dme_gen_004_reva_* (LOG-127). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
+    "note": "Library diagram loop ISA-5.4, nama lama (DWG-LIB-ISA54-001); digantikan lib_ic_dme_gen_004_reva_* (LOG-127). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP; ARSIP: dipindah ke 99_ARSIP lewat UI Drive (LOG-133)"
    },
    {
     "key": "lib_ic_dme_gen_004_rev0_dxf",
@@ -1381,9 +1381,9 @@
     "title": "ISA101_HMI.dxf",
     "id": "1XkbpOB6sJcKqRYzQvh3g4ygX7Elup1pB",
     "url": "https://drive.google.com/file/d/1XkbpOB6sJcKqRYzQvh3g4ygX7Elup1pB/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "group": "Template & Library CAD",
-    "note": "Library HMI ISA-101, nama lama (DWG-LIB-ISA101-001); digantikan lib_ic_dme_gen_006_reva_* (LOG-129). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
+    "note": "Library HMI ISA-101, nama lama (DWG-LIB-ISA101-001); digantikan lib_ic_dme_gen_006_reva_* (LOG-129). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP; ARSIP: dipindah ke 99_ARSIP lewat UI Drive (LOG-133)"
    },
    {
     "key": "lib_ic_dme_gen_006_rev0_dxf",
@@ -1450,9 +1450,9 @@
     "title": "ISA62443_Security.dxf",
     "id": "1JdYfYU848oe8vJMccH27r4eMg5q219z9",
     "url": "https://drive.google.com/file/d/1JdYfYU848oe8vJMccH27r4eMg5q219z9/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "group": "Template & Library CAD",
-    "note": "Library keamanan siber ISA/IEC 62443, nama lama (DWG-LIB-ISA62443-001); digantikan lib_ic_dme_gen_007_reva_* (LOG-130). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
+    "note": "Library keamanan siber ISA/IEC 62443, nama lama (DWG-LIB-ISA62443-001); digantikan lib_ic_dme_gen_007_reva_* (LOG-130). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP; ARSIP: dipindah ke 99_ARSIP lewat UI Drive (LOG-133)"
    },
    {
     "key": "lib_ic_dme_gen_007_rev0_dxf",
@@ -1519,9 +1519,9 @@
     "title": "APIRP551_Hookup.dxf",
     "id": "1g7LZJ2PtbowAGkMwvqfZRf4yBnGxpo4r",
     "url": "https://drive.google.com/file/d/1g7LZJ2PtbowAGkMwvqfZRf4yBnGxpo4r/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "group": "Template & Library CAD",
-    "note": "Library hook-up instrumen API RP 551, nama lama (DWG-LIB-API551-001); digantikan lib_ic_dme_gen_005_reva_* (LOG-128). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
+    "note": "Library hook-up instrumen API RP 551, nama lama (DWG-LIB-API551-001); digantikan lib_ic_dme_gen_005_reva_* (LOG-128). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP; ARSIP: dipindah ke 99_ARSIP lewat UI Drive (LOG-133)"
    },
    {
     "key": "lib_ic_dme_gen_005_rev0_dxf",
@@ -2180,9 +2180,9 @@
     "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf",
     "id": "1Dgysrf1tQCC1v8pZPhJITgI8Xp6wwFIu",
     "url": "https://drive.google.com/file/d/1Dgysrf1tQCC1v8pZPhJITgI8Xp6wwFIu/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "03_CAD_DWG/legend",
     "group": "Template & Library CAD",
-    "note": "Legenda P&ID/PFD bersama Area 1-3 Rev 1 (LEG-IC-DME-GEN-001); rujukan template jadi TPL-IC-DME-GEN-001, linetype diperbaiki (LOG-120)",
+    "note": "Legenda P&ID/PFD bersama Area 1-3 Rev 1 (LEG-IC-DME-GEN-001); rujukan template jadi TPL-IC-DME-GEN-001, linetype diperbaiki (LOG-120); dipindah ke 03_CAD_DWG/legend (LOG-133)",
     "sha256_16": "92013c7853a389f5"
    },
    {
@@ -2201,9 +2201,9 @@
     "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.pdf",
     "id": "148kvfnKsleEQv3A_9NJrq1lem35FfuAf",
     "url": "https://drive.google.com/file/d/148kvfnKsleEQv3A_9NJrq1lem35FfuAf/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "03_CAD_DWG/legend",
     "group": "Template & Library CAD",
-    "note": "PDF legenda Rev 1, rujukan TPL-IC-DME-GEN-001 (LOG-120)",
+    "note": "PDF legenda Rev 1, rujukan TPL-IC-DME-GEN-001 (LOG-120); dipindah ke 03_CAD_DWG/legend (LOG-133)",
     "sha256_16": "2f2c0c0369cd5924"
    },
    {
@@ -2222,9 +2222,9 @@
     "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preview.png",
     "id": "1Bsc9H65cyDc2gN25L5mBCiE3JFU-ptiy",
     "url": "https://drive.google.com/file/d/1Bsc9H65cyDc2gN25L5mBCiE3JFU-ptiy/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "03_CAD_DWG/legend",
     "group": "Template & Library CAD",
-    "note": "Pratinjau PNG legenda Rev 1 (LOG-120)",
+    "note": "Pratinjau PNG legenda Rev 1 (LOG-120); dipindah ke 03_CAD_DWG/legend (LOG-133)",
     "sha256_16": "f1b878ba66159f88"
    },
    {
