@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T13:50+07:00",
-  "updated_by": "Claude Code (Rakai), LOG-131",
+  "updated_at": "2026-12-20T15:00+07:00",
+  "updated_by": "Claude Code (Rakai), LOG-132",
   "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
   "drive": {
     "root": {
@@ -1071,34 +1071,64 @@
         "note": "Library simbol peralatan ISO 10628 (PFD/P&ID), nama lama; digantikan lib_ic_dme_gen_001_revc_* (LOG-124). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
       },
       {
-        "key": "lib_ic_dme_gen_001_revc_dxf",
-        "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevC.dxf",
+        "key": "lib_ic_dme_gen_001_rev0_dxf",
+        "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev0.dxf",
+        "id": "1ZxwxNzThY_CKPEwNoNFn6MhLeDV0bkl8",
+        "url": "https://drive.google.com/file/d/1ZxwxNzThY_CKPEwNoNFn6MhLeDV0bkl8/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "2025dba6bee7891c",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-001 Rev 0 (IFU): library simbol peralatan ISO 10628-2 (296 blok, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_001_revc_preLOG132_dxf",
+        "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevC_preLOG132.dxf",
         "id": "1GXAVtcWUqpgQN4TKLny3QKHmj7tiDtVE",
         "url": "https://drive.google.com/file/d/1GXAVtcWUqpgQN4TKLny3QKHmj7tiDtVE/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "b85789623e25a573",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-001 Rev C, library simbol peralatan ISO 10628-2 (296 blok, 13 lembar A3, lineweight TPL Rev 2) (LOG-124)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-001 Rev C, library simbol peralatan ISO 10628-2 (296 blok, 13 lembar A3, lineweight TPL Rev 2) (LOG-124); digantikan lib_ic_dme_gen_001_rev0_dxf"
       },
       {
-        "key": "lib_ic_dme_gen_001_revc_dwg",
-        "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevC.dwg",
+        "key": "lib_ic_dme_gen_001_rev0_dwg",
+        "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev0.dwg",
+        "id": "140jRNHOaFhKiVrrTTzUPeI5io9XX8U6K",
+        "url": "https://drive.google.com/file/d/140jRNHOaFhKiVrrTTzUPeI5io9XX8U6K/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "4f01b38e95c824bf",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-001 Rev 0 (IFU) versi DWG: library simbol peralatan ISO 10628-2 (296 blok, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_001_revc_preLOG132_dwg",
+        "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevC_preLOG132.dwg",
         "id": "1UoOt48gnZv_Po0rD1-kyYnWL24P9kOsx",
         "url": "https://drive.google.com/file/d/1UoOt48gnZv_Po0rD1-kyYnWL24P9kOsx/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "a12a61f55feb43a4",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-001 Rev C versi DWG (LOG-124)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-001 Rev C versi DWG (LOG-124); digantikan lib_ic_dme_gen_001_rev0_dwg"
       },
       {
-        "key": "lib_ic_dme_gen_001_revc_pdf",
-        "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevC.pdf",
+        "key": "lib_ic_dme_gen_001_rev0_pdf",
+        "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev0.pdf",
+        "id": "1VROATnn_a6qyfyzsXOakbRSesT7iXcdP",
+        "url": "https://drive.google.com/file/d/1VROATnn_a6qyfyzsXOakbRSesT7iXcdP/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "07b29ca60404fde8",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-001 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library simbol peralatan ISO 10628-2 (296 blok, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_001_revc_preLOG132_pdf",
+        "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevC_preLOG132.pdf",
         "id": "1BAK5fEMUWlY-f9WYrzoDrbYpKhXBmcXO",
         "url": "https://drive.google.com/file/d/1BAK5fEMUWlY-f9WYrzoDrbYpKhXBmcXO/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "1fddfe07e40b07d6",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-001 Rev C plot PDF AutoCAD 13 lembar A3 (LOG-124). Rev A (.dxf/.dwg/.pdf) di folder yang sama diunggah PM, tidak bisa dipindah konektor: PM pindahkan manual ke 99_ARSIP dengan akhiran _preLOG124"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-001 Rev C plot PDF AutoCAD 13 lembar A3 (LOG-124). Rev A (.dxf/.dwg/.pdf) di folder yang sama diunggah PM, tidak bisa dipindah konektor: PM pindahkan manual ke 99_ARSIP dengan akhiran _preLOG124; digantikan lib_ic_dme_gen_001_rev0_pdf"
       },
       {
         "key": "lib_iso10628_dwg",
@@ -1119,34 +1149,64 @@
         "note": "Library simbol instrumen ISA-5.1, nama lama (DWG-LIB-ISA51-001); digantikan lib_ic_dme_gen_002_reva_* (LOG-125). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
       },
       {
-        "key": "lib_ic_dme_gen_002_reva_dxf",
-        "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA.dxf",
+        "key": "lib_ic_dme_gen_002_rev0_dxf",
+        "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev0.dxf",
+        "id": "1oc-5V43I2-ui_ftqIIOxhXBIojZ_XQab",
+        "url": "https://drive.google.com/file/d/1oc-5V43I2-ui_ftqIIOxhXBIojZ_XQab/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "cd75b2b9d9a29018",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-002 Rev 0 (IFU): library simbol instrumen ANSI/ISA-5.1-2024 (287 ISA + 19 PRJ, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_002_reva_preLOG132_dxf",
+        "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA_preLOG132.dxf",
         "id": "1DPt8vcGIO9UodkfyKJzl4lsABOtIH9y4",
         "url": "https://drive.google.com/file/d/1DPt8vcGIO9UodkfyKJzl4lsABOtIH9y4/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "d3a61a66c9ed9af3",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-002 Rev A, library simbol instrumen digambar ulang per ANSI/ISA-5.1-2024 Tabel 2-19 (287 ISA + 19 PRJ non-ISA, 13 lembar A3, lineweight TPL Rev 2) (LOG-125)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-002 Rev A, library simbol instrumen digambar ulang per ANSI/ISA-5.1-2024 Tabel 2-19 (287 ISA + 19 PRJ non-ISA, 13 lembar A3, lineweight TPL Rev 2) (LOG-125); digantikan lib_ic_dme_gen_002_rev0_dxf"
       },
       {
-        "key": "lib_ic_dme_gen_002_reva_dwg",
-        "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA.dwg",
+        "key": "lib_ic_dme_gen_002_rev0_dwg",
+        "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev0.dwg",
+        "id": "1CbDbxcoAiCZzNr3H1NBeH3UUtpki1dZi",
+        "url": "https://drive.google.com/file/d/1CbDbxcoAiCZzNr3H1NBeH3UUtpki1dZi/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "acf9fe25ea64b340",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-002 Rev 0 (IFU) versi DWG: library simbol instrumen ANSI/ISA-5.1-2024 (287 ISA + 19 PRJ, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_002_reva_preLOG132_dwg",
+        "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA_preLOG132.dwg",
         "id": "1SotuFsvIbOmuUNpwyXM6-URGPoMQPHRa",
         "url": "https://drive.google.com/file/d/1SotuFsvIbOmuUNpwyXM6-URGPoMQPHRa/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "03b2b0dabd549aa0",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-002 Rev A versi DWG (LOG-125)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-002 Rev A versi DWG (LOG-125); digantikan lib_ic_dme_gen_002_rev0_dwg"
       },
       {
-        "key": "lib_ic_dme_gen_002_reva_pdf",
-        "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA.pdf",
+        "key": "lib_ic_dme_gen_002_rev0_pdf",
+        "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev0.pdf",
+        "id": "1d69JiCsRz9DSwuHQRe9MBATzCul6hAbi",
+        "url": "https://drive.google.com/file/d/1d69JiCsRz9DSwuHQRe9MBATzCul6hAbi/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "4e5f2032dcc42896",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-002 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library simbol instrumen ANSI/ISA-5.1-2024 (287 ISA + 19 PRJ, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_002_reva_preLOG132_pdf",
+        "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA_preLOG132.pdf",
         "id": "1PTQ8gBZR90rPHF56yPWCvigPnpU3fQSB",
         "url": "https://drive.google.com/file/d/1PTQ8gBZR90rPHF56yPWCvigPnpU3fQSB/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "dac0c21e5f5e9e9c",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-002 Rev A plot PDF AutoCAD 13 lembar A3 (LOG-125)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-002 Rev A plot PDF AutoCAD 13 lembar A3 (LOG-125); digantikan lib_ic_dme_gen_002_rev0_pdf"
       },
       {
         "key": "lib_isa52",
@@ -1158,34 +1218,64 @@
         "note": "Library gerbang logika ISA-5.2, nama lama (DWG-LIB-ISA52-001); digantikan lib_ic_dme_gen_003_reva_* (LOG-126). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
       },
       {
-        "key": "lib_ic_dme_gen_003_reva_dxf",
-        "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_RevA.dxf",
+        "key": "lib_ic_dme_gen_003_rev0_dxf",
+        "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev0.dxf",
+        "id": "1TBuTGyVy3NbvzsvNCKU9hkX2tqxeRXcV",
+        "url": "https://drive.google.com/file/d/1TBuTGyVy3NbvzsvNCKU9hkX2tqxeRXcV/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "04045026604e6878",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-003 Rev 0 (IFU): library simbol logika biner ISA-5.2 (43 ISA52 + 7 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_003_reva_preLOG132_dxf",
+        "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_RevA_preLOG132.dxf",
         "id": "1z4OervyR6y_sSjzVUeojmSdudvpSvIl5",
         "url": "https://drive.google.com/file/d/1z4OervyR6y_sSjzVUeojmSdudvpSvIl5/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "eed64c863d9c753b",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-003 Rev A, library simbol logika biner digambar ulang per ISA-5.2-1976 (R1992) sec. 4.1-4.9 (43 ISA52 + 7 PRJ non-ISA, 5 lembar A3, lineweight TPL Rev 2, tabel padanan ke LIB-002 T17) (LOG-126)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-003 Rev A, library simbol logika biner digambar ulang per ISA-5.2-1976 (R1992) sec. 4.1-4.9 (43 ISA52 + 7 PRJ non-ISA, 5 lembar A3, lineweight TPL Rev 2, tabel padanan ke LIB-002 T17) (LOG-126); digantikan lib_ic_dme_gen_003_rev0_dxf"
       },
       {
-        "key": "lib_ic_dme_gen_003_reva_dwg",
-        "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_RevA.dwg",
+        "key": "lib_ic_dme_gen_003_rev0_dwg",
+        "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev0.dwg",
+        "id": "1B2VvyPOcFG3f5h_GseDNgSYOXkvYqfXg",
+        "url": "https://drive.google.com/file/d/1B2VvyPOcFG3f5h_GseDNgSYOXkvYqfXg/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "6c29512904f6dc14",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-003 Rev 0 (IFU) versi DWG: library simbol logika biner ISA-5.2 (43 ISA52 + 7 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_003_reva_preLOG132_dwg",
+        "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_RevA_preLOG132.dwg",
         "id": "1iQhR0lP9zvvnIVGcgKUnEXm939F18ZyB",
         "url": "https://drive.google.com/file/d/1iQhR0lP9zvvnIVGcgKUnEXm939F18ZyB/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "687f8a6a3227fe8b",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-003 Rev A versi DWG (LOG-126)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-003 Rev A versi DWG (LOG-126); digantikan lib_ic_dme_gen_003_rev0_dwg"
       },
       {
-        "key": "lib_ic_dme_gen_003_reva_pdf",
-        "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_RevA.pdf",
+        "key": "lib_ic_dme_gen_003_rev0_pdf",
+        "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev0.pdf",
+        "id": "1zeX2lqLrfduOuW_Vv75NBiT85-EetNqZ",
+        "url": "https://drive.google.com/file/d/1zeX2lqLrfduOuW_Vv75NBiT85-EetNqZ/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "53bb146ef5dc7729",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-003 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library simbol logika biner ISA-5.2 (43 ISA52 + 7 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_003_reva_preLOG132_pdf",
+        "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_RevA_preLOG132.pdf",
         "id": "1uYbdZi4N3Joe2FoHWANCXEKbY2F7MRZD",
         "url": "https://drive.google.com/file/d/1uYbdZi4N3Joe2FoHWANCXEKbY2F7MRZD/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "99282891762bf3a2",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-003 Rev A plot PDF AutoCAD 5 lembar A3 (LOG-126)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-003 Rev A plot PDF AutoCAD 5 lembar A3 (LOG-126); digantikan lib_ic_dme_gen_003_rev0_pdf"
       },
       {
         "key": "lib_isa54",
@@ -1197,34 +1287,64 @@
         "note": "Library diagram loop ISA-5.4, nama lama (DWG-LIB-ISA54-001); digantikan lib_ic_dme_gen_004_reva_* (LOG-127). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
       },
       {
-        "key": "lib_ic_dme_gen_004_reva_dxf",
-        "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA.dxf",
+        "key": "lib_ic_dme_gen_004_rev0_dxf",
+        "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev0.dxf",
+        "id": "1r0vy04FiJRmUfZboKZxdpgBkaHFW_b56",
+        "url": "https://drive.google.com/file/d/1r0vy04FiJRmUfZboKZxdpgBkaHFW_b56/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "9263ad2d520c42e1",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-004 Rev 0 (IFU): library elemen loop diagram ISA-5.4 (20 ISA54 + 8 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_004_reva_preLOG132_dxf",
+        "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA_preLOG132.dxf",
         "id": "1Tib9y3jCqLPfoNcLQiR2M09vqLoGXBes",
         "url": "https://drive.google.com/file/d/1Tib9y3jCqLPfoNcLQiR2M09vqLoGXBes/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "b660d1b1eb4468ab",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-004 Rev A, library elemen loop diagram digambar ulang per ISA-5.4-1991 sec. 5-7 (20 ISA54 + 8 PRJ non-ISA, 5 lembar A3, lineweight TPL Rev 2, tabel padanan ke LIB-002) (LOG-127); baris revisi dilengkapi OK OK di kolom CHK'D/APP'D kedua, disamakan dengan LIB lain (LOG-131)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-004 Rev A, library elemen loop diagram digambar ulang per ISA-5.4-1991 sec. 5-7 (20 ISA54 + 8 PRJ non-ISA, 5 lembar A3, lineweight TPL Rev 2, tabel padanan ke LIB-002) (LOG-127); baris revisi dilengkapi OK OK di kolom CHK'D/APP'D kedua, disamakan dengan LIB lain (LOG-131); digantikan lib_ic_dme_gen_004_rev0_dxf"
       },
       {
-        "key": "lib_ic_dme_gen_004_reva_dwg",
-        "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA.dwg",
+        "key": "lib_ic_dme_gen_004_rev0_dwg",
+        "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev0.dwg",
+        "id": "1NUrNGmrPX6bRsLQoq9URpuEBqQL48zJv",
+        "url": "https://drive.google.com/file/d/1NUrNGmrPX6bRsLQoq9URpuEBqQL48zJv/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "a95dd57563816938",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-004 Rev 0 (IFU) versi DWG: library elemen loop diagram ISA-5.4 (20 ISA54 + 8 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_004_reva_preLOG132_dwg",
+        "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA_preLOG132.dwg",
         "id": "1udb0BWrOseezSTP303tUEBtIX9otr1yn",
         "url": "https://drive.google.com/file/d/1udb0BWrOseezSTP303tUEBtIX9otr1yn/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "6b388b8934caa5f6",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-004 Rev A versi DWG (LOG-127; OK OK ditambahkan LOG-131)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-004 Rev A versi DWG (LOG-127; OK OK ditambahkan LOG-131); digantikan lib_ic_dme_gen_004_rev0_dwg"
       },
       {
-        "key": "lib_ic_dme_gen_004_reva_pdf",
-        "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA.pdf",
+        "key": "lib_ic_dme_gen_004_rev0_pdf",
+        "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev0.pdf",
+        "id": "13bCkPvBh3TzOEM7_j-W3VOdbcAPHhvdC",
+        "url": "https://drive.google.com/file/d/13bCkPvBh3TzOEM7_j-W3VOdbcAPHhvdC/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "2de572359161adbb",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-004 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library elemen loop diagram ISA-5.4 (20 ISA54 + 8 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_004_reva_preLOG132_pdf",
+        "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA_preLOG132.pdf",
         "id": "1Ru-3mv8xUHiNuzwsmlJUO1Det9GVuPq1",
         "url": "https://drive.google.com/file/d/1Ru-3mv8xUHiNuzwsmlJUO1Det9GVuPq1/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "8f5c976802315930",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-004 Rev A plot PDF AutoCAD 5 lembar A3 (LOG-127; diplot ulang dari Model space per jendela lembar setelah OK OK ditambahkan, LOG-131)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-004 Rev A plot PDF AutoCAD 5 lembar A3 (LOG-127; diplot ulang dari Model space per jendela lembar setelah OK OK ditambahkan, LOG-131); digantikan lib_ic_dme_gen_004_rev0_pdf"
       },
       {
         "key": "lib_ic_dme_gen_004_reva_preLOG131_dxf",
@@ -1266,34 +1386,64 @@
         "note": "Library HMI ISA-101, nama lama (DWG-LIB-ISA101-001); digantikan lib_ic_dme_gen_006_reva_* (LOG-129). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
       },
       {
-        "key": "lib_ic_dme_gen_006_reva_dxf",
-        "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_RevA.dxf",
+        "key": "lib_ic_dme_gen_006_rev0_dxf",
+        "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev0.dxf",
+        "id": "1Alz0udqHJv5QhYdTc_cKSiNUaUZ9UL79",
+        "url": "https://drive.google.com/file/d/1Alz0udqHJv5QhYdTc_cKSiNUaUZ9UL79/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "ac85c7b214c9e7ce",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-006 Rev 0 (IFU): library elemen HMI ISA-101.01 (55 HMI101 + 4 PRJ, 6 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_006_reva_preLOG132_dxf",
+        "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_RevA_preLOG132.dxf",
         "id": "16NztrUrRQ-aEyXM3UhteBkXTAwNeHU8i",
         "url": "https://drive.google.com/file/d/16NztrUrRQ-aEyXM3UhteBkXTAwNeHU8i/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "4198c4060cb0c0f6",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-006 Rev A, toolkit elemen HMI digambar ulang per ANSI/ISA-101.01-2015 (55 HMI101 + 4 PRJ, 6 lembar A3, hierarki L1-L4, navigasi, display style T6, alarm 3 kelas Alarm DB, faceplate, Eng. Ref A-D, lineweight TPL Rev 2) (LOG-129)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-006 Rev A, toolkit elemen HMI digambar ulang per ANSI/ISA-101.01-2015 (55 HMI101 + 4 PRJ, 6 lembar A3, hierarki L1-L4, navigasi, display style T6, alarm 3 kelas Alarm DB, faceplate, Eng. Ref A-D, lineweight TPL Rev 2) (LOG-129); digantikan lib_ic_dme_gen_006_rev0_dxf"
       },
       {
-        "key": "lib_ic_dme_gen_006_reva_dwg",
-        "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_RevA.dwg",
+        "key": "lib_ic_dme_gen_006_rev0_dwg",
+        "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev0.dwg",
+        "id": "1aYMQYZ82iKWVtiUl_9QRZmRFFBP7kUBs",
+        "url": "https://drive.google.com/file/d/1aYMQYZ82iKWVtiUl_9QRZmRFFBP7kUBs/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "5dd9507bade913fd",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-006 Rev 0 (IFU) versi DWG: library elemen HMI ISA-101.01 (55 HMI101 + 4 PRJ, 6 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_006_reva_preLOG132_dwg",
+        "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_RevA_preLOG132.dwg",
         "id": "1xwIpEDfExD3hKwMqRllQO_vDojphwHSL",
         "url": "https://drive.google.com/file/d/1xwIpEDfExD3hKwMqRllQO_vDojphwHSL/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "c671c6a538004d86",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-006 Rev A versi DWG (LOG-129)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-006 Rev A versi DWG (LOG-129); digantikan lib_ic_dme_gen_006_rev0_dwg"
       },
       {
-        "key": "lib_ic_dme_gen_006_reva_pdf",
-        "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_RevA.pdf",
+        "key": "lib_ic_dme_gen_006_rev0_pdf",
+        "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev0.pdf",
+        "id": "1Sf-OgFaWhAECi2qkpJQdodXcTQ-YtDKO",
+        "url": "https://drive.google.com/file/d/1Sf-OgFaWhAECi2qkpJQdodXcTQ-YtDKO/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "49031a3d2bd94e1c",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-006 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library elemen HMI ISA-101.01 (55 HMI101 + 4 PRJ, 6 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_006_reva_preLOG132_pdf",
+        "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_RevA_preLOG132.pdf",
         "id": "16hi21v5QvlUq6Se4vhupJkzZUu_lTAgH",
         "url": "https://drive.google.com/file/d/16hi21v5QvlUq6Se4vhupJkzZUu_lTAgH/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "feaada523f0d7b7c",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-006 Rev A plot PDF AutoCAD 6 lembar A3 (LOG-129)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-006 Rev A plot PDF AutoCAD 6 lembar A3 (LOG-129); digantikan lib_ic_dme_gen_006_rev0_pdf"
       },
       {
         "key": "lib_isa62443",
@@ -1305,34 +1455,64 @@
         "note": "Library keamanan siber ISA/IEC 62443, nama lama (DWG-LIB-ISA62443-001); digantikan lib_ic_dme_gen_007_reva_* (LOG-130). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
       },
       {
-        "key": "lib_ic_dme_gen_007_reva_dxf",
-        "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_RevA.dxf",
+        "key": "lib_ic_dme_gen_007_rev0_dxf",
+        "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev0.dxf",
+        "id": "1VEIDhpBSWxf973St00VClHe_xDD4qkOB",
+        "url": "https://drive.google.com/file/d/1VEIDhpBSWxf973St00VClHe_xDD4qkOB/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "3052e01e24c34b10",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-007 Rev 0 (IFU): library elemen zone & conduit ISA/IEC 62443 (30 SEC62443 + 5 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_007_reva_preLOG132_dxf",
+        "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_RevA_preLOG132.dxf",
         "id": "1M7dv4ddSSdGpM7uX4phC0ZsfOmew6twZ",
         "url": "https://drive.google.com/file/d/1M7dv4ddSSdGpM7uX4phC0ZsfOmew6twZ/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "762fa4d170cc31cc",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-007 Rev A, elemen diagram zone & conduit digambar ulang per ISA/IEC 62443 (panduan ISAGCA; 30 SEC62443 + 5 PRJ, 5 lembar A3, zone/conduit, SL 1-4 + SL-T/C/A, FR 1-7, tipe komponen 4-2, ZCR 1-7, Eng. Ref A-D, tanpa nomor SR/CR, tag, vendor, SIL; lineweight TPL Rev 2) (LOG-130)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-007 Rev A, elemen diagram zone & conduit digambar ulang per ISA/IEC 62443 (panduan ISAGCA; 30 SEC62443 + 5 PRJ, 5 lembar A3, zone/conduit, SL 1-4 + SL-T/C/A, FR 1-7, tipe komponen 4-2, ZCR 1-7, Eng. Ref A-D, tanpa nomor SR/CR, tag, vendor, SIL; lineweight TPL Rev 2) (LOG-130); digantikan lib_ic_dme_gen_007_rev0_dxf"
       },
       {
-        "key": "lib_ic_dme_gen_007_reva_dwg",
-        "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_RevA.dwg",
+        "key": "lib_ic_dme_gen_007_rev0_dwg",
+        "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev0.dwg",
+        "id": "1eVNCKBLDJVfD-RwLngV1PECEZmoyzJ6X",
+        "url": "https://drive.google.com/file/d/1eVNCKBLDJVfD-RwLngV1PECEZmoyzJ6X/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "6edf0e6d8d124978",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-007 Rev 0 (IFU) versi DWG: library elemen zone & conduit ISA/IEC 62443 (30 SEC62443 + 5 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_007_reva_preLOG132_dwg",
+        "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_RevA_preLOG132.dwg",
         "id": "1vacBrJw5QJQSzo9QzfYGrlT-eA-wvmfD",
         "url": "https://drive.google.com/file/d/1vacBrJw5QJQSzo9QzfYGrlT-eA-wvmfD/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "39666fb267c5655e",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-007 Rev A versi DWG (LOG-130)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-007 Rev A versi DWG (LOG-130); digantikan lib_ic_dme_gen_007_rev0_dwg"
       },
       {
-        "key": "lib_ic_dme_gen_007_reva_pdf",
-        "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_RevA.pdf",
+        "key": "lib_ic_dme_gen_007_rev0_pdf",
+        "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev0.pdf",
+        "id": "1Y2PwxnXKPzWG-mv0Tw4NLKxPk9SbeziX",
+        "url": "https://drive.google.com/file/d/1Y2PwxnXKPzWG-mv0Tw4NLKxPk9SbeziX/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "8e3a3086cc476807",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-007 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library elemen zone & conduit ISA/IEC 62443 (30 SEC62443 + 5 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_007_reva_preLOG132_pdf",
+        "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_RevA_preLOG132.pdf",
         "id": "1ik5AHF_kLMv3oUdw_JqMSWeco1bcea2u",
         "url": "https://drive.google.com/file/d/1ik5AHF_kLMv3oUdw_JqMSWeco1bcea2u/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "67215f974700f8a2",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-007 Rev A plot PDF AutoCAD 5 lembar A3 (LOG-130)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-007 Rev A plot PDF AutoCAD 5 lembar A3 (LOG-130); digantikan lib_ic_dme_gen_007_rev0_pdf"
       },
       {
         "key": "lib_api551",
@@ -1344,34 +1524,64 @@
         "note": "Library hook-up instrumen API RP 551, nama lama (DWG-LIB-API551-001); digantikan lib_ic_dme_gen_005_reva_* (LOG-128). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
       },
       {
-        "key": "lib_ic_dme_gen_005_reva_dxf",
-        "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_RevA.dxf",
+        "key": "lib_ic_dme_gen_005_rev0_dxf",
+        "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev0.dxf",
+        "id": "1Uy9E5YM8ABB0kSNEFZxjLYl55EBqaIxf",
+        "url": "https://drive.google.com/file/d/1Uy9E5YM8ABB0kSNEFZxjLYl55EBqaIxf/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "36b743551b25f860",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-005 Rev 0 (IFU): library detail hook-up API RP 551 (44 HK551 + 6 PRJ, 7 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_005_reva_preLOG132_dxf",
+        "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_RevA_preLOG132.dxf",
         "id": "1pyIJnX6c4fJyQCbPo-rlq14x0fjqb8dR",
         "url": "https://drive.google.com/file/d/1pyIJnX6c4fJyQCbPo-rlq14x0fjqb8dR/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "8ba77e2c61b00cd7",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-005 Rev A, library detail hook-up digambar ulang per API RP 551 (1993, R2007) sec. 2-6 (44 HK551 + 6 PRJ_HK non-API, 7 lembar A3, Eng. Ref A-D + tabel seleksi, lineweight TPL Rev 2) (LOG-128)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-005 Rev A, library detail hook-up digambar ulang per API RP 551 (1993, R2007) sec. 2-6 (44 HK551 + 6 PRJ_HK non-API, 7 lembar A3, Eng. Ref A-D + tabel seleksi, lineweight TPL Rev 2) (LOG-128); digantikan lib_ic_dme_gen_005_rev0_dxf"
       },
       {
-        "key": "lib_ic_dme_gen_005_reva_dwg",
-        "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_RevA.dwg",
+        "key": "lib_ic_dme_gen_005_rev0_dwg",
+        "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev0.dwg",
+        "id": "1VNgSX3Zai9qNEl5rnkokBtIzTfoanotV",
+        "url": "https://drive.google.com/file/d/1VNgSX3Zai9qNEl5rnkokBtIzTfoanotV/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "11e7ad8574030272",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-005 Rev 0 (IFU) versi DWG: library detail hook-up API RP 551 (44 HK551 + 6 PRJ, 7 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_005_reva_preLOG132_dwg",
+        "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_RevA_preLOG132.dwg",
         "id": "11AtfTBMFbkedGnSQq7pNNmF9Qc4wLpSs",
         "url": "https://drive.google.com/file/d/11AtfTBMFbkedGnSQq7pNNmF9Qc4wLpSs/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "5de9a269e33298dd",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-005 Rev A versi DWG (LOG-128)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-005 Rev A versi DWG (LOG-128); digantikan lib_ic_dme_gen_005_rev0_dwg"
       },
       {
-        "key": "lib_ic_dme_gen_005_reva_pdf",
-        "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_RevA.pdf",
+        "key": "lib_ic_dme_gen_005_rev0_pdf",
+        "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev0.pdf",
+        "id": "13rnivvrbzfVKEdAuiB1TJA5iNNpArB1-",
+        "url": "https://drive.google.com/file/d/13rnivvrbzfVKEdAuiB1TJA5iNNpArB1-/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "5ce609ea49feb9fb",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-005 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library detail hook-up API RP 551 (44 HK551 + 6 PRJ, 7 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+      },
+      {
+        "key": "lib_ic_dme_gen_005_reva_preLOG132_pdf",
+        "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_RevA_preLOG132.pdf",
         "id": "1Ub3uxlzwdeqysTCPcZDVLqmnCcJcXfQu",
         "url": "https://drive.google.com/file/d/1Ub3uxlzwdeqysTCPcZDVLqmnCcJcXfQu/view",
-        "folder": "03_CAD_DWG/symbol_libraries",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "sha256_16": "0e080c50f397c686",
         "group": "Template & Library CAD",
-        "note": "LIB-IC-DME-GEN-005 Rev A plot PDF AutoCAD 7 lembar A3 (LOG-128)"
+        "note": "ARSIP (LOG-132): LIB-IC-DME-GEN-005 Rev A plot PDF AutoCAD 7 lembar A3 (LOG-128); digantikan lib_ic_dme_gen_005_rev0_pdf"
       },
       {
         "key": "legend_dme_pid_master_legend_rev0",

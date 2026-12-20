@@ -293,6 +293,46 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-132] 2026-12-20 WIB — LIB-IC-DME-GEN-001..007 terbit Rev 0 (IFU), diperiksa dan diunggah ke Drive
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul. Ketujuh library sudah disetujui dosen dan siap dipakai untuk PSTF 1 dan PSTF 2, sehingga diterbitkan sebagai Rev 0. Finalisasi digambar Antigravity dari prompt Rakai (`PROMPT_LIB-001-007_Rev0_Finalisasi_Antigravity.md`). Rakai memeriksa hasilnya, mengunggah, dan mencatat.
+* **Keputusan PM (20-12-26)**: kode STATUS dokumen memakai empat kode: IFR (Issued for Review), IFA (Issued for Approval), IFC (Issued for Construction) dan IFU (Issued for Use). LIB Rev 0 = IFU. Aturan ditulis di `TPL-IC-DME-GEN-001_Master_Template.md` (revisi 0.6).
+* **Perubahan oleh Antigravity**:
+  * Skrip: `03_CAD_DWG\_backup\finalize_LIB-001-007_Rev0_2026-12-20.py`. Indeks blok per library ada di `_backup\LIB-00n_Rev0_index.csv` (296/306/50/28/50/59/35 baris).
+  * Kop gambar: REV 0, STATUS IFU, tanggal 20-12-26. Baris Rev 0 = `RH RH RH OK OK`. Baris lama tetap `RH RH RH` dengan pasangan dosen kosong dan akhiran (IFR).
+  * Isi kop diseragamkan: tinggi teks NOTES, catatan, REFERENCE, judul dan deskripsi revisi sama di ketujuh library. Catatan 1 seragam dan REFERENCE merujuk REV 0.
+  * Judul grup diseragamkan. Judul grup LIB-001 kini satu baris. Tabel Eng Ref D menjadi "TYPICAL ... -> BLOCK MAP".
+  * Isian SOLID LIB-001 diganti HATCH SOLID. Luas isian tetap sama.
+  * Blok dimensi yang tidak dipakai (_ARCHTICK, _CLOSEDBLANK, _CLOSEDFILLED) dan layer kosong LIB-001 dibersihkan.
+  * Skala insert grup 03 LIB-002 dan grup 01 LIB-003 diubah dari 0,65 ke 0,70. Satu insert LIB-005 bergeser 0,01 mm.
+  * Jumlah dan isi blok lain tidak berubah.
+* **Pemeriksaan Rakai** (ezdxf + pdftoppm):
+  * Semua berkas AC1027, `$LWDISPLAY` 1, gaya teks txt.shx lebar 0,85, hanya layer TPL. SOLID = 0.
+  * Tidak ada teks revisi ganda (16 teks zona revisi per lembar, 28 untuk LIB-001).
+  * Tidak ada tag proyek atau teks berbahasa Indonesia. Hit "AI"/"DI" adalah singkatan ISA, dan "SIL" hanya muncul dalam pernyataan negatif.
+  * PDF A3 dengan jumlah halaman 13/13/5/5/7/6/5, tanpa halaman kosong. Cek visual montase dan crop kop 200 dpi OK.
+  * Tidak ada temuan yang perlu prompt perbaikan.
+* **Drive** (`03_CAD_DWG/symbol_libraries`, 21 berkas baru `LIB-IC-DME-GEN-00n_<nama>_Rev0.*`; kolom: ID Drive / SHA-256 16 karakter):
+
+  | LIB | .dxf | .dwg | .pdf |
+  |---|---|---|---|
+  | 001 | `1ZxwxNzThY_CKPEwNoNFn6MhLeDV0bkl8` / 2025dba6bee7891c | `140jRNHOaFhKiVrrTTzUPeI5io9XX8U6K` / 4f01b38e95c824bf | `1VROATnn_a6qyfyzsXOakbRSesT7iXcdP` / 07b29ca60404fde8 |
+  | 002 | `1oc-5V43I2-ui_ftqIIOxhXBIojZ_XQab` / cd75b2b9d9a29018 | `1CbDbxcoAiCZzNr3H1NBeH3UUtpki1dZi` / acf9fe25ea64b340 | `1d69JiCsRz9DSwuHQRe9MBATzCul6hAbi` / 4e5f2032dcc42896 |
+  | 003 | `1TBuTGyVy3NbvzsvNCKU9hkX2tqxeRXcV` / 04045026604e6878 | `1B2VvyPOcFG3f5h_GseDNgSYOXkvYqfXg` / 6c29512904f6dc14 | `1zeX2lqLrfduOuW_Vv75NBiT85-EetNqZ` / 53bb146ef5dc7729 |
+  | 004 | `1r0vy04FiJRmUfZboKZxdpgBkaHFW_b56` / 9263ad2d520c42e1 | `1NUrNGmrPX6bRsLQoq9URpuEBqQL48zJv` / a95dd57563816938 | `13bCkPvBh3TzOEM7_j-W3VOdbcAPHhvdC` / 2de572359161adbb |
+  | 005 | `1Uy9E5YM8ABB0kSNEFZxjLYl55EBqaIxf` / 36b743551b25f860 | `1VNgSX3Zai9qNEl5rnkokBtIzTfoanotV` / 11e7ad8574030272 | `13rnivvrbzfVKEdAuiB1TJA5iNNpArB1-` / 5ce609ea49feb9fb |
+  | 006 | `1Alz0udqHJv5QhYdTc_cKSiNUaUZ9UL79` / ac85c7b214c9e7ce | `1aYMQYZ82iKWVtiUl_9QRZmRFFBP7kUBs` / 5dd9507bade913fd | `1Sf-OgFaWhAECi2qkpJQdodXcTQ-YtDKO` / 49031a3d2bd94e1c |
+  | 007 | `1VEIDhpBSWxf973St00VClHe_xDD4qkOB` / 3052e01e24c34b10 | `1eVNCKBLDJVfD-RwLngV1PECEZmoyzJ6X` / 6edf0e6d8d124978 | `1Y2PwxnXKPzWG-mv0Tw4NLKxPk9SbeziX` / 8e3a3086cc476807 |
+
+  * 21 berkas lama (LIB-001 Rev C, LIB-002..007 Rev A) diberi akhiran `_preLOG132` dan dipindah ke `01_PROJECT_WORKSPACE/99_ARSIP` dengan ID yang sama. Tidak ada yang dihapus. Salinan lokal ada di `symbol_libraries\_arsip_LIB_preLOG132`.
+* **Berkas repo**:
+  * `google_workspace_registry.json`: 21 entri baru `lib_ic_dme_gen_00n_rev0_*`. Entri lama menjadi entri arsip `_preLOG132`.
+  * `SYMBOL_LIBRARIES.md`: external_files diarahkan ke `_Rev0`, paragraf Rev 0 / IFU di §1, revisi 1.7.
+  * `TPL-IC-DME-GEN-001_Master_Template.md`: baris STATUS IFR/IFA/IFC/IFU, revisi 0.6.
+* **Matrix Kelengkapan** tab Template Bersama A-D: G13/H13 (no. 7) dan H14 (no. 8) diperbarui. Progres tidak diubah karena progres adalah input PM.
+* **Sisa untuk PM**: memindah berkas lama yang tidak bisa dipindah konektor ke 99_ARSIP (DXF lama ISA51/ISA52/ISA54/APIRP551/ISA101/ISA62443, LIB-001 Rev A, legenda lama DME_PID_Master_Legend_Rev1). Migrasi P&ID Rev E ke blok LIB-002 masih terbuka.
+
+---
+
 ### [LOG-131] 2026-12-20 WIB — LIB-IC-DME-GEN-004 Rev A: baris revisi dilengkapi OK OK
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("LIB-004 juga perlu OK OK"). Keputusan yang masih terbuka di LOG-127 sampai LOG-130 kini ditutup.
 * **Perubahan**: baris revisi A di kelima lembar ditambah teks `OK` di kolom CHK'D dan APP'D kedua, sehingga sama dengan LIB-001..003 dan 005..007 (`RH RH RH OK OK`).

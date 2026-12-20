@@ -48,7 +48,7 @@ tags: ["AutoCAD", "Template", "Title Block"]
 | :--- | :--- | :--- |
 | DRAWING NO. | `JENIS-IC-DME-SEKSI-NNN` sesuai PRO-IC-DME-GEN-001 (placeholder `XXX-IC-DME-SSS-NNN`) | PFD-IC-DME-REA-001 |
 | REV. | Huruf revisi gambar; kosong (`-`) sebelum terbit pertama | E |
-| STATUS | IFR / IFA / IFC | IFR |
+| STATUS | IFR (Issued For Review, revisi huruf/draf) / IFA (Issued For Approval) / IFC (Issued For Construction, gambar proyek untuk konstruksi) / IFU (Issued For Use, dokumen pendukung yang sudah disetujui, mis. library simbol dan template) — keputusan PM 20-12-26 (LOG-132) | IFR (PFD/P&ID); IFU (LIB-IC-DME-GEN-001…007 Rev 0) |
 | Tabel revisi | Satu baris per revisi, dari bawah ke atas. BY = penyusun, pasangan CHK'D/APP'D pertama = PM/pemeriksa tim, pasangan kedua = dosen (dikosongkan sampai diparaf) | E · 13-12-26 · … · IH · RG · RG |
 | REFERENCE DWG NO. | Empat rujukan bersama tetap; tambahkan gambar terkait (mis. PFD ↔ P&ID) dan FORMER DWG NO. bila nomor diganti | PID-IC-DME-REA-001 |
 | CONSULTANT | Nomor kelompok area | KELOMPOK - 1 DME |
@@ -93,3 +93,4 @@ Gaya teks: `STANDARD` = `txt.shx`, faktor lebar 0,85.
 | 0.3 | 2026-12-19 | Claude Code (Rakai) | Template Rev 1 dari kop gambar PFD Rev E, disimpan .dwt/.dwg lewat AutoCAD 2027; tabel layer disesuaikan dengan file sebenarnya; perbaikan linetype (LOG-119). |
 | 0.4 | 2026-12-19 | Claude Code (Rakai) | Template diberi nomor TPL-IC-DME-GEN-001 (PRO Rev C); companion diganti nama dari `DME_Master_Template.md`; hash berkas baru (LOG-120). |
 | 0.5 | 2026-12-20 | Claude Code (Rakai) | Template Rev 2: lineweight teks 0,18/0,25 mm (sebelumnya 0,35-0,90), logo 0,00 mm, lineweight layer eksplisit, rujukan LIB-IC-DME-GEN-001/002; Rev 1 diarsip `_preLOG123` (LOG-123). |
+| 0.6 | 2026-12-20 | Claude Code (Rakai) | Kode STATUS ditetapkan empat: IFR / IFA / IFC / **IFU** (keputusan PM); library LIB-IC-DME-GEN-001…007 Rev 0 memakai IFU. Berkas template .dwt/.dxf tidak berubah (LOG-132). |
