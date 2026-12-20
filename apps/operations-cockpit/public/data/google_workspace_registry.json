@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T13:40+07:00",
- "updated_by": "Claude Code (Rakai), LOG-130",
+ "updated_at": "2026-12-20T13:50+07:00",
+ "updated_by": "Claude Code (Rakai), LOG-131",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -1199,32 +1199,62 @@
    {
     "key": "lib_ic_dme_gen_004_reva_dxf",
     "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA.dxf",
-    "id": "1SIoKWwAMLfliAA2zrDSzNZY5d1c3ZXxi",
-    "url": "https://drive.google.com/file/d/1SIoKWwAMLfliAA2zrDSzNZY5d1c3ZXxi/view",
+    "id": "1Tib9y3jCqLPfoNcLQiR2M09vqLoGXBes",
+    "url": "https://drive.google.com/file/d/1Tib9y3jCqLPfoNcLQiR2M09vqLoGXBes/view",
     "folder": "03_CAD_DWG/symbol_libraries",
-    "sha256_16": "0ec292ca12c56e37",
+    "sha256_16": "b660d1b1eb4468ab",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-004 Rev A, library elemen loop diagram digambar ulang per ISA-5.4-1991 sec. 5-7 (20 ISA54 + 8 PRJ non-ISA, 5 lembar A3, lineweight TPL Rev 2, tabel padanan ke LIB-002) (LOG-127)"
+    "note": "LIB-IC-DME-GEN-004 Rev A, library elemen loop diagram digambar ulang per ISA-5.4-1991 sec. 5-7 (20 ISA54 + 8 PRJ non-ISA, 5 lembar A3, lineweight TPL Rev 2, tabel padanan ke LIB-002) (LOG-127); baris revisi dilengkapi OK OK di kolom CHK'D/APP'D kedua, disamakan dengan LIB lain (LOG-131)"
    },
    {
     "key": "lib_ic_dme_gen_004_reva_dwg",
     "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA.dwg",
-    "id": "1Z-R5_1pa_eY-SD-pKbtqCcsuuGa0OWJl",
-    "url": "https://drive.google.com/file/d/1Z-R5_1pa_eY-SD-pKbtqCcsuuGa0OWJl/view",
+    "id": "1udb0BWrOseezSTP303tUEBtIX9otr1yn",
+    "url": "https://drive.google.com/file/d/1udb0BWrOseezSTP303tUEBtIX9otr1yn/view",
     "folder": "03_CAD_DWG/symbol_libraries",
-    "sha256_16": "ccf8d5fe91f91529",
+    "sha256_16": "6b388b8934caa5f6",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-004 Rev A versi DWG (LOG-127)"
+    "note": "LIB-IC-DME-GEN-004 Rev A versi DWG (LOG-127; OK OK ditambahkan LOG-131)"
    },
    {
     "key": "lib_ic_dme_gen_004_reva_pdf",
     "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA.pdf",
+    "id": "1Ru-3mv8xUHiNuzwsmlJUO1Det9GVuPq1",
+    "url": "https://drive.google.com/file/d/1Ru-3mv8xUHiNuzwsmlJUO1Det9GVuPq1/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "sha256_16": "8f5c976802315930",
+    "group": "Template & Library CAD",
+    "note": "LIB-IC-DME-GEN-004 Rev A plot PDF AutoCAD 5 lembar A3 (LOG-127; diplot ulang dari Model space per jendela lembar setelah OK OK ditambahkan, LOG-131)"
+   },
+   {
+    "key": "lib_ic_dme_gen_004_reva_preLOG131_dxf",
+    "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA_preLOG131.dxf",
+    "id": "1SIoKWwAMLfliAA2zrDSzNZY5d1c3ZXxi",
+    "url": "https://drive.google.com/file/d/1SIoKWwAMLfliAA2zrDSzNZY5d1c3ZXxi/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "sha256_16": "0ec292ca12c56e37",
+    "group": "Template & Library CAD",
+    "note": "ARSIP (LOG-131): LIB-004 Rev A versi LOG-127, kolom dosen baris revisi masih kosong; digantikan lib_ic_dme_gen_004_reva_dxf"
+   },
+   {
+    "key": "lib_ic_dme_gen_004_reva_preLOG131_dwg",
+    "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA_preLOG131.dwg",
+    "id": "1Z-R5_1pa_eY-SD-pKbtqCcsuuGa0OWJl",
+    "url": "https://drive.google.com/file/d/1Z-R5_1pa_eY-SD-pKbtqCcsuuGa0OWJl/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "sha256_16": "ccf8d5fe91f91529",
+    "group": "Template & Library CAD",
+    "note": "ARSIP (LOG-131): LIB-004 Rev A DWG versi LOG-127; digantikan lib_ic_dme_gen_004_reva_dwg"
+   },
+   {
+    "key": "lib_ic_dme_gen_004_reva_preLOG131_pdf",
+    "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_RevA_preLOG131.pdf",
     "id": "1URaSX5m1AFeae8G09P3GzT3PuD-wquVp",
     "url": "https://drive.google.com/file/d/1URaSX5m1AFeae8G09P3GzT3PuD-wquVp/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "81a9a3f52533cd5e",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-004 Rev A plot PDF AutoCAD 5 lembar A3 (LOG-127)"
+    "note": "ARSIP (LOG-131): LIB-004 Rev A PDF versi LOG-127; digantikan lib_ic_dme_gen_004_reva_pdf"
    },
    {
     "key": "lib_isa101",

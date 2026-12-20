@@ -293,6 +293,33 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-131] 2026-12-20 WIB — LIB-IC-DME-GEN-004 Rev A: baris revisi dilengkapi OK OK
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("LIB-004 juga perlu OK OK"). Keputusan yang masih terbuka di LOG-127 sampai LOG-130 kini ditutup.
+* **Perubahan**: baris revisi A di kelima lembar ditambah teks `OK` di kolom CHK'D dan APP'D kedua, sehingga sama dengan LIB-001..003 dan 005..007 (`RH RH RH OK OK`).
+  * Teks disalin dari teks RH kolom APP'D pertama lewat AutoCAD 2027 COM, lalu digeser +8,66 / +17,32 mm. Posisi, tinggi, gaya dan lineweight identik dengan LIB-005.
+  * Geometri lain tidak diubah. Revisi tetap A.
+  * Skrip: `03_CAD_DWG\_backup\fix_LIB-004_RevA_OK_2026-12-20.py` (DWG + DXF AC1027) dan `plot_LIB-004_RevA_2026-12-20.py` (PDF).
+* **Catatan teknis plot**:
+  * Layout SHT-02..05 di DWG belum terinisialisasi (viewport paper tidak ada, `ViewportOn` = False), sehingga plot per layout menghasilkan halaman kosong.
+  * PDF diplot dari Model space dengan jendela yang sama dengan viewport layout (pusat s×430 + 194,275 / 137,205; 396 × 282 mm; 1:1; origin 12 / 7,5 mm; ISO full bleed A3; monochrome.ctb), lalu digabung dengan pdfunite.
+  * Hasil dibandingkan per piksel dengan PDF lama: tidak ada pergeseran. Selisihnya hanya antialias tepi teks dan tambahan OK.
+* **Pemeriksaan**: DXF AC1027, DWG AC1032, RH = 15 dan OK = 10 (5 lembar), layout SHT-01..05 utuh, cek visual blok revisi OK.
+* **Drive**:
+  * Tiga berkas baru diunggah ke `03_CAD_DWG/symbol_libraries`:
+
+    | Berkas | ID Drive | SHA-256 (16 karakter) |
+    |---|---|---|
+    | .dxf | `1Tib9y3jCqLPfoNcLQiR2M09vqLoGXBes` | b660d1b1eb4468ab |
+    | .dwg | `1udb0BWrOseezSTP303tUEBtIX9otr1yn` | 6b388b8934caa5f6 |
+    | .pdf | `1Ru-3mv8xUHiNuzwsmlJUO1Det9GVuPq1` | 8f5c976802315930 |
+
+  * Berkas LOG-127 (dibuat lewat konektor) diberi akhiran `_preLOG131` dan dipindah ke 99_ARSIP. Tidak ada yang dihapus. Salinan lokal ada di `symbol_libraries\_arsip_LIB004_RevA_preLOG131`.
+* **Berkas repo**:
+  * `google_workspace_registry.json`: 3 entri `lib_ic_dme_gen_004_reva_*` diarahkan ke ID baru, ditambah 3 entri arsip `_preLOG131`.
+  * `SYMBOL_LIBRARIES.md`: external_files LIB-004, paragraf §1, revisi 1.6.
+
+---
+
 ### [LOG-130] 2026-12-20 WIB — LIB-IC-DME-GEN-007 ISA/IEC 62443 Rev A diperiksa dan diunggah ke Drive
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("lanjut lib-007 cek kesesuaian dengan referensi atau standarnya lalu buat promt perbaikannya", lalu "cek"). Gambar dibuat Antigravity dari prompt Rakai; skripnya `03_CAD_DWG\_backup\build_LIB-007_RevA_2026-12-20.py`.
 * **Rujukan**: hanya dua panduan ISAGCA di Drive (Quick Start Guide, Security Lifecycles). Teks 62443-3-2/3-3/4-2 tidak ada di proyek, jadi nomor SR/CR/klausul tidak bisa diverifikasi dan tidak dicantumkan.
