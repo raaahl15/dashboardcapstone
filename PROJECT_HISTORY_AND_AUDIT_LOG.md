@@ -293,6 +293,22 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-134] 2026-12-20 WIB — Matrix Kelengkapan diperbarui, 7 library simbol Rev 0 masuk Daftar Dokumen
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("update matrix kelengkapannya, termasuk update juga 7 symbol library tersebut").
+* **Tab Daftar Dokumen** (Sheets `1H4Gyll_…`):
+  * Bagian baru **VI. LIBRARY SIMBOL CAD** (baris 35–42): no. 26–32 = LIB-IC-DME-GEN-001..007 Rev 0.
+  * Setiap baris memuat isi library, format (DWG/DXF + PDF A3, kop TPL-IC-DME-GEN-001), Ada di Drive = Ya, Status = Lengkap, tautan PDF Rev 0 (ID LOG-132), dan catatan pemakaian (PFD/P&ID, ILD, hook-up, HMI, network diagram) serta revisi yang diarsipkan.
+  * Format baris dan pewarnaan status ikut bagian V. Rumus ringkasan K5–K8 diperluas ke baris 45, item wajib (I–IV) tetap baris 6–28.
+  * Hasil ringkasan: Lengkap 24, Perlu revisi 1, Belum 7, Total 32, wajib lengkap 12/20.
+  * Tanggal cek di baris 2 menjadi 20 Desember 2026.
+* **Tab Template Bersama A-D**:
+  * No. 7 (library simbol dan legenda): progres 90 % → 95 %, karena ketujuh LIB Rev 0 sudah disetujui dosen dan berkas lama sudah diarsipkan. Sisa: konfirmasi Area 2/3, penyesuaian legenda, dan migrasi P&ID.
+  * H12 (no. 6 template): catatan berkas template lama diganti, karena folder templates kini hanya berisi TPL Rev 2 dan plot.log lama.
+  * Tanggal cek di baris 2 menjadi 20 Desember 2026.
+* **Berkas repo**: hanya log ini.
+
+---
+
 ### [LOG-133] 2026-12-20 WIB — Folder 03_CAD_DWG dipisah per jenis (templates, symbol_libraries, legend, pfd, pid)
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("leg nya dipindah, jadi di folder cad dwg itu ada folder template, symbol library, legend, pfd, dan pid supaya tidak bercampur").
 * **Drive** (`01_PROJECT_WORKSPACE/03_CAD_DWG`):
