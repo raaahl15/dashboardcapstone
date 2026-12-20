@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:30+07:00",
-  "updated_by": "Claude Code (Rakai), LOG-129",
+  "updated_at": "2026-12-20T13:40+07:00",
+  "updated_by": "Claude Code (Rakai), LOG-130",
   "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
   "drive": {
     "root": {
@@ -1272,7 +1272,37 @@
         "url": "https://drive.google.com/file/d/1JdYfYU848oe8vJMccH27r4eMg5q219z9/view",
         "folder": "03_CAD_DWG/symbol_libraries",
         "group": "Template & Library CAD",
-        "note": "Library keamanan siber ISA/IEC 62443"
+        "note": "Library keamanan siber ISA/IEC 62443, nama lama (DWG-LIB-ISA62443-001); digantikan lib_ic_dme_gen_007_reva_* (LOG-130). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
+      },
+      {
+        "key": "lib_ic_dme_gen_007_reva_dxf",
+        "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_RevA.dxf",
+        "id": "1M7dv4ddSSdGpM7uX4phC0ZsfOmew6twZ",
+        "url": "https://drive.google.com/file/d/1M7dv4ddSSdGpM7uX4phC0ZsfOmew6twZ/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "762fa4d170cc31cc",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-007 Rev A, elemen diagram zone & conduit digambar ulang per ISA/IEC 62443 (panduan ISAGCA; 30 SEC62443 + 5 PRJ, 5 lembar A3, zone/conduit, SL 1-4 + SL-T/C/A, FR 1-7, tipe komponen 4-2, ZCR 1-7, Eng. Ref A-D, tanpa nomor SR/CR, tag, vendor, SIL; lineweight TPL Rev 2) (LOG-130)"
+      },
+      {
+        "key": "lib_ic_dme_gen_007_reva_dwg",
+        "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_RevA.dwg",
+        "id": "1vacBrJw5QJQSzo9QzfYGrlT-eA-wvmfD",
+        "url": "https://drive.google.com/file/d/1vacBrJw5QJQSzo9QzfYGrlT-eA-wvmfD/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "39666fb267c5655e",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-007 Rev A versi DWG (LOG-130)"
+      },
+      {
+        "key": "lib_ic_dme_gen_007_reva_pdf",
+        "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_RevA.pdf",
+        "id": "1ik5AHF_kLMv3oUdw_JqMSWeco1bcea2u",
+        "url": "https://drive.google.com/file/d/1ik5AHF_kLMv3oUdw_JqMSWeco1bcea2u/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "67215f974700f8a2",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-007 Rev A plot PDF AutoCAD 5 lembar A3 (LOG-130)"
       },
       {
         "key": "lib_api551",

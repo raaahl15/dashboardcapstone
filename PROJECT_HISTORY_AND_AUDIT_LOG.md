@@ -293,6 +293,63 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-130] 2026-12-20 WIB — LIB-IC-DME-GEN-007 ISA/IEC 62443 Rev A diperiksa dan diunggah ke Drive
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("lanjut lib-007 cek kesesuaian dengan referensi atau standarnya lalu buat promt perbaikannya", lalu "cek"). Gambar dibuat Antigravity dari prompt Rakai; skripnya `03_CAD_DWG\_backup\build_LIB-007_RevA_2026-12-20.py`.
+* **Rujukan**: hanya dua panduan ISAGCA di Drive (Quick Start Guide, Security Lifecycles). Teks 62443-3-2/3-3/4-2 tidak ada di proyek, jadi nomor SR/CR/klausul tidak bisa diverifikasi dan tidak dicantumkan.
+* **Tinjauan berkas lama `ISA62443_Security.dxf`** (DWG-LIB-ISA62443-001 Rev B, 5 lembar, 108 blok `SEC_*`):
+  * **Format CAD:**
+    * R12 dengan font TTF;
+    * 1.211 polyline ber-width, 1.033 entitas blok di layer title block;
+    * 30 skala insert berbeda;
+    * inisial RHL, status IFA, ejaan "DIMETHYLETHER".
+  * **Kode SR/CR/SD/SP tidak bisa dicek**, sebagian keliru (contoh "4-1 SD.07" tidak ada).
+  * **Blok di luar cakupan 62443:**
+    * produk/protokol/vendor (NGFW, SIEM, TPM, Modbus, OPC UA TLS 1.3, dan sejenisnya);
+    * keamanan fisik/OSHA;
+    * Purdue L5 dan "L3.5" dipakai seolah kode 62443;
+    * badge SL 0, padahal Tabel 3 panduan hanya SL 1–4;
+    * badge risiko buatan.
+  * **Data proyek palsu:** FIC-101/PIC-201, R-01 & flare, Triconex SIL-3.
+  * **Eng. Ref memuat klaim yang tidak ada di panduan:** threat actor, TLS/AES, Active Directory, "Purdue golden rules".
+* **Catatan standar:** 62443 tidak menetapkan bentuk simbol. Library Rev A berisi elemen untuk menggambar diagram zone & conduit (hasil ZCR 3), dengan kode sel part + konsep.
+* **Isi Rev A** (5 lembar A3, 35 blok):
+  * 30 blok `SEC62443_*`:
+    * zone, conduit (linetype `SEC_CONDUIT`), label conduit, batas SuC, safety zone, antarmuka eksternal;
+    * SL 1–4, SL-T/C/A, vektor SL per FR;
+    * FR 1–7;
+    * komponen embedded/host/network/application dan perangkat batas zone;
+    * langkah ZCR, keputusan ZCR 4, CRS, fungsi esensial.
+  * 5 blok `PRJ_SEC_*`: pita level, DMZ, conduit satu arah, akses jarak jauh, removable media.
+  * Eng. Ref A–D: zone/conduit + ZCR 1–7, tabel SL 1–4 (cocok dengan Tabel 3 panduan), FR + prinsip desain, peta part (Tabel 2 panduan) + direktori.
+  * Lembar 5: indeks.
+  * Pemetaan: `_backup\LIB-007_RevA_old_to_new_mapping.csv` (108 baris: 28 ISA-62443, 8 PRJ, 72 REMOVED dengan alasan). Indeks blok di `LIB-007_RevA_index.csv`.
+  * File lama disimpan lokal di `symbol_libraries\_arsip_ISA62443_preLOG130`.
+* **Pemeriksaan**:
+  * Format CAD: DXF AC1027; DWG AC1032; layer TPL `13_CYBER_62443`; entitas blok di layer 0 ByBlock; polyline width 0; tanpa duplikat; skala insert seragam 0,85; teks 0,18/0,25 mm.
+  * Baris revisi `RH RH RH OK OK`.
+  * Pemindaian teks terlarang bersih (tag proyek, vendor, protokol, Purdue, L3.5, SR/CR + angka, OSHA, IEEE, NIST, RHL, DIMETHYLETHER). "SIL" dan "SL 0" hanya muncul di catatan "tanpa ... SIL" dan "NO SL 0".
+  * Cek visual 5 lembar OK.
+  * Catatan minor (tidak memblok): kode badge SL ditulis `3-3 / T3` (maksudnya Tabel 3 panduan).
+* **Unggah Drive** (`03_CAD_DWG/symbol_libraries`):
+
+  | Berkas | ID Drive | SHA-256 (16 karakter) |
+  |---|---|---|
+  | .dxf | `1M7dv4ddSSdGpM7uX4phC0ZsfOmew6twZ` | 762fa4d170cc31cc |
+  | .dwg | `1vacBrJw5QJQSzo9QzfYGrlT-eA-wvmfD` | 39666fb267c5655e |
+  | .pdf | `1ik5AHF_kLMv3oUdw_JqMSWeco1bcea2u` | 67215f974700f8a2 |
+
+  `ISA62443_Security.dxf` lama (`1JdYfYU848oe8vJMccH27r4eMg5q219z9`) tidak bisa dipindah konektor; PM memindahkannya manual ke 99_ARSIP dengan akhiran `_preLOG130`.
+* **Berkas repo**:
+  * `google_workspace_registry.json`: catatan `lib_isa62443` diperbarui, ditambah 3 entri `lib_ic_dme_gen_007_reva_*`.
+  * `SYMBOL_LIBRARIES.md`: external_files +3, paragraf §1 diperbarui, revisi 1.5.
+  * Matrix Kelengkapan tab Template Bersama A-D baris 13 diperbarui.
+* **Hasil**: ketujuh library LIB-IC-DME-GEN-001..007 sudah berstandar dan berada di Drive.
+* **Terbuka**:
+  * Baris revisi LIB-004 Rev A masih berkolom dosen kosong (keputusan PM).
+  * PM memindahkan manual berkas DXF lama ke 99_ARSIP.
+
+---
+
 ### [LOG-129] 2026-12-20 WIB — LIB-IC-DME-GEN-006 ISA-101.01 Rev A diperiksa dan diunggah ke Drive
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("lanjut lib-006 cek kesesuaian dengan referensi atau standarnya lalu buat promt perbaikannya", lalu "cek"). Gambar dibuat Antigravity dari prompt Rakai; skripnya `03_CAD_DWG\_backup\build_LIB-006_RevA_2026-12-20.py`.
 * **Tinjauan berkas lama `ISA101_HMI.dxf`** (DWG-LIB-ISA101-001 Rev B, 5 lembar, 108 blok) terhadap ANSI/ISA-101.01-2015:
