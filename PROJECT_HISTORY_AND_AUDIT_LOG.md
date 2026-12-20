@@ -293,6 +293,17 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-152] 2026-12-21 WIB — Penilaian audit eksternal `audit_lintas_dokumen_area1.md` (Antigravity "Raven", 32 butir R-01..R-32); belum ada revisi
+
+- **Perintah PM:** nilai apakah seluruh saran revisi di audit tersebut benar, jangan langsung dieksekusi.
+- **Cara cek:** setiap butir dicocokkan langsung ke berkas: tex dokumen terkendali, CSV/YAML/MD kalkulator, Alarm DB, C&E, companion, registry JSON, `.gitignore`/`build_all_latex.ps1`, Sheets Index tab Catatan, metadata Drive, dan teks DXF hasil ekstraksi ezdxf (LEG Rev 3, TPL Rev 3, PID/PFD/BFD Rev 1, LIB-001..007 Rev 1).
+- **Benar dan layak dikerjakan (muncul di berkas serahan/terkendali):** R-01 (banner FDS Master "Master Rev 0"), R-02 (nama kelas/warna alarm URS-053 & DBS vs Alarm DB & LIB-006; tetapi klaim "terbalik terhadap standar ISA-101" tidak tepat, warna adalah pilihan proyek), R-04 (tanggal approval URS 20 Des vs Rev 2 21 Des), R-06 butir 1 (Tabel 4.7 EST tulis 0,33, seharusnya 1/3), R-10 (TE-104/TE-109 tidak ada di 59 tag), R-11 (ME "LIQUID" padahal S-104 uap VF 1,0), R-12 (LAL-113 hilang di tabel loop LEG, NRV-101/102 dan ST-101 lama, catatan 7 "REFERENCES ONLY"), R-14 (LIB-001/005/006/007 Eng. Ref. masih "TPL REV 2"), R-16 (PSV-101 "TO FLARE (TBD)", baris loop 103 P&ID tanpa PT-103 H), R-17 (BFD REFERENCE DWG tanpa P&ID).
+- **Benar tetapi berkas kerja/internal (prioritas rendah):** R-09 (§ di Sheets Index tab Catatan), R-15 butir 1 (layer 17_TABLE tidak ada di TPL), R-18, R-19, R-20 butir 1 (C&E P-101 → P-101A/B), R-21, R-22, R-23 (banner "belum boleh dikutip" bertentangan dengan ACC), R-25 sebagian, R-26 (GDoc IDX Rev D & EST Rev 0 masih di folder sumber 07 workspace), R-28 (registry: fds REV 0.5.4/WIP, instrument_index REV 1, key BFD ganda, 32 berkas 99_ARSIP belum archived), R-29, R-30 butir 1, R-31, R-32.
+- **Salah atau tidak perlu:** R-13 (RH di LIB/LEG/BFD adalah pilihan PM; PFD/P&ID RG RG sesuai aturan PM; usulan "AL" sebagai pemeriksa tidak berdasar), R-08 (frontmatter RFP md sudah ACC Pembimbing & 2026-12-21; baris 78 sudah benar), R-30 butir 2 (tidak ada PDF/LOG yang dilacak git di 07/reports), R-15 butir 3 (SOLID di blok bawaan AutoCAD `_CLOSEDFILLED` dan placeholder XXX di template bukan cacat), R-05 butir 2 (format FDS sengaja ikut Gdoc), R-07 butir 1 (PRO Draft memang menunggu PM Area 2/3), R-25 klaim teks "Reviewer PIC belum mengisi" (tidak ditemukan), R-03 sebagian (URS 2.2e menyatakan persyaratan RFP Class 2, sudah benar; paling jauh Tabel 3.1 no. 14 diberi keterangan), R-24 (berkas kerja, sudah diputuskan dibiarkan di LOG-150), komentar tex R-05/R-06 butir 2 (tidak tercetak).
+- Tidak ada berkas dokumen yang diubah (hanya log ini).
+
+---
+
 ### [LOG-151] 2026-12-21 WIB — Perbaikan temuan audit LOG-150 (F1–F6): IDX rujukan native, daftar isi serahan, Matrix Kelengkapan; nomor Rev tidak berubah
 
 - **Perintah PM:** "langsung kerjakan F1-F6 saja".
