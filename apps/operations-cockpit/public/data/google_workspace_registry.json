@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T10:45+07:00",
- "updated_by": "Claude Code (Rakai), LOG-127",
+ "updated_at": "2026-12-20T11:50+07:00",
+ "updated_by": "Claude Code (Rakai), LOG-128",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -1251,7 +1251,37 @@
     "url": "https://drive.google.com/file/d/1g7LZJ2PtbowAGkMwvqfZRf4yBnGxpo4r/view",
     "folder": "03_CAD_DWG/symbol_libraries",
     "group": "Template & Library CAD",
-    "note": "Library hook-up instrumen API RP 551"
+    "note": "Library hook-up instrumen API RP 551, nama lama (DWG-LIB-API551-001); digantikan lib_ic_dme_gen_005_reva_* (LOG-128). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
+   },
+   {
+    "key": "lib_ic_dme_gen_005_reva_dxf",
+    "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_RevA.dxf",
+    "id": "1pyIJnX6c4fJyQCbPo-rlq14x0fjqb8dR",
+    "url": "https://drive.google.com/file/d/1pyIJnX6c4fJyQCbPo-rlq14x0fjqb8dR/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "sha256_16": "8ba77e2c61b00cd7",
+    "group": "Template & Library CAD",
+    "note": "LIB-IC-DME-GEN-005 Rev A, library detail hook-up digambar ulang per API RP 551 (1993, R2007) sec. 2-6 (44 HK551 + 6 PRJ_HK non-API, 7 lembar A3, Eng. Ref A-D + tabel seleksi, lineweight TPL Rev 2) (LOG-128)"
+   },
+   {
+    "key": "lib_ic_dme_gen_005_reva_dwg",
+    "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_RevA.dwg",
+    "id": "11AtfTBMFbkedGnSQq7pNNmF9Qc4wLpSs",
+    "url": "https://drive.google.com/file/d/11AtfTBMFbkedGnSQq7pNNmF9Qc4wLpSs/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "sha256_16": "5de9a269e33298dd",
+    "group": "Template & Library CAD",
+    "note": "LIB-IC-DME-GEN-005 Rev A versi DWG (LOG-128)"
+   },
+   {
+    "key": "lib_ic_dme_gen_005_reva_pdf",
+    "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_RevA.pdf",
+    "id": "1Ub3uxlzwdeqysTCPcZDVLqmnCcJcXfQu",
+    "url": "https://drive.google.com/file/d/1Ub3uxlzwdeqysTCPcZDVLqmnCcJcXfQu/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "sha256_16": "0e080c50f397c686",
+    "group": "Template & Library CAD",
+    "note": "LIB-IC-DME-GEN-005 Rev A plot PDF AutoCAD 7 lembar A3 (LOG-128)"
    },
    {
     "key": "legend_dme_pid_master_legend_rev0",

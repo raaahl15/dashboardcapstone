@@ -293,6 +293,53 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-128] 2026-12-20 WIB — LIB-IC-DME-GEN-005 API RP 551 Rev A diperiksa dan diunggah ke Drive
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("lanjut lib-005, cek terhadap referensi atau standarnya lalu buat promt perbaiknnya", lalu "cek" dua kali). Gambar dibuat Antigravity dari prompt Rakai (Rev A + fix1); skripnya `03_CAD_DWG\_backup\build_LIB-005_RevA_2026-12-20.py`.
+* **Tinjauan berkas lama `APIRP551_Hookup.dxf`** (DWG-LIB-API551-001) terhadap API RP 551 (1993, R2007):
+  * format CAD lama tidak sesuai TPL;
+  * blok teknologi di luar edisi 1993 dan rujukan PIP;
+  * tag DME fiktif.
+  * Catatan: API RP 551 adalah praktik instalasi, bukan standar simbol. Blok Rev A adalah skematik 2D yang diturunkan dari figur standar, tidak di-trace.
+* **Isi Rev A** (7 lembar A3, 50 blok):
+  * 44 blok `HK551_*`:
+    * aliran DP §2.3.1 Fig 3–5;
+    * level §3.3–3.6 Fig 7–18;
+    * tekanan §4.2–4.4 Fig 19–25;
+    * temperatur §5.2–5.3 Fig 26–30;
+    * seal/purge §6.3–6.4 Fig 35–40;
+    * tracing/housing §6.5 Fig 41–47;
+    * komponen `HK551_C_*`: root valve, manifold 2V/3V/5V, seal pot, drip pot, siphon, snubber, pipe stand.
+  * 6 blok proyek non-API `PRJ_HK_*` (thermowell multi-titik, AFR, BOM tag, slope, vent, drain).
+  * Eng. Ref A–D: aturan impulse line, seal/purge/heat, tabel seleksi per layanan, direktori dan konvensi CAD.
+  * Lembar 7: indeks lengkap.
+  * Dari blok lama, 63 dihapus. Pemetaan ada di `_backup\LIB-005_RevA_old_to_new_mapping.csv` (118 baris: 51 API-551, 4 NON-API, 63 REMOVED), termasuk blok manifold LIB-004 lama `ISA_MAN_*` dan `ISA_PWR_AFR`. Indeks blok ada di `LIB-005_RevA_index.csv`.
+  * File lama disimpan lokal di `symbol_libraries\_arsip_API551_preLOG128`.
+* **Pemeriksaan**:
+  * Format CAD: DXF AC1027; DWG AC1032; entitas blok di layer 0 ByBlock; polyline width 0; tanpa duplikat; teks 0,18/0,25 mm; skala insert seragam 0,85.
+  * Pemindaian teks terlarang bersih.
+  * Temuan putaran 1, diperbaiki lewat fix1:
+    * `HK551_F18_LSW_GG` berkode 3.5; Fig 18 ada di §3.6.2 Level Switches, sehingga kode dan judul grup kini 3.6 / 3.4–3.6;
+    * di lembar 5 teks sel 2,1 mm naik ke 2,5 mm dan faktor lebar judul 0,80 dijadikan 0,85.
+  * Baris revisi A `RH RH RH OK OK` sesuai instruksi PM: kolom dosen diisi OK untuk library.
+* **Unggah Drive** (`03_CAD_DWG/symbol_libraries`):
+
+  | Berkas | ID Drive | SHA-256 (16 karakter) |
+  |---|---|---|
+  | .dxf | `1pyIJnX6c4fJyQCbPo-rlq14x0fjqb8dR` | 8ba77e2c61b00cd7 |
+  | .dwg | `11AtfTBMFbkedGnSQq7pNNmF9Qc4wLpSs` | 5de9a269e33298dd |
+  | .pdf | `1Ub3uxlzwdeqysTCPcZDVLqmnCcJcXfQu` | 0e080c50f397c686 |
+
+  `APIRP551_Hookup.dxf` lama (`1g7LZJ2PtbowAGkMwvqfZRf4yBnGxpo4r`) tidak bisa dipindah konektor; PM memindahkannya manual ke 99_ARSIP dengan akhiran `_preLOG128`.
+* **Berkas repo**:
+  * `google_workspace_registry.json`: catatan `lib_api551` diperbarui, ditambah 3 entri `lib_ic_dme_gen_005_reva_*`.
+  * `SYMBOL_LIBRARIES.md`: external_files +3, paragraf §1 diperbarui, revisi 1.3.
+  * Matrix Kelengkapan tab Template Bersama A-D baris 13 diperbarui.
+* **Terbuka**:
+  * LIB-006 (ISA-101 HMI) dan LIB-007 (ISA/IEC 62443) belum direvisi.
+  * Baris revisi LIB-004 Rev A masih berkolom dosen kosong; tidak seragam dengan LIB-005, keputusan PM.
+
+---
+
 ### [LOG-127] 2026-12-20 WIB — LIB-IC-DME-GEN-004 ISA-5.4 Rev A diperiksa dan diunggah ke Drive
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("lanjut lib-004 cek terhadap referensi atau standarnya lalu buat promt perbaikan antigravitynya", lalu "cek"). Gambar dibuat Antigravity dari prompt Rakai; skripnya `03_CAD_DWG\_backup\build_LIB-004_RevA_2026-12-20.py`.
 * **Tinjauan berkas lama `ISA54_LoopDiagrams.dxf`** (DWG-LIB-ISA54-001 Rev B, 5 lembar, 108 blok) terhadap ISA-5.4-1991 §5–8:
