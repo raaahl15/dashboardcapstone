@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "updated_at": "2026-12-20T09:00+07:00",
- "updated_by": "Claude Code (Rakai), LOG-123",
+ "updated_by": "Claude Code (Rakai), LOG-124",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -1068,7 +1068,37 @@
     "url": "https://drive.google.com/file/d/1YwszWJxaderlqKRa9XOfmvJmtXLk6gnQ/view",
     "folder": "03_CAD_DWG/symbol_libraries",
     "group": "Template & Library CAD",
-    "note": "Library simbol peralatan ISO 10628 (PFD/P&ID)"
+    "note": "Library simbol peralatan ISO 10628 (PFD/P&ID), nama lama; digantikan lib_ic_dme_gen_001_revc_* (LOG-124). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
+   },
+   {
+    "key": "lib_ic_dme_gen_001_revc_dxf",
+    "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevC.dxf",
+    "id": "1GXAVtcWUqpgQN4TKLny3QKHmj7tiDtVE",
+    "url": "https://drive.google.com/file/d/1GXAVtcWUqpgQN4TKLny3QKHmj7tiDtVE/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "sha256_16": "b85789623e25a573",
+    "group": "Template & Library CAD",
+    "note": "LIB-IC-DME-GEN-001 Rev C, library simbol peralatan ISO 10628-2 (296 blok, 13 lembar A3, lineweight TPL Rev 2) (LOG-124)"
+   },
+   {
+    "key": "lib_ic_dme_gen_001_revc_dwg",
+    "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevC.dwg",
+    "id": "1UoOt48gnZv_Po0rD1-kyYnWL24P9kOsx",
+    "url": "https://drive.google.com/file/d/1UoOt48gnZv_Po0rD1-kyYnWL24P9kOsx/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "sha256_16": "a12a61f55feb43a4",
+    "group": "Template & Library CAD",
+    "note": "LIB-IC-DME-GEN-001 Rev C versi DWG (LOG-124)"
+   },
+   {
+    "key": "lib_ic_dme_gen_001_revc_pdf",
+    "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevC.pdf",
+    "id": "1BAK5fEMUWlY-f9WYrzoDrbYpKhXBmcXO",
+    "url": "https://drive.google.com/file/d/1BAK5fEMUWlY-f9WYrzoDrbYpKhXBmcXO/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "sha256_16": "1fddfe07e40b07d6",
+    "group": "Template & Library CAD",
+    "note": "LIB-IC-DME-GEN-001 Rev C plot PDF AutoCAD 13 lembar A3 (LOG-124). Rev A (.dxf/.dwg/.pdf) di folder yang sama diunggah PM, tidak bisa dipindah konektor: PM pindahkan manual ke 99_ARSIP dengan akhiran _preLOG124"
    },
    {
     "key": "lib_iso10628_dwg",

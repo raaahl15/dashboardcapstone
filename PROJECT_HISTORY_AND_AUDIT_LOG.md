@@ -293,6 +293,49 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-124] 2026-12-20 WIB — LIB-IC-DME-GEN-001 ISO 10628 Rev C diperiksa dan diunggah ke Drive
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek, udah selesai kai"). Rev B dan Rev C dikerjakan Antigravity dari prompt Rakai (skrip `03_CAD_DWG\_backup\fix_LIB-001_RevC_2026-12-20.py`).
+* **Rev B (temuan LOG-122)**:
+  * X8001 digambar ulang; 7 garis nyasar dihapus; urutan lembar 2 diperbaiki.
+  * Gaya TTF dibersihkan; teks standar 3,5/2,5/1,8 mm dengan width 0,85.
+  * Isi blok di layer 0 ByBlock; garis putus memakai DASHDOT eksplisit.
+* **Rev C (lineweight TPL Rev 2)**:
+  * Teks 0,18/0,25 mm, logo 0,00 mm, lineweight layer mengikuti TPL Rev 2, `$LWDISPLAY` 1.
+  * 2D POLYLINE ber-width diganti LWPOLYLINE width 0; geometri ganda dihapus.
+  * Catatan "AUTOCAD 2013+".
+  * Deskripsi baris Rev C dibuat dua baris.
+* **Pemeriksaan Rakai (ezdxf + render PDF)**:
+  * 296 blok, semua di-insert, deskripsi 0 selisih dengan teks ISO 10628-2.
+  * 0 polyline ber-width, 0 duplikat.
+  * Lineweight teks hanya 0,18/0,25 mm (atau BYBLOCK di dalam blok); layer sesuai standar.
+  * Jumlah entitas turun di sekitar 80 blok. Uji cakupan geometri (toleransi 0,15 mm) menunjukkan 671 entitas lama tetap tertutup geometri Rev C, jadi yang hilang hanya tumpang tindih.
+  * Cek visual 13 lembar:
+    * pola titik X8014/X8041/2604 tetap tampil;
+    * tebal garis X8000 = X8001;
+    * kop dan logo setipis TPL Rev 2;
+    * baris revisi C/B/A sesuai arahan PM: BY/CHK/APP = RH, kolom dosen kosong di Rev B dan "OK" di Rev C.
+* **Drive (`03_CAD_DWG/symbol_libraries`)**:
+
+  | Berkas | Drive id | sha256 (16 awal) |
+  |---|---|---|
+  | dxf | `1GXAVtcWUqpgQN4TKLny3QKHmj7tiDtVE` | b85789623e25a573 |
+  | dwg | `1UoOt48gnZv_Po0rD1-kyYnWL24P9kOsx` | a12a61f55feb43a4 |
+  | pdf | `1BAK5fEMUWlY-f9WYrzoDrbYpKhXBmcXO` | 1fddfe07e40b07d6 |
+
+  Rev A (.dxf/.dwg/.pdf) di folder itu diunggah PM, jadi konektor tidak bisa memindahkannya; PM yang memindahkannya ke 99_ARSIP dengan akhiran `_preLOG124`.
+* **Lokal**: arsip Rev A/B ada di `symbol_libraries\_arsip_RevA_preLOG124\` dan `_arsip_RevB_preLOG124\`. Salinan Rev A ganda di folder utama dihapus karena isinya identik dengan salinan arsip (hash sama).
+* **Matrix**: Template Bersama B no. 7 (bukti Rev C + daftar yang masih kurang). Persentase tetap.
+* **Repo**:
+  * `SYMBOL_LIBRARIES.md`: external_files + 3 berkas Rev C, paragraf §1, rev 0.9.
+  * Registry: 3 entri `lib_ic_dme_gen_001_revc_*`; catatan `lib_iso10628` menyebut penggantinya.
+* **Terbuka**:
+  * Ganti nama/revisi LIB-002..007.
+  * PFD/P&ID Rev E dan legenda masih memakai lineweight lama (menunggu keputusan PM).
+  * PRO Rev E masih menyebut TPL Rev 1.
+  * PM memindahkan library lama dan LIB-001 Rev A di Drive ke 99_ARSIP.
+
+---
+
 ### [LOG-123] 2026-12-20 WIB — Template TPL-IC-DME-GEN-001 Rev 2: lineweight teks dan logo dibetulkan agar plot AutoCAD tidak bold, rujukan library LIB
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("PDF PID/PFD fontnya tidak setebal itu dan tidak ada garis yang tebal banget, sedangkan di TPL tulisan kop tebal, logo UGM juga", lalu "kerjakan TPL aja, hanya TPL").
 * **Penyebab**: PDF PFD/P&ID Rev E dirender Python (ezdxf + matplotlib, `lineweight_scaling=0.6`) yang mengabaikan lineweight teks. PDF TPL dan LIB diplot AutoCAD, yang mencetak goresan huruf SHX `txt.shx` setebal lineweight entitas. Teks TPL membawa lineweight 0,35–0,90 mm (warisan skrip build PFD, naik mengikuti tinggi huruf). Logo UGM (2.344 hatch solid) dicetak dengan tepi 0,25 mm (default). DXF PFD/P&ID punya pola yang sama: teks 0,25–0,50 mm, isi 0,30–0,40 mm. Kalau diplot di AutoCAD, hasilnya akan sama tebalnya.
