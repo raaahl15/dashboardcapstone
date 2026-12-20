@@ -293,6 +293,23 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-150] 2026-12-21 WIB — Audit ulang menyeluruh semua dokumen dan berkas Area 1 (kecuali Laporan) sebelum pembekuan; temuan dilaporkan ke PM, belum ada revisi
+
+- **Perintah PM:** audit, cek dan cek ulang semua dokumen dan berkas kecuali Laporan; laporkan revisi lebih dulu; beri persentase pengerjaan per dokumen; tentukan apakah siap dibekukan.
+- **Yang dicek:** struktur folder Drive serahan (01–05), isi 02_LAMPIRAN_PDF (A1–A7) dan 03_NATIVE (9 berkas), halaman PDF vs Matrix, pindai rujukan revisi lama di semua PDF serahan, teks DXF (PFD/P&ID/BFD Rev 1, LEG Rev 3, TPL Rev 3, LIB-001..007 Rev 1), tab Info xlsx IDX/EST, `validate_tags.py --dxf` P&ID Rev 1 (0 error, 0 peringatan), pytest (52 lolos), `npm run calc` (tidak ada FAIL, keluaran tidak berubah), status companion, Matrix Kelengkapan dan Gdoc daftar isi serahan.
+- **Hasil bersih:** data proses, 59 tag, 29 I/O, batas alarm, hasil sizing dan ekonomi konsisten di semua dokumen; sisa rujukan revisi lama hanya di tabel riwayat revisi; TBD yang tersisa semua lingkup PSTF 2.
+- **Temuan yang perlu revisi (menunggu persetujuan PM):**
+  - F1: IDX Rev 2 (PDF/tex), tabel info masih menyebut berkas native `..._Rev1.xlsx`; seharusnya Rev2 (perbaiki string generator, rebuild PDF, unggah ulang).
+  - F2: Gdoc `00_DAFTAR_ISI_SERAHAN_PSTF1` masih isi lama (URS Rev 0, FDS 0.5.4, PFD/P&ID Rev E, IDX Rev D 57 tag, EST/DBS Rev 0, BFD draf png); padahal Matrix baris 25 berstatus Lengkap.
+  - F3/F4: Matrix "Daftar Dokumen" baris 3, 23, 33 dan "Template Bersama" baris 11 masih memakai simbol §.
+  - F5: Matrix baris 8 (DBS) tertulis 7 hlm, PDF DBS Rev 2 sekarang 8 hlm.
+  - F6: tanggal/LOG di header Matrix masih LOG-148.
+  - Catatan: zip `Sumber_LaTeX_PSTF1_LOG-120.zip` di 04_PENDUKUNG usang (dibuat ulang setelah Laporan); 05_PRESENTASI kosong; butir administrasi 16–20 Matrix (slide, logbook bertanda tangan, pengesahan e-meterai, akses folder penilai, Google Form) masih tugas PM; simbol § masih ada di berkas kerja repo (kalkulator, yaml, md companion, kode cockpit), bukan dokumen serahan, dibiarkan.
+- **Penilaian:** dokumen teknis terkendali (URS, FDS, PFD, P&ID, BFD, EST, DBS, LEG, TPL, LIB) 100 % dan siap dibekukan; IDX 98 % (siap setelah F1); PRO Rev F 90 % (bisa dibekukan untuk Area 1); daftar isi serahan 30 %; Matrix 90 %; Laporan, zip LaTeX dan presentasi belum siap.
+- Tidak ada berkas dokumen yang diubah pada sesi ini (hanya log ini).
+
+---
+
 ### [LOG-149] 2026-12-21 WIB — Revisi minor editorial: simbol § di dokumen serahan diganti "Bagian", nomor Rev tidak berubah
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("ada revisi minor di beberapa dokumen berkas terdapat simbol §, perbaiki tanpa mengubah status rev nya").
 * **Rev**: tidak ada kenaikan Rev dan tidak ada baris riwayat revisi baru, karena perubahannya hanya penulisan rujukan. "§1.1" menjadi "Bagian 1.1"; daftar "§1, §1.1, §4" menjadi "Bagian 1, 1.1, 4". Angka dan isi teknis tidak berubah.
