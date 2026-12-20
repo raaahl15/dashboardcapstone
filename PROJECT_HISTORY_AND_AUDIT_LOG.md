@@ -293,6 +293,39 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-147] 2026-12-21 WIB — Audit lintas dokumen Area 1 sebelum Laporan diperbarui: 30 butir revisi didaftar, belum ada dokumen yang diubah
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("sebelum mengerjakan laporan, lakukan cek, recheck dan audit ke semua dokumen ... jangan lakukan revisi dulu, tapi list apa aja yang direvisi (semua dokumen kecuali laporan)").
+* **Cek ulang** (cara):
+  * Teks semua DXF diekstrak dengan ezdxf: BFD Rev 0, PFD Rev 0, P&ID Rev 0, LEG Rev 2, TPL Rev 2, LIB-001..007 Rev 0.
+  * Hasil ekstraksi dibandingkan dengan sumber dan dokumen lain:
+    * HMB `hmb_streams.json`, `tag_map.csv` dan ringkasan RFP.
+    * URS Rev 1 tex, FDS Rev 0 mirror, IDX Rev 1 CSV/tex, EST Rev 1 (`bab4_ekonomi.py`) dan DBS Rev 1 tex.
+    * Semua CALC_*.csv rev 2.0 dan input yaml.
+    * Alarm DB, C&E, PRO-IC-DME-GEN-001 dan Matrix Daftar Dokumen.
+  * `validate_tags.py` dijalankan ulang terhadap P&ID Rev 0 DXF dengan keluaran ke scratchpad, jadi berkas repo tidak berubah: 0 ERROR, 0 WARNING.
+  * Yang sudah konsisten: HMB di semua dokumen, 59 tag, I/O 29 titik, nomor dan ukuran jalur, batas alarm dan toleransi, hasil sizing awal, T-101 dan FC/FO.
+* **Rev**: tidak ada dokumen yang direvisi. Daftar revisi ada di `06_COLLABORATIVE_WORKSPACE/AUDIT_LINTAS_DOKUMEN_LOG147.md` (30 butir, prioritas A/B/C, urutan pengerjaan). Butir utama:
+  * Rujukan masih ke "P&ID Rev E" atau "PFD Rev E":
+    * FDS Rev 0: juga IDX Rev D, DBS Rev 0, CALC_ISO5167 rev 1.4, dan §1.1 belum memuat hasil sizing LOG-144.
+    * PFD Rev 0, BFD Rev 0 dan LEG Rev 2 (LEG juga belum memuat TAL-104/LAH-105, dan DME tertulis >99.9 %).
+    * URS Rev 1: juga FDS 0.5.4, IDX Rev D, DBS/EST Rev 0; TBD-02 belum ditutup.
+    * TPL Rev 2: juga LEG Rev 1.
+  * P&ID Rev 0 catatan I masih "SIZING TBD".
+  * IDX Rev 1 merujuk EST Rev 0, dan baris TV-109 masih menyebut "EST CV_L".
+  * PSV-101.yaml masih memakai set 16,0 barg "data contoh" dan tekanan balik atmosfer. Ini tidak sesuai dengan IDX (TBD), DBS (flare 2 bar(a)) dan syarat alarm H PT-103 (set ≥ ~16,1 barg).
+  * Alarm DB masih Rev 0.6 Draft tanpa PAH-106 dan PT-103 H.
+  * Baris T-101 di `tag_map` masih "desain 17 barg"; P-101A/B masih USULAN.
+  * PRO Rev E belum memuat kode status IFR/IFA/IFC/IFU.
+  * Companion md (C&E, tag_validation_report, Index, hmb, DME, RFP ringkasan) masih memakai rujukan lama.
+  * LIB-001..007 Rev 0 dan DBS Rev 1 tidak perlu revisi; DBS hanya ikut berubah bila PSV-101 dihitung ulang.
+* **Berkas**: `06_COLLABORATIVE_WORKSPACE/AUDIT_LINTAS_DOKUMEN_LOG147.md` (baru). Skrip ekstraksi DXF dan hasilnya ada di scratchpad sesi (`audit/dump_dxf.py`, `audit/dxf/*.txt`), tidak di repo.
+* **Terbuka**:
+  * PM memutuskan butir mana yang dikerjakan dan urutannya. Usulan urutan: data dasar → gambar → dokumen terkendali → companion → Laporan.
+  * Hitung ulang PSV-101 (butir 19) perlu persetujuan PM/dosen karena mengubah asumsi.
+  * Laporan belum diubah.
+
+---
+
 ### [LOG-146] 2026-12-21 WIB — I&C Design Basis difinalkan (disetujui dosen): DBS-IC-DME-REA-001 naik Rev 1 (IFU), diselaraskan dengan RFP, HMB DWSIM, PFD/P&ID Rev 0, FDS Rev 0, URS Rev 1, IDX Rev 1, EST Rev 1, Alarm DB Rev 0.6 dan sizing LOG-144
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("lanjut check dan recheck DBS, lakukan finalisasi dan fiksasi (sudah disetujui dosen), sesuaikan dengan dokumen dokumen yang sesuai seperti RFP, DWISIM, PFD, P&ID, FDS, URS, dan lain lain, jangan memperbarui laporan dulu"). DBS dinyatakan sudah disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.
 * **Cek ulang** DBS Rev 0 (LOG-115):

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:03:10.836Z",
+ "generated_at": "2026-12-20T17:12:14.080Z",
  "hmb": {
   "extracted_at": "2026-11-03T13:09:55+07:00",
   "solver_status": "AllObjectsCalculated",
@@ -28,7 +28,7 @@
   "status_distribution": {
    "Diajukan": 1,
    "WIP": 11,
-   "Draft": 8,
+   "Draft": 9,
    "Review Internal": 3,
    "ACC Pembimbing": 10
   }
@@ -68,6 +68,7 @@
   "05_SAFETY_AND_CONTROL/Cause_and_Effect_Matrix_ESD.md": "6ea5d4a4ea2f622b73c998a1ae56b82bd81e1778fec829ee6ed0f4d599220f2e",
   "05_SAFETY_AND_CONTROL/FDS_Control_Narrative_ISA506.md": "c28fc65e70d0fe747d6a19fdf104344cd098d423efec82f8ad024706e7d67c43",
   "05_SAFETY_AND_CONTROL/Master_Alarm_Database_ISA182.md": "c825f4abaea2919be5ddf4b10075f3c6a3705a87e8bf0f8c251dd8dc4dcfd9a1",
+  "06_COLLABORATIVE_WORKSPACE/AUDIT_LINTAS_DOKUMEN_LOG147.md": "4037f3dbf952e164277dd83b16989e13a6d44b2254f49a27efa915b0e84ad15c",
   "06_COLLABORATIVE_WORKSPACE/LOGBOOK_W13_Bimbingan7.md": "125710ff6bea8f6d13be8579eb787c46afc2c5b070d5b9fe61e19f832ac62c3e",
   "06_COLLABORATIVE_WORKSPACE/LOGBOOK_W14_Bimbingan8.md": "149d9dafb904d675c8a21a5cbe9e89d6b3b785e4343a700e72855a334495a286",
   "06_COLLABORATIVE_WORKSPACE/RENCANA_REKONSTRUKSI_W1-W18.md": "1f6f55417e375d95448f8da678f2a795cdc9a6a55c0b6443a557a58199b1d209",
