@@ -70,7 +70,7 @@ Tabel di atas hanya ringkasan; angka acuan selalu `hmb_streams.json` terbaru (ce
 
 ## 3. Temuan dari Ekstraksi Pertama
 1. **Konversi metanol R-101 ≈ 80 %** (fraksi mol 0,966 → 0,193), produk DME di Area 2 (S-08) 5.891,5 kg/h murni. IH perlu mencocokkan dengan target kapasitas TOR dan konversi kesetimbangan literatur.
-2. **S-107 di model: 89,0 °C, 10,4 bar, fraksi uap 0,07.** Logbook/MoM cockpit menyebut efluen "terkunci pada 45 °C dan 10 bar" dengan komposisi MeOH 0,18 / DME 0,41 / H₂O 0,41. Komposisi hampir sama, **suhu berbeda 44 °C**. Perlu disepakati dengan Area 2 mana yang berlaku, lalu model atau dokumen diperbarui.
+2. **S-107 di model: 89,0 °C, 10,4 bar, fraksi uap 0,07.** Logbook/MoM cockpit menyebut efluen "terkunci pada 45 °C dan 10 bar" dengan komposisi MeOH 0,18 / DME 0,41 / H₂O 0,41. Komposisi hampir sama, **suhu berbeda 44 °C**. Perlu disepakati dengan Area 2 mana yang berlaku, lalu model atau dokumen diperbarui. **Selesai (LOG-136, 20 Des 2026):** Area 2 mengonfirmasi nilai HMB (89 °C, 10,4 bar(a), 10.553,2 kg/jam, fraksi uap 0,07); angka 45 °C di logbook/MoM cockpit tidak berlaku.
 3. **S-106 (outlet cair reaktor) laju alirnya nol**, konsisten dengan reaktor fase gas. Tag tetap dipertahankan (keputusan tag_map FINAL).
 4. **Duty R-101 negatif** artinya panas dilepas reaktor (eksotermik); sistem pendingin reaktor perlu dirancang untuk ±733 kW.
 5. Model terakhir dihitung dan disimpan **2021-05-25 (+05:30)**: model referensi klien dari RFP (terverifikasi LOG-024).

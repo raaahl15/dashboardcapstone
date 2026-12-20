@@ -293,6 +293,17 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-136] 2026-12-20 WIB — Tinjauan kesepakatan antarmuka Area 1 dengan Area 2/3: S-107 dikonfirmasi Area 2, S-114 tetap pompa booster PSTF 2
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("tinjau kesepakatan antarmuka dengan area lain apa saja dan berapa nilainya serta statusnya").
+* **Hasil tinjauan** (sumber: FDS-IC-DME-REA-001 §4–5, HMB DWSIM, LOG):
+  * **S-107 Area 1 → Area 2** (3"-EFF-10-1007-A1A-PP): 89,0 °C, 10,4 bar(a), 10.553,2 kg/jam, fraksi uap 0,07, fraksi mol MeOH 0,193 / DME 0,409 / H₂O 0,398. Kendali di batas: TIC-109/TV-109 SP 89 ± 2 °C, PIC-103/PV-103 (R-101 14,7 bar(a)). **Keputusan PM 20-12-2026: disetujui, sudah dikonfirmasi Area 2.** Angka lama "45 °C dan 10 bar" di logbook/MoM cockpit tidak berlaku.
+  * **S-114 Area 3 → Area 1** (1-1/2"-ME-10-1014-A1A-NI): 2.234,73 kg/jam, 69,30 kmol/jam, 25,3 °C, 1.550 kPa (15,5 bar(a)), dikonfirmasi Area 3 13-12-2026. Kurang sekitar 1,4 bar dari kebutuhan T-101 (≈16,9 bar(a)). **Keputusan PM 20-12-2026: tetap pompa booster daur ulang S-114 di sisi Area 1, dirancang di PSTF 2** (sizing, tag, revisi P&ID).
+  * Koordinasi start-up/shutdown (FDS §5), utilitas (minyak panas 300/200 °C, BFW 105 °C/kukus 21 bar(a), CW 30/40 °C, N₂, flare) dan kesepakatan administrasi (DS1/DS2, pola nomor, JB/loop, pemakaian TPL/LEG/LIB, kode MW/HOS/HOR, alokasi α CAPEX) masih usulan/menunggu Area 2/3.
+* **Berkas diubah**: `01_PROCESS_SIMULATION_DWSIM/exported_data/hmb_streams.md` temuan no. 2 ditandai selesai (LOG-136). Butir terbuka LOG lama "sepakati S-107 dengan Area 2" dianggap tutup oleh entri ini.
+* **Terbuka**: koreksi angka 45 °C di logbook/MoM cockpit (Firestore, lewat UI); header flare dan α CAPEX dengan Area 2/3; paket administrasi (PRO, TPL, LEG, LIB) dikirim PM ke PM Area 2/3; desain pompa booster S-114 di PSTF 2.
+
+---
+
 ### [LOG-135] 2026-12-20 WIB — Legenda LEG-IC-DME-GEN-001 Rev 2 (IFU): 5 lembar A3 dari 7 LIB Rev 0, selaras RFP, DWSIM dan Instrument Index
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("perbaiki legend sesuai dengan 7 symbol library yang sudah dibuat, RFP, dan DWSIM; legend ini dipakai untuk seluruh area"). Pilihan PM: digambar Rakai langsung (ezdxf), **Rev 2 langsung IFU**, multi-lembar A3 (±5 lembar).
 * **Temuan pada Rev 1** (alasan gambar ulang):
