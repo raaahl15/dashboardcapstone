@@ -20,6 +20,15 @@ external_files:
   - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/ISA51_Instruments.dxf"
     sha256_prefix: "c22f73ed1008f512"
     size_kb: 3860
+  - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA.dxf"
+    sha256_prefix: "d3a61a66c9ed9af3"
+    size_kb: 3489
+  - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA.dwg"
+    sha256_prefix: "03b2b0dabd549aa0"
+    size_kb: 490
+  - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA.pdf"
+    sha256_prefix: "dac0c21e5f5e9e9c"
+    size_kb: 2342
   - path: "DRIVE_ROOT/03_CAD_DWG/symbol_libraries/ISA52_LogicGates.dxf"
     sha256_prefix: "ca68453a4a9e493b"
     size_kb: 3669
@@ -83,7 +92,7 @@ tags: ["AutoCAD", "Symbol Library", "Block"]
 | `DME_PID_Master_Legend_Rev1.dxf` (+ `_preview.png`) | ISA-5.1 / ISO 10628 | Legenda P&ID **Rev 1 (IFR, 05-11-26)**: bahasa Inggris + kunci penomoran jalur 6 segmen (lihat §1a). Digantikan berkas bernomor baru di bawah (isi sama) |
 | `LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf` (+ `.pdf`, `_preview.png`) | ISA-5.1 / ISO 10628 | Legenda Rev 1 yang sama dengan nomor gambar baru **LEG-IC-DME-GEN-001** (dulu DME-LEG-001; aturan PRO-IC-DME-GEN-001, LOG-118). Hanya teks DRAWING NO. di title block yang berubah. Contoh off-page "DME-PID-201" di lembar legenda masih pola lama, disesuaikan setelah kode seksi Area 2 disepakati |
 
-Nomor library mengikuti PRO-IC-DME-GEN-001 Rev E (kode jenis LIB, LOG-122). Pola nama berkas: `LIB-IC-DME-GEN-00n_Standar_Isi_RevR` (contoh `LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA`). LIB-001 sudah dibuat PM dengan nama baru. Revisi berlaku adalah **Rev C** (`LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevC` .dxf/.dwg/.pdf, 13 lembar A3, 296 blok, 20-12-2026, diunggah lewat konektor LOG-124). Rev B memperbaiki temuan tinjauan ISO 10628 LOG-122. Rev C menyamakan lineweight dengan TPL Rev 2: teks maks 0,25 mm, polyline width 0, dan duplikat geometri dihapus. Rev A/B lokal ada di `_arsip_RevA_preLOG124` / `_arsip_RevB_preLOG124`. Rev A di Drive diunggah PM, jadi PM yang memindahkannya ke 99_ARSIP. LIB-002 sampai 007 diganti namanya saat revisi berikut tiap library.
+Nomor library mengikuti PRO-IC-DME-GEN-001 Rev E (kode jenis LIB, LOG-122). Pola nama berkas: `LIB-IC-DME-GEN-00n_Standar_Isi_RevR` (contoh `LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA`). LIB-001 sudah dibuat PM dengan nama baru. Revisi berlaku adalah **Rev C** (`LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_RevC` .dxf/.dwg/.pdf, 13 lembar A3, 296 blok, 20-12-2026, diunggah lewat konektor LOG-124). Rev B memperbaiki temuan tinjauan ISO 10628 LOG-122. Rev C menyamakan lineweight dengan TPL Rev 2: teks maks 0,25 mm, polyline width 0, dan duplikat geometri dihapus. Rev A/B lokal ada di `_arsip_RevA_preLOG124` / `_arsip_RevB_preLOG124`. Rev A di Drive diunggah PM, jadi PM yang memindahkannya ke 99_ARSIP. LIB-002 berlaku **Rev A** (`LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_RevA` .dxf/.dwg/.pdf, 13 lembar A3, 20-12-2026, diunggah LOG-125). Isinya digambar ulang per ANSI/ISA-5.1-2024 Tabel 2–19: 287 blok `ISA_T<tabel>_<no>_*` dan 19 blok proyek non-ISA `PRJ_*` (lembar 11). Lineweight mengikuti TPL Rev 2. REFERENCE DWG merujuk LIB-001 karena pipa proses, peralatan, check valve dan needle valve diambil dari LIB-001 (catatan no. 7). Pemetaan blok lama ke baru untuk migrasi P&ID ada di `CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\LIB-002_RevA_old_to_new_mapping.csv` (indeks lengkap di `LIB-002_RevA_index.csv`). `ISA51_Instruments.dxf` lama tidak bisa dipindah konektor, jadi PM yang memindahkannya ke 99_ARSIP. LIB-003 sampai 007 diganti namanya saat revisi berikut tiap library.
 
 ### 1b. PDF Standar Rujukan (dokumen eksternal)
 
@@ -149,3 +158,4 @@ Format **6 segmen** `SIZE-FLUID-AREA-SEQ-CLASS-INSUL`, contoh `6"-EFF-10-1005-S3
 | 0.7 | 2026-12-20 | Claude Code (Rakai) | 10 PDF standar rujukan (ISO 10628-1/-2, ISA-5.1 2009/2024, ISA-5.2, ISA-5.4, ISA-101, API RP 551, 2 panduan ISAGCA 62443) diganti nama ke pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D); tabel §1b (LOG-121). |
 | 0.8 | 2026-12-20 | Claude Code (Rakai) | Tujuh library DXF diberi nomor LIB-IC-DME-GEN-001 sampai 007 (PRO-IC-DME-GEN-001 Rev E, kode jenis LIB); §1 tabel + paragraf pola nama (LOG-122). |
 | 0.9 | 2026-12-20 | Claude Code (Rakai) | LIB-IC-DME-GEN-001 Rev C (dibuat Antigravity, diperiksa Rakai: 296 blok, deskripsi cocok ISO 10628-2, lineweight teks 0,18/0,25 mm, logo 0, polyline width 0, tanpa duplikat) diunggah .dxf/.dwg/.pdf ke `symbol_libraries`; external_files ditambah tiga berkas itu (LOG-124). |
+| 1.0 | 2026-12-20 | Claude Code (Rakai) | LIB-IC-DME-GEN-002 Rev A (digambar ulang Antigravity per ANSI/ISA-5.1-2024 Tabel 2-19, diperiksa Rakai: 287 ISA + 19 PRJ, geometri sama dengan draf 1 setelah perbaikan tata letak, lineweight teks 0,18/0,25 mm, polyline width 0, tanpa duplikat, tanpa blok tak terpakai) diunggah .dxf/.dwg/.pdf ke `symbol_libraries`; external_files dan paragraf §1 diperbarui (LOG-125). |

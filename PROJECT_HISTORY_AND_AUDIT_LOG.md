@@ -293,6 +293,65 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-125] 2026-12-20 WIB — LIB-IC-DME-GEN-002 ISA-5.1 Rev A diperiksa dan diunggah ke Drive
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek kesesuaian LIB-002 dengan sumber dokumen pdfnya", lalu "cek" setelah perbaikan). Gambar dibuat Antigravity dari dua prompt Rakai: gambar ulang Rev A dan perbaikan fix1. Skripnya `03_CAD_DWG\_backup\build_LIB-002_RevA_2026-12-20.py`.
+* **Isi Rev A**:
+  * `ISA51_Instruments.dxf` (DWG-LIB-ISA51-001) diganti nomor menjadi LIB-IC-DME-GEN-002 dan digambar ulang per ANSI/ISA-5.1-2024 Tabel 2–19.
+  * 287 blok `ISA_T<tabel>_<no>_*` dan 19 blok proyek non-ISA `PRJ_*` (lembar 11).
+  * 13 lembar A3, ditambah Eng. Ref A–D dan Tabel 5 (lembar 12) serta indeks lengkap (lembar 13).
+  * Gelembung 11 mm. Heksagon = HLCS, bukan PLC.
+  * Item Tabel 18 yang tidak dipilih didokumentasikan.
+* **Pemeriksaan draf 1 terhadap PDF ISA-5.1-2024/2009**: simbol dan kode cocok. Temuan kecil:
+  * judul grup terbungkus dua baris;
+  * urutan grup lembar 3 terbalik;
+  * "NON-ISA" tertulis dobel;
+  * ada blok bawaan tak terpakai;
+  * ada lembar setengah kosong.
+
+  Atas pertanyaan PM, rujukan ke LIB-001 dipertahankan: pipa proses, peralatan, check valve dan needle valve memakai LIB-001.
+* **Perbaikan fix1**:
+  * Judul grup satu baris 3,5 mm dengan format `GROUP nn - NAMA (Tn, skala)`; catatan 3 menjelaskan singkatannya.
+  * Urutan grup kiri atas → kanan atas → kiri bawah → kanan bawah.
+  * Awalan "NON-ISA:" dihapus dari deskripsi.
+  * Blok `_ARCHTICK`, `_CLOSEDFILLED` dan `_CLOSEDBLANK` di-purge.
+  * 14 lembar dipadatkan menjadi 13.
+  * REFERENCE DWG berisi 5 baris (TPL-001, ISA-5.1-2024, ISA-5.1-2009, LIB-001 Rev C, nomor lama). Catatan 7 menambahkan "PROCESS PIPING, EQUIPMENT, CHECK & NEEDLE VALVES: USE LIB-IC-DME-GEN-001" di semua lembar dan Eng. Ref A.
+  * Draf 1 disimpan di `symbol_libraries\_arsip_RevA_draft1\`. Arsip nama lama di `_arsip_ISA51_preLOG125\`.
+* **Pemeriksaan Rakai (ezdxf + render PDF 13 lembar)**:
+  * AC1027, `$LWDISPLAY` 1, 307 blok (287 ISA + 19 PRJ + UGM_LOGO), semua di-insert.
+  * Hash geometri per blok identik dengan draf 1 (0 berubah).
+  * Isi blok di layer 0 ByBlock; 0 polyline ber-width, 0 duplikat.
+  * Lineweight teks lembar hanya 0,18/0,25 mm.
+  * 30 judul grup, semuanya TEXT satu baris; tidak ada sisa baris terbungkus.
+  * "n OF 13" benar di semua lembar.
+  * CSV indeks (306 blok) dan mapping (186 blok lama) sudah memakai nomor lembar baru.
+  * Baris revisi A: RH/RH/RH, kolom dosen kosong.
+* **Catatan kecil (tidak menghalangi)**:
+  * Di Eng. Ref A §3, catatan pipa proses tertulis "- 7. PROCESS PIPING ..." dengan sisa angka 7.
+  * DWG disimpan AutoCAD dalam format AC1032 (2018), sama seperti LIB-001 Rev C. Eng. Ref B menulis "AC1027 (AUTOCAD 2013+ DXF/DWG)", yang benar hanya untuk DXF.
+  * Folder `symbol_libraries\ErrorReports\` (log crash AutoCAD 3 Nov) tidak diunggah.
+* **Drive (`03_CAD_DWG/symbol_libraries`)**:
+
+  | Berkas | Drive id | sha256 (16 awal) |
+  |---|---|---|
+  | dxf | `1DPt8vcGIO9UodkfyKJzl4lsABOtIH9y4` | d3a61a66c9ed9af3 |
+  | dwg | `1SotuFsvIbOmuUNpwyXM6-URGPoMQPHRa` | 03b2b0dabd549aa0 |
+  | pdf | `1PTQ8gBZR90rPHF56yPWCvigPnpU3fQSB` | dac0c21e5f5e9e9c |
+
+  `ISA51_Instruments.dxf` lama (`1hSTaN6…`) tidak bisa dipindah konektor; PM yang memindahkannya ke 99_ARSIP dengan akhiran `_preLOG125`.
+* **Matrix**: Template Bersama B no. 7, kolom bukti dan daftar yang masih kurang (tambah migrasi P&ID ke blok LIB-002). Persentase tetap.
+* **Repo**:
+  * `SYMBOL_LIBRARIES.md`: external_files + 3 berkas Rev A, paragraf §1, rev 1.0.
+  * Registry: 3 entri `lib_ic_dme_gen_002_reva_*`; catatan `lib_isa51` menyebut penggantinya.
+* **Terbuka**:
+  * Revisi LIB-001 berikutnya menambah LIB-002 di REFERENCE DWG.
+  * PRO Rev E Tabel 3 masih menyebut ISA-5.1-2009 untuk LIB-002 dan TPL Rev 1.
+  * Migrasi blok P&ID memakai `LIB-002_RevA_old_to_new_mapping.csv`.
+  * Ganti nama/revisi LIB-003..007.
+  * PM memindahkan library lama di Drive ke 99_ARSIP.
+
+---
+
 ### [LOG-124] 2026-12-20 WIB — LIB-IC-DME-GEN-001 ISO 10628 Rev C diperiksa dan diunggah ke Drive
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek, udah selesai kai"). Rev B dan Rev C dikerjakan Antigravity dari prompt Rakai (skrip `03_CAD_DWG\_backup\fix_LIB-001_RevC_2026-12-20.py`).
 * **Rev B (temuan LOG-122)**:
