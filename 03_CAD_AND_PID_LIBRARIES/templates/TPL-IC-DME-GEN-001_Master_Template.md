@@ -5,26 +5,26 @@ category: "CAD Standards"
 standard: "ISO 5457 (ukuran lembar) / ISO 7200 (title block) / ISA-5.1"
 target_files: []
 external_files:
-  - path: "DRIVE_ROOT/03_CAD_DWG/templates/TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.dwt"
-    sha256_prefix: "887fdde8b3fc5b1e"
+  - path: "DRIVE_ROOT/03_CAD_DWG/templates/TPL-IC-DME-GEN-001_Master_Template_Rev3_A3.dwt"
+    sha256_prefix: "57821eef1d9f1065"
     size_kb: 254
-  - path: "DRIVE_ROOT/03_CAD_DWG/templates/TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.dwg"
-    sha256_prefix: "e9d8a64b563b0ee9"
+  - path: "DRIVE_ROOT/03_CAD_DWG/templates/TPL-IC-DME-GEN-001_Master_Template_Rev3_A3.dwg"
+    sha256_prefix: "aedbefb3cc9f9c64"
     size_kb: 246
-  - path: "DRIVE_ROOT/03_CAD_DWG/templates/TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.dxf"
-    sha256_prefix: "23d294b948c6527e"
+  - path: "DRIVE_ROOT/03_CAD_DWG/templates/TPL-IC-DME-GEN-001_Master_Template_Rev3_A3.dxf"
+    sha256_prefix: "b2f697bedccd038b"
     size_kb: 1480
-  - path: "DRIVE_ROOT/03_CAD_DWG/templates/TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.pdf"
-    sha256_prefix: "cf43e4dd9969c43d"
+  - path: "DRIVE_ROOT/03_CAD_DWG/templates/TPL-IC-DME-GEN-001_Master_Template_Rev3_A3.pdf"
+    sha256_prefix: "e5934543df21fc86"
     size_kb: 135
-generated_by: "CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/build_template_Rev1_2026-12-19.py + build_template_Rev2_2026-12-20.py + acad_save_template_Rev2_2026-12-20.py"
-source_data: ["PFD-IC-DME-REA-001 Rev E (title block)", "PRO-IC-DME-GEN-001 Rev C (kode jenis TPL, LOG-120)", "PRO-IC-DME-GEN-001 Rev E (kode jenis LIB, LOG-122)"]
+generated_by: "CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/build_template_Rev1_2026-12-19.py + build_template_Rev2_2026-12-20.py + acad_save_template_Rev2_2026-12-20.py + build_template_Rev3_2026-12-21.py"
+source_data: ["PFD-IC-DME-REA-001 Rev E (title block awal)", "LEG-IC-DME-GEN-001 Rev 3 dan LIB-IC-DME-GEN-001/002 Rev 1 (REFERENCE DWG, LOG-148)", "PRO-IC-DME-GEN-001 Rev C (kode jenis TPL, LOG-120)", "PRO-IC-DME-GEN-001 Rev E (kode jenis LIB, LOG-122)", "PRO-IC-DME-GEN-001 Rev F (kode status IFR/IFA/IFC/IFU, LOG-148)"]
 author: "Jonathan Pangihutan Michael Siahaan (PIC)"
-reviewer: ""
-status: "WIP"
-review_evidence: ""
+reviewer: "Thomas Oka Pratama, S.T., M.Eng. (Dosen Pembimbing)"
+status: "ACC Pembimbing"
+review_evidence: "Keputusan revisi audit LOG-147 disetujui PM dan Dosen Pembimbing (LOG-148, 21-12-2026)"
 google_ref: ""
-last_updated: "2026-12-20"
+last_updated: "2026-12-21"
 tags: ["AutoCAD", "Template", "Title Block"]
 ---
 
@@ -34,6 +34,7 @@ tags: ["AutoCAD", "Template", "Title Block"]
 
 > 📁 **Lokasi file:** sejak Fase 1.5 (LOG-004), file biner template disimpan di Google Drive (`DRIVE_ROOT/03_CAD_DWG/templates/`), bukan di Git. Companion ini tetap di repo sebagai dokumentasi. Hash di frontmatter dipakai untuk memastikan versi file yang dipakai sama.
 
+> **Rev 3 (LOG-148, 21-12-2026), berlaku, IFU:** hasil audit lintas dokumen LOG-147. Baris REFERENCE DWG template diperbarui: LEG-IC-DME-GEN-001 **REV 3**, TPL-IC-DME-GEN-001 **REV 3**, LIB-IC-DME-GEN-001 "ISO 10628 EQUIPMENT & PIPING **REV 1**", LIB-IC-DME-GEN-002 "ISA-5.1-2024 INSTRUMENT SYMBOLS **REV 1**". Kotak REV = 3, STATUS = IFU. Lineweight, layer, geometri dan tata letak sama dengan Rev 2. Skrip `CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\build_template_Rev3_2026-12-21.py`. DXF yang disimpan adalah DXF ezdxf (tanpa purge AutoCAD), karena DXF hasil purge AutoCAD menghilangkan linetype ISA yang dipakai gambar turunan. Gambar yang memakai Rev 3: PFD/P&ID/BFD Rev 1, LEG Rev 3, LIB Rev 1.
 > **Rev 2 (LOG-123, 20-12-2026):** plot AutoCAD Rev 1 terlihat jauh lebih tebal daripada PDF PFD/P&ID. Penyebabnya, setiap teks membawa lineweight entitas 0,35-0,90 mm (naik mengikuti tinggi huruf), warisan skrip build PFD. PDF PFD/P&ID dirender Python (ezdxf, `lineweight_scaling=0.6`) yang mengabaikan lineweight teks, sedangkan AutoCAD mencetak goresan huruf SHX `txt.shx` setebal lineweight entitasnya. Logo UGM (2.344 hatch) juga ikut dicetak dengan tepi 0,25 mm. Perbaikan Rev 2: teks tinggi >= 2,4 mm = 0,25 mm, teks lain = 0,18 mm; hatch logo = 0,00 mm; semua layer diberi lineweight eksplisit (Bagian 3); rujukan library diganti nomor LIB-IC-DME-GEN-001/002 (PRO Rev E); `$LWDISPLAY` = 1. Geometri, teks, dan tata letak lain tidak berubah. PFD/P&ID Rev E tidak diubah.
 > **Rev 1 (LOG-119, 19-12-2026):** template disusun ulang dari kop gambar PFD-IC-DME-REA-001 Rev E, yang dinilai PM lebih rapi daripada Rev 0. File `.dwt` dan `.dwg` disimpan langsung oleh AutoCAD 2027 (format 2018), PDF diplot AutoCAD (DWG To PDF, ISO full bleed A3 landscape, monochrome.ctb). Rev 0 (`DME_Master_Template.dwt/.dxf`, 2 lembar PFD sheet 1/2) tidak dipakai lagi.
 
@@ -47,9 +48,9 @@ tags: ["AutoCAD", "Template", "Title Block"]
 | Kolom | Isi | Contoh Area 1 |
 | :--- | :--- | :--- |
 | DRAWING NO. | `JENIS-IC-DME-SEKSI-NNN` sesuai PRO-IC-DME-GEN-001 (placeholder `XXX-IC-DME-SSS-NNN`) | PFD-IC-DME-REA-001 |
-| REV. | Huruf revisi gambar; kosong (`-`) sebelum terbit pertama | E |
-| STATUS | IFR (Issued For Review, revisi huruf/draf) / IFA (Issued For Approval) / IFC (Issued For Construction, gambar proyek untuk konstruksi) / IFU (Issued For Use, dokumen pendukung yang sudah disetujui, mis. library simbol dan template) — keputusan PM 20-12-26 (LOG-132) | IFR (PFD/P&ID); IFU (LIB-IC-DME-GEN-001…007 Rev 0) |
-| Tabel revisi | Satu baris per revisi, dari bawah ke atas. BY = penyusun, pasangan CHK'D/APP'D pertama = PM/pemeriksa tim, pasangan kedua = dosen (dikosongkan sampai diparaf) | E · 13-12-26 · … · IH · RG · RG |
+| REV. | Huruf untuk draf (A, B, …), angka mulai 0 setelah terbit (PRO-IC-DME-GEN-001) | 1 |
+| STATUS | IFR (Issued For Review, revisi huruf/draf) / IFA (Issued For Approval) / IFC (Issued For Construction, gambar proyek untuk konstruksi) / IFU (Issued For Use, dokumen pendukung yang sudah disetujui, mis. library simbol dan template) — keputusan PM 20-12-26 (LOG-132) | IFC (PFD/P&ID Rev 1); IFU (BFD Rev 1, LEG Rev 3, TPL Rev 3, LIB Rev 1) |
+| Tabel revisi | Satu baris per revisi, dari bawah ke atas. BY = penyusun, pasangan CHK'D/APP'D pertama = PM/pemeriksa tim, pasangan kedua = dosen (dikosongkan sampai diparaf) | 1 · 21-12-26 · … · IH · RG · RG · OK · OK |
 | REFERENCE DWG NO. | Empat rujukan bersama tetap; tambahkan gambar terkait (mis. PFD ↔ P&ID) dan FORMER DWG NO. bila nomor diganti | PID-IC-DME-REA-001 |
 | CONSULTANT | Nomor kelompok area | KELOMPOK - 1 DME |
 
@@ -84,6 +85,7 @@ Gaya teks: `STANDARD` = `txt.shx`, faktor lebar 0,85.
 - Rev 0 (`DME_Master_Template.dwt` sha256 `1fa985b0a0d5880d`, `.dxf` `7a49c015b20fa633`) disimpan lokal di `templates/_arsip_Rev0_preLOG119/`; salinan Drive menunggu dipindah PM ke 99_ARSIP.
 - Salinan `DME_Master_Template_Rev1.*` (LOG-119) disimpan lokal di `templates/_arsip_Rev1_preLOG120/`; di Drive sudah dipindah ke 99_ARSIP dengan akhiran `_preLOG120`.
 - `TPL-IC-DME-GEN-001_Master_Template_Rev1_A3.*` (LOG-120) disimpan lokal di `templates/_arsip_Rev1_preLOG123/`; di Drive dipindah ke 99_ARSIP dengan akhiran `_preLOG123`.
+- `TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.*` (LOG-123) disimpan lokal di `templates/_arsip/`; di Drive dipindah ke 99_ARSIP dengan akhiran `_preLOG148`.
 
 ## 6. Log Revisi
 | Rev | Tanggal | Penulis | Deskripsi |
@@ -94,3 +96,4 @@ Gaya teks: `STANDARD` = `txt.shx`, faktor lebar 0,85.
 | 0.4 | 2026-12-19 | Claude Code (Rakai) | Template diberi nomor TPL-IC-DME-GEN-001 (PRO Rev C); companion diganti nama dari `DME_Master_Template.md`; hash berkas baru (LOG-120). |
 | 0.5 | 2026-12-20 | Claude Code (Rakai) | Template Rev 2: lineweight teks 0,18/0,25 mm (sebelumnya 0,35-0,90), logo 0,00 mm, lineweight layer eksplisit, rujukan LIB-IC-DME-GEN-001/002; Rev 1 diarsip `_preLOG123` (LOG-123). |
 | 0.6 | 2026-12-20 | Claude Code (Rakai) | Kode STATUS ditetapkan empat: IFR / IFA / IFC / **IFU** (keputusan PM); library LIB-IC-DME-GEN-001…007 Rev 0 memakai IFU. Berkas template .dwt/.dxf tidak berubah (LOG-132). |
+| 1.0 | 2026-12-21 | Claude Code (Rakai) | Template **Rev 3 (IFU)**: REFERENCE DWG ke LEG Rev 3 / TPL Rev 3 / LIB-001 dan LIB-002 Rev 1, REV 3; status companion ACC Pembimbing; external_files Rev 3; Rev 2 diarsip `_preLOG148` (LOG-148). |

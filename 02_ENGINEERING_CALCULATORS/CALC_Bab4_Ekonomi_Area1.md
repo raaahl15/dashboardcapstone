@@ -8,7 +8,7 @@ target_files:
   - "inputs/REF_HARGA_KOORDINATOR.csv"
 generated_by: "tools/calc/bab4_ekonomi.py (.venv/Scripts/python -I tools/calc/bab4_ekonomi.py)"
 source_data:
-  - "04_INSTRUMENTATION_ISA20/Master_Instrument_Index_DME.csv (IDX-IC-DME-REA-001 Rev 1, 59 tag, 29 I/O; LOG-144)"
+  - "04_INSTRUMENTATION_ISA20/Master_Instrument_Index_DME.csv (IDX-IC-DME-REA-001 Rev 2, 59 tag, 29 I/O; LOG-148)"
   - "02_ENGINEERING_CALCULATORS/inputs/REF_HARGA_KOORDINATOR.csv (daftar harga perangkat referensi Dosen Koordinator, Des 2026; 50 item, dianggap USD)"
   - "CALC_ASME_VIII_Vessel.csv (T-101: pelat 16 mm, massa kosong 2.110 kg; LOG-144)"
   - "01_PROCESS_SIMULATION_DWSIM/exported_data/hmb_streams.json (S-01, S-08, beban HEAT-01/COOL-01/RC-01)"
@@ -31,7 +31,7 @@ tags: ["Bab 4", "CAPEX", "OPEX", "I&C", "NPV", "IRR", "Sensitivitas", "WO-027"]
 ## 1. Struktur (keputusan PM 2026-11-12: "dua lapis")
 | Lapis | Isi | Dasar |
 | :--- | :--- | :--- |
-| 1 | CAPEX & OPEX I&C, bottom-up dari Instrument Index IDX-IC-DME-REA-001 Rev 1 (59 tag, 29 I/O) | RFP §3.3.1 |
+| 1 | CAPEX & OPEX I&C, bottom-up dari Instrument Index IDX-IC-DME-REA-001 Rev 2 (59 tag, 29 I/O) | RFP §3.3.1 |
 | 2 | Kelayakan Area 1: α × (penjualan DME − biaya metanol) − OPEX Area 1, terhadap CAPEX Area 1 (faktorial peralatan + I&C) | Arahan Bimbingan 6 (basis penjualan produk, per area dulu) |
 
 ## 2. Section CSV

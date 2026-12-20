@@ -7,19 +7,19 @@ target_files:
   - "Cause_and_Effect_Matrix_ESD.csv"
 generated_by: ""
 source_data:
-  - "Fungsi SIS dari Draf P&ID PID-IC-DME-REA-001 Rev B (LOG-036); setpoint & SIL PLACEHOLDER sampai HAZOP + LOPA"
+  - "Fungsi SIS dari P&ID PID-IC-DME-REA-001 Rev 1 (IFC, tag 102) dan FDS-IC-DME-REA-001 Rev 1 §7.2 (dicek LOG-148); setpoint & SIL PLACEHOLDER sampai HAZOP + LOPA (PSTF 2)"
 author: "Altaf Ramadhan Parvez (PIC)"
 reviewer: ""
 status: "Draft"
 review_evidence: ""
 google_ref: ""
-last_updated: "2026-11-04"
+last_updated: "2026-12-21"
 tags: ["SIS", "ESD", "SIL", "Cause & Effect"]
 ---
 
 # Panduan Penggunaan: Cause_and_Effect_Matrix_ESD.csv
 
-> ⚠️ **SETPOINT & SIL = PLACEHOLDER.** Sejak LOG-036 tag mengikuti Draf P&ID `PID-IC-DME-REA-001` Rev B dan Master Instrument Index. Setpoint trip dan target SIL **belum ditentukan** lewat HAZOP + LOPA sesuai IEC 61511 (RFP §3.1.2, PSTF 2), jadi tertulis `TBD` dan tidak boleh dikutip.
+> ⚠️ **SETPOINT & SIL = PLACEHOLDER.** Tag mengikuti P&ID `PID-IC-DME-REA-001` Rev 1 (IFC) dan IDX-IC-DME-REA-001 Rev 2 (dicek ulang LOG-148: TSHH-102 → XV-102/XY-102, P-101A/B, XA-102 sama dengan FDS Rev 1 §7.2). Setpoint trip dan target SIL **belum ditentukan** lewat HAZOP + LOPA sesuai IEC 61511 (RFP §3.1.2, PSTF 2), jadi tertulis `TBD` dan tidak boleh dikutip.
 
 ## 1. Fungsi Dokumen
 Memetakan setiap pemicu (*cause*: sensor trip) ke aksi keselamatan (*effect*: katup/motor), lengkap dengan target SIL dan waktu respons. Panduan Capstone (BAB IV §4.3) mewajibkan SIL ditentukan dari evaluasi probabilitas kegagalan, bukan ditetapkan langsung.

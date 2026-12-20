@@ -7,18 +7,25 @@ target_files:
   - "Master_Instrument_Index_DME.csv"
 generated_by: "tools/sync/pull_sheets.js (npm run pull:sheets -- --key instrument_index --from-file <csv>)"
 source_data:
-  - "Google Sheets (registry key: instrument_index); 59 tag selaras P&ID PID-IC-DME-REA-001 Rev 0 (IFC), FDS-IC-DME-REA-001 Rev 0, URS-IC-DME-REA-001 Rev 1, HMB DWSIM; CSV = snapshot read-only"
+  - "Google Sheets (registry key: instrument_index); 59 tag selaras P&ID PID-IC-DME-REA-001 Rev 1 (IFC), FDS-IC-DME-REA-001 Rev 1, URS-IC-DME-REA-001 Rev 2, Alarm DB Rev 0, HMB DWSIM; CSV = snapshot read-only"
 author: "Jonathan Pangihutan Michael Siahaan (PIC)"
 reviewer: "Altaf Ramadhan Parvez"
 status: "ACC Pembimbing"
-review_evidence: "Disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; diperiksa PM Rahul Ghulam Hidayatulloh (LOG-143, 20 Des 2026); Rev 1 sizing awal disetujui Dosen Pembimbing (LOG-144, 20 Des 2026)"
+review_evidence: "Disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; diperiksa PM Rahul Ghulam Hidayatulloh (LOG-143, 20 Des 2026); Rev 1 sizing awal disetujui Dosen Pembimbing (LOG-144, 20 Des 2026); Rev 2 rujukan final setelah audit LOG-147, keputusan revisi disetujui (LOG-148, 21 Des 2026)"
 google_ref: "https://docs.google.com/spreadsheets/d/1-BvV9mhCch-APvT72VyMZlRTp4wXACQ_lQA2tuYV5kM/edit"
-last_updated: "2026-12-20"
+last_updated: "2026-12-21"
 tags: ["Instrument Index", "IO List", "ISA-5.1"]
 ---
 
 # Panduan Penggunaan: Master_Instrument_Index_DME.csv
 
+> ✅ **2026-12-21 (LOG-148): IDX-IC-DME-REA-001 Rev 2 (IFU)**, rujukan final setelah audit lintas dokumen LOG-147. Jumlah tag dan I/O tetap (59 tag; AI 14, AO 9, DI 3, DO 3 = 29 I/O fisik; Soft 22; Mechanical 8).
+> - Kolom `SETPOINT_ALARM` (21 baris) kini merujuk FDS Rev 1, P&ID Rev 1 dan Alarm DB Rev 0.
+> - Alarm H `PT-103` (15,5 bar(a)) dan `PAH-106` (17,5 bar(a)) tercatat di Alarm DB Rev 0, Kelas 2.
+> - `PSV-101`: set **16,1 barg ASUMSI** (TBD-01, dikonfirmasi HAZOP/LOPA PSTF 2), orifice API 526 **K** (perlu 880,1 mm², backpressure flare 2 bar(a); `CALC_API520_PSV` rev 2.1); `RANGE_MAX` 16 → 25 bar(g); `DATA_STATUS` PLACEHOLDER → ASUMSI. PLACEHOLDER tinggal `TSHH-102`.
+> - Teks `TV-109` dirapikan (rujukan CV_L EST dihapus; ukuran badan 8" tetap).
+> - Dokumen terkendali: `07_FINAL_DELIVERABLES/reports/dokumen_terkendali/IDX-IC-DME-REA-001_Rev2.tex`; native Excel `A5_Master_Instrument_Index_IO_List_Rev2.xlsx` di Drive serahan.
+>
 > ✅ **2026-12-20 (LOG-144): IDX-IC-DME-REA-001 Rev 1 (IFU)**, hasil finalisasi sizing awal yang disetujui Dosen Pembimbing. Hanya kolom `SETPOINT_ALARM` dan `DATA_STATUS` yang berubah (11 tag); jumlah tag dan I/O tetap (59 tag, 29 I/O fisik).
 > - Kv normal/maks./min., ukuran badan dan bukaan kini tercatat untuk semua 9 katup kendali (TV-104, PV-103, TV-109, PV-111, LV-113, PV-116A/B baru; FV-101, LV-105 ditambah ukuran badan), dari `CALC_ISA75_ControlValve` rev 2.0.
 > - PSV-102: orifice API 526 **E** (skenario penentu overfill cair; kebakaran lebih kecil), dari `CALC_API520_PSV` rev 2.0.
@@ -36,7 +43,7 @@ tags: ["Instrument Index", "IO List", "ISA-5.1"]
 
 > ✅ **2026-12-20 (LOG-137):** **59 tag**. Ditambah `TAL-104` (L 240 °C) dan `LAH-105` (H 75 %), yang sebelumnya hanya disebut di FDS §6.2 (WARNING `validate_tags.py`). CSV disinkron penuh dari Sheets via `pull:sheets`, sekaligus membawa setpoint alarm FDS Rev 0.5.1 (`PT-103` H, `TAH-104`, `LAL-105`, `PAH-106`, `LAL-113`, toleransi kontroler) yang sudah ada di Sheets sejak 13 Des tetapi belum ter-pull.
 
-> ✅ **Rev D (2026-12-13, LOG-102/LOG-103).** CSV ini berisi **57 tag** sesuai P&ID PID-IC-DME-REA-001 Rev D (disetujui PM 13 Des 2026). Tab `Instrument_Index` di Google Sheets sudah disamakan dengan CSV ini (A1:O58, LOG-103), jadi `pull:sheets` kembali aman.
+> 🗄️ **Riwayat Rev D (2026-12-13, LOG-102/LOG-103; sudah digantikan, kini 59 tag).** Saat itu CSV berisi **57 tag** sesuai P&ID PID-IC-DME-REA-001 Rev D (disetujui PM 13 Des 2026). Tab `Instrument_Index` di Google Sheets sudah disamakan dengan CSV ini (A1:O58, LOG-103), jadi `pull:sheets` kembali aman.
 > - Topologi: P-101A/B → T-101 drum bertekanan.
 > - FIC-101 opsi B: FE/FT/FIC/FV-101 di S-102 (line 1002), range 0–11.000 kg/h ≙ 0–25 kPa (LOG-105; dulu 0–43,8 kPa), Kv 9,36/12,57/4,30 (normal/maks./min.).
 > - LV-105 di S-103 (line 1003), Kv 11,87/22,93/4,45 (LOG-105; dulu 11,9/14,8).
@@ -48,7 +55,7 @@ tags: ["Instrument Index", "IO List", "ISA-5.1"]
 
 > 🔁 **Rev C data (2026-11-12, LOG-082):** 46 tag, mendahului gambar P&ID Rev C (WO-026). Tambahan dari keputusan WO-025 dan arahan Bimbingan 6: penanda L/H/HH `TAL/TAH/TAHH-101` (nilai dari WO-031), `PIC-103`/`PV-103` (tekanan balik S-107), `TIC-104`/`TV-104` (minyak panas E-101), `PT-111`/`PIC-111`/`PV-111` (kukus sisi cangkang R-101), `PDT-112`/`PDAH-112` (ΔP unggun), `LT-113`/`LIC-113`/`LV-113`/`LAL-113` (level air ketel R-101). `LV-105` pindah ke aliran masuk T-101 (T-101 sebelum P-101, LOG-081). Tag SIS 102 ditandai lingkup PSTF 2. Nomor line memakai format 6 segmen Legend Rev 1. IO_List: 22 I/O (13 AI, 7 AO, 1 DI, 1 DO).
 
-> ⚠️ **STATUS DATA: ASUMSI / sebagian PLACEHOLDER (LOG-036).** Sejak 2026-11-04 daftar tag **diturunkan dari Draf P&ID `PID-IC-DME-REA-001` Rev B**: 30 tag, satu baris per instrumen yang digambar, ditambah `FE-101` (orifice dari kalkulator, belum digambar). Rentang dan setpoint kontrol adalah usulan agent dari titik operasi HMB (`ASUMSI`). Setpoint trip SIS dan alarm `TBD` dari HAZOP/LOPA dan rasionalisasi alarm (`PLACEHOLDER`). Baris contoh bootstrap (LOG-004), termasuk loop 2xx Area 2, sudah dihapus. Master ada di **Google Sheets**; CSV ini hanya snapshot dari `tools/sync/pull_sheets.js` dan **tidak boleh diedit langsung**.
+> 🗄️ **Riwayat status data (LOG-036; kini lihat catatan Rev 2 di atas).** Sejak 2026-11-04 daftar tag **diturunkan dari Draf P&ID `PID-IC-DME-REA-001` Rev B**: 30 tag, satu baris per instrumen yang digambar, ditambah `FE-101` (orifice dari kalkulator, belum digambar). Rentang dan setpoint kontrol adalah usulan agent dari titik operasi HMB (`ASUMSI`). Setpoint trip SIS dan alarm `TBD` dari HAZOP/LOPA dan rasionalisasi alarm (`PLACEHOLDER`). Baris contoh bootstrap (LOG-004), termasuk loop 2xx Area 2, sudah dihapus. Master ada di **Google Sheets**; CSV ini hanya snapshot dari `tools/sync/pull_sheets.js` dan **tidak boleh diedit langsung**.
 
 > 📄 **Master Google Sheets** (dibuat 2026-11-03, LOG-010): [Master Instrument Index & IO List DME Area 1](https://docs.google.com/spreadsheets/d/1-BvV9mhCch-APvT72VyMZlRTp4wXACQ_lQA2tuYV5kM/edit). Tab `Instrument_Index` (diisi manual, kolom sama dengan CSV + kolom `DATA_STATUS`), `IO_List` (formula `FILTER` dari Instrument_Index, tanpa tag `Mechanical` dan `Soft`, + ringkasan jumlah per IO_TYPE), `Catatan` (status & inkonsistensi). Sinkronisasi pertama Sheets → CSV: 2026-11-03 (LOG-012), menambah kolom `DATA_STATUS`; nilai lain tidak berubah.
 
@@ -89,3 +96,4 @@ tags: ["Instrument Index", "IO List", "ISA-5.1"]
 | 1.3 | 2026-12-20 | Claude Code (AI) | 59 tag: + `TAL-104`, `LAH-105`; setpoint alarm FDS Rev 0.5.1 dari Sheets ikut tersinkron (LOG-137). |
 | Rev 0 | 2026-12-20 | Claude Code (AI) | Terbitan pertama IDX-IC-DME-REA-001 Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. Cek silang dengan P&ID Rev 0, HMB, FDS Rev 0, URS Rev 1, dan Alarm DB Rev 0.6. Kolom `SETPOINT_ALARM` (25 baris) kini merujuk FDS Rev 0 dan P&ID Rev 0. Alarm H PT-103 dan PAH-106 ditandai belum ada di Alarm DB. Item TBD ditandai PSTF 2. Tab `Catatan` Sheets diperbarui. Snapshot ditarik via `pull_sheets.js`. Nilai teknis tidak berubah (LOG-143). |
 | Rev 1 | 2026-12-20 | Claude Code (AI) | Rev 1 (IFU) setelah sizing awal disetujui Dosen Pembimbing: `SETPOINT_ALARM` 11 tag diisi Kv/ukuran badan/bukaan (CALC_ISA75 rev 2.0) dan orifice PSV-102 E (CALC_API520 rev 2.0); FE-101 merujuk CALC_ISO5167 rev 2.0; `DATA_STATUS` PSV-102, PV-116A/B → ASUMSI. Sheets diperbarui lalu snapshot ditarik via `pull_sheets.js` (LOG-144). |
+| Rev 2 | 2026-12-21 | Claude Code (Rakai) | Rev 2 (IFU) rujukan final (audit LOG-147, keputusan revisi disetujui): `SETPOINT_ALARM` 21 baris ke FDS Rev 1 / P&ID Rev 1 / Alarm DB Rev 0; PT-103 H dan PAH-106 tercatat di Alarm DB Rev 0; PSV-101 set 16,1 barg ASUMSI orifice K (CALC_API520 rev 2.1), RANGE_MAX 25 bar(g), DATA_STATUS ASUMSI; teks TV-109 dirapikan; tab `Catatan` diperbarui. Sheets diperbarui lalu snapshot ditarik via `pull_sheets.js` (LOG-148). |

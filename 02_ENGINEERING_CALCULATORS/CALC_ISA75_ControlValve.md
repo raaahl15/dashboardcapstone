@@ -2,7 +2,7 @@
 id: "CALC-ISA75-001"
 title: "Kalkulator Sizing Katup Kendali (Control Valves)"
 category: "Engineering Calculator"
-standard: "ANSI/ISA-75.01.01 / IEC 60534-2-1; FDS-IC-DME-REA-001 Rev 0 §1.1"
+standard: "ANSI/ISA-75.01.01 / IEC 60534-2-1; FDS-IC-DME-REA-001 Rev 1 §1.1"
 target_files:
   - "CALC_ISA75_ControlValve.csv"
   - "inputs/FV-101.yaml"
@@ -42,7 +42,7 @@ Menghitung $K_v$/$C_v$ pada laju normal, maksimum (1,25 ×) dan minimum (0,5 ×)
 
 ## 2. Standar Acuan
 - **ISA-75.01.01 / IEC 60534-2-1**: persamaan aliran cair dan gas.
-- **FDS-IC-DME-REA-001 Rev 0 §1.1** (disetujui): faktor laju 1,25/0,5; ΔP normal ≥ 0,7 bar dan ≥ 20 % ΔP sistem; bukaan 20–80 %; Cv terpasang ≥ 1,2 × Cv maks.
+- **FDS-IC-DME-REA-001 Rev 1 §1.1** (disetujui; aturan sama dengan Rev 0): faktor laju 1,25/0,5; ΔP normal ≥ 0,7 bar dan ≥ 20 % ΔP sistem; bukaan 20–80 %; Cv terpasang ≥ 1,2 × Cv maks.
 - Panduan Capstone DTNTF 2026 BAB IV §4.1: nilai $C_v$ serta analisis pencegahan kavitasi wajib dihitung.
 
 ## 3. Persamaan Utama

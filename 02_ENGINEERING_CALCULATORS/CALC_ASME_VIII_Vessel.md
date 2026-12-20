@@ -8,7 +8,7 @@ target_files:
   - "inputs/T-101.yaml"
 generated_by: "tools/calc/vessel.py (npm run calc)"
 source_data:
-  - "hmb_streams.json → S-103 (laju massa, densitas cair); geometri dan basis desain FDS-IC-DME-REA-001 Rev 0 §1.1 di inputs/T-101.yaml"
+  - "hmb_streams.json → S-103 (laju massa, densitas cair); geometri dan basis desain FDS-IC-DME-REA-001 Rev 1 §1.1 di inputs/T-101.yaml"
 author: "Altaf Ramadhan Parvez (PIC)"
 reviewer: "Rahul Ghulam Hidayatulloh (PM)"
 status: "ACC Pembimbing"
@@ -22,7 +22,7 @@ tags: ["Vessel", "ASME VIII", "T-101", "Area-100"]
 
 > 🔄 **FILE HASIL GENERATE (LOG-144).** CSV ditulis ulang oleh `npm run calc` dari `inputs/T-101.yaml` + `hmb_streams.json`. Jangan edit CSV; ubah input YAML.
 >
-> ⚠️ **Status data: ASUMSI.** Geometri (D 1,4 m, L 2,8 m), tekanan desain 19 barg, efisiensi sambungan, korosi dan suhu desain berasal dari basis FDS Rev 0 §1.1 dan `bab4_ekonomi.py` (LOG-105), belum dari fabrikator.
+> ⚠️ **Status data: ASUMSI.** Geometri (D 1,4 m, L 2,8 m), tekanan desain 19 barg, efisiensi sambungan, korosi dan suhu desain berasal dari basis FDS Rev 1 §1.1 dan `bab4_ekonomi.py` (LOG-105), belum dari fabrikator.
 
 ## 1. Cakupan
 Memformalkan perhitungan T-101 (drum pencampur horizontal bertekanan, blanket N2) yang sebelumnya hanya ada di `bab4_ekonomi.py`: cek volume hold-up, tebal shell dan head menurut ASME VIII Div. 1, MAWP balik, tekanan uji hidrostatik dan massa. Nozzle (UG-37), sadel (metode Zick), MDMT (UCS-66) dan PWHT di luar cakupan dan dikaji fabrikator.
@@ -39,8 +39,8 @@ Memformalkan perhitungan T-101 (drum pencampur horizontal bertekanan, blanket N2
 | Input | Nilai | Status |
 | :--- | ---: | :---: |
 | Laju keluar S-103, densitas | 10.553,2 kg/h; 790,7 kg/m³ | HMB |
-| Hold-up / level operasi | 10 menit / 50 % | ASUMSI (FDS Rev 0 §1.1) |
-| D × L (T/T) | 1,4 m × 2,8 m | ASUMSI (FDS Rev 0 §1.1) |
+| Hold-up / level operasi | 10 menit / 50 % (minimum; volume terpasang memberi 11,3 menit, FDS Rev 1 §6.2) | ASUMSI (FDS Rev 1 §1.1) |
+| D × L (T/T) | 1,4 m × 2,8 m | ASUMSI (FDS Rev 1 §1.1) |
 | Tekanan / suhu desain | 19 barg / 65 °C | ASUMSI |
 | Material, S | SA-516 Gr 70, 138 MPa | STANDAR (ASME II-D Tabel 1A) |
 | E / CA / tebal nominal | 0,85 (RT spot) / 3 mm / 16 mm | ASUMSI |
@@ -55,7 +55,7 @@ Memformalkan perhitungan T-101 (drum pencampur horizontal bertekanan, blanket N2
 | Tekanan uji hidrostatik | 27,7 barg | – |
 | Massa kosong / operasi | ~2.110 kg (+10–15 % nozzle/sadel) / ~4.100 kg | – |
 
-Hasil sama dengan basis FDS Rev 0 §1.1 (pelat 16 mm). Rasio L/D 2,0 berada di bawah kebiasaan drum horizontal (2–5); dapat dipertahankan karena volume dan tebal memenuhi, atau dioptimasi pada PSTF 2.
+Hasil sama dengan basis FDS Rev 1 §1.1 (pelat 16 mm). Rasio L/D 2,0 berada di bawah kebiasaan drum horizontal (2–5); dapat dipertahankan karena volume dan tebal memenuhi, atau dioptimasi pada PSTF 2.
 
 **Uji verifikasi (`npm run test:py`):** tebal shell UG-27, tebal head UG-32, MAWP balik dan volume dibandingkan hitung tangan untuk kasus D 1 m, P 1 MPa, S 138 MPa, E 1.
 
@@ -68,3 +68,4 @@ Hasil sama dengan basis FDS Rev 0 §1.1 (pelat 16 mm). Rasio L/D 2,0 berada di b
 | Rev | Tanggal | Penulis | Deskripsi |
 | :--- | :--- | :--- | :--- |
 | 1.0 | 2026-12-20 | Claude Code (AI) | Kalkulator baru `tools/calc/vessel.py` (UG-27/UG-32/UG-99) untuk T-101, disetujui Dosen Pembimbing (status ACC Pembimbing); hasil konsisten dengan FDS Rev 0 §1.1 (LOG-144). |
+| 1.1 | 2026-12-21 | Claude Code (Rakai) | Rujukan sumber input diperbarui ke FDS Rev 1 §1.1 dan P&ID Rev 1 (isi sama dengan Rev 0); hold-up terpasang 11,3 menit dicatat (FDS Rev 1 §6.2). Hasil tidak berubah (LOG-148). |

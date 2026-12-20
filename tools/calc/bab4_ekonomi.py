@@ -2,7 +2,7 @@
 bab4_ekonomi.py - Model Bab 4 Kajian Tekno-Ekonomi Area 1 (WO-027, LOG-083).
 
 Dua lapis (keputusan PM 2026-11-12):
-  Lapis 1 (RFP §3.3.1): CAPEX & OPEX I&C, bottom-up dari Master Instrument Index IDX-IC-DME-REA-001 Rev 1 (59 tag, 29 I/O; LOG-144),
+  Lapis 1 (RFP §3.3.1): CAPEX & OPEX I&C, bottom-up dari Master Instrument Index IDX-IC-DME-REA-001 Rev 2 (59 tag, 29 I/O; LOG-148),
           harga perangkat lapangan dari referensi Dosen Koordinator (LOG-145).
   Lapis 2 (arahan Bimbingan 6): kelayakan Area 1 = porsi margin penjualan DME pabrik
           dikurangi OPEX Area 1, terhadap CAPEX Area 1 (faktorial peralatan + I&C bottom-up).
@@ -92,7 +92,7 @@ F_ENG = 0.15       # jasa rekayasa FEED/DED I&C
 F_CONT = 0.15      # kontingensi
 SPARE_IO = 0.20
 
-# Peta tag -> kategori harga (Index IDX-IC-DME-REA-001 Rev 1, 59 tag, LOG-144; ukuran badan katup dari CALC_ISA75 rev 2.0)
+# Peta tag -> kategori harga (Index IDX-IC-DME-REA-001 Rev 2, 59 tag, LOG-148; ukuran badan katup dari CALC_ISA75 rev 2.0)
 CAT = {
     "PT-103": "TX_P", "PT-106": "TX_P", "PT-111": "TX_P", "PT-116": "TX_P",
     "FT-101": "TX_DP", "PDT-112": "TX_DP", "LT-105": "TX_DP", "LT-113": "TX_DP",
@@ -108,7 +108,7 @@ CAT = {
 NO_CABLE = ("PSV", "PI", "LG", "FE", "TE_MULTI", "XY")   # tidak dikabel terpisah (TE-101 lewat TT-101, XY-102 satu loop dengan XV-102)
 NO_CAL = ("PI", "LG", "TE_MULTI", "XY")                   # tidak dikalibrasi terpisah (PI/LG dihitung +2 kalibrasi ringan)
 # fungsi Soft = 0; HS/YL-115A/B: kontak MCC, biaya hanya I/O DCS (DI/DO)
-# T-101 (FDS Rev 0 §1.1; dicek CALC_ASME_VIII_Vessel LOG-144: UG-27 14,6 mm < 16 mm, MAWP 21,3 barg, massa kosong 2.110 kg): drum bertekanan, P desain 19 barg (dulu 17 barg, LOG-103); holdup 10 menit S-103 (13,3 m3/jam) pada level 50 %
+# T-101 (FDS Rev 1 §1.1; dicek CALC_ASME_VIII_Vessel LOG-144: UG-27 14,6 mm < 16 mm, MAWP 21,3 barg, massa kosong 2.110 kg): drum bertekanan, P desain 19 barg (dulu 17 barg, LOG-103); holdup 10 menit S-103 (13,3 m3/jam) pada level 50 %
 T101_P = 19                                     # barg
 T101_D, T101_L, T101_T = 1.4, 2.8, 0.016       # m, m (T/T), m: ASME VIII-1 UG-27 t = PR/(SE-0,6P) = 11,4 mm + CA 3 mm = 14,4 -> pelat 16 mm (SA-516-70, S 138 MPa, E 0,85); dulu 14 mm @ 17 barg
 # Daya P-101 (LOG-105, FDS §1.1): hidraulik S-102/S-103 (50 m ekuivalen per line, dP E-101 0,8 bar, R-101 14,7 bar(a)) -> dP pompa ~17,0 bar, daya ~6,6 kW (DWSIM 14,5 bar / 5,65 kW)

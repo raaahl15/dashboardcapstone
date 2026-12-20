@@ -1,0 +1,247 @@
+% =====================================================================
+% IDX-IC-DME-REA-001 (2) — MASTER INSTRUMENT INDEX DAN IO LIST
+% Dibangkitkan dari Master_Instrument_Index_DME.csv (= Google Sheets master) pada 21 Desember 2026 (Rev 2, LOG-148)
+% Generator: CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/build_IDX-IC-DME-REA-001_Rev2_2026-12-21.py
+% =====================================================================
+\documentclass[10pt, a4paper, landscape]{article}
+\usepackage[landscape,controlled]{iso_cdoc}
+
+\cdocTitle{Master Instrument Index \& IO List\\Seksi Reaktor (Area 1)}
+\cdocDocNo{IDX-IC-DME-REA-001}
+\cdocRev{2}
+\cdocDate{21 Desember 2026}
+\cdocPrepared{Jonathan Pangihutan Michael Siahaan}
+\cdocChecked{Rahul Ghulam Hidayatulloh (PM)}
+\cdocApproved{Thomas Oka Pratama, S.T., M.Eng. (Dosen Pembimbing)}
+
+\begin{document}
+\cdocDocBanner{MASTER INSTRUMENT INDEX DAN IO LIST}{Seksi Reaktor (Area 1) Pabrik DME --- 59 Tag, 29 Titik I/\allowbreak{}O Fisik (Selaras P\&ID Rev 1)}
+
+\nopagebreak[4]{
+\setstretch{1.08}\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.540\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.460\hsize\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Informasi dokumen} & \textbf{Keterangan} \\ \hline\hline
+\endfirsthead
+\hline
+\textbf{Informasi dokumen} & \textbf{Keterangan} \\ \hline\hline
+\endhead
+\multicolumn{2}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
+\endfoot
+\endlastfoot
+Nomor dokumen & IDX-IC-DME-REA-001 \\ \hline
+Versi / status & Rev 2 / IFU (Issued for Use), disetujui Dosen Pembimbing \\ \hline
+Area proses & Area 1 - Seksi Reaktor (P-101A/\allowbreak{}B, T-101, E-101, R-101, E-102) \\ \hline
+Basis & P\&ID PID-IC-DME-REA-001 Rev 1 (IFC); PFD-IC-DME-REA-001 Rev 1 (IFC) dan HMB DWSIM; FDS-IC-DME-REA-001 Rev 1 (\S1.1 basis dan hasil sizing, Tabel 6.1, \S6.2, \S7.3); URS-IC-DME-REA-001 Rev 2; EST-IC-DME-REA-001 Rev 2; Master Alarm Database Rev 0; legenda LEG-IC-DME-GEN-001 Rev 3; kalkulator sizing CALC\_ISA75 rev 2.0, CALC\_API520 rev 2.1, CALC\_ISO5167 rev 2.0 \\ \hline
+Sumber data & Google Sheets Master Instrument Index \& IO List (tab IO\_List = filter otomatis dari Instrument\_Index); salinan repo 04\_INSTRUMENTATION\_ISA20/\allowbreak{}Master\_Instrument\_Index\_DME.csv; berkas native A5\_Master\_Instrument\_Index\_IO\_List\_Rev1.xlsx \\ \hline
+Jumlah tag & 59 tag; jenis I/\allowbreak{}O: AI 14, AO 9, DI 3, DO 3 (29 titik I/\allowbreak{}O fisik), Soft 22, Mechanical 8 \\ \hline
+Standar & ISA-5.1 (identifikasi tag), ISA-TR20.00.01 (format data instrumen), API RP 554 (I/\allowbreak{}O list) \\ \hline
+Disusun oleh & Jonathan Pangihutan Michael Siahaan \\ \hline
+Tanggal & 21 Desember 2026 (Rev 2); Rev 1 dan Rev 0 20 Desember 2026; Rev D sebagai draf 13 Desember 2026 \\ \hline
+\end{xltabular}
+}
+
+\section*{Document Approval}\addcontentsline{toc}{section}{Document Approval}
+\nopagebreak[4]{
+\setstretch{1.08}\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{xltabular}{\textwidth}{|>{\hsize=1.300\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.440\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.600\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.660\hsize\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Peran} & \textbf{Nama} & \textbf{Tanda tangan} & \textbf{Tanggal} \\ \hline\hline
+\endfirsthead
+\hline
+\textbf{Peran} & \textbf{Nama} & \textbf{Tanda tangan} & \textbf{Tanggal} \\ \hline\hline
+\endhead
+\multicolumn{4}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
+\endfoot
+\endlastfoot
+Penyusun & Jonathan Pangihutan Michael Siahaan &  &  \\ \hline
+Pemeriksa (PM) & Rahul Ghulam Hidayatulloh &  &  \\ \hline
+Dosen Pembimbing (approver) & Thomas Oka Pratama, S.T., M.Eng. &  & 21 Desember 2026 \\ \hline
+\end{xltabular}
+}
+
+\section*{Revision History}\addcontentsline{toc}{section}{Revision History}
+\nopagebreak[4]{
+\setstretch{1.08}\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.470\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.660\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.020\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.850\hsize\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Versi} & \textbf{Tanggal} & \textbf{Uraian perubahan} & \textbf{Penyusun} \\ \hline\hline
+\endfirsthead
+\hline
+\textbf{Versi} & \textbf{Tanggal} & \textbf{Uraian perubahan} & \textbf{Penyusun} \\ \hline\hline
+\endhead
+\multicolumn{4}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
+\endfoot
+\endlastfoot
+Rev A-C & 4-12 November 2026 & Draf: tag diturunkan dari Draf P\&ID Rev B dan Rev C (30 lalu 46 tag) & Jonathan Pangihutan Michael Siahaan \\ \hline
+Rev D & 13 Desember 2026 & Draf: selaras P\&ID Rev E, 57 tag; PT-116, PV-116A/\allowbreak{}B, PI-108A/\allowbreak{}B, HS/\allowbreak{}YL-115A/\allowbreak{}B; LV-105 di S-103; FE-101 dP 25 kPa pada skala penuh 11.000 \mbox{kg/h}; PSV-102 19 barg; SP PIC-116 16,7 bar(a) & Jonathan Pangihutan Michael Siahaan \\ \hline
+Rev 0 & 20 Desember 2026 & Terbitan pertama (IFU), disetujui Dosen Pembimbing. 59 tag (+ TAL-104, LAH-105), selaras P\&ID Rev 0 (validator tag 0 error 0 peringatan), HMB DWSIM, FDS Rev 0, URS Rev 1, dan Alarm DB Rev 0.6. Rujukan setpoint diperbarui ke FDS Rev 0 dan P\&ID Rev 0; bagian IO List ditambahkan. Nilai teknis tidak berubah & Jonathan Pangihutan Michael Siahaan \\ \hline
+Rev 1 & 20 Desember 2026 & Sizing awal disetujui Dosen Pembimbing (LOG-144): kolom Setpoint/\allowbreak{}Alarm 11 tag diisi Kv normal/\allowbreak{}maks./\allowbreak{}min., ukuran badan dan bukaan untuk FV-101, LV-105, TV-104, PV-103, TV-109, PV-111, LV-113, PV-116A/\allowbreak{}B (CALC\_ISA75 rev 2.0) serta orifice API 526 E PSV-102 (CALC\_API520 rev 2.0); status data PSV-102 dan PV-116A/\allowbreak{}B menjadi ASUMSI. Jumlah tag dan I/\allowbreak{}O tidak berubah & Jonathan Pangihutan Michael Siahaan \\ \hline
+Rev 2 & 21 Desember 2026 & Rujukan final setelah audit lintas dokumen LOG-147 (LOG-148), disetujui Dosen Pembimbing: P\&ID dan PFD Rev 1 (IFC), FDS Rev 1, URS Rev 2, EST Rev 2, LEG Rev 3, dan Alarm DB Rev 0. PSV-101 set 16,1 barg ASUMSI dengan orifice K (CALC\_API520 rev 2.1), rentang 0-25 bar(g), status PLACEHOLDER menjadi ASUMSI; PSV-102 dirujuk ke CALC\_API520 rev 2.1 (hasil sama); alarm H PT-103 dan PAH-106 dirujuk ke Alarm DB Rev 0 (Class 2); keterangan TV-109 dirapikan. Jumlah tag dan I/\allowbreak{}O tidak berubah & Jonathan Pangihutan Michael Siahaan \\ \hline
+\end{xltabular}
+}
+
+\section*{1. Catatan}\addcontentsline{toc}{section}{1. Catatan}
+\begin{itemize}
+  \item Status data ASUMSI berarti nilai berasal dari HMB DWSIM atau keputusan proyek yang disetujui sebagai basis desain, lalu diverifikasi pada spesifikasi ISA S20 dan sizing PSTF 2. PLACEHOLDER berarti nilai belum tersedia: setpoint TSHH-102 (HAZOP/\allowbreak{}LOPA). Set PSV-101 16,1 barg berstatus ASUMSI (TBD-01, dikonfirmasi PSTF 2). Jenis sensor final dipilih pada PSTF 2.
+  \item Tag SIS (TE-102A/\allowbreak{}B/\allowbreak{}C, TSHH-102, XA-102, XV-102, XY-102) dirinci logika dan target SIL-nya pada PSTF 2; SIL bersifat opsional menurut arahan Dosen Koordinator.
+  \item Rentang transmitter mengikuti FDS Rev 1 \S1.1: aliran (DP) normal 70-80 \% span; tekanan dan suhu normal 30-75 \% span. Cek: FT-101 8.321/\allowbreak{}11.000 = 76 \%; PT-103 14,7/\allowbreak{}25 = 59 \%; PT-106/\allowbreak{}PT-116 16,7/\allowbreak{}25 = 67 \%; PT-111 21/\allowbreak{}40 = 53 \%; TT-101 250/\allowbreak{}500 = 50 \%; TT-104 250/\allowbreak{}400 = 63 \%; TT-109 89/\allowbreak{}200 = 45 \%.
+  \item Setpoint kendali sama dengan HMB DWSIM: S-102 8.321 \mbox{kg/h} (FIC-101), S-104 250~$^\circ$C (TIC-104), S-105 250~$^\circ$C dan 14,7 bar(a) (TIC-101, PIC-103), S-107 89~$^\circ$C (TIC-109). Batas alarm sama dengan FDS Rev 1 \S6.2 dan Alarm DB Rev 0 (alarm H PT-103 dan PAH-106 di Class 2).
+  \item Posisi gagal katup (kolom Fail) sama dengan FDS Rev 1 \S7.3. Pompa booster daur ulang S-114 (keputusan PM 20 Desember 2026, URS TBD-08) belum memiliki tag; tag dan I/\allowbreak{}O-nya ditambahkan pada revisi berikutnya bersama revisi P\&ID (PSTF 2).
+  \item Sizing awal (Rev 1) memakai aturan FDS Rev 1 \S1.1 (Cv terpasang $\geq$ 1,2 $\times$ Cv maks., bukaan 20-80 \%). Temuan untuk PSTF 2: LV-105 butuh badan 3" pada line 2" dan TV-104 badan 6" pada line 4"; data utilitas (minyak panas, CW, BFW/\allowbreak{}kukus, N2) masih ASUMSI.
+  \item Item perpipaan (katup tangan HV, check valve NRV, strainer ST) masuk line list, tidak masuk index. Elemen SIS redundan ditulis per kanal.
+\end{itemize}
+\section*{2. Daftar Instrumen}\addcontentsline{toc}{section}{2. Daftar Instrumen}
+\nopagebreak[4]{
+\setstretch{1.08}\fontsize{7.2}{8.6}\selectfont
+\setlength{\tabcolsep}{1.8pt}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.743\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.911\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.903\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.168\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.658\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.828\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.177\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.382\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.616\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.764\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.849\hsize\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Tag} & \textbf{Layanan} & \textbf{Line / peralatan} & \textbf{Sinyal} & \textbf{I/\allowbreak{}O} & \textbf{Rentang} & \textbf{Setpoint / alarm} & \textbf{Fail} & \textbf{Sistem} & \textbf{SIS} & \textbf{Status data} \\ \hline\hline
+\endfirsthead
+\hline
+\textbf{Tag} & \textbf{Layanan} & \textbf{Line / peralatan} & \textbf{Sinyal} & \textbf{I/\allowbreak{}O} & \textbf{Rentang} & \textbf{Setpoint / alarm} & \textbf{Fail} & \textbf{Sistem} & \textbf{SIS} & \textbf{Status data} \\ \hline\hline
+\endhead
+\multicolumn{11}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
+\endfoot
+\endlastfoot
+FE-101 & Orifice plate laju umpan metanol segar (elemen primer FT-101) & 2"-ME-10-1002-A1A-NI & Orifice plate, flange taps (ISO 5167-2) & Mechanical & 0-25 kPa & 0-25 kPa = 0-11000 \mbox{kg/h} (dP 25 kPa pada skala penuh, FDS Rev 1 \S1.1); normal 14,3 kPa, rugi permanen 9,1 kPa; beta 0,587, d 30,82 mm (CALC\_ISO5167 rev 2.0) & - & - & NO & ASUMSI \\ \hline
+FT-101 & Transmitter laju umpan metanol segar (DP orifice FE-101) & 2"-ME-10-1002-A1A-NI & HART (4-20mA) & AI & 0-11000 \mbox{kg/h} & - & - & DCS & NO & ASUMSI \\ \hline
+FIC-101 & Kontrol laju umpan metanol segar (slave kaskade, SP dari TIC-101; RFP 2.1 FC pada pompa umpan) & 2"-ME-10-1002-A1A-NI & Soft (DCS) & Soft & 0-11000 \mbox{kg/h} & SP normal 8321 \mbox{kg/h} (HMB S-102) & - & DCS & NO & ASUMSI \\ \hline
+FV-101 & Katup kendali laju umpan metanol segar & 2"-ME-10-1002-A1A-NI & HART (4-20mA) + I/\allowbreak{}P & AO & 0-100 \% & Kv 9,36 / 12,57 / 4,30 normal/\allowbreak{}maks/\allowbreak{}min; dP 1,0/\allowbreak{}0,87/\allowbreak{}1,18 bar; badan 2" globe eq\% (Cv\_r \textasciitilde{}48), bukaan 42-69 \% (CALC\_ISA75 rev 2.0, FDS Rev 1 \S1.1) & FC & DCS & NO & ASUMSI \\ \hline
+TE-101 & Elemen suhu multi-titik bed katalis R-101 & R-101 & Thermocouple tipe K multi-titik & Mechanical & 0-500~$^\circ$C & - & - & - & NO & ASUMSI \\ \hline
+TT-101 & Transmitter suhu bed katalis R-101 (multi-titik) & R-101 & HART (4-20mA) & AI & 0-500~$^\circ$C & Penanda L/\allowbreak{}H/\allowbreak{}HH: TAL/\allowbreak{}TAH/\allowbreak{}TAHH-101 = 240/\allowbreak{}360/\allowbreak{}400~$^\circ$C (WO-031; L 240 disetujui dosen 13 Des 2026) & - & DCS & NO & ASUMSI \\ \hline
+TIC-101 & Kontrol suhu bed R-101 (master kaskade, output = SP FIC-101) & R-101 & Soft (DCS) & Soft & 0-500~$^\circ$C & SP 250~$^\circ$C (HMB S-105) & - & DCS & NO & ASUMSI \\ \hline
+TAL-101 & Penanda alarm suhu rendah bed R-101 (indikator TT-101) & R-101 & Soft (DCS) & Soft & 0-500~$^\circ$C & L: 240~$^\circ$C (semula 250~$^\circ$C = SP TIC-101; diubah agar tidak aktif pada operasi normal, disetujui dosen 13 Des 2026, WO-031) & - & DCS & NO & ASUMSI \\ \hline
+TAH-101 & Penanda alarm suhu tinggi bed R-101 (indikator TT-101) & R-101 & Soft (DCS) & Soft & 0-500~$^\circ$C & H: 360~$^\circ$C (WO-031, diterima dosen Bimbingan 8) & - & DCS & NO & ASUMSI \\ \hline
+TAHH-101 & Penanda alarm suhu tinggi-tinggi bed R-101 (indikator TT-101, bukan trip SIS) & R-101 & Soft (DCS) & Soft & 0-500~$^\circ$C & HH: 400~$^\circ$C (WO-031, batas katalis Turton, diterima dosen Bimbingan 8) & - & DCS & NO & ASUMSI \\ \hline
+TE-102A & Elemen suhu SIS bed R-101, kanal A (2oo3) [lingkup PSTF 2, arahan Bimbingan 6] & R-101 & Thermocouple tipe K + transmitter SIS 4-20mA & AI & 0-500~$^\circ$C & - & - & SIS / ESD & YES (SIL TBD, HAZOP/\allowbreak{}LOPA) & ASUMSI \\ \hline
+TE-102B & Elemen suhu SIS bed R-101, kanal B (2oo3) [lingkup PSTF 2, arahan Bimbingan 6] & R-101 & Thermocouple tipe K + transmitter SIS 4-20mA & AI & 0-500~$^\circ$C & - & - & SIS / ESD & YES (SIL TBD, HAZOP/\allowbreak{}LOPA) & ASUMSI \\ \hline
+TE-102C & Elemen suhu SIS bed R-101, kanal C (2oo3) [lingkup PSTF 2, arahan Bimbingan 6] & R-101 & Thermocouple tipe K + transmitter SIS 4-20mA & AI & 0-500~$^\circ$C & - & - & SIS / ESD & YES (SIL TBD, HAZOP/\allowbreak{}LOPA) & ASUMSI \\ \hline
+TSHH-102 & Trip suhu tinggi-tinggi R-101 (voting 2oo3 di logic solver SIS) [lingkup PSTF 2, arahan Bimbingan 6] & R-101 & Soft (SIS) & Soft & 0-500~$^\circ$C & HH: TBD (HAZOP/\allowbreak{}LOPA, PSTF 2) & - & SIS / ESD & YES (SIL TBD, HAZOP/\allowbreak{}LOPA) & PLACEHOLDER \\ \hline
+XA-102 & Alarm trip SIS R-101 di HMI [lingkup PSTF 2, arahan Bimbingan 6] & R-101 & Soft (SIS ke HMI) & Soft & 0-1 State & Aktif saat TSHH-102 trip & - & SIS / ESD & YES (SIL TBD, HAZOP/\allowbreak{}LOPA) & ASUMSI \\ \hline
+XV-102 & Katup shut-off darurat umpan masuk R-101 (ESDV) [lingkup PSTF 2, arahan Bimbingan 6] & 6"-ME-10-1004-A3A-IH & Limit switch 24VDC (posisi buka/\allowbreak{}tutup) & DI & 0-1 State & Tutup saat TSHH-102 trip & FC & SIS / ESD & YES (SIL TBD, HAZOP/\allowbreak{}LOPA) & ASUMSI \\ \hline
+XY-102 & Solenoid aktuator XV-102 [lingkup PSTF 2, arahan Bimbingan 6] & 6"-ME-10-1004-A3A-IH & 24VDC Solenoid & DO & 0-1 State & De-energize to trip & FC & SIS / ESD & YES (SIL TBD, HAZOP/\allowbreak{}LOPA) & ASUMSI \\ \hline
+PT-103 & Transmitter tekanan efluen R-101 & 6"-EFF-10-1005-S3A-IH & HART (4-20mA) & AI & 0-25 bar(a) & H: 15,5 bar(a) (alarm H di DCS pada PT-103, SP 14,7 + 0,8 bar; = 14,5 barg, sekitar 90 \% set PSV-101 asumsi 16,1 barg, TBD-01; FDS Rev 1 \S6.2; Alarm DB Rev 0, Kelas 2) & - & DCS & NO & ASUMSI \\ \hline
+PIC-103 & Kontrol tekanan R-101 / efluen (tekanan balik, keputusan WO-025) & 6"-EFF-10-1005-S3A-IH & Soft (DCS) & Soft & 0-25 bar(a) & SP 14,7 bar(a) (HMB S-105) & - & DCS & NO & ASUMSI \\ \hline
+PV-103 & Katup tekanan balik efluen di S-107 sebelum batas Area 2 (ambil $\pm$3,8 bar) & 3"-EFF-10-1007-A1A-PP & HART (4-20mA) + I/\allowbreak{}P & AO & 0-100 \% & Kv 12,42 / 15,53 / 6,21 normal/\allowbreak{}maks/\allowbreak{}min (dua fase, metode jumlah Kv); P1 14,2 -> P2 10,4 bar(a); badan 2" globe pada line 3" (reducer), bukaan 51-75 \% (CALC\_ISA75 rev 2.0) & FO & DCS & NO & ASUMSI \\ \hline
+PSV-101 & Katup pengaman tekanan lebih R-101 & R-101 & Mechanical & Mechanical & 0-25 bar(g) & Set: 16,1 barg ASUMSI (TBD-01, dikonfirmasi HAZOP/\allowbreak{}LOPA PSTF 2; $<$ tekanan desain R-101); orifice API 526 K (1.185,8 mm2), perlu 880,1 mm2 pada backpressure flare 2 bar(a) (CALC\_API520 rev 2.1) & - & Autonomous & YES (Safety) & ASUMSI \\ \hline
+TT-104 & Transmitter suhu keluaran E-101 (umpan reaktor) & 6"-ME-10-1004-A3A-IH & HART (4-20mA) & AI & 0-400~$^\circ$C & Penanda L/\allowbreak{}H: TAL-104/\allowbreak{}TAH-104 = 240/\allowbreak{}260~$^\circ$C (SP $\pm$10~$^\circ$C, aturan TT-101; FDS Rev 1 \S6.2) & - & DCS & NO & ASUMSI \\ \hline
+TIC-104 & Kontrol suhu keluaran E-101 (umpan reaktor) lewat minyak panas & 6"-ME-10-1004-A3A-IH & Soft (DCS) & Soft & 0-400~$^\circ$C & SP 250~$^\circ$C (HMB S-104); toleransi $\pm$2,0~$^\circ$C (FDS Rev 1 Tabel 6.1) & - & DCS & NO & ASUMSI \\ \hline
+TV-104 & Katup kendali minyak panas E-101 (aliran balik, 300/\allowbreak{}200~$^\circ$C) & E-101 & HART (4-20mA) + I/\allowbreak{}P & AO & 0-100 \% & Kv 76,9 / 96,2 / 38,5 normal/\allowbreak{}maks/\allowbreak{}min; minyak panas 70.890 \mbox{kg/h}, dP 1,0 bar; badan awal 6" pada line 4" (temuan: dP/ Cv vendor dikaji PSTF 2), bukaan 42-65 \% (CALC\_ISA75 rev 2.0) & FC & DCS & NO & ASUMSI \\ \hline
+TAL-104 & Alarm suhu rendah keluaran E-101 & 6"-ME-10-1004-A3A-IH & Soft (DCS) & Soft & 0-400~$^\circ$C & L: 240~$^\circ$C (SP -10~$^\circ$C; FDS Rev 1 \S6.2, keputusan PM 13 Des 2026) & - & DCS & NO & ASUMSI \\ \hline
+TAH-104 & Alarm suhu tinggi keluaran E-101 & 6"-ME-10-1004-A3A-IH & Soft (DCS) & Soft & 0-400~$^\circ$C & H: 260~$^\circ$C (SP +10~$^\circ$C; FDS Rev 1 \S6.2, keputusan PM 13 Des 2026) & - & DCS & NO & ASUMSI \\ \hline
+LT-105 & Transmitter level T-101 & T-101 & HART (4-20mA), DP & AI & 0-100 \% & Penanda L/\allowbreak{}H: LAL-105/\allowbreak{}LAH-105 = 25/\allowbreak{}75 \% (sekitar 5 menit ke kosong/\allowbreak{}penuh pada laju normal; FDS Rev 1 \S6.2) & - & DCS & NO & ASUMSI \\ \hline
+LIC-105 & Kontrol level T-101 (memanipulasi keluaran T-101 = umpan reaktor S-103) & T-101 & Soft (DCS) & Soft & 0-100 \% & SP 50 \%; toleransi $\pm$10 \% (kendali level rata-rata; FDS Rev 1 Tabel 6.1) & - & DCS & NO & ASUMSI \\ \hline
+LV-105 & Katup kendali level T-101 (keluaran T-101 ke E-101) & 2"-ME-10-1003-A1A-NI & HART (4-20mA) + I/\allowbreak{}P & AO & 0-100 \% & Kv 11,87 / 22,93 / 4,45 normal/\allowbreak{}maks/\allowbreak{}min; dP 1,0/\allowbreak{}0,42/\allowbreak{}1,78 bar, P1 16,73 bar(a); badan 3" pada line 2" (temuan: perbesar line S-103 atau naikkan dP, PSTF 2), bukaan 22-64 \% (CALC\_ISA75 rev 2.0, FDS Rev 1 \S1.1) & FC & DCS & NO & ASUMSI \\ \hline
+LG-105 & Gelas penduga level T-101 (lokal) & T-101 & Mechanical & Mechanical & 0-100 \% & - & - & Lokal & NO & ASUMSI \\ \hline
+LAL-105 & Alarm level rendah T-101 & T-101 & Soft (DCS) & Soft & 0-100 \% & L: 25 \% (sekitar 5 menit sebelum T-101 kosong pada laju normal; FDS Rev 1 \S6.2, keputusan PM 13 Des 2026) & - & DCS & NO & ASUMSI \\ \hline
+LAH-105 & Alarm level tinggi T-101 & T-101 & Soft (DCS) & Soft & 0-100 \% & H: 75 \% (sekitar 5 menit sebelum T-101 penuh pada laju normal; FDS Rev 1 \S6.2, keputusan PM 13 Des 2026) & - & DCS & NO & ASUMSI \\ \hline
+PT-106 & Transmitter tekanan T-101 (drum bertekanan \textasciitilde{}16,7 bar(a); indikasi \& alarm, terpisah dari PT-116) & T-101 & HART (4-20mA) & AI & 0-25 bar(a) & - & - & DCS & NO & ASUMSI \\ \hline
+PSV-102 & Katup pengaman tekanan lebih T-101 (buang ke flare) & T-101 & Mechanical & Mechanical & 0-25 bar(g) & Set: 19 barg = tekanan desain T-101 (FDS Rev 1 \S1.1, P\&ID Rev 1); orifice API 526 E (126,5 mm2), penentu overfill cair 100,5 mm2, kebakaran 76,6 mm2 (CALC\_API520 rev 2.1) & - & Autonomous & YES (Safety) & ASUMSI \\ \hline
+PI-106 & Indikator tekanan T-101 di DCS (dari PT-106) & T-101 & Soft (DCS) & Soft & 0-25 bar(a) & - & - & DCS & NO & ASUMSI \\ \hline
+PAH-106 & Alarm tekanan tinggi T-101 (dari PT-106) & T-101 & Soft (DCS) & Soft & 0-25 bar(a) & H: 17,5 bar(a) = 16,5 barg (sekitar 87 \% set PSV-102 19 barg; FDS Rev 1 \S6.2, keputusan PM 13 Des 2026; Alarm DB Rev 0, Kelas 2) & - & DCS & NO & ASUMSI \\ \hline
+PI-107 & Indikator tekanan isap P-101A/\allowbreak{}B (lokal) & 3"-ME-10-1001-A1A-NI & Pressure gauge (bourdon) & Mechanical & -1-3 bar(g) & - & - & Lokal & NO & ASUMSI \\ \hline
+PI-108A & Indikator tekanan discharge P-101A (lokal) & 2"-ME-10-1002-A1A-NI & Pressure gauge (bourdon) & Mechanical & 0-25 bar(g) & - & - & Lokal & NO & ASUMSI \\ \hline
+PI-108B & Indikator tekanan discharge P-101B (lokal) & 2"-ME-10-1002-A1A-NI & Pressure gauge (bourdon) & Mechanical & 0-25 bar(g) & - & - & Lokal & NO & ASUMSI \\ \hline
+TT-109 & Transmitter suhu keluaran E-102 (efluen ke Area 2) & 3"-EFF-10-1007-A1A-PP & HART (4-20mA) & AI & 0-200~$^\circ$C & - & - & DCS & NO & ASUMSI \\ \hline
+TIC-109 & Kontrol suhu keluaran E-102 & 3"-EFF-10-1007-A1A-PP & Soft (DCS) & Soft & 0-200~$^\circ$C & SP 89~$^\circ$C (HMB S-107) & - & DCS & NO & ASUMSI \\ \hline
+TV-109 & Katup kendali air pendingin E-102 (CW return) & E-102 & HART (4-20mA) + I/\allowbreak{}P & AO & 0-100 \% & Kv 335,6 / 419,5 / 167,8 normal/\allowbreak{}maks/\allowbreak{}min; CW 279.540 \mbox{kg/h}, dP 0,7 bar; butterfly 8" (= line), bukaan 46-69 \% (CALC\_ISA75 rev 2.0) & FO & DCS & NO & ASUMSI \\ \hline
+PT-111 & Transmitter tekanan kukus sisi cangkang R-101 & R-101 & HART (4-20mA) & AI & 0-40 bar(a) & - & - & DCS & NO & ASUMSI \\ \hline
+PIC-111 & Kontrol tekanan kukus sisi cangkang R-101 (menetapkan suhu pendingin 214,9~$^\circ$C) & R-101 & Soft (DCS) & Soft & 0-40 bar(a) & SP 21 bar(a); toleransi $\pm$0,3 bar (suhu didih $\pm$0,7~$^\circ$C; FDS Rev 1 Tabel 6.1) & - & DCS & NO & ASUMSI \\ \hline
+PV-111 & Katup kendali kukus MP keluaran sisi cangkang R-101 & R-101 & HART (4-20mA) + I/\allowbreak{}P & AO & 0-100 \% & Kv 5,23 / 6,54 / 2,62 normal/\allowbreak{}maks/\allowbreak{}min; kukus 1.119 \mbox{kg/h}, 21 -> 15 bar(a), tidak choked; badan 1-1/\allowbreak{}2" pada line 2", bukaan 44-67 \% (CALC\_ISA75 rev 2.0) & FO & DCS & NO & ASUMSI \\ \hline
+PDT-112 & Transmitter beda tekanan unggun katalis R-101 & R-101 & HART (4-20mA), DP & AI & 0-100 kPa & - & - & DCS & NO & ASUMSI \\ \hline
+PDAH-112 & Alarm beda tekanan unggun R-101 tinggi (fouling) & R-101 & Soft (DCS) & Soft & 0-100 kPa & H: +25 kPa di atas unggun bersih (kriteria fouling Bab 1, URS-013, FDS Rev 1 \S6.2) & - & DCS & NO & ASUMSI \\ \hline
+LT-113 & Transmitter level air ketel sisi cangkang R-101 (steam drum) & R-101 & HART (4-20mA), DP & AI & 0-100 \% & - & - & DCS & NO & ASUMSI \\ \hline
+LIC-113 & Kontrol level air ketel sisi cangkang R-101 & R-101 & Soft (DCS) & Soft & 0-100 \% & SP 50 \%; toleransi $\pm$5 \% (FDS Rev 1 Tabel 6.1) & - & DCS & NO & ASUMSI \\ \hline
+LV-113 & Katup kendali air umpan ketel (BFW 105~$^\circ$C) ke sisi cangkang R-101 & R-101 & HART (4-20mA) + I/\allowbreak{}P & AO & 0-100 \% & Kv 0,81 / 1,01 / 0,41 normal/\allowbreak{}maks/\allowbreak{}min; BFW 1.119 \mbox{kg/h}, dP 2,0 bar; badan 1" trim tereduksi 40 \%, bukaan 41-64 \% (CALC\_ISA75 rev 2.0) & FO & DCS & NO & ASUMSI \\ \hline
+LAL-113 & Alarm level rendah air ketel R-101 (kehilangan pendinginan) & R-101 & Soft (DCS) & Soft & 0-100 \% & L: 30 \% (lebih awal dari LAL-105 karena kehilangan pendinginan R-101; FDS Rev 1 \S6.2, keputusan PM 13 Des 2026) & - & DCS & NO & ASUMSI \\ \hline
+HS-115A & Start/\allowbreak{}stop motor P-101A dari DCS & P-101A & Soft (DCS) ke MCC & DO & 0-1 State & - & - & DCS & NO & ASUMSI \\ \hline
+HS-115B & Start/\allowbreak{}stop motor P-101B (siaga) dari DCS & P-101B & Soft (DCS) ke MCC & DO & 0-1 State & - & - & DCS & NO & ASUMSI \\ \hline
+YL-115A & Status run motor P-101A & P-101A & Kontak bantu MCC 24VDC & DI & 0-1 State & - & - & DCS & NO & ASUMSI \\ \hline
+YL-115B & Status run motor P-101B (siaga) & P-101B & Kontak bantu MCC 24VDC & DI & 0-1 State & - & - & DCS & NO & ASUMSI \\ \hline
+PT-116 & Transmitter tekanan T-101 untuk kendali blanket N2 & T-101 & HART (4-20mA) & AI & 0-25 bar(a) & - & - & DCS & NO & ASUMSI \\ \hline
+PIC-116 & Kontrol tekanan T-101 (split range: PV-116A N2 masuk, PV-116B vent) & T-101 & Soft (DCS) & Soft & 0-25 bar(a) & SP 16,7 bar(a) (FDS Rev 1 \S1.1, hidraulik LV-105/\allowbreak{}E-101/\allowbreak{}S-103; HMB 15,5 bar(a)); toleransi $\pm$0,5 bar (FDS Rev 1 Tabel 6.1) & - & DCS & NO & ASUMSI \\ \hline
+PV-116A & Katup kendali blanket N2 masuk T-101 (split range 0-50 \%) & T-101 & HART (4-20mA) + I/\allowbreak{}P & AO & 0-100 \% & Kv 1,00 / 1,25 / 0,50 normal/\allowbreak{}maks/\allowbreak{}min; N2 252 \mbox{kg/h} (perpindahan S-103), 20 -> 16,7 bar(a); badan 1", bukaan 22-46 \% (CALC\_ISA75 rev 2.0) & FC & DCS & NO & ASUMSI \\ \hline
+PV-116B & Katup kendali vent T-101 ke flare (split range 50-100 \%) & T-101 & HART (4-20mA) + I/\allowbreak{}P & AO & 0-100 \% & Kv 0,79 / 0,99 / 0,40 normal/\allowbreak{}maks/\allowbreak{}min; vent 252 \mbox{kg/h}, 16,7 -> 2,0 bar(a) choked (diizinkan); badan 1" trim 40 \%, bukaan 40-63 \% (CALC\_ISA75 rev 2.0) & FC & DCS & NO & ASUMSI \\ \hline
+\end{xltabular}
+}
+
+\section*{3. IO List}\addcontentsline{toc}{section}{3. IO List}
+IO List memuat 29 titik I/\allowbreak{}O fisik (14 AI, 9 AO, 3 DI, 3 DO); 5 di antaranya ke logic solver SIS dan sisanya ke DCS. Tag Soft (fungsi di DCS/\allowbreak{}SIS) dan Mechanical (elemen, gauge, PSV) tidak memiliki titik I/\allowbreak{}O. Dengan cadangan 20 \%, kebutuhan I/\allowbreak{}O menjadi 35 titik (EST-IC-DME-REA-001 Rev 2). Penetapan kartu, slot, dan kanal dilakukan pada PSTF 2 bersama diagram jaringan.
+
+\nopagebreak[4]{
+\setstretch{1.08}\fontsize{7.6}{9.0}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.394\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.985\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.526\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.971\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.788\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.051\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.526\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.445\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.314\hsize\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{No.} & \textbf{Tag} & \textbf{I/\allowbreak{}O} & \textbf{Sinyal} & \textbf{Sistem} & \textbf{Rentang} & \textbf{Fail} & \textbf{Line / peralatan} & \textbf{SIS} \\ \hline\hline
+\endfirsthead
+\hline
+\textbf{No.} & \textbf{Tag} & \textbf{I/\allowbreak{}O} & \textbf{Sinyal} & \textbf{Sistem} & \textbf{Rentang} & \textbf{Fail} & \textbf{Line / peralatan} & \textbf{SIS} \\ \hline\hline
+\endhead
+\multicolumn{9}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
+\endfoot
+\endlastfoot
+1 & FT-101 & AI & HART (4-20mA) & DCS & 0-11000 \mbox{kg/h} & - & 2"-ME-10-1002-A1A-NI & NO \\ \hline
+2 & FV-101 & AO & HART (4-20mA) + I/\allowbreak{}P & DCS & 0-100 \% & FC & 2"-ME-10-1002-A1A-NI & NO \\ \hline
+3 & TT-101 & AI & HART (4-20mA) & DCS & 0-500~$^\circ$C & - & R-101 & NO \\ \hline
+4 & TE-102A & AI & Thermocouple tipe K + transmitter SIS 4-20mA & SIS / ESD & 0-500~$^\circ$C & - & R-101 & YES (SIL TBD, HAZOP/\allowbreak{}LOPA) \\ \hline
+5 & TE-102B & AI & Thermocouple tipe K + transmitter SIS 4-20mA & SIS / ESD & 0-500~$^\circ$C & - & R-101 & YES (SIL TBD, HAZOP/\allowbreak{}LOPA) \\ \hline
+6 & TE-102C & AI & Thermocouple tipe K + transmitter SIS 4-20mA & SIS / ESD & 0-500~$^\circ$C & - & R-101 & YES (SIL TBD, HAZOP/\allowbreak{}LOPA) \\ \hline
+7 & XV-102 & DI & Limit switch 24VDC (posisi buka/\allowbreak{}tutup) & SIS / ESD & 0-1 State & FC & 6"-ME-10-1004-A3A-IH & YES (SIL TBD, HAZOP/\allowbreak{}LOPA) \\ \hline
+8 & XY-102 & DO & 24VDC Solenoid & SIS / ESD & 0-1 State & FC & 6"-ME-10-1004-A3A-IH & YES (SIL TBD, HAZOP/\allowbreak{}LOPA) \\ \hline
+9 & PT-103 & AI & HART (4-20mA) & DCS & 0-25 bar(a) & - & 6"-EFF-10-1005-S3A-IH & NO \\ \hline
+10 & PV-103 & AO & HART (4-20mA) + I/\allowbreak{}P & DCS & 0-100 \% & FO & 3"-EFF-10-1007-A1A-PP & NO \\ \hline
+11 & TT-104 & AI & HART (4-20mA) & DCS & 0-400~$^\circ$C & - & 6"-ME-10-1004-A3A-IH & NO \\ \hline
+12 & TV-104 & AO & HART (4-20mA) + I/\allowbreak{}P & DCS & 0-100 \% & FC & E-101 & NO \\ \hline
+13 & LT-105 & AI & HART (4-20mA), DP & DCS & 0-100 \% & - & T-101 & NO \\ \hline
+14 & LV-105 & AO & HART (4-20mA) + I/\allowbreak{}P & DCS & 0-100 \% & FC & 2"-ME-10-1003-A1A-NI & NO \\ \hline
+15 & PT-106 & AI & HART (4-20mA) & DCS & 0-25 bar(a) & - & T-101 & NO \\ \hline
+16 & TT-109 & AI & HART (4-20mA) & DCS & 0-200~$^\circ$C & - & 3"-EFF-10-1007-A1A-PP & NO \\ \hline
+17 & TV-109 & AO & HART (4-20mA) + I/\allowbreak{}P & DCS & 0-100 \% & FO & E-102 & NO \\ \hline
+18 & PT-111 & AI & HART (4-20mA) & DCS & 0-40 bar(a) & - & R-101 & NO \\ \hline
+19 & PV-111 & AO & HART (4-20mA) + I/\allowbreak{}P & DCS & 0-100 \% & FO & R-101 & NO \\ \hline
+20 & PDT-112 & AI & HART (4-20mA), DP & DCS & 0-100 kPa & - & R-101 & NO \\ \hline
+21 & LT-113 & AI & HART (4-20mA), DP & DCS & 0-100 \% & - & R-101 & NO \\ \hline
+22 & LV-113 & AO & HART (4-20mA) + I/\allowbreak{}P & DCS & 0-100 \% & FO & R-101 & NO \\ \hline
+23 & HS-115A & DO & Soft (DCS) ke MCC & DCS & 0-1 State & - & P-101A & NO \\ \hline
+24 & HS-115B & DO & Soft (DCS) ke MCC & DCS & 0-1 State & - & P-101B & NO \\ \hline
+25 & YL-115A & DI & Kontak bantu MCC 24VDC & DCS & 0-1 State & - & P-101A & NO \\ \hline
+26 & YL-115B & DI & Kontak bantu MCC 24VDC & DCS & 0-1 State & - & P-101B & NO \\ \hline
+27 & PT-116 & AI & HART (4-20mA) & DCS & 0-25 bar(a) & - & T-101 & NO \\ \hline
+28 & PV-116A & AO & HART (4-20mA) + I/\allowbreak{}P & DCS & 0-100 \% & FC & T-101 & NO \\ \hline
+29 & PV-116B & AO & HART (4-20mA) + I/\allowbreak{}P & DCS & 0-100 \% & FC & T-101 & NO \\ \hline
+\end{xltabular}
+}
+
+\section*{4. Ringkasan Jenis I/O}\addcontentsline{toc}{section}{4. Ringkasan Jenis I/O}
+\nopagebreak[4]{
+\setstretch{1.08}\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.900\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.400\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.500\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.200\hsize\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Jenis} & \textbf{Jumlah} & \textbf{Ke SIS} & \textbf{Keterangan} \\ \hline\hline
+\endfirsthead
+\hline
+\textbf{Jenis} & \textbf{Jumlah} & \textbf{Ke SIS} & \textbf{Keterangan} \\ \hline\hline
+\endhead
+\multicolumn{4}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
+\endfoot
+\endlastfoot
+AI & 14 & 3 & TE-102A/\allowbreak{}B/\allowbreak{}C ke SIS \\ \hline
+AO & 9 & 0 & Katup kendali (HART 4-20 mA + I/\allowbreak{}P) \\ \hline
+DI & 3 & 1 & Limit switch XV-102 (SIS); status run YL-115A/\allowbreak{}B (DCS) \\ \hline
+DO & 3 & 1 & Solenoid XY-102 (SIS); start/\allowbreak{}stop HS-115A/\allowbreak{}B (DCS) \\ \hline
+\textbf{Total I/\allowbreak{}O fisik} & \textbf{29} & \textbf{5} & Cadangan 20 \% = 35 titik (EST Rev 2) \\ \hline
+Soft (tanpa I/\allowbreak{}O) & 22 & - & Kontroler, indikator, alarm, dan trip di DCS/\allowbreak{}SIS \\ \hline
+Mechanical (tanpa sinyal) & 8 & - & FE-101, TE-101, PSV-101/\allowbreak{}102, LG-105, PI-107, PI-108A/\allowbreak{}B \\ \hline
+\textbf{Total tag} & \textbf{59} &  &  \\ \hline
+\end{xltabular}
+}
+
+\cdocFinish
+\end{document}

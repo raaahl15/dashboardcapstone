@@ -1,0 +1,62 @@
+\babel@toc {indonesian}{}\relax 
+\contentsline {chapter}{LEMBAR PENGESAHAN}{ii}{}%
+\contentsline {chapter}{PAKTA INTEGRITAS}{iii}{}%
+\contentsline {chapter}{RINGKASAN EKSEKUTIF}{iv}{}%
+\contentsline {chapter}{DAFTAR ISI}{vi}{}%
+\contentsline {chapter}{DAFTAR TABEL}{vii}{}%
+\contentsline {chapter}{DAFTAR GAMBAR}{viii}{}%
+\contentsline {chapter}{\numberline {1}KONSEPTUALISASI}{1}{}%
+\contentsline {section}{\numberline {1.1}Latar Belakang dan Evaluasi Dokumen Lelang (RFP/\allowbreak {}TOR)}{1}{}%
+\contentsline {subsection}{\numberline {1.1.1}Profil Proyek Pembangunan Pabrik DME Dehidrasi Metanol DTNTF}{1}{}%
+\contentsline {subsection}{\numberline {1.1.2}Urgensi dan Peran Spesialisasi Sistem Instrumentasi \& Kontrol (I\&C)}{2}{}%
+\contentsline {subsection}{\numberline {1.1.3}Batasan Ruang Lingkup yang Dilingkupi (Inclusion Scope)}{3}{}%
+\contentsline {subsection}{\numberline {1.1.4}Batasan Ruang Lingkup yang Tidak Dilingkupi (Exclusion Scope)}{4}{}%
+\contentsline {subsection}{\numberline {1.1.5}Matriks Kepatuhan Kode dan Standar Internasional}{4}{}%
+\contentsline {section}{\numberline {1.2}Penurunan Teori Model Sains Sistem (First-Principle Modeling)}{5}{}%
+\contentsline {subsection}{\numberline {1.2.1}Kinetika, Termodinamika, dan Potensi Thermal Runaway}{5}{}%
+\contentsline {subsection}{\numberline {1.2.2}Model Dinamik Reaktor R-101}{6}{}%
+\contentsline {subsection}{\numberline {1.2.3}Linearisasi di Sekitar Titik Operasi Tunak}{7}{}%
+\contentsline {subsection}{\numberline {1.2.4}Fungsi Alih (Transfer Function) Kawasan Laplace}{8}{}%
+\contentsline {subsection}{\numberline {1.2.5}Waktu Mati ($\theta $) dan Konstanta Waktu ($\tau $)}{8}{}%
+\contentsline {section}{\numberline {1.3}Spesifikasi Kebutuhan Pengguna (User Requirement Specification, URS)}{10}{}%
+\contentsline {subsection}{\numberline {1.3.1}Titik Nominal Operasi dan Toleransi Proses (Berbasis HMB DWSIM)}{10}{}%
+\contentsline {subsection}{\numberline {1.3.2}Ambang Batas Pengaman Kritis dan Persyaratan Interlock ESD}{12}{}%
+\contentsline {subsection}{\numberline {1.3.3}Arsitektur Keandalan Sistem (Hardware Redundancy \& Availability)}{13}{}%
+\contentsline {subsection}{\numberline {1.3.4}Proteksi Lingkungan Fisik, Area Berbahaya, dan Deteksi Gas}{13}{}%
+\contentsline {subsection}{\numberline {1.3.5}Antarmuka Operator (ISA-101) dan Manajemen Alarm (ISA-18.2)}{14}{}%
+\contentsline {subsection}{\numberline {1.3.6}Kriteria Penerimaan Desain dan Butir Terbuka}{15}{}%
+\contentsline {subsection}{\numberline {1.3.7}Matriks Ketertelusuran (Traceability Matrix)}{16}{}%
+\contentsline {section}{Daftar Pustaka Bab 1}{17}{}%
+\contentsline {chapter}{\numberline {2}FUNCTIONAL DESIGN SPECIFICATION / CONTROL NARRATIVE}{19}{}%
+\contentsline {section}{\numberline {2.1}Ruang Lingkup, Antarmuka, dan Dokumen Rujukan}{19}{}%
+\contentsline {section}{\numberline {2.2}Kesiapan Instrumen dan Kalibrasi Dasar}{20}{}%
+\contentsline {section}{\numberline {2.3}Strategi Kendali Regulatori dan Kaskade R-101}{21}{}%
+\contentsline {section}{\numberline {2.4}Urutan Start-up}{22}{}%
+\contentsline {section}{\numberline {2.5}Operasi Normal}{25}{}%
+\contentsline {section}{\numberline {2.6}Shutdown dan Interlock}{27}{}%
+\contentsline {subsection}{\numberline {2.6.1}Shutdown Normal (Terencana)}{27}{}%
+\contentsline {subsection}{\numberline {2.6.2}Shutdown Otomatis oleh SIS}{27}{}%
+\contentsline {section}{\numberline {2.7}Butir Terbuka}{28}{}%
+\contentsline {chapter}{\numberline {3}BASIC ENGINEERING}{29}{}%
+\contentsline {section}{\numberline {3.1}Process Flow Diagram (PFD, ISO 10628)}{29}{}%
+\contentsline {subsection}{\numberline {3.1.1}Kesesuaian PFD, HMB, dan Draf P\&ID}{31}{}%
+\contentsline {section}{\numberline {3.2}Neraca Massa dan Neraca Termal}{34}{}%
+\contentsline {subsection}{\numberline {3.2.1}Verifikasi Manual Neraca Massa}{35}{}%
+\contentsline {subsection}{\numberline {3.2.2}Verifikasi Manual Neraca Termal}{36}{}%
+\contentsline {section}{\numberline {3.3}Penjelasan Alur Draf P\&ID (ISA-5.1)}{38}{}%
+\contentsline {section}{\numberline {3.4}Diagram Alir Blok (BFD)}{40}{}%
+\contentsline {section}{\numberline {3.5}Matriks Pembobot Opsi Desain Awal}{41}{}%
+\contentsline {chapter}{\numberline {4}KAJIAN TEKNO-EKONOMI}{44}{}%
+\contentsline {section}{\numberline {4.1}Capital Expenditure (CAPEX)}{44}{}%
+\contentsline {section}{\numberline {4.2}Operational Expenditure (OPEX)}{47}{}%
+\contentsline {section}{\numberline {4.3}Analisis Kelayakan Finansial}{48}{}%
+\contentsline {chapter}{\numberline {A}DOKUMEN TERKENDALI}{52}{}%
+\contentsline {section}{A.1 URS-IC-DME-REA-001 Rev 1}{53}{}%
+\contentsline {section}{A.2 FDS-IC-DME-REA-001 Rev 0}{64}{}%
+\contentsline {section}{A.3 PFD-IC-DME-REA-001 Rev E}{75}{}%
+\contentsline {section}{A.4 PID-IC-DME-REA-001 Rev E}{76}{}%
+\contentsline {section}{A.5 IDX-IC-DME-REA-001 Rev 1}{77}{}%
+\contentsline {section}{A.6 EST-IC-DME-REA-001 Rev 1}{85}{}%
+\contentsline {section}{A.7 DBS-IC-DME-REA-001 Rev 0}{92}{}%
+\contentsline {chapter}{\numberline {B}LOGBOOK}{97}{}%
+\contentsline {chapter}{\numberline {C}DAFTAR DOKUMEN NATIVE}{98}{}%

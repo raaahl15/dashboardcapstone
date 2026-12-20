@@ -11,10 +11,10 @@ source_data:
   - "../tag_map.csv (FINAL)"
 author: "Ihsaan Zauhair Tsaqif Prawira (PIC); ekstraktor oleh Claude Code (AI)"
 reviewer: "Altaf Ramadhan Parvez"
-status: "Review Internal"
-review_evidence: "Cek ulang independen neraca massa, komponen, stoikiometri dan energi 2026-12-20 (LOG-137)"
+status: "ACC Pembimbing"
+review_evidence: "Cek ulang independen neraca 2026-12-20 (LOG-137); HMB menjadi basis PFD/P&ID Rev 0 IFC, URS, FDS, IDX, EST dan DBS yang disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; audit lintas dokumen LOG-147/148 cocok"
 google_ref: ""
-last_updated: "2026-12-20"
+last_updated: "2026-12-21"
 tags: ["DWSIM", "HMB", "JSON", "Generated", "Area-100"]
 ---
 
@@ -69,7 +69,7 @@ Konversi satuan dari internal DWSIM: K → degC (−273,15), Pa → bar (÷10⁵
 Tabel di atas hanya ringkasan; angka acuan selalu `hmb_streams.json` terbaru (cek `meta.extracted_at` dan `meta.source_sha256`).
 
 ## 3. Temuan dari Ekstraksi Pertama
-1. **Konversi metanol R-101 ≈ 80 %** (fraksi mol 0,966 → 0,193), produk DME di Area 2 (S-08) 5.891,5 kg/h murni. IH perlu mencocokkan dengan target kapasitas TOR dan konversi kesetimbangan literatur. **Selesai (LOG-137):** RFP tidak menetapkan kapasitas; produksi 47.132 t/tahun pada 8.000 jam (EST Rev 0, Bab 4). Konversi 80 % berada di bawah batas kesetimbangan (Keq ≈ 19,5 pada 250 °C, WVU) dan sesuai pola Turton (Laporan Bab 1, TBD-04 ditutup 13 Des 2026).
+1. **Konversi metanol R-101 ≈ 80 %** (fraksi mol 0,966 → 0,193), produk DME di Area 2 (S-08) 5.891,5 kg/h murni. IH perlu mencocokkan dengan target kapasitas TOR dan konversi kesetimbangan literatur. **Selesai (LOG-137):** RFP tidak menetapkan kapasitas; produksi 47.132 t/tahun pada 8.000 jam (EST-IC-DME-REA-001 Rev 2). Konversi 80 % berada di bawah batas kesetimbangan (Keq ≈ 19,5 pada 250 °C, WVU) dan sesuai pola Turton (Laporan Bab 1, TBD-04 ditutup 13 Des 2026).
 2. **S-107 di model: 89,0 °C, 10,4 bar, fraksi uap 0,07.** Logbook/MoM cockpit menyebut efluen "terkunci pada 45 °C dan 10 bar" dengan komposisi MeOH 0,18 / DME 0,41 / H₂O 0,41. Komposisi hampir sama, **suhu berbeda 44 °C**. Perlu disepakati dengan Area 2 mana yang berlaku, lalu model atau dokumen diperbarui. **Selesai (LOG-136, 20 Des 2026):** Area 2 mengonfirmasi nilai HMB (89 °C, 10,4 bar(a), 10.553,2 kg/jam, fraksi uap 0,07); angka 45 °C di logbook/MoM cockpit tidak berlaku.
 3. **S-106 (outlet cair reaktor) laju alirnya nol**, konsisten dengan reaktor fase gas. Tag tetap dipertahankan (keputusan tag_map FINAL).
 4. **Duty R-101 negatif** artinya panas dilepas reaktor (eksotermik); sistem pendingin reaktor perlu dirancang untuk ±733 kW.

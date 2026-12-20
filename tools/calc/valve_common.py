@@ -1,7 +1,7 @@
 """
 valve_common.py — Pemilihan ukuran badan katup kendali dari Cv hasil sizing (LOG-144).
 
-Aturan FDS-IC-DME-REA-001 Rev 0 §1.1 (disetujui):
+Aturan FDS-IC-DME-REA-001 Rev 1 §1.1 (disetujui; sama dengan Rev 0):
   * Cv terpasang (rated) >= 1,2 x Cv maksimum;
   * bukaan katup 20-80 % antara laju minimum dan maksimum.
 Bukaan dihitung untuk karakteristik equal percentage (rangeability R):
@@ -15,7 +15,7 @@ import math
 
 from common import Result, check
 
-STD = "FDS-IC-DME-REA-001 Rev 0 §1.1"
+STD = "FDS-IC-DME-REA-001 Rev 1 §1.1"
 BODY_NPS = [1.0, 1.5, 2.0, 3.0, 4.0, 6.0, 8.0, 10.0, 12.0]   # badan katup kendali lazim (>= 1")
 TRIMS = [1.0, 0.4, 0.16]                                       # trim penuh, tereduksi 40 %, 16 %
 KV_TO_CV = 1.156

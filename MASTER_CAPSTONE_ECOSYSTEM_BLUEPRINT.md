@@ -236,7 +236,7 @@ dme-capstone-master/
 │
 ├── 03_CAD_AND_PID_LIBRARIES/
 │   ├── templates/
-│   │   ├── TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.dwt/.dwg/.dxf/.pdf  [DRIVE] satu-satunya template (Rev 2, LOG-123)
+│   │   ├── TPL-IC-DME-GEN-001_Master_Template_Rev3_A3.dwt/.dwg/.dxf/.pdf  [DRIVE] satu-satunya template (Rev 3, LOG-148)
 │   │   ├── TPL-IC-DME-GEN-001_Master_Template.md  [ADA]
 │   │   ├── acad_dme.lin                         [ADA]
 │   │   └── acad_dme.md                          [ADA] (dulu acad_dme_lin.md)
@@ -497,7 +497,7 @@ Aturan konsolidasi v2.4: (a) **Action Item MoM = Work Order**: action item baru 
 
 ### 5.1 Aturan Penamaan & Cakupan
 
-1. **Satu companion per artefak, bukan per format.** Artefak yang punya beberapa format (contoh `TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.dwt/.dwg/.dxf/.pdf`) cukup punya **satu** `TPL-IC-DME-GEN-001_Master_Template.md`. Semua formatnya didaftarkan di `target_files`.
+1. **Satu companion per artefak, bukan per format.** Artefak yang punya beberapa format (contoh `TPL-IC-DME-GEN-001_Master_Template_Rev3_A3.dwt/.dwg/.dxf/.pdf`) cukup punya **satu** `TPL-IC-DME-GEN-001_Master_Template.md`. Semua formatnya didaftarkan di `target_files`.
 2. **Nama companion = nama dasar artefak + `.md`.** Ekstensi tidak ikut nama (`acad_dme.lin` → `acad_dme.md`).
 3. **Wajib companion:** simulasi (`.dwxmz`), input & hasil kalkulator, index & datasheet instrumen, C&E, alarm database, template & gambar CAD, data ekspor (`hmb_streams.json`), dan dokumen rujukan PDF.
 4. **Satu companion kolektif boleh dipakai** untuk sekumpulan file sejenis (contoh: seluruh `symbol_libraries/*.dxf` → `SYMBOL_LIBRARIES.md`).

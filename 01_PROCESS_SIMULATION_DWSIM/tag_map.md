@@ -11,10 +11,10 @@ source_data:
   - "Keputusan PM 2026-11-03: lingkup Area 1 = S-01…S-07 + S-14; penomoran ikut nomor objek DWSIM dengan gaya tag pabrik"
 author: "Ihsaan Zauhair Tsaqif Prawira (PIC); draf disusun Claude Code (AI)"
 reviewer: "Jonathan Pangihutan Michael Siahaan"
-status: "Review Internal"
-review_evidence: "Konfirmasi IH (PIC) + JN (reviewer) disampaikan PM, 2026-11-03 (LOG-016)"
+status: "ACC Pembimbing"
+review_evidence: "Konfirmasi IH (PIC) + JN (reviewer) 2026-11-03 (LOG-016); tag dipakai PFD/P&ID Rev 0 IFC yang disetujui Dosen Pembimbing 2026-12-20 (LOG-139/142); difinalkan LOG-148"
 google_ref: ""
-last_updated: "2026-11-12"
+last_updated: "2026-12-21"
 tags: ["Tag Map", "DWSIM", "Plant Tag", "Battery Limit", "Area-100"]
 ---
 
@@ -46,6 +46,7 @@ Alur Area 1: `S-101 → P-101 → S-102 → M-101 (+ S-114) → S-103 → E-101 
 Wujud fisik Rev D (keputusan PM 13 Des 2026, LOG-101/102):
 - Alur: `S-101 → P-101A/B → S-102 → T-101 (+ S-114) → S-103 → E-101`.
 - P-101A/B (1 operasi, 1 siaga) = PUMP-01. Drum bertekanan T-101 = M-101/MIX-01.
+- Status final (LOG-148): P-101A/B berstatus `FINAL` (digambar di PFD/P&ID Rev 1). T-101 operasi 16,7 bar(a) dengan blanket N2 (PIC-116), desain 19 barg = set PSV-102 (FDS Rev 1 §1.1; MAWP 21,3 barg menurut CALC_ASME_VIII_Vessel).
 
 ## 2. Aturan Penomoran
 1. Nomor mengikuti **nomor objek DWSIM**, ditulis dengan gaya tag pabrik area 100: `S-0n → S-10n`, `S-14 → S-114`, `PUMP-01 → P-101`, `RC-01 → R-101`, `MIX-01 → M-101`.
@@ -85,3 +86,4 @@ Topologi dibaca dari XML di dalam `DME.dwxmz` (salinan di folder sementara; file
 | 1.1 | 2026-11-04 | Claude Code (AI) | Tambah baris `T-101` (drum umpan dari P&ID, status `USULAN`, tanpa objek DWSIM); temuan 10 (LOG-036). Baris lain tetap `FINAL`. |
 | 1.2 | 2026-11-12 | Claude Code (AI) | `T-101` naik ke `FINAL`: drum umpan atmosferik **sebelum P-101** (from OSBL, to S-101), diterima dosen Bimbingan 6; temuan 10 ditutup (LOG-081). M-101 tetap titik campur in-line S-102 + S-114. |
 | 1.3 | 2026-12-13 | Claude Code (AI) | Rev D (keputusan PM): `T-101` = drum pencampur bertekanan **setelah P-101A/B** (from S-102; S-114, to S-103), padanan fisik MIX-01/M-101; baris usulan `P-101A`/`P-101B` (padanan PUMP-01). Membalik posisi Bimbingan 6/LOG-081, perlu dilaporkan ke dosen (LOG-102). |
+| 1.4 | 2026-12-21 | Claude Code (Rakai) | Final (LOG-148): `P-101A`/`P-101B` naik ke `FINAL`; deskripsi `T-101` diselaraskan (operasi 16,7 bar(a), desain 19 barg, MAWP 21,3 barg); status dokumen `ACC Pembimbing`. |

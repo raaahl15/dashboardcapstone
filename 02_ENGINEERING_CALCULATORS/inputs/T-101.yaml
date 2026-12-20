@@ -1,5 +1,5 @@
 # Input kalkulator bejana tekan T-101 (drum pencampur bertekanan, blanket N2), LOG-144.
-# Geometri dan basis desain dari FDS Rev 0 §1.1 dan bab4_ekonomi.py (LOG-105).
+# Geometri dan basis desain dari FDS Rev 1 §1.1 dan bab4_ekonomi.py (LOG-105).
 tag: T-101
 calculator: vessel
 description: T-101 drum pencampur horizontal bertekanan (umpan segar + recycle), sizing awal ASME VIII Div. 1
@@ -7,14 +7,14 @@ standard: ASME BPVC Section VIII Div. 1 (UG-27, UG-32, UG-99)
 inputs:
   q_m: {stream: S-103, field: mass_flow, symbol: q_m, label: Laju keluar normal (S-103)}
   rho: {stream: S-103, field: props_by_phase.liquid.rho, unit: kg/m3, symbol: rho, label: Densitas cair}
-  holdup_min: {value: 10, unit: min, label: Hold-up minimum, source: "FDS Rev 0 §1.1 / bab4_ekonomi.py: 10 menit S-103 pada level 50 %", status: ASUMSI}
+  holdup_min: {value: 10, unit: min, label: Hold-up minimum, source: "FDS Rev 1 §1.1 / bab4_ekonomi.py: 10 menit S-103 pada level 50 %", status: ASUMSI}
   level_frac: {value: 0.5, unit: "-", label: Fraksi volume pada level operasi, source: "Level normal 50 % (SP LIC-105)", status: ASUMSI}
-  D: {value: 1.4, unit: m, symbol: D, label: Diameter dalam, source: "FDS Rev 0 §1.1 / bab4_ekonomi.py", status: ASUMSI}
-  L: {value: 2.8, unit: m, symbol: L, label: Panjang tangen-tangen, source: "FDS Rev 0 §1.1 (L/D = 2)", status: ASUMSI}
-  P_design: {value: 19.0, unit: bar(g), symbol: P, label: Tekanan desain, source: "FDS Rev 0 §1.1: 19 barg (operasi 16,7 bar(a))", status: ASUMSI}
+  D: {value: 1.4, unit: m, symbol: D, label: Diameter dalam, source: "FDS Rev 1 §1.1 / bab4_ekonomi.py", status: ASUMSI}
+  L: {value: 2.8, unit: m, symbol: L, label: Panjang tangen-tangen, source: "FDS Rev 1 §1.1 (L/D = 2)", status: ASUMSI}
+  P_design: {value: 19.0, unit: bar(g), symbol: P, label: Tekanan desain, source: "FDS Rev 1 §1.1: 19 barg (operasi 16,7 bar(a))", status: ASUMSI}
   T_design: {value: 65, unit: degC, symbol: T, label: Suhu desain, source: "Operasi ~25 °C + margin; di bawah batas S tabel", status: ASUMSI}
   S: {value: 138, unit: MPa, symbol: S, label: Tegangan izin SA-516 Gr 70, source: "ASME II-D Tabel 1A, SA-516 Gr 70 (138 MPa pada suhu desain)", status: STANDAR}
   E: {value: 0.85, unit: "-", symbol: E, label: Efisiensi sambungan, source: "UW-12: las butt tipe 1, RT spot", status: ASUMSI}
-  CA: {value: 3.0, unit: mm, symbol: CA, label: Korosi diizinkan, source: "FDS Rev 0 §1.1: CA 3 mm baja karbon", status: ASUMSI}
-  t_nom: {value: 16, unit: mm, symbol: t_n, label: Tebal pelat nominal, source: "FDS Rev 0 §1.1: pelat 16 mm", status: ASUMSI}
+  CA: {value: 3.0, unit: mm, symbol: CA, label: Korosi diizinkan, source: "FDS Rev 1 §1.1: CA 3 mm baja karbon", status: ASUMSI}
+  t_nom: {value: 16, unit: mm, symbol: t_n, label: Tebal pelat nominal, source: "FDS Rev 1 §1.1: pelat 16 mm", status: ASUMSI}
   rho_steel: {value: 7850, unit: kg/m3, label: Densitas baja karbon, source: "Literatur umum", status: LITERATUR}

@@ -1,11 +1,13 @@
-TAG_NUMBER,INSTRUMENT_DESCRIPTION,ALARM_TYPE,SETPOINT,UNIT,PRIORITY_EEMUA_191,OPERATOR_RESPONSE_REQUIRED,POTENTIAL_CONSEQUENCE
+TAG_NUMBER,INSTRUMENT_DESCRIPTION,ALARM_TYPE,SETPOINT,UNIT,PRIORITY_ISA182,OPERATOR_RESPONSE_REQUIRED,POTENTIAL_CONSEQUENCE
 TAL-101,Reactor R-101 Bed Temp Low (TT-101),Low (L),240,degC,Low (Class 3),Cek suhu umpan TT-104/TIC-104 dan tekanan kukus PIC-111; naikkan suhu umpan bila perlu,Konversi metanol turun; risiko kondensasi umpan di bed katalis
 TAH-101,Reactor R-101 Bed Temp High (TT-101),High (H),360,degC,Medium (Class 2),Turunkan laju umpan (TIC-101/FIC-101) dan cek pendinginan sisi cangkang (PIC-111/LIC-113),Titik panas bed naik mendekati suhu adiabatik 371 degC
 TAHH-101,Reactor R-101 Bed Temp High-High (TT-101),High-High (HH),400,degC,Emergency / Critical (Class 1),Hentikan umpan secara manual dan ikuti prosedur shutdown normal (FDS Bab 7),Deaktivasi katalis (batas Turton 400 degC); risiko thermal runaway
+XA-102,Reactor SIS Trip (TSHH-102),Trip,-,State,Emergency / Critical (Class 1),Verifikasi XV-102 tertutup dan P-101 berhenti; ikuti prosedur shutdown darurat,Thermal runaway R-101
+PT-103,Reactor R-101 Pressure High (alarm H pada PT-103; tanpa tag PAH terpisah),High (H),15.5,bar(a),Medium (Class 2),Cek PIC-103/PV-103 dan tekanan sisi Area 2; turunkan laju umpan bila tekanan terus naik,"Tekanan R-101 mendekati set PSV-101 (asumsi 16,1 barg); pelepasan ke flare"
 TAL-104,Preheater E-101 Outlet Temp Low,Low (L),240,degC,Low (Class 3),Cek suhu suplai minyak panas dan posisi TV-104 (TIC-104),Umpan R-101 terlalu dingin; konversi turun dan risiko kondensasi di bed katalis
 TAH-104,Preheater E-101 Outlet Temp High,High (H),260,degC,Medium (Class 2),Kurangi media pemanas E-101 dan cek TT-104,Umpan R-101 terlalu panas; titik panas bed katalis naik
 LAL-105,Feed Drum T-101 Level Low,Low (L),25,%,Medium (Class 2),Cek umpan segar P-101 dan posisi LV-105,Umpan E-101 terputus; kavitasi / gangguan laju umpan
 LAH-105,Feed Drum T-101 Level High,High (H),75,%,Low (Class 3),Cek LV-105 dan laju S-114 dari Area 3; kurangi FIC-101 bila perlu,T-101 penuh; cairan terbawa ke vent PV-116B / flare
+PAH-106,Feed Drum T-101 Pressure High (PT-106),High (H),17.5,bar(a),Medium (Class 2),Cek PIC-116 (PV-116B vent) dan tekanan kirim S-114; kurangi umpan bila tekanan terus naik,Tekanan T-101 mendekati set PSV-102 19 barg; pelepasan ke flare
 PDAH-112,Reactor R-101 Bed DP High (PDT-112),High (H),+25 di atas unggun bersih,kPa,Low (Class 3),Catat tren DP unggun dan jadwalkan inspeksi/penggantian katalis,Fouling atau kerusakan unggun katalis; aliran tidak merata
 LAL-113,R-101 Shell-Side Boiler Water Level Low (LT-113),Low (L),30,%,Medium (Class 2),Cek BFW dan posisi LV-113; turunkan beban reaktor bila level terus turun,Kehilangan pendinginan sisi cangkang R-101; suhu bed naik
-XA-102,Reactor SIS Trip (TSHH-102),Trip,-,State,Emergency / Critical (Class 1),Verifikasi XV-102 tertutup dan P-101 berhenti; ikuti prosedur shutdown darurat,Thermal runaway R-101

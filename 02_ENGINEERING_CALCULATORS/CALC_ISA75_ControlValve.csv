@@ -16,7 +16,7 @@ FV-101,INPUT,Antoine C metanol,,-33.5,K,"NIST Chemistry WebBook, methanol",LITER
 FV-101,INPUT,Tekanan kritis metanol,Pc,81,bar,"NIST Chemistry WebBook, methanol (Pc ~ 81 bar)",LITERATUR
 FV-101,INPUT,Faktor pemulihan tekanan cairan,FL,0.9,-,"IEC 60534-2-1 Lampiran A, nilai tipikal globe single-port, plug parabolik, flow-to-open; ganti dengan data vendor",ASUMSI
 FV-101,INPUT,Valve style modifier,Fd,0.46,-,"IEC 60534-2-1 Lampiran A, nilai tipikal globe single-port, plug parabolik, flow-to-open; ganti dengan data vendor",ASUMSI
-FV-101,INPUT,Diameter dalam pipa,D,52.51,mm,"CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2""-ME-10-1002 (P&ID Rev 0)",ASUMSI
+FV-101,INPUT,Diameter dalam pipa,D,52.51,mm,"CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2""-ME-10-1002 (P&ID Rev 1)",ASUMSI
 FV-101,INPUT,Ukuran katup,d,52.51,mm,"Sementara sama dengan pipa (tanpa reducer, Fp = 1); setelah Kv diketahui pilih ukuran katup lalu hitung ulang",ASUMSI
 FV-101,INPUT,Cv rated per NPS^2 (globe),,12,Cv/in2,Aturan praktis globe single-seat trim penuh Cv ~ 12 x NPS^2 (LOG-144); ganti data vendor PSTF 2,ASUMSI
 FV-101,INPUT,Rangeability karakteristik equal percentage,,50,-,Equal percentage R = 50 (tipikal globe; IEC 60534-2-4); ganti data vendor,ASUMSI
@@ -47,13 +47,13 @@ FV-101,HASIL,Reynolds katup (minimum),Re_v,124988,-,IEC 60534-2-1 / ISA-75.01.01
 FV-101,CEK,Tidak choked (minimum),,PASS,,dP = 1.185 bar vs FL^2 (P1 - FF Pv) = 12.423 bar [IEC 60534-2-1 / ISA-75.01.01],ASUMSI
 FV-101,CEK,Aliran turbulen (minimum),,PASS,,Re_v = 1.25e+05 [IEC 60534-2-1 / ISA-75.01.01],ASUMSI
 FV-101,CEK,Tidak flashing (P2 > Pv),,PASS,,"P2 = 14.315 bar(a), Pv = 0.1724 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",ASUMSI
-FV-101,SELEKSI,Ukuran badan katup terpilih,NPS,"2""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh,ASUMSI
+FV-101,SELEKSI,Ukuran badan katup terpilih,NPS,"2""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh,ASUMSI
 FV-101,SELEKSI,Cv rated (equal %),Cv_r,48,US gpm/psi^0.5,"Cv_r = 12 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",ASUMSI
 FV-101,SELEKSI,Bukaan (minimum),x,42.0194,%,equal percentage R = 50,ASUMSI
 FV-101,SELEKSI,Bukaan (normal),x,61.9072,%,equal percentage R = 50,ASUMSI
 FV-101,SELEKSI,Bukaan (maksimum),x,69.4501,%,equal percentage R = 50,ASUMSI
-FV-101,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,48 vs 17.4 [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
-FV-101,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,42-69 % [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
+FV-101,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,48 vs 17.4 [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
+FV-101,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,42-69 % [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
 FV-101,SELEKSI,Ukuran badan dibanding pipa,,sama dengan pipa,,"line 2""; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",ASUMSI
 FV-101,KESIMPULAN,Hasil,,PASS,,"Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, FL, Fd) pada PSTF 2",ASUMSI
 LV-105,INFO,Deskripsi,,"Control valve LV-105 pengatur level T-101 di keluaran drum (S-103 ke E-101, line 2""-ME-10-1003-A1A-NI)",,IEC 60534-2-1 / ISA-75.01.01,ASUMSI
@@ -73,7 +73,7 @@ LV-105,INPUT,Antoine C metanol,,-33.5,K,"NIST Chemistry WebBook, methanol",LITER
 LV-105,INPUT,Tekanan kritis metanol,Pc,81,bar,"NIST Chemistry WebBook, methanol (Pc ~ 81 bar)",LITERATUR
 LV-105,INPUT,Faktor pemulihan tekanan cairan,FL,0.9,-,"IEC 60534-2-1 Lampiran A, nilai tipikal globe single-port, plug parabolik, flow-to-open; ganti dengan data vendor",ASUMSI
 LV-105,INPUT,Valve style modifier,Fd,0.46,-,"IEC 60534-2-1 Lampiran A, nilai tipikal globe single-port, plug parabolik, flow-to-open; ganti dengan data vendor",ASUMSI
-LV-105,INPUT,Diameter dalam pipa,D,52.51,mm,"CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2""-ME-10-1003 (P&ID Rev 0)",ASUMSI
+LV-105,INPUT,Diameter dalam pipa,D,52.51,mm,"CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2""-ME-10-1003 (P&ID Rev 1)",ASUMSI
 LV-105,INPUT,Ukuran katup,d,52.51,mm,"Sementara sama dengan pipa (tanpa reducer, Fp = 1); setelah Kv diketahui pilih ukuran katup lalu hitung ulang",ASUMSI
 LV-105,INPUT,Cv rated per NPS^2 (globe),,12,Cv/in2,Aturan praktis globe single-seat trim penuh Cv ~ 12 x NPS^2 (LOG-144); ganti data vendor PSTF 2,ASUMSI
 LV-105,INPUT,Rangeability karakteristik equal percentage,,50,-,Equal percentage R = 50 (tipikal globe; IEC 60534-2-4); ganti data vendor,ASUMSI
@@ -104,29 +104,29 @@ LV-105,HASIL,Reynolds katup (minimum),Re_v,156654,-,IEC 60534-2-1 / ISA-75.01.01
 LV-105,CEK,Tidak choked (minimum),,PASS,,dP = 1.78 bar vs FL^2 (P1 - FF Pv) = 13.419 bar [IEC 60534-2-1 / ISA-75.01.01],ASUMSI
 LV-105,CEK,Aliran turbulen (minimum),,PASS,,Re_v = 1.57e+05 [IEC 60534-2-1 / ISA-75.01.01],ASUMSI
 LV-105,CEK,Tidak flashing (P2 > Pv),,PASS,,"P2 = 14.950 bar(a), Pv = 0.1721 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",ASUMSI
-LV-105,SELEKSI,Ukuran badan katup terpilih,NPS,"3""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh,ASUMSI
+LV-105,SELEKSI,Ukuran badan katup terpilih,NPS,"3""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh,ASUMSI
 LV-105,SELEKSI,Cv rated (equal %),Cv_r,108,US gpm/psi^0.5,"Cv_r = 12 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",ASUMSI
 LV-105,SELEKSI,Bukaan (minimum),x,22.1798,%,equal percentage R = 50,ASUMSI
 LV-105,SELEKSI,Bukaan (normal),x,47.268,%,equal percentage R = 50,ASUMSI
 LV-105,SELEKSI,Bukaan (maksimum),x,64.0901,%,equal percentage R = 50,ASUMSI
-LV-105,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,108 vs 31.8 [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
-LV-105,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,22-64 % [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
+LV-105,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,108 vs 31.8 [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
+LV-105,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,22-64 % [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
 LV-105,SELEKSI,Ukuran badan dibanding pipa,,lebih besar dari pipa (perlu ekspansi/perbesar line),,"line 2""; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",ASUMSI
 LV-105,KESIMPULAN,Hasil,,PASS,,"Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, FL, Fd) pada PSTF 2",ASUMSI
 LV-113,INFO,Deskripsi,,Control valve LV-113 air umpan ketel (BFW 105 °C) ke sisi cangkang R-101,,IEC 60534-2-1 / ISA-75.01.01,ASUMSI
 LV-113,INPUT,Laju BFW normal,q_m,1119,kg/h,"Neraca energi: |Q R-101| 733,0 kW (HMB) / (h_g 21 bar 2.798,6 - h_f 105 °C 440,2 kJ/kg) = 1.119 kg/h",ASUMSI
 LV-113,INPUT,Densitas air 105 °C,rho,955,kg/m3,"Tabel uap IAPWS-IF97, cair 105 °C",LITERATUR
 LV-113,INPUT,Viskositas air 105 °C,mu,0.268,cP,Tabel sifat air (105 °C),LITERATUR
-LV-113,INPUT,Suhu BFW,T1,105,degC,P&ID Rev 0 / FDS Rev 0 (BFW 105 °C),ASUMSI
+LV-113,INPUT,Suhu BFW,T1,105,degC,P&ID Rev 1 / FDS Rev 1 (BFW 105 °C),ASUMSI
 LV-113,INPUT,Tekanan hulu (header BFW),P1,24,bar(a),Header BFW = tekanan drum 21 bar(a) + dP katup + rugi jalur,ASUMSI
-LV-113,INPUT,Beda tekanan katup normal,dP,2,bar,"FDS Rev 0 §1.1 (>= 0,7 bar); 2,0 bar untuk BFW",ASUMSI
-LV-113,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 0 §1.1,ASUMSI
-LV-113,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 0 §1.1,ASUMSI
+LV-113,INPUT,Beda tekanan katup normal,dP,2,bar,"FDS Rev 1 §1.1 (>= 0,7 bar); 2,0 bar untuk BFW",ASUMSI
+LV-113,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 1 §1.1,ASUMSI
+LV-113,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 1 §1.1,ASUMSI
 LV-113,INPUT,Tekanan uap air 105 °C,Pv,1.208,bar(a),"Tabel uap IAPWS-IF97, 105 °C",LITERATUR
 LV-113,INPUT,Tekanan kritis air,Pc,220.64,bar,IAPWS,LITERATUR
 LV-113,INPUT,Faktor pemulihan tekanan cairan,FL,0.9,-,"IEC 60534-2-1 Lampiran A, globe single-port parabolik",ASUMSI
 LV-113,INPUT,Valve style modifier,Fd,0.46,-,"IEC 60534-2-1 Lampiran A, globe single-port parabolik",ASUMSI
-LV-113,INPUT,Diameter dalam pipa,D,26.64,mm,"NPS 1 Sch 40: 1,17 m3/h -> 0,6 m/s; line BFW belum diberi nomor di P&ID Rev 0",ASUMSI
+LV-113,INPUT,Diameter dalam pipa,D,26.64,mm,"NPS 1 Sch 40: 1,17 m3/h -> 0,6 m/s; line BFW belum diberi nomor di P&ID Rev 1",ASUMSI
 LV-113,INPUT,Ukuran katup,d,26.64,mm,Kv dihitung pada Fp = 1,ASUMSI
 LV-113,INPUT,Cv rated per NPS^2 (globe),,12,Cv/in2,Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144),ASUMSI
 LV-113,INPUT,Rangeability equal percentage,,50,-,Tipikal globe,ASUMSI
@@ -157,13 +157,13 @@ LV-113,HASIL,Reynolds katup (minimum),Re_v,112461,-,IEC 60534-2-1 / ISA-75.01.01
 LV-113,CEK,Tidak choked (minimum),,PASS,,dP = 2.0 bar vs FL^2 (P1 - FF Pv) = 18.521 bar [IEC 60534-2-1 / ISA-75.01.01],ASUMSI
 LV-113,CEK,Aliran turbulen (minimum),,PASS,,Re_v = 1.12e+05 [IEC 60534-2-1 / ISA-75.01.01],ASUMSI
 LV-113,CEK,Tidak flashing (P2 > Pv),,PASS,,"P2 = 22.000 bar(a), Pv = 1.2080 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",ASUMSI
-LV-113,SELEKSI,Ukuran badan katup terpilih,NPS,"1""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim tereduksi 40%,ASUMSI
+LV-113,SELEKSI,Ukuran badan katup terpilih,NPS,"1""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim tereduksi 40%,ASUMSI
 LV-113,SELEKSI,Cv rated (equal %),Cv_r,4.8,US gpm/psi^0.5,"Cv_r = 12 x NPS^2 x faktor trim 0.4 (aturan praktis, ganti data vendor)",ASUMSI
 LV-113,SELEKSI,Bukaan (minimum),x,40.5048,%,equal percentage R = 50,ASUMSI
 LV-113,SELEKSI,Bukaan (normal),x,58.2232,%,equal percentage R = 50,ASUMSI
 LV-113,SELEKSI,Bukaan (maksimum),x,63.9273,%,equal percentage R = 50,ASUMSI
-LV-113,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,4.8 vs 1.4 [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
-LV-113,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,41-64 % [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
+LV-113,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,4.8 vs 1.4 [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
+LV-113,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,41-64 % [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
 LV-113,SELEKSI,Ukuran badan dibanding pipa,,sama dengan pipa,,"line 1""; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",ASUMSI
 LV-113,KESIMPULAN,Hasil,,PASS,,"Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, FL, Fd) pada PSTF 2",ASUMSI
 PV-103,INFO,Deskripsi,,"Control valve PV-103 tekanan balik efluen R-101 dua fase (S-107, line 3""-EFF-10-1007-A1A-PP)",,IEC 60534-2-1 (per fase) + metode jumlah Kv,ASUMSI
@@ -181,16 +181,16 @@ PV-103,INPUT,Berat molekul uap,M_v,44.3578,kg/kmol,"hmb_streams.json (extracted_
 PV-103,INPUT,Faktor kompresibilitas uap,Z,0.891824,-,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.props_by_phase.vapor.z",HMB
 PV-103,INPUT,Rasio kalor spesifik uap,k,1.206,-,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.props_by_phase.vapor.k",HMB
 PV-103,INPUT,Viskositas uap,mu_v,0.0118945,cP,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.props_by_phase.vapor.mu",HMB
-PV-103,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 0 §1.1,ASUMSI
-PV-103,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 0 §1.1,ASUMSI
+PV-103,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 1 §1.1,ASUMSI
+PV-103,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 1 §1.1,ASUMSI
 PV-103,INPUT,FL,FL,0.9,-,"IEC 60534-2-1 Lampiran A, globe single-port",ASUMSI
 PV-103,INPUT,Fd,Fd,0.46,-,"IEC 60534-2-1 Lampiran A, globe single-port",ASUMSI
 PV-103,INPUT,xT,xT,0.72,-,"IEC 60534-2-1 Lampiran A, globe single-port parabolik",ASUMSI
-PV-103,INPUT,Diameter dalam pipa,D,77.93,mm,"Line 3""-EFF-10-1007-A1A-PP Sch 40 (P&ID Rev 0, CALC_LineSizing S-107)",HMB
+PV-103,INPUT,Diameter dalam pipa,D,77.93,mm,"Line 3""-EFF-10-1007-A1A-PP Sch 40 (P&ID Rev 1, CALC_LineSizing S-107)",HMB
 PV-103,INPUT,Ukuran katup,d,77.93,mm,Kv dihitung pada Fp = 1,ASUMSI
 PV-103,INPUT,Cv rated per NPS^2 (globe),,12,Cv/in2,Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144),ASUMSI
 PV-103,INPUT,Rangeability,,50,-,Tipikal globe,ASUMSI
-PV-103,INPUT,Ukuran pipa,,3,in,"P&ID Rev 0 line 3""-EFF-10-1007",HMB
+PV-103,INPUT,Ukuran pipa,,3,in,"P&ID Rev 1 line 3""-EFF-10-1007",HMB
 PV-103,HASIL,Fraksi massa uap,x,0.0957649,-,x = y MW_v / MW_campuran,ASUMSI
 PV-103,HASIL,Kv fase cair (normal),Kv_l,8.4698,m3/h,"laju cair 9543 kg/h, Pv = P1 (jenuh, flashing)",ASUMSI
 PV-103,HASIL,Kv fase uap (normal),Kv_g,3.95068,m3/h,"laju uap 1011 kg/h, tidak tercekik",ASUMSI
@@ -205,13 +205,13 @@ PV-103,HASIL,Kv fase uap (minimum),Kv_g,1.97534,m3/h,"laju uap 505 kg/h, tidak t
 PV-103,HASIL,Kv total (minimum),Kv,6.21024,m3/h,Kv_l + Kv_g,ASUMSI
 PV-103,HASIL,Cv total (minimum),Cv,7.17904,US gpm/psi^0.5,"Cv = 1,156 Kv",ASUMSI
 PV-103,CEK,Rasio tekanan wajar (P2 < P1),,PASS,,"P1 14.20, P2 10.40 bar(a) [IEC 60534-2-1 (per fase) + metode jumlah Kv]",ASUMSI
-PV-103,SELEKSI,Ukuran badan katup terpilih,NPS,"2""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh,ASUMSI
+PV-103,SELEKSI,Ukuran badan katup terpilih,NPS,"2""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh,ASUMSI
 PV-103,SELEKSI,Cv rated (equal %),Cv_r,48,US gpm/psi^0.5,"Cv_r = 12 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",ASUMSI
 PV-103,SELEKSI,Bukaan (minimum),x,51.4309,%,equal percentage R = 50,ASUMSI
 PV-103,SELEKSI,Bukaan (normal),x,69.1493,%,equal percentage R = 50,ASUMSI
 PV-103,SELEKSI,Bukaan (maksimum),x,74.8533,%,equal percentage R = 50,ASUMSI
-PV-103,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,48 vs 21.5 [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
-PV-103,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,51-75 % [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
+PV-103,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,48 vs 21.5 [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
+PV-103,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,51-75 % [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
 PV-103,SELEKSI,Ukuran badan dibanding pipa,,"lebih kecil (reducer, Fp < 1)",,"line 3""; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",ASUMSI
 PV-103,KESIMPULAN,Hasil,,PASS,,Sizing awal dua fase (konservatif); trim anti-erosi/outlet diperbesar dikaji vendor pada PSTF 2,ASUMSI
 PV-111,INFO,Deskripsi,,Control valve PV-111 kukus jenuh keluaran sisi cangkang R-101 ke header kukus MP,,IEC 60534-2-1 / ISA-75.01.01,ASUMSI
@@ -223,12 +223,12 @@ PV-111,INPUT,Berat molekul air,M,18.015,kg/kmol,IUPAC,LITERATUR
 PV-111,INPUT,Faktor kompresibilitas kukus jenuh 21 bar,Z,0.9,-,"Dari volume spesifik tabel uap (Z ~ 0,90)",LITERATUR
 PV-111,INPUT,Rasio kalor spesifik kukus,k,1.3,-,"Nilai lazim kukus jenuh (k ~ 1,3)",LITERATUR
 PV-111,INPUT,Viskositas kukus jenuh,mu,0.0159,cP,"IAPWS, uap jenuh 215 °C",LITERATUR
-PV-111,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 0 §1.1,ASUMSI
-PV-111,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 0 §1.1,ASUMSI
+PV-111,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 1 §1.1,ASUMSI
+PV-111,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 1 §1.1,ASUMSI
 PV-111,INPUT,FL,FL,0.9,-,"IEC 60534-2-1 Lampiran A, globe single-port",ASUMSI
 PV-111,INPUT,Fd,Fd,0.46,-,"IEC 60534-2-1 Lampiran A, globe single-port",ASUMSI
 PV-111,INPUT,Faktor rasio beda tekanan,xT,0.72,-,"IEC 60534-2-1 Lampiran A, globe single-port parabolik",ASUMSI
-PV-111,INPUT,Diameter dalam pipa,D,52.51,mm,NPS 2 Sch 40 (kukus ~ 25 m/s); line kukus belum diberi nomor di P&ID Rev 0,ASUMSI
+PV-111,INPUT,Diameter dalam pipa,D,52.51,mm,NPS 2 Sch 40 (kukus ~ 25 m/s); line kukus belum diberi nomor di P&ID Rev 1,ASUMSI
 PV-111,INPUT,Ukuran katup,d,52.51,mm,Kv dihitung pada Fp = 1,ASUMSI
 PV-111,INPUT,Cv rated per NPS^2 (globe),,12,Cv/in2,Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144),ASUMSI
 PV-111,INPUT,Rangeability,,50,-,Tipikal globe,ASUMSI
@@ -254,30 +254,30 @@ PV-111,HASIL,Koefisien aliran Kv (minimum),Kv,2.61502,m3/h,IEC 60534-2-1 / ISA-7
 PV-111,HASIL,Koefisien aliran Cv (minimum),Cv,3.02297,US gpm/psi^0.5,"Cv = 1,156 Kv",ASUMSI
 PV-111,HASIL,Rezim aliran (minimum),,tidak tercekik,,x vs Fgamma xT = 0.669,ASUMSI
 PV-111,CEK,Tidak choked (minimum),,PASS,,x = 0.286 vs Fgamma xT = 0.669 [IEC 60534-2-1 / ISA-75.01.01],ASUMSI
-PV-111,SELEKSI,Ukuran badan katup terpilih,NPS,"1-1/2""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh,ASUMSI
+PV-111,SELEKSI,Ukuran badan katup terpilih,NPS,"1-1/2""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh,ASUMSI
 PV-111,SELEKSI,Cv rated (equal %),Cv_r,27,US gpm/psi^0.5,"Cv_r = 12 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",ASUMSI
 PV-111,SELEKSI,Bukaan (minimum),x,44.029,%,equal percentage R = 50,ASUMSI
 PV-111,SELEKSI,Bukaan (normal),x,61.7474,%,equal percentage R = 50,ASUMSI
 PV-111,SELEKSI,Bukaan (maksimum),x,67.4514,%,equal percentage R = 50,ASUMSI
-PV-111,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,27 vs 9.07 [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
-PV-111,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,44-67 % [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
+PV-111,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,27 vs 9.07 [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
+PV-111,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,44-67 % [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
 PV-111,SELEKSI,Ukuran badan dibanding pipa,,"lebih kecil (reducer, Fp < 1)",,"line 2""; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",ASUMSI
 PV-111,KESIMPULAN,Hasil,,PASS,,"Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, xT, kebisingan) pada PSTF 2",ASUMSI
 PV-116A,INFO,Deskripsi,,Control valve PV-116A blanket N2 masuk T-101 (split range 0-50 %),,IEC 60534-2-1 / ISA-75.01.01,ASUMSI
 PV-116A,INPUT,Laju N2 normal (basis perpindahan),q_m,252,kg/h,"S-103 10.553 kg/h / 790,7 kg/m3 = 13,35 m3/h x rho N2 (16,7 bar(a), 25 °C) 18,87 kg/m3 = 252 kg/h",ASUMSI
 PV-116A,INPUT,Suhu N2,T1,25,degC,Utilitas N2 suhu lingkungan,ASUMSI
 PV-116A,INPUT,Tekanan suplai N2,P1,20,bar(a),"Header N2 20 bar(a) (<= set PSV-102 + atm, tidak ada blow-by gas berlebih)",ASUMSI
-PV-116A,INPUT,Tekanan T-101,P2,16.7,bar(a),"FDS Rev 0 §1.1: SP PIC-116 16,7 bar(a)",ASUMSI
+PV-116A,INPUT,Tekanan T-101,P2,16.7,bar(a),"FDS Rev 1 §1.1: SP PIC-116 16,7 bar(a)",ASUMSI
 PV-116A,INPUT,Berat molekul N2,M,28.013,kg/kmol,IUPAC,LITERATUR
 PV-116A,INPUT,Faktor kompresibilitas N2,Z,1,-,"N2 25 °C, 20 bar: Z ~ 1,00 (NIST)",LITERATUR
 PV-116A,INPUT,Rasio kalor spesifik N2,k,1.4,-,Gas diatomik,LITERATUR
 PV-116A,INPUT,Viskositas N2,mu,0.0178,cP,"NIST, 25 °C",LITERATUR
-PV-116A,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 0 §1.1,ASUMSI
-PV-116A,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 0 §1.1,ASUMSI
+PV-116A,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 1 §1.1,ASUMSI
+PV-116A,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 1 §1.1,ASUMSI
 PV-116A,INPUT,FL,FL,0.9,-,"IEC 60534-2-1 Lampiran A, globe single-port",ASUMSI
 PV-116A,INPUT,Fd,Fd,0.46,-,"IEC 60534-2-1 Lampiran A, globe single-port",ASUMSI
 PV-116A,INPUT,xT,xT,0.72,-,"IEC 60534-2-1 Lampiran A, globe single-port parabolik",ASUMSI
-PV-116A,INPUT,Diameter dalam pipa,D,26.64,mm,NPS 1 Sch 40; line N2 belum diberi nomor di P&ID Rev 0,ASUMSI
+PV-116A,INPUT,Diameter dalam pipa,D,26.64,mm,NPS 1 Sch 40; line N2 belum diberi nomor di P&ID Rev 1,ASUMSI
 PV-116A,INPUT,Ukuran katup,d,26.64,mm,Kv dihitung pada Fp = 1,ASUMSI
 PV-116A,INPUT,Cv rated per NPS^2 (globe),,12,Cv/in2,Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144),ASUMSI
 PV-116A,INPUT,Rangeability,,50,-,Tipikal globe,ASUMSI
@@ -303,31 +303,31 @@ PV-116A,HASIL,Koefisien aliran Kv (minimum),Kv,0.49915,m3/h,IEC 60534-2-1 / ISA-
 PV-116A,HASIL,Koefisien aliran Cv (minimum),Cv,0.577017,US gpm/psi^0.5,"Cv = 1,156 Kv",ASUMSI
 PV-116A,HASIL,Rezim aliran (minimum),,tidak tercekik,,x vs Fgamma xT = 0.720,ASUMSI
 PV-116A,CEK,Tidak choked (minimum),,PASS,,x = 0.165 vs Fgamma xT = 0.720 [IEC 60534-2-1 / ISA-75.01.01],ASUMSI
-PV-116A,SELEKSI,Ukuran badan katup terpilih,NPS,"1""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh,ASUMSI
+PV-116A,SELEKSI,Ukuran badan katup terpilih,NPS,"1""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh,ASUMSI
 PV-116A,SELEKSI,Cv rated (equal %),Cv_r,12,US gpm/psi^0.5,"Cv_r = 12 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",ASUMSI
 PV-116A,SELEKSI,Bukaan (minimum),x,22.424,%,equal percentage R = 50,ASUMSI
 PV-116A,SELEKSI,Bukaan (normal),x,40.1424,%,equal percentage R = 50,ASUMSI
 PV-116A,SELEKSI,Bukaan (maksimum),x,45.8464,%,equal percentage R = 50,ASUMSI
-PV-116A,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,12 vs 1.73 [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
-PV-116A,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,22-46 % [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
+PV-116A,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,12 vs 1.73 [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
+PV-116A,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,22-46 % [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
 PV-116A,SELEKSI,Ukuran badan dibanding pipa,,sama dengan pipa,,"line 1""; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",ASUMSI
 PV-116A,KESIMPULAN,Hasil,,PASS,,"Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, xT, kebisingan) pada PSTF 2",ASUMSI
 PV-116B,INFO,Deskripsi,,Control valve PV-116B vent T-101 ke flare (split range 50-100 %),,IEC 60534-2-1 / ISA-75.01.01,ASUMSI
 PV-116B,INPUT,Laju vent normal (basis perpindahan),q_m,252,kg/h,"(S-102 8.321 + S-114 2.235 kg/h) / 790,7 kg/m3 = 13,35 m3/h x rho N2 18,87 kg/m3 = 252 kg/h (gas dianggap N2)",ASUMSI
 PV-116B,INPUT,Suhu ruang uap,T1,25,degC,Suhu operasi T-101 (HMB S-103 ~25 °C),ASUMSI
-PV-116B,INPUT,Tekanan T-101,P1,16.7,bar(a),"FDS Rev 0 §1.1: SP PIC-116 16,7 bar(a)",ASUMSI
+PV-116B,INPUT,Tekanan T-101,P1,16.7,bar(a),"FDS Rev 1 §1.1: SP PIC-116 16,7 bar(a)",ASUMSI
 PV-116B,INPUT,Tekanan header flare,P2,2,bar(a),"Tekanan balik header flare 2,0 bar(a)",ASUMSI
 PV-116B,INPUT,Aliran tercekik diizinkan,,YA,-,"Katup vent ke flare, tercekik dapat diterima; kebisingan dicek vendor",ASUMSI
 PV-116B,INPUT,Berat molekul (N2),M,28.013,kg/kmol,IUPAC; uap metanol diabaikan,ASUMSI
 PV-116B,INPUT,Faktor kompresibilitas,Z,1,-,N2 25 °C,LITERATUR
 PV-116B,INPUT,Rasio kalor spesifik,k,1.4,-,Gas diatomik,LITERATUR
 PV-116B,INPUT,Viskositas,mu,0.0178,cP,"NIST, N2 25 °C",LITERATUR
-PV-116B,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 0 §1.1,ASUMSI
-PV-116B,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 0 §1.1,ASUMSI
+PV-116B,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 1 §1.1,ASUMSI
+PV-116B,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 1 §1.1,ASUMSI
 PV-116B,INPUT,FL,FL,0.9,-,"IEC 60534-2-1 Lampiran A, globe single-port",ASUMSI
 PV-116B,INPUT,Fd,Fd,0.46,-,"IEC 60534-2-1 Lampiran A, globe single-port",ASUMSI
 PV-116B,INPUT,xT,xT,0.72,-,"IEC 60534-2-1 Lampiran A, globe single-port parabolik",ASUMSI
-PV-116B,INPUT,Diameter dalam pipa,D,26.64,mm,NPS 1 Sch 40; line vent belum diberi nomor di P&ID Rev 0,ASUMSI
+PV-116B,INPUT,Diameter dalam pipa,D,26.64,mm,NPS 1 Sch 40; line vent belum diberi nomor di P&ID Rev 1,ASUMSI
 PV-116B,INPUT,Ukuran katup,d,26.64,mm,Kv dihitung pada Fp = 1,ASUMSI
 PV-116B,INPUT,Cv rated per NPS^2 (globe),,12,Cv/in2,Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144),ASUMSI
 PV-116B,INPUT,Rangeability,,50,-,Tipikal globe,ASUMSI
@@ -353,29 +353,29 @@ PV-116B,HASIL,Koefisien aliran Kv (minimum),Kv,0.396461,m3/h,IEC 60534-2-1 / ISA
 PV-116B,HASIL,Koefisien aliran Cv (minimum),Cv,0.458309,US gpm/psi^0.5,"Cv = 1,156 Kv",ASUMSI
 PV-116B,HASIL,Rezim aliran (minimum),,tercekik,,x vs Fgamma xT = 0.720,ASUMSI
 PV-116B,HASIL,Catatan choked (minimum),,diizinkan,,katup venting ke flare; kebisingan dicek vendor,ASUMSI
-PV-116B,SELEKSI,Ukuran badan katup terpilih,NPS,"1""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim tereduksi 40%,ASUMSI
+PV-116B,SELEKSI,Ukuran badan katup terpilih,NPS,"1""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim tereduksi 40%,ASUMSI
 PV-116B,SELEKSI,Cv rated (equal %),Cv_r,4.8,US gpm/psi^0.5,"Cv_r = 12 x NPS^2 x faktor trim 0.4 (aturan praktis, ganti data vendor)",ASUMSI
 PV-116B,SELEKSI,Bukaan (minimum),x,39.9587,%,equal percentage R = 50,ASUMSI
 PV-116B,SELEKSI,Bukaan (normal),x,57.6771,%,equal percentage R = 50,ASUMSI
 PV-116B,SELEKSI,Bukaan (maksimum),x,63.3812,%,equal percentage R = 50,ASUMSI
-PV-116B,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,4.8 vs 1.37 [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
-PV-116B,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,40-63 % [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
+PV-116B,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,4.8 vs 1.37 [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
+PV-116B,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,40-63 % [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
 PV-116B,SELEKSI,Ukuran badan dibanding pipa,,sama dengan pipa,,"line 1""; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",ASUMSI
 PV-116B,KESIMPULAN,Hasil,,PASS,,"Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, xT, kebisingan) pada PSTF 2",ASUMSI
 TV-104,INFO,Deskripsi,,"Control valve TV-104 minyak panas aliran balik E-101 (300/200 °C), loop TIC-104",,IEC 60534-2-1 / ISA-75.01.01,ASUMSI
 TV-104,INPUT,Laju alir minyak panas normal,q_m,70890,kg/h,"Neraca energi: Q E-101 4.726,08 kW (HMB) / (cp 2,4 kJ/kg K x (300 - 200) K) = 70.890 kg/h",ASUMSI
 TV-104,INPUT,Densitas minyak panas 200 °C,rho,850,kg/m3,Tipikal minyak termal mineral/sintetis pada 200 °C (lembar data vendor generik); konfirmasi saat pemilihan fluida,ASUMSI
 TV-104,INPUT,Viskositas minyak panas 200 °C,mu,0.8,cP,Tipikal minyak termal pada 200 °C,ASUMSI
-TV-104,INPUT,Suhu (aliran balik),T1,200,degC,P&ID Rev 0 / FDS Rev 0: minyak panas 300/200 °C,ASUMSI
+TV-104,INPUT,Suhu (aliran balik),T1,200,degC,P&ID Rev 1 / FDS Rev 1: minyak panas 300/200 °C,ASUMSI
 TV-104,INPUT,Tekanan hulu,P1,4,bar(a),"Sistem minyak panas bertekanan rendah, header balik ~4 bar(a)",ASUMSI
-TV-104,INPUT,Beda tekanan katup normal,dP,1,bar,"FDS Rev 0 §1.1: dP normal >= 0,7 bar dan >= 20 % dP sistem; 1,0 bar dipakai",ASUMSI
-TV-104,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 0 §1.1,ASUMSI
-TV-104,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 0 §1.1,ASUMSI
+TV-104,INPUT,Beda tekanan katup normal,dP,1,bar,"FDS Rev 1 §1.1: dP normal >= 0,7 bar dan >= 20 % dP sistem; 1,0 bar dipakai",ASUMSI
+TV-104,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 1 §1.1,ASUMSI
+TV-104,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 1 §1.1,ASUMSI
 TV-104,INPUT,Tekanan uap minyak panas 200 °C,Pv,0.1,bar(a),"Tipikal minyak termal (< 0,1 bar pada 200 °C)",ASUMSI
 TV-104,INPUT,Tekanan kritis (pendekatan),Pc,25,bar,Tipikal hidrokarbon berat (dampak kecil pada FF),ASUMSI
 TV-104,INPUT,Faktor pemulihan tekanan cairan,FL,0.9,-,"IEC 60534-2-1 Lampiran A, globe single-port parabolik; ganti data vendor",ASUMSI
 TV-104,INPUT,Valve style modifier,Fd,0.46,-,"IEC 60534-2-1 Lampiran A, globe single-port parabolik",ASUMSI
-TV-104,INPUT,Diameter dalam pipa,D,102.26,mm,"NPS 4 Sch 40 (ASME B36.10M): 83,4 m3/h -> 2,8 m/s; line minyak panas belum diberi nomor di P&ID Rev 0",ASUMSI
+TV-104,INPUT,Diameter dalam pipa,D,102.26,mm,"NPS 4 Sch 40 (ASME B36.10M): 83,4 m3/h -> 2,8 m/s; line minyak panas belum diberi nomor di P&ID Rev 1",ASUMSI
 TV-104,INPUT,Ukuran katup,d,102.26,mm,Kv dihitung pada Fp = 1,ASUMSI
 TV-104,INPUT,Cv rated per NPS^2 (globe),,12,Cv/in2,Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144),ASUMSI
 TV-104,INPUT,Rangeability equal percentage,,50,-,Tipikal globe equal percentage,ASUMSI
@@ -406,29 +406,29 @@ TV-104,HASIL,Reynolds katup (minimum),Re_v,245325,-,IEC 60534-2-1 / ISA-75.01.01
 TV-104,CEK,Tidak choked (minimum),,PASS,,dP = 1.0 bar vs FL^2 (P1 - FF Pv) = 3.164 bar [IEC 60534-2-1 / ISA-75.01.01],ASUMSI
 TV-104,CEK,Aliran turbulen (minimum),,PASS,,Re_v = 2.45e+05 [IEC 60534-2-1 / ISA-75.01.01],ASUMSI
 TV-104,CEK,Tidak flashing (P2 > Pv),,PASS,,"P2 = 3.000 bar(a), Pv = 0.1000 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",ASUMSI
-TV-104,SELEKSI,Ukuran badan katup terpilih,NPS,"6""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh,ASUMSI
+TV-104,SELEKSI,Ukuran badan katup terpilih,NPS,"6""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh,ASUMSI
 TV-104,SELEKSI,Cv rated (equal %),Cv_r,432,US gpm/psi^0.5,"Cv_r = 12 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",ASUMSI
 TV-104,SELEKSI,Bukaan (minimum),x,41.8774,%,equal percentage R = 50,ASUMSI
 TV-104,SELEKSI,Bukaan (normal),x,59.5958,%,equal percentage R = 50,ASUMSI
 TV-104,SELEKSI,Bukaan (maksimum),x,65.2998,%,equal percentage R = 50,ASUMSI
-TV-104,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,432 vs 133 [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
-TV-104,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,42-65 % [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
+TV-104,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,432 vs 133 [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
+TV-104,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,42-65 % [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
 TV-104,SELEKSI,Ukuran badan dibanding pipa,,lebih besar dari pipa (perlu ekspansi/perbesar line),,"line 4""; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",ASUMSI
 TV-104,KESIMPULAN,Hasil,,PASS,,"Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, FL, Fd) pada PSTF 2",ASUMSI
 TV-109,INFO,Deskripsi,,"Control valve TV-109 air pendingin E-102 (CW return 30/40 °C), butterfly berkarakteristik",,IEC 60534-2-1 / ISA-75.01.01,ASUMSI
 TV-109,INPUT,Laju air pendingin normal,q_m,279540,kg/h,"Neraca energi: Q E-102 3.245,64 kW (HMB) / (4,18 kJ/kg K x (40 - 30) K) = 279.540 kg/h",ASUMSI
 TV-109,INPUT,Densitas air 40 °C,rho,992.2,kg/m3,"Tabel sifat air jenuh (Perry, 40 °C)",LITERATUR
 TV-109,INPUT,Viskositas air 40 °C,mu,0.653,cP,"Tabel sifat air jenuh (Perry, 40 °C)",LITERATUR
-TV-109,INPUT,Suhu CW kembali,T1,40,degC,Basis utilitas CW 30/40 °C (FDS Rev 0),ASUMSI
+TV-109,INPUT,Suhu CW kembali,T1,40,degC,Basis utilitas CW 30/40 °C (FDS Rev 1),ASUMSI
 TV-109,INPUT,Tekanan hulu,P1,4,bar(a),Header CW kembali ~4 bar(a) di hulu katup,ASUMSI
-TV-109,INPUT,Beda tekanan katup normal,dP,0.7,bar,"FDS Rev 0 §1.1: dP normal minimum 0,7 bar",ASUMSI
-TV-109,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 0 §1.1,ASUMSI
-TV-109,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 0 §1.1,ASUMSI
+TV-109,INPUT,Beda tekanan katup normal,dP,0.7,bar,"FDS Rev 1 §1.1: dP normal minimum 0,7 bar",ASUMSI
+TV-109,INPUT,Faktor laju maksimum,,1.25,-,FDS Rev 1 §1.1,ASUMSI
+TV-109,INPUT,Faktor laju minimum,,0.5,-,FDS Rev 1 §1.1,ASUMSI
 TV-109,INPUT,Tekanan uap air 40 °C,Pv,0.0738,bar(a),"Tabel uap (IAPWS-IF97), 40 °C",LITERATUR
 TV-109,INPUT,Tekanan kritis air,Pc,220.64,bar,IAPWS,LITERATUR
 TV-109,INPUT,Faktor pemulihan tekanan,FL,0.7,-,"IEC 60534-2-1 Lampiran A, butterfly berkinerja tinggi (tipikal); ganti data vendor",ASUMSI
 TV-109,INPUT,Valve style modifier,Fd,0.57,-,"IEC 60534-2-1 Lampiran A, butterfly (tipikal)",ASUMSI
-TV-109,INPUT,Diameter dalam pipa,D,202.72,mm,"NPS 8 Sch 40: 281,8 m3/h -> 2,4 m/s; line CW belum diberi nomor di P&ID Rev 0",ASUMSI
+TV-109,INPUT,Diameter dalam pipa,D,202.72,mm,"NPS 8 Sch 40: 281,8 m3/h -> 2,4 m/s; line CW belum diberi nomor di P&ID Rev 1",ASUMSI
 TV-109,INPUT,Ukuran katup,d,202.72,mm,Kv dihitung pada Fp = 1,ASUMSI
 TV-109,INPUT,Cv rated per NPS^2 (butterfly),,25,Cv/in2,Aturan praktis butterfly berkarakteristik Cv ~ 25 x NPS^2 (LOG-144),ASUMSI
 TV-109,INPUT,Rangeability,,50,-,Butterfly berkarakteristik equal percentage,ASUMSI
@@ -459,12 +459,12 @@ TV-109,HASIL,Reynolds katup (minimum),Re_v,796928,-,IEC 60534-2-1 / ISA-75.01.01
 TV-109,CEK,Tidak choked (minimum),,PASS,,dP = 0.7 bar vs FL^2 (P1 - FF Pv) = 1.925 bar [IEC 60534-2-1 / ISA-75.01.01],ASUMSI
 TV-109,CEK,Aliran turbulen (minimum),,PASS,,Re_v = 7.97e+05 [IEC 60534-2-1 / ISA-75.01.01],ASUMSI
 TV-109,CEK,Tidak flashing (P2 > Pv),,PASS,,"P2 = 3.300 bar(a), Pv = 0.0738 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",ASUMSI
-TV-109,SELEKSI,Ukuran badan katup terpilih,NPS,"8""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh,ASUMSI
+TV-109,SELEKSI,Ukuran badan katup terpilih,NPS,"8""",in,Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh,ASUMSI
 TV-109,SELEKSI,Cv rated (equal %),Cv_r,1600,US gpm/psi^0.5,"Cv_r = 25 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",ASUMSI
 TV-109,SELEKSI,Bukaan (minimum),x,46.0613,%,equal percentage R = 50,ASUMSI
 TV-109,SELEKSI,Bukaan (normal),x,63.7797,%,equal percentage R = 50,ASUMSI
 TV-109,SELEKSI,Bukaan (maksimum),x,69.4837,%,equal percentage R = 50,ASUMSI
-TV-109,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,1.6e+03 vs 582 [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
-TV-109,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,46-69 % [FDS-IC-DME-REA-001 Rev 0 §1.1],ASUMSI
+TV-109,CEK,"Cv_r >= 1,2 x Cv maks",,PASS,,1.6e+03 vs 582 [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
+TV-109,CEK,Bukaan 20-80 % (min s.d. maks),,PASS,,46-69 % [FDS-IC-DME-REA-001 Rev 1 §1.1],ASUMSI
 TV-109,SELEKSI,Ukuran badan dibanding pipa,,sama dengan pipa,,"line 8""; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",ASUMSI
 TV-109,KESIMPULAN,Hasil,,PASS,,"Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, FL, Fd) pada PSTF 2",ASUMSI

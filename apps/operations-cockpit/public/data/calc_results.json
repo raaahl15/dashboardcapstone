@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:12:14.080Z",
+ "generated_at": "2026-12-20T22:03:03.288Z",
  "calculators": [
   {
    "file": "CALC_API520_PSV.csv",
@@ -8,7 +8,7 @@
      "tag": "PSV-101",
      "description": "PSV-101 proteksi tekanan lebih reaktor R-101, skenario blocked outlet (fase uap)",
      "result": "PASS",
-     "data_status": "PLACEHOLDER",
+     "data_status": "ASUMSI",
      "rows": [
       {
        "section": "INFO",
@@ -17,7 +17,7 @@
        "value": "PSV-101 proteksi tekanan lebih reaktor R-101, skenario blocked outlet (fase uap)",
        "unit": "",
        "source": "API 520 Part I / API 526 / API 521",
-       "status": "PLACEHOLDER"
+       "status": "ASUMSI"
       },
       {
        "section": "INPUT",
@@ -77,10 +77,10 @@
        "section": "INPUT",
        "parameter": "Set pressure",
        "symbol": "P_set",
-       "value": "16",
+       "value": "16.1",
        "unit": "bar(g)",
-       "source": "Master Instrument Index PSV-101 'Set: 16.0 bar(g)' (data contoh); set pressure = tekanan desain R-101, belum ditetapkan",
-       "status": "PLACEHOLDER"
+       "source": "Asumsi awal LOG-148 (disetujui PM/dosen): set minimum agar alarm H PT-103 15,5 bar(a) = 14,5 barg tetap <= 90 % set (FDS Rev 1 §6.2); set akhir = tekanan desain R-101 (TBD-01, PSTF 2)",
+       "status": "ASUMSI"
       },
       {
        "section": "INPUT",
@@ -104,9 +104,9 @@
        "section": "INPUT",
        "parameter": "Tekanan balik total",
        "symbol": "",
-       "value": "1.01325",
+       "value": "2",
        "unit": "bar(a)",
-       "source": "Sementara buang ke atmosfer; bila ke flare header, ganti dengan tekanan balik flare",
+       "source": "Buangan ke flare header, tekanan balik asumsi 2 bar(a) (DBS-IC-DME-REA-001 Rev 2 Bab 4; sama dengan PV-116B)",
        "status": "ASUMSI"
       },
       {
@@ -124,7 +124,7 @@
        "symbol": "Kb",
        "value": "1",
        "unit": "-",
-       "source": "Katup konvensional, backpressure diabaikan",
+       "source": "Katup konvensional; tekanan balik 1,0 barg = 6 % set (< 10 %, API 520 Part I), Kb = 1 untuk aliran kritis",
        "status": "ASUMSI"
       },
       {
@@ -140,19 +140,19 @@
        "section": "HASIL",
        "parameter": "Tekanan relief",
        "symbol": "P1",
-       "value": "18.6133",
+       "value": "18.7233",
        "unit": "bar(a)",
        "source": "P_set (1 + overpressure) + P_atm",
-       "status": "PLACEHOLDER"
+       "status": "ASUMSI"
       },
       {
        "section": "HASIL",
        "parameter": "Tekanan aliran kritis",
        "symbol": "P_cf",
-       "value": "10.4538",
+       "value": "10.5156",
        "unit": "bar(a)",
        "source": "API 520 Part I pers. (1)",
-       "status": "PLACEHOLDER"
+       "status": "ASUMSI"
       },
       {
        "section": "HASIL",
@@ -161,16 +161,16 @@
        "value": "kritis",
        "unit": "",
        "source": "P_back vs P_cf",
-       "status": "PLACEHOLDER"
+       "status": "ASUMSI"
       },
       {
        "section": "HASIL",
        "parameter": "Luas efektif dibutuhkan",
        "symbol": "A",
-       "value": "885.31",
+       "value": "880.109",
        "unit": "mm2",
        "source": "API 520 Part I pers. (3) kritis",
-       "status": "PLACEHOLDER"
+       "status": "ASUMSI"
       },
       {
        "section": "HASIL",
@@ -179,7 +179,7 @@
        "value": "K",
        "unit": "",
        "source": "API 526 Tabel 1",
-       "status": "PLACEHOLDER"
+       "status": "ASUMSI"
       },
       {
        "section": "HASIL",
@@ -188,16 +188,16 @@
        "value": "1185.8",
        "unit": "mm2",
        "source": "API 526 Tabel 1",
-       "status": "PLACEHOLDER"
+       "status": "ASUMSI"
       },
       {
        "section": "HASIL",
        "parameter": "Margin luas",
        "symbol": "",
-       "value": "33.9423",
+       "value": "34.7338",
        "unit": "%",
        "source": "A_sel / A - 1",
-       "status": "PLACEHOLDER"
+       "status": "ASUMSI"
       },
       {
        "section": "CEK",
@@ -205,8 +205,8 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "A = 885.3 mm2 [API 526]",
-       "status": "PLACEHOLDER"
+       "source": "A = 880.1 mm2 [API 526]",
+       "status": "ASUMSI"
       },
       {
        "section": "CEK",
@@ -215,7 +215,7 @@
        "value": "PASS",
        "unit": "",
        "source": "k = 1.2147 [konsistensi data]",
-       "status": "PLACEHOLDER"
+       "status": "ASUMSI"
       },
       {
        "section": "KESIMPULAN",
@@ -224,7 +224,7 @@
        "value": "PASS",
        "unit": "",
        "source": "Skenario relief wajib dikaji ulang (API 521)",
-       "status": "PLACEHOLDER"
+       "status": "ASUMSI"
       }
      ]
     },
@@ -249,7 +249,7 @@
        "symbol": "P_set",
        "value": "19",
        "unit": "bar(g)",
-       "source": "FDS Rev 0 §1.1 / P&ID Rev 0: set = tekanan desain T-101 19 barg",
+       "source": "FDS Rev 1 §1.1 / P&ID Rev 1: set = tekanan desain T-101 19 barg",
        "status": "ASUMSI"
       },
       {
@@ -1112,7 +1112,7 @@
        "symbol": "",
        "value": "10",
        "unit": "min",
-       "source": "FDS Rev 0 §1.1 / bab4_ekonomi.py: 10 menit S-103 pada level 50 %",
+       "source": "FDS Rev 1 §1.1 / bab4_ekonomi.py: 10 menit S-103 pada level 50 %",
        "status": "ASUMSI"
       },
       {
@@ -1130,7 +1130,7 @@
        "symbol": "D",
        "value": "1.4",
        "unit": "m",
-       "source": "FDS Rev 0 §1.1 / bab4_ekonomi.py",
+       "source": "FDS Rev 1 §1.1 / bab4_ekonomi.py",
        "status": "ASUMSI"
       },
       {
@@ -1139,7 +1139,7 @@
        "symbol": "L",
        "value": "2.8",
        "unit": "m",
-       "source": "FDS Rev 0 §1.1 (L/D = 2)",
+       "source": "FDS Rev 1 §1.1 (L/D = 2)",
        "status": "ASUMSI"
       },
       {
@@ -1148,7 +1148,7 @@
        "symbol": "P",
        "value": "19",
        "unit": "bar(g)",
-       "source": "FDS Rev 0 §1.1: 19 barg (operasi 16,7 bar(a))",
+       "source": "FDS Rev 1 §1.1: 19 barg (operasi 16,7 bar(a))",
        "status": "ASUMSI"
       },
       {
@@ -1184,7 +1184,7 @@
        "symbol": "CA",
        "value": "3",
        "unit": "mm",
-       "source": "FDS Rev 0 §1.1: CA 3 mm baja karbon",
+       "source": "FDS Rev 1 §1.1: CA 3 mm baja karbon",
        "status": "ASUMSI"
       },
       {
@@ -1193,7 +1193,7 @@
        "symbol": "t_n",
        "value": "16",
        "unit": "mm",
-       "source": "FDS Rev 0 §1.1: pelat 16 mm",
+       "source": "FDS Rev 1 §1.1: pelat 16 mm",
        "status": "ASUMSI"
       },
       {
@@ -2126,7 +2126,7 @@
        "symbol": "D",
        "value": "52.51",
        "unit": "mm",
-       "source": "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev 0)",
+       "source": "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev 1)",
        "status": "ASUMSI"
       },
       {
@@ -2405,7 +2405,7 @@
        "symbol": "NPS",
        "value": "2\"",
        "unit": "in",
-       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh",
        "status": "ASUMSI"
       },
       {
@@ -2450,7 +2450,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "48 vs 17.4 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "48 vs 17.4 [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -2459,7 +2459,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "42-69 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "42-69 % [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -2647,7 +2647,7 @@
        "symbol": "D",
        "value": "52.51",
        "unit": "mm",
-       "source": "CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1003 (P&ID Rev 0)",
+       "source": "CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1003 (P&ID Rev 1)",
        "status": "ASUMSI"
       },
       {
@@ -2926,7 +2926,7 @@
        "symbol": "NPS",
        "value": "3\"",
        "unit": "in",
-       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh",
        "status": "ASUMSI"
       },
       {
@@ -2971,7 +2971,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "108 vs 31.8 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "108 vs 31.8 [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -2980,7 +2980,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "22-64 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "22-64 % [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -3051,7 +3051,7 @@
        "symbol": "T1",
        "value": "105",
        "unit": "degC",
-       "source": "P&ID Rev 0 / FDS Rev 0 (BFW 105 °C)",
+       "source": "P&ID Rev 1 / FDS Rev 1 (BFW 105 °C)",
        "status": "ASUMSI"
       },
       {
@@ -3069,7 +3069,7 @@
        "symbol": "dP",
        "value": "2",
        "unit": "bar",
-       "source": "FDS Rev 0 §1.1 (>= 0,7 bar); 2,0 bar untuk BFW",
+       "source": "FDS Rev 1 §1.1 (>= 0,7 bar); 2,0 bar untuk BFW",
        "status": "ASUMSI"
       },
       {
@@ -3078,7 +3078,7 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -3087,7 +3087,7 @@
        "symbol": "",
        "value": "0.5",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -3132,7 +3132,7 @@
        "symbol": "D",
        "value": "26.64",
        "unit": "mm",
-       "source": "NPS 1 Sch 40: 1,17 m3/h -> 0,6 m/s; line BFW belum diberi nomor di P&ID Rev 0",
+       "source": "NPS 1 Sch 40: 1,17 m3/h -> 0,6 m/s; line BFW belum diberi nomor di P&ID Rev 1",
        "status": "ASUMSI"
       },
       {
@@ -3411,7 +3411,7 @@
        "symbol": "NPS",
        "value": "1\"",
        "unit": "in",
-       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim tereduksi 40%",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim tereduksi 40%",
        "status": "ASUMSI"
       },
       {
@@ -3456,7 +3456,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "4.8 vs 1.4 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "4.8 vs 1.4 [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -3465,7 +3465,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "41-64 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "41-64 % [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -3635,7 +3635,7 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -3644,7 +3644,7 @@
        "symbol": "",
        "value": "0.5",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -3680,7 +3680,7 @@
        "symbol": "D",
        "value": "77.93",
        "unit": "mm",
-       "source": "Line 3\"-EFF-10-1007-A1A-PP Sch 40 (P&ID Rev 0, CALC_LineSizing S-107)",
+       "source": "Line 3\"-EFF-10-1007-A1A-PP Sch 40 (P&ID Rev 1, CALC_LineSizing S-107)",
        "status": "HMB"
       },
       {
@@ -3716,7 +3716,7 @@
        "symbol": "",
        "value": "3",
        "unit": "in",
-       "source": "P&ID Rev 0 line 3\"-EFF-10-1007",
+       "source": "P&ID Rev 1 line 3\"-EFF-10-1007",
        "status": "HMB"
       },
       {
@@ -3851,7 +3851,7 @@
        "symbol": "NPS",
        "value": "2\"",
        "unit": "in",
-       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh",
        "status": "ASUMSI"
       },
       {
@@ -3896,7 +3896,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "48 vs 21.5 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "48 vs 21.5 [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -3905,7 +3905,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "51-75 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "51-75 % [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -4021,7 +4021,7 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -4030,7 +4030,7 @@
        "symbol": "",
        "value": "0.5",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -4066,7 +4066,7 @@
        "symbol": "D",
        "value": "52.51",
        "unit": "mm",
-       "source": "NPS 2 Sch 40 (kukus ~ 25 m/s); line kukus belum diberi nomor di P&ID Rev 0",
+       "source": "NPS 2 Sch 40 (kukus ~ 25 m/s); line kukus belum diberi nomor di P&ID Rev 1",
        "status": "ASUMSI"
       },
       {
@@ -4300,7 +4300,7 @@
        "symbol": "NPS",
        "value": "1-1/2\"",
        "unit": "in",
-       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh",
        "status": "ASUMSI"
       },
       {
@@ -4345,7 +4345,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "27 vs 9.07 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "27 vs 9.07 [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -4354,7 +4354,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "44-67 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "44-67 % [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -4425,7 +4425,7 @@
        "symbol": "P2",
        "value": "16.7",
        "unit": "bar(a)",
-       "source": "FDS Rev 0 §1.1: SP PIC-116 16,7 bar(a)",
+       "source": "FDS Rev 1 §1.1: SP PIC-116 16,7 bar(a)",
        "status": "ASUMSI"
       },
       {
@@ -4470,7 +4470,7 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -4479,7 +4479,7 @@
        "symbol": "",
        "value": "0.5",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -4515,7 +4515,7 @@
        "symbol": "D",
        "value": "26.64",
        "unit": "mm",
-       "source": "NPS 1 Sch 40; line N2 belum diberi nomor di P&ID Rev 0",
+       "source": "NPS 1 Sch 40; line N2 belum diberi nomor di P&ID Rev 1",
        "status": "ASUMSI"
       },
       {
@@ -4749,7 +4749,7 @@
        "symbol": "NPS",
        "value": "1\"",
        "unit": "in",
-       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh",
        "status": "ASUMSI"
       },
       {
@@ -4794,7 +4794,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "12 vs 1.73 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "12 vs 1.73 [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -4803,7 +4803,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "22-46 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "22-46 % [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -4865,7 +4865,7 @@
        "symbol": "P1",
        "value": "16.7",
        "unit": "bar(a)",
-       "source": "FDS Rev 0 §1.1: SP PIC-116 16,7 bar(a)",
+       "source": "FDS Rev 1 §1.1: SP PIC-116 16,7 bar(a)",
        "status": "ASUMSI"
       },
       {
@@ -4928,7 +4928,7 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -4937,7 +4937,7 @@
        "symbol": "",
        "value": "0.5",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -4973,7 +4973,7 @@
        "symbol": "D",
        "value": "26.64",
        "unit": "mm",
-       "source": "NPS 1 Sch 40; line vent belum diberi nomor di P&ID Rev 0",
+       "source": "NPS 1 Sch 40; line vent belum diberi nomor di P&ID Rev 1",
        "status": "ASUMSI"
       },
       {
@@ -5207,7 +5207,7 @@
        "symbol": "NPS",
        "value": "1\"",
        "unit": "in",
-       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim tereduksi 40%",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim tereduksi 40%",
        "status": "ASUMSI"
       },
       {
@@ -5252,7 +5252,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "4.8 vs 1.37 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "4.8 vs 1.37 [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -5261,7 +5261,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "40-63 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "40-63 % [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -5332,7 +5332,7 @@
        "symbol": "T1",
        "value": "200",
        "unit": "degC",
-       "source": "P&ID Rev 0 / FDS Rev 0: minyak panas 300/200 °C",
+       "source": "P&ID Rev 1 / FDS Rev 1: minyak panas 300/200 °C",
        "status": "ASUMSI"
       },
       {
@@ -5350,7 +5350,7 @@
        "symbol": "dP",
        "value": "1",
        "unit": "bar",
-       "source": "FDS Rev 0 §1.1: dP normal >= 0,7 bar dan >= 20 % dP sistem; 1,0 bar dipakai",
+       "source": "FDS Rev 1 §1.1: dP normal >= 0,7 bar dan >= 20 % dP sistem; 1,0 bar dipakai",
        "status": "ASUMSI"
       },
       {
@@ -5359,7 +5359,7 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -5368,7 +5368,7 @@
        "symbol": "",
        "value": "0.5",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -5413,7 +5413,7 @@
        "symbol": "D",
        "value": "102.26",
        "unit": "mm",
-       "source": "NPS 4 Sch 40 (ASME B36.10M): 83,4 m3/h -> 2,8 m/s; line minyak panas belum diberi nomor di P&ID Rev 0",
+       "source": "NPS 4 Sch 40 (ASME B36.10M): 83,4 m3/h -> 2,8 m/s; line minyak panas belum diberi nomor di P&ID Rev 1",
        "status": "ASUMSI"
       },
       {
@@ -5692,7 +5692,7 @@
        "symbol": "NPS",
        "value": "6\"",
        "unit": "in",
-       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh",
        "status": "ASUMSI"
       },
       {
@@ -5737,7 +5737,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "432 vs 133 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "432 vs 133 [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -5746,7 +5746,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "42-65 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "42-65 % [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -5817,7 +5817,7 @@
        "symbol": "T1",
        "value": "40",
        "unit": "degC",
-       "source": "Basis utilitas CW 30/40 °C (FDS Rev 0)",
+       "source": "Basis utilitas CW 30/40 °C (FDS Rev 1)",
        "status": "ASUMSI"
       },
       {
@@ -5835,7 +5835,7 @@
        "symbol": "dP",
        "value": "0.7",
        "unit": "bar",
-       "source": "FDS Rev 0 §1.1: dP normal minimum 0,7 bar",
+       "source": "FDS Rev 1 §1.1: dP normal minimum 0,7 bar",
        "status": "ASUMSI"
       },
       {
@@ -5844,7 +5844,7 @@
        "symbol": "",
        "value": "1.25",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -5853,7 +5853,7 @@
        "symbol": "",
        "value": "0.5",
        "unit": "-",
-       "source": "FDS Rev 0 §1.1",
+       "source": "FDS Rev 1 §1.1",
        "status": "ASUMSI"
       },
       {
@@ -5898,7 +5898,7 @@
        "symbol": "D",
        "value": "202.72",
        "unit": "mm",
-       "source": "NPS 8 Sch 40: 281,8 m3/h -> 2,4 m/s; line CW belum diberi nomor di P&ID Rev 0",
+       "source": "NPS 8 Sch 40: 281,8 m3/h -> 2,4 m/s; line CW belum diberi nomor di P&ID Rev 1",
        "status": "ASUMSI"
       },
       {
@@ -6177,7 +6177,7 @@
        "symbol": "NPS",
        "value": "8\"",
        "unit": "in",
-       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 1 §1.1; trim penuh",
        "status": "ASUMSI"
       },
       {
@@ -6222,7 +6222,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "1.6e+03 vs 582 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "1.6e+03 vs 582 [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -6231,7 +6231,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "46-69 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "source": "46-69 % [FDS-IC-DME-REA-001 Rev 1 §1.1]",
        "status": "ASUMSI"
       },
       {
@@ -6334,7 +6334,7 @@
        "symbol": "D",
        "value": "52.51",
        "unit": "mm",
-       "source": "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev 0)",
+       "source": "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev 1)",
        "status": "ASUMSI"
       },
       {
@@ -8379,7 +8379,7 @@
        "symbol": "",
        "value": "2070338",
        "unit": "USD",
-       "source": "bab4_ekonomi.py: PCE Towler & Sinnott x CEPCI 797,9/532,9 x (Lang 4,74 - 0,36) + CAPEX I&C 655.641 USD (Index Rev 1, harga perangkat referensi Dosen Koordinator, LOG-145); T-101 19 barg pelat 16 mm (CALC_ASME_VIII_Vessel), P-101A/B 2 unit, motor 6,6 kW (FDS Rev 0 §1.1)",
+       "source": "bab4_ekonomi.py: PCE Towler & Sinnott x CEPCI 797,9/532,9 x (Lang 4,74 - 0,36) + CAPEX I&C 655.641 USD (Index Rev 1, harga perangkat referensi Dosen Koordinator, LOG-145); T-101 19 barg pelat 16 mm (CALC_ASME_VIII_Vessel), P-101A/B 2 unit, motor 6,6 kW (FDS Rev 1 §1.1)",
        "status": "ASUMSI"
       },
       {

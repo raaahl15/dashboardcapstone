@@ -2,16 +2,16 @@ TAG,SECTION,PARAMETER,SYMBOL,VALUE,UNIT,SOURCE,DATA_STATUS
 T-101,INFO,Deskripsi,,"T-101 drum pencampur horizontal bertekanan (umpan segar + recycle), sizing awal ASME VIII Div. 1",,"ASME BPVC Section VIII Div. 1 (UG-27, UG-32, UG-99)",ASUMSI
 T-101,INPUT,Laju keluar normal (S-103),q_m,10553.2,kg/h,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.mass_flow",HMB
 T-101,INPUT,Densitas cair,rho,790.73,kg/m3,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.props_by_phase.liquid.rho",HMB
-T-101,INPUT,Hold-up minimum,,10,min,FDS Rev 0 §1.1 / bab4_ekonomi.py: 10 menit S-103 pada level 50 %,ASUMSI
+T-101,INPUT,Hold-up minimum,,10,min,FDS Rev 1 §1.1 / bab4_ekonomi.py: 10 menit S-103 pada level 50 %,ASUMSI
 T-101,INPUT,Fraksi volume pada level operasi,,0.5,-,Level normal 50 % (SP LIC-105),ASUMSI
-T-101,INPUT,Diameter dalam,D,1.4,m,FDS Rev 0 §1.1 / bab4_ekonomi.py,ASUMSI
-T-101,INPUT,Panjang tangen-tangen,L,2.8,m,FDS Rev 0 §1.1 (L/D = 2),ASUMSI
-T-101,INPUT,Tekanan desain,P,19,bar(g),"FDS Rev 0 §1.1: 19 barg (operasi 16,7 bar(a))",ASUMSI
+T-101,INPUT,Diameter dalam,D,1.4,m,FDS Rev 1 §1.1 / bab4_ekonomi.py,ASUMSI
+T-101,INPUT,Panjang tangen-tangen,L,2.8,m,FDS Rev 1 §1.1 (L/D = 2),ASUMSI
+T-101,INPUT,Tekanan desain,P,19,bar(g),"FDS Rev 1 §1.1: 19 barg (operasi 16,7 bar(a))",ASUMSI
 T-101,INPUT,Suhu desain,T,65,degC,Operasi ~25 °C + margin; di bawah batas S tabel,ASUMSI
 T-101,INPUT,Tegangan izin SA-516 Gr 70,S,138,MPa,"ASME II-D Tabel 1A, SA-516 Gr 70 (138 MPa pada suhu desain)",STANDAR
 T-101,INPUT,Efisiensi sambungan,E,0.85,-,"UW-12: las butt tipe 1, RT spot",ASUMSI
-T-101,INPUT,Korosi diizinkan,CA,3,mm,FDS Rev 0 §1.1: CA 3 mm baja karbon,ASUMSI
-T-101,INPUT,Tebal pelat nominal,t_n,16,mm,FDS Rev 0 §1.1: pelat 16 mm,ASUMSI
+T-101,INPUT,Korosi diizinkan,CA,3,mm,FDS Rev 1 §1.1: CA 3 mm baja karbon,ASUMSI
+T-101,INPUT,Tebal pelat nominal,t_n,16,mm,FDS Rev 1 §1.1: pelat 16 mm,ASUMSI
 T-101,INPUT,Densitas baja karbon,,7850,kg/m3,Literatur umum,LITERATUR
 T-101,VOLUME,Laju volumetrik keluar,q_v,13.3461,m3/h,q_m / rho,ASUMSI
 T-101,VOLUME,Volume dibutuhkan,V_req,4.44871,m3,q_v x t_hold / fraksi level,ASUMSI

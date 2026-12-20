@@ -12,14 +12,14 @@ inputs:
   MW: {stream: S-104, field: props_by_phase.vapor.mw, unit: kg/kmol, symbol: M, label: Berat molekul uap}
   Z:  {stream: S-104, field: props_by_phase.vapor.z, unit: "-", symbol: Z, label: Faktor kompresibilitas}
   k:  {stream: S-104, field: props_by_phase.vapor.k, unit: "-", symbol: k, label: Rasio kalor spesifik Cp/Cv}
-  P_set: {value: 16.0, unit: bar(g), symbol: P_set, label: Set pressure,
-        source: "Master Instrument Index PSV-101 'Set: 16.0 bar(g)' (data contoh); set pressure = tekanan desain R-101, belum ditetapkan",
-        status: PLACEHOLDER}
+  P_set: {value: 16.1, unit: bar(g), symbol: P_set, label: Set pressure,
+        source: "Asumsi awal LOG-148 (disetujui PM/dosen): set minimum agar alarm H PT-103 15,5 bar(a) = 14,5 barg tetap <= 90 % set (FDS Rev 1 §6.2); set akhir = tekanan desain R-101 (TBD-01, PSTF 2)",
+        status: ASUMSI}
   overpressure: {value: 10.0, unit: "%", label: Overpressure yang diizinkan,
         source: "API 520 Part I: 10 % untuk satu katup, kasus non-kebakaran", status: STANDAR}
   P_atm: {value: 1.01325, unit: bar(a), label: Tekanan atmosfer, source: "Tekanan atmosfer standar", status: STANDAR}
-  P_back: {value: 1.01325, unit: bar(a), label: Tekanan balik total,
-        source: "Sementara buang ke atmosfer; bila ke flare header, ganti dengan tekanan balik flare", status: ASUMSI}
+  P_back: {value: 2.0, unit: bar(a), label: Tekanan balik total,
+        source: "Buangan ke flare header, tekanan balik asumsi 2 bar(a) (DBS-IC-DME-REA-001 Rev 2 Bab 4; sama dengan PV-116B)", status: ASUMSI}
   Kd: {value: 0.975, unit: "-", symbol: Kd, label: Koefisien discharge efektif, source: "API 520 Part I, nilai untuk sizing awal gas", status: STANDAR}
-  Kb: {value: 1.0, unit: "-", symbol: Kb, label: Faktor koreksi backpressure, source: "Katup konvensional, backpressure diabaikan", status: ASUMSI}
+  Kb: {value: 1.0, unit: "-", symbol: Kb, label: Faktor koreksi backpressure, source: "Katup konvensional; tekanan balik 1,0 barg = 6 % set (< 10 %, API 520 Part I), Kb = 1 untuk aliran kritis", status: ASUMSI}
   Kc: {value: 1.0, unit: "-", symbol: Kc, label: Faktor kombinasi rupture disk, source: "Tanpa rupture disk di hulu", status: ASUMSI}

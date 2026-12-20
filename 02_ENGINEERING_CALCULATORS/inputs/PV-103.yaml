@@ -19,13 +19,13 @@ inputs:
   Z_v:    {stream: S-107, field: props_by_phase.vapor.z, unit: "-", symbol: Z, label: Faktor kompresibilitas uap}
   k_v:    {stream: S-107, field: props_by_phase.vapor.k, unit: "-", symbol: k, label: Rasio kalor spesifik uap}
   mu_v:   {stream: S-107, field: props_by_phase.vapor.mu, unit: cP, symbol: mu_v, label: Viskositas uap}
-  flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju maksimum, source: "FDS Rev 0 §1.1", status: ASUMSI}
-  flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju minimum, source: "FDS Rev 0 §1.1", status: ASUMSI}
+  flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju maksimum, source: "FDS Rev 1 §1.1", status: ASUMSI}
+  flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju minimum, source: "FDS Rev 1 §1.1", status: ASUMSI}
   FL:  {value: 0.90, unit: "-", symbol: FL, label: FL, source: "IEC 60534-2-1 Lampiran A, globe single-port", status: ASUMSI}
   Fd:  {value: 0.46, unit: "-", symbol: Fd, label: Fd, source: "IEC 60534-2-1 Lampiran A, globe single-port", status: ASUMSI}
   xT:  {value: 0.72, unit: "-", symbol: xT, label: xT, source: "IEC 60534-2-1 Lampiran A, globe single-port parabolik", status: ASUMSI}
-  D:   {value: 77.93, unit: mm, symbol: D, label: Diameter dalam pipa, source: "Line 3\"-EFF-10-1007-A1A-PP Sch 40 (P&ID Rev 0, CALC_LineSizing S-107)", status: HMB}
+  D:   {value: 77.93, unit: mm, symbol: D, label: Diameter dalam pipa, source: "Line 3\"-EFF-10-1007-A1A-PP Sch 40 (P&ID Rev 1, CALC_LineSizing S-107)", status: HMB}
   d_valve: {value: 77.93, unit: mm, symbol: d, label: Ukuran katup, source: "Kv dihitung pada Fp = 1", status: ASUMSI}
   cv_per_in2: {value: 12, unit: "Cv/in2", label: Cv rated per NPS^2 (globe), source: "Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144)", status: ASUMSI}
   rangeability: {value: 50, unit: "-", label: Rangeability, source: "Tipikal globe", status: ASUMSI}
-  line_nps: {value: 3, unit: in, label: Ukuran pipa, source: "P&ID Rev 0 line 3\"-EFF-10-1007", status: HMB}
+  line_nps: {value: 3, unit: in, label: Ukuran pipa, source: "P&ID Rev 1 line 3\"-EFF-10-1007", status: HMB}

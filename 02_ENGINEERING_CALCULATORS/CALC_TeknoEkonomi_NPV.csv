@@ -1,6 +1,6 @@
 TAG,SECTION,PARAMETER,SYMBOL,VALUE,UNIT,SOURCE,DATA_STATUS
 NPV-001,INFO,Deskripsi,,Kelayakan Area 1 - porsi margin penjualan DME (alpha = 1/3) vs CAPEX Area 1 (faktorial + I&C bottom-up),,"Analisis arus kas terdiskonto (sebelum pajak, tanpa eskalasi)",ASUMSI
-NPV-001,INPUT,CAPEX Area 1,,2070338,USD,"bab4_ekonomi.py: PCE Towler & Sinnott x CEPCI 797,9/532,9 x (Lang 4,74 - 0,36) + CAPEX I&C 655.641 USD (Index Rev 1, harga perangkat referensi Dosen Koordinator, LOG-145); T-101 19 barg pelat 16 mm (CALC_ASME_VIII_Vessel), P-101A/B 2 unit, motor 6,6 kW (FDS Rev 0 §1.1)",ASUMSI
+NPV-001,INPUT,CAPEX Area 1,,2070338,USD,"bab4_ekonomi.py: PCE Towler & Sinnott x CEPCI 797,9/532,9 x (Lang 4,74 - 0,36) + CAPEX I&C 655.641 USD (Index Rev 1, harga perangkat referensi Dosen Koordinator, LOG-145); T-101 19 barg pelat 16 mm (CALC_ASME_VIII_Vessel), P-101A/B 2 unit, motor 6,6 kW (FDS Rev 1 §1.1)",ASUMSI
 NPV-001,INPUT,OPEX Area 1 per tahun,,1306500,USD,"bab4_ekonomi.py: bahan bakar minyak panas, kredit kukus, CW, listrik, gaji, pemeliharaan 3 %, OPEX I&C",ASUMSI
 NPV-001,INPUT,Porsi Area 1 atas margin penjualan DME per tahun,,1697194,USD,alpha 1/3 x (47.132 t DME x 560 USD/t - 66.570 t metanol x 320 USD/t); harga IMARC Q1 2026 & S&P Global Platts,ASUMSI
 NPV-001,INPUT,Suku bunga diskonto,,10,%,"BI-Rate 5,75 % (RDG BI 20-21 Okt 2026) + premi risiko 4,25 %",ASUMSI

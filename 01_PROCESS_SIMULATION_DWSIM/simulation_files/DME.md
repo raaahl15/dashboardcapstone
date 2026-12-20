@@ -13,10 +13,10 @@ property_package: "NRTL (dibaca dari file, LOG-019)"
 compounds: ["Methanol", "Water", "Dimethyl ether"]
 author: "Ihsaan Zauhair Tsaqif Prawira (PIC)"
 reviewer: ""
-status: "Review Internal"
-review_evidence: "Cek ulang independen neraca massa, komponen, stoikiometri dan energi 2026-12-20 (LOG-137)"
+status: "ACC Pembimbing"
+review_evidence: "Cek ulang independen neraca 2026-12-20 (LOG-137); HMB menjadi basis PFD/P&ID Rev 0 IFC, URS, FDS, IDX, EST dan DBS yang disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; audit lintas dokumen LOG-147/148 cocok"
 google_ref: ""
-last_updated: "2026-12-20"
+last_updated: "2026-12-21"
 tags: ["DWSIM", "HMB", "Area-100", "Area-200"]
 ---
 
@@ -36,7 +36,7 @@ $$2\,\text{CH}_3\text{OH} \rightleftharpoons \text{CH}_3\text{OCH}_3 + \text{H}_
 | R-101 | *Conversion reactor* isotermal 250 °C, 14,7 bar(a), konversi metanol per lintasan **80,0 %**, duty −733 kW (setara ΔH ≈ −20,6 kJ/mol DME pada 250 °C) | HMB DWSIM; pola Turton dkk. (2018) App. B.1 Unit 200 |
 | Kinetika dan kesetimbangan | Tidak ada di model (konversi dipatok). Dipakai di Laporan Bab 1: Berčič & Levec (1993) untuk γ-Al₂O₃; Keq ≈ 19,5 pada 250 °C (WVU); bentuk orde satu Turton (Bondiera & Naccache, 1991) untuk ukuran unggun ±32,5 m³ | Laporan PSTF 1 subbab 1.2.1, 1.2.5; TBD-04 ditutup 13 Des 2026 |
 | Batas suhu katalis | 400 °C; suhu adiabatik keluaran 371 °C | Turton dkk. (2018); Catizzone dkk. (2018); WO-031 diterima dosen |
-| Produk DME (S-08, Area 2) | 5.891,5 kg/jam, x DME 0,999983 (**> 99,99 % mol**, spesifikasi RFP §2.2) → **47.132 t/tahun** pada 8.000 jam/tahun | HMB DWSIM; RFP §2.2; EST-IC-DME-REA-001 Rev 0 |
+| Produk DME (S-08, Area 2) | 5.891,5 kg/jam, x DME 0,999983 (**> 99,99 % mol**, spesifikasi RFP §2.2) → **47.132 t/tahun** pada 8.000 jam/tahun | HMB DWSIM; RFP §2.2; EST-IC-DME-REA-001 Rev 2 |
 | Konversi metanol keseluruhan (dengan daur ulang) | 99,5 % | Neraca komponen §3 |
 
 ## 2. Struktur Flowsheet (tag DWSIM)
@@ -68,7 +68,7 @@ Alur (diverifikasi dari konektor objek di XML model, LOG-014): umpan metanol `S-
 | Konsistensi data | Σ fraksi mol = 1 di semua aliran; laju massa ÷ laju molar = BM campuran |
 | Energi | E-101 4.726 kW dan E-102 3.246 kW sesuai orde perkiraan sensibel + laten; utilitas Bab 4 (CW 279,5 t/jam, minyak panas ±74 t/jam, kukus 1,12 t/jam) konsisten dengan duty |
 
-**Keterbatasan:** model tidak memuat T-101, katup kendali, rugi tekanan pipa, dan kinetika. Kondisi tekanan desain Rev E (P-101 ΔP ~17 bar, T-101 ~16,7 bar(a), ΔP E-102 0,5 bar + PV-103 ~3,8 bar) ditetapkan di FDS-IC-DME-REA-001 §1.1 dan Laporan PSTF 1 Bab 3 (tabel penyelarasan PFD/P&ID dengan HMB), di atas HMB ini; laju dan komposisi tetap dari model.
+**Keterbatasan:** model tidak memuat T-101, katup kendali, rugi tekanan pipa, dan kinetika. Kondisi tekanan hidraulik (P-101 ΔP ~17 bar, T-101 ~16,7 bar(a), ΔP E-102 0,5 bar + PV-103 ~3,8 bar) ditetapkan di FDS-IC-DME-REA-001 Rev 1 §1.1 dan dicatat di PFD/P&ID Rev 1 (catatan J/N), di atas HMB ini; laju dan komposisi tetap dari model.
 
 ## 4. SOP Pembaruan & Ekstraksi Data
 1. Buka `DME.dwxmz` di DWSIM, jalankan solver, pastikan seluruh objek konvergen.
@@ -82,3 +82,4 @@ Alur (diverifikasi dari konektor objek di XML model, LOG-014): umpan metanol `S-
 | 0.1 | 2026-11-02 | Antigravity (AI) | Draf awal companion. |
 | 0.2 | 2026-11-03 | Claude Code (AI) | Status → WIP; perbaiki rujukan skrip; daftar objek dari hasil ekstraksi; tandai bagian yang perlu dikonfirmasi PIC (LOG-004). |
 | 1.0 | 2026-12-20 | Claude Code (AI) | Tanda *[PERLU DIKONFIRMASI]* diganti nilai dan rujukan (RFP, Turton, Berčič & Levec, EST Rev 0); kemurnian produk mengikuti RFP > 99,99 % mol; hasil cek ulang neraca §3; status → Review Internal (LOG-137). |
+| 1.1 | 2026-12-21 | Claude Code (Rakai) | Status → ACC Pembimbing (HMB basis dokumen yang disetujui dosen); rujukan tekanan hidraulik ke FDS Rev 1 §1.1 dan PFD/P&ID Rev 1 (LOG-148). |

@@ -7,14 +7,14 @@ S-05,S-105,MaterialStream,Efluen uap reaktor,100,AREA_1,RC-01,COOL-01,FINAL
 S-06,S-106,MaterialStream,Outlet cair reaktor konversi (outlet ke-2 di DWSIM; tidak tersambung ke unit lain),100,AREA_1,RC-01,-,FINAL
 S-07,S-107,MaterialStream,Efluen reaktor setelah pendingin; keluar battery limit ke Area 2,100,INTERFACE_OUT,COOL-01,Area 2 (CSCOL-01),FINAL
 S-14,S-114,MaterialStream,Recycle metanol dari Area 3; masuk battery limit,100,INTERFACE_IN,Area 3 (REC-01),MIX-01,FINAL
-PUMP-01,P-101,Pump,"Pompa umpan metanol; fisik P-101A/B (1 operasi, 1 siaga, Rev D)",100,AREA_1,S-01,S-02,FINAL
-,P-101A,Pump,"Pompa umpan metanol, unit operasi (padanan PUMP-01; Rev D LOG-101)",100,AREA_1,S-101,S-102,USULAN
-,P-101B,Pump,"Pompa umpan metanol, unit siaga (padanan PUMP-01; Rev D LOG-101)",100,AREA_1,S-101,S-102,USULAN
-MIX-01,M-101,Mixer,"Titik pencampuran umpan segar S-102 dan recycle S-114; padanan fisik = drum T-101 bertekanan (Rev D, LOG-102)",100,AREA_1,S-02; S-14,S-03,FINAL
+PUMP-01,P-101,Pump,"Pompa umpan metanol; fisik P-101A/B (1 operasi, 1 siaga; PFD/P&ID Rev 1)",100,AREA_1,S-01,S-02,FINAL
+,P-101A,Pump,"Pompa umpan metanol, unit operasi (padanan PUMP-01; PFD/P&ID Rev 1)",100,AREA_1,S-101,S-102,FINAL
+,P-101B,Pump,"Pompa umpan metanol, unit siaga (padanan PUMP-01; PFD/P&ID Rev 1)",100,AREA_1,S-101,S-102,FINAL
+MIX-01,M-101,Mixer,"Titik pencampuran umpan segar S-102 dan recycle S-114; padanan fisik = drum T-101 bertekanan (PFD/P&ID Rev 1; sejak LOG-102)",100,AREA_1,S-02; S-14,S-03,FINAL
 HEAT-01,E-101,Heater,Pemanas umpan reaktor,100,AREA_1,S-03,S-04,FINAL
 RC-01,R-101,ConversionReactor,Reaktor dehidrasi metanol,100,AREA_1,S-04,S-05; S-06,FINAL
 COOL-01,E-102,Cooler,Pendingin efluen reaktor (kondensor parsial),100,AREA_1,S-05,S-07,FINAL
-,T-101,Vessel,"Drum pencampur umpan segar + recycle bertekanan (15,5 bar(a), desain 17 barg prelim.) setelah P-101A/B = padanan fisik MIX-01/M-101 (keputusan PM Rev D 13 Des 2026, LOG-101/102; menggantikan drum atmosferik sebelum P-101 Bimbingan 6/LOG-081)",100,AREA_1,S-102; S-114,S-103,FINAL
+,T-101,Vessel,"Drum pencampur umpan segar + recycle bertekanan setelah P-101A/B = padanan fisik MIX-01/M-101 (HMB 15,5 bar(a); operasi 16,7 bar(a) N2 blanket PIC-116; desain 19 barg, PSV-102 19 barg; FDS Rev 1 §1.1, CALC_ASME_VIII MAWP 21,3 barg; keputusan PM 13 Des 2026, LOG-101/102)",100,AREA_1,S-102; S-114,S-103,FINAL
 E-01,,EnergyStream,Daya pompa P-101,100,AREA_1_ENERGY,-,PUMP-01,FINAL
 E-02,,EnergyStream,Duty pemanas E-101,100,AREA_1_ENERGY,-,HEAT-01,FINAL
 E-03,,EnergyStream,Duty reaktor R-101 (konektor energi masuk di DWSIM; tanda nilai menentukan arah fisik),100,AREA_1_ENERGY,-,RC-01,FINAL

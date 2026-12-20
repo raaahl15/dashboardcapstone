@@ -9,19 +9,19 @@ inputs:
         source: "(S-102 8.321 + S-114 2.235 kg/h) / 790,7 kg/m3 = 13,35 m3/h x rho N2 18,87 kg/m3 = 252 kg/h (gas dianggap N2)",
         status: ASUMSI}
   T1:  {value: 25, unit: degC, symbol: T1, label: Suhu ruang uap, source: "Suhu operasi T-101 (HMB S-103 ~25 °C)", status: ASUMSI}
-  P1:  {value: 16.7, unit: bar(a), symbol: P1, label: Tekanan T-101, source: "FDS Rev 0 §1.1: SP PIC-116 16,7 bar(a)", status: ASUMSI}
+  P1:  {value: 16.7, unit: bar(a), symbol: P1, label: Tekanan T-101, source: "FDS Rev 1 §1.1: SP PIC-116 16,7 bar(a)", status: ASUMSI}
   P2:  {value: 2.0, unit: bar(a), symbol: P2, label: Tekanan header flare, source: "Tekanan balik header flare 2,0 bar(a)", status: ASUMSI}
   choked_allowed: {value: true, unit: "-", label: Aliran tercekik diizinkan, source: "Katup vent ke flare, tercekik dapat diterima; kebisingan dicek vendor", status: ASUMSI}
   MW:  {value: 28.013, unit: kg/kmol, symbol: M, label: Berat molekul (N2), source: "IUPAC; uap metanol diabaikan", status: ASUMSI}
   Z:   {value: 1.0, unit: "-", symbol: Z, label: Faktor kompresibilitas, source: "N2 25 °C", status: LITERATUR}
   k:   {value: 1.40, unit: "-", symbol: k, label: Rasio kalor spesifik, source: "Gas diatomik", status: LITERATUR}
   mu:  {value: 0.0178, unit: cP, symbol: mu, label: Viskositas, source: "NIST, N2 25 °C", status: LITERATUR}
-  flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju maksimum, source: "FDS Rev 0 §1.1", status: ASUMSI}
-  flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju minimum, source: "FDS Rev 0 §1.1", status: ASUMSI}
+  flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju maksimum, source: "FDS Rev 1 §1.1", status: ASUMSI}
+  flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju minimum, source: "FDS Rev 1 §1.1", status: ASUMSI}
   FL:  {value: 0.90, unit: "-", symbol: FL, label: FL, source: "IEC 60534-2-1 Lampiran A, globe single-port", status: ASUMSI}
   Fd:  {value: 0.46, unit: "-", symbol: Fd, label: Fd, source: "IEC 60534-2-1 Lampiran A, globe single-port", status: ASUMSI}
   xT:  {value: 0.72, unit: "-", symbol: xT, label: xT, source: "IEC 60534-2-1 Lampiran A, globe single-port parabolik", status: ASUMSI}
-  D:   {value: 26.64, unit: mm, symbol: D, label: Diameter dalam pipa, source: "NPS 1 Sch 40; line vent belum diberi nomor di P&ID Rev 0", status: ASUMSI}
+  D:   {value: 26.64, unit: mm, symbol: D, label: Diameter dalam pipa, source: "NPS 1 Sch 40; line vent belum diberi nomor di P&ID Rev 1", status: ASUMSI}
   d_valve: {value: 26.64, unit: mm, symbol: d, label: Ukuran katup, source: "Kv dihitung pada Fp = 1", status: ASUMSI}
   cv_per_in2: {value: 12, unit: "Cv/in2", label: Cv rated per NPS^2 (globe), source: "Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144)", status: ASUMSI}
   rangeability: {value: 50, unit: "-", label: Rangeability, source: "Tipikal globe", status: ASUMSI}

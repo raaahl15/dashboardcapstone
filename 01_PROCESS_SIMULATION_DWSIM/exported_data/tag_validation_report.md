@@ -8,13 +8,14 @@ target_files:
 generated_by: "tools/validate_tags.py (npm run validate:tags)"
 source_data:
   - "Master_Instrument_Index_DME.csv, ../tag_map.csv (FINAL), Cause_and_Effect_Matrix_ESD.csv, Master_Alarm_Database_ISA182.csv, mirrors/FDS-IC-DME-REA-001.md"
-  - "Draf P&ID DME-PID-002_Draft_PID_Area1_RevB.dxf (sha256 92135c824e85225c), 2026-11-04 (LOG-036); Rev A: DME-PID-002_Draft_PID_Area1.dxf (sha256 5eaa85cdc0103348)"
+  - "PID-IC-DME-REA-001_PID_Area1_Rev1_A3.dxf (sha256 af5ab34c6647dd64), 2026-12-21 (LOG-148)"
+  - "Riwayat: DME-PID-002_Draft_PID_Area1_RevB.dxf (sha256 92135c824e85225c, LOG-036); Rev A DME-PID-002_Draft_PID_Area1.dxf (sha256 5eaa85cdc0103348)"
 author: "Jonathan Pangihutan Michael Siahaan (PIC tag); validator oleh Claude Code (AI)"
 reviewer: "Ihsaan Zauhair Tsaqif Prawira"
-status: "WIP"
-review_evidence: ""
+status: "ACC Pembimbing"
+review_evidence: "Hasil kelima 0 ERROR 0 WARNING pada P&ID Rev 1 (LOG-148); paket revisi LOG-147 disetujui Dosen Pembimbing"
 google_ref: ""
-last_updated: "2026-12-20"
+last_updated: "2026-12-21"
 tags: ["Validation", "Tag", "ISA-5.1", "Generated"]
 ---
 
@@ -88,10 +89,12 @@ Pembanding: Rev A diperiksa ulang dengan index dan validator baru → 8 ERROR (`
 ## 5. Hasil Keempat (2026-12-20, LOG-137): dokumen Rev E, tanpa DXF — 0 ERROR, 0 WARNING
 Sumber: Master Instrument Index (59 tag), C&E, Alarm DB, mirror FDS-IC-DME-REA-001 Rev 0.5.4. Sebelumnya (13 Des 2026) ada 2 WARNING `LOOP_FUNCTION_NOT_LISTED`: `TAL-104` dan `LAH-105` hanya disebut di FDS §6.2. Keputusan PM 20 Des 2026: keduanya didaftarkan di index (Sheets, lalu `pull:sheets`) dan alarm database (L 240 °C, H 75 %). Cek gambar dilewati karena DXF P&ID Rev E belum dimasukkan ke perintah validator; jalankan ulang dengan `-- --dxf` saat migrasi P&ID ke LIB Rev 0.
 
-## 6. Sisa Pekerjaan
-- JN: buka Rev B di AutoCAD dan periksa tata letak teks yang diganti; tambahkan simbol FE-101; simpan sebagai DWG master dan jalankan ulang `npm run validate:tags -- --dxf <file>`.
-- IH + JN: konfirmasi `T-101` (tag_map baris USULAN) dan klarifikasi catatan 6 gambar (tekanan T-101, FEHE di tabel PFD).
-- Antigravity/PM: unggah `DME-PID-002_Draft_PID_Area1_RevB.dxf` dari staging ke Drive `03_CAD_DWG/` (Rev A tetap di folder "aa" sebagai arsip).
+## 6. Hasil Kelima (2026-12-21, LOG-148): P&ID **Rev 1** dengan DXF — 0 ERROR, 0 WARNING
+Perintah: `npm run validate:tags -- --dxf PID-IC-DME-REA-001_PID_Area1_Rev1_A3.dxf` (sha256 `af5ab34c6647dd64`). Sumber dokumen: Master Instrument Index IDX Rev 2 (59 tag), `tag_map.csv`, C&E, Alarm DB Rev 0, mirror FDS. Ke-59 tag di gambar cocok dengan index, tidak ada tag yatim di kedua arah, dan fungsi loop di FDS/Alarm DB (termasuk PT-103 H dan PAH-106 yang masuk Alarm DB Rev 0 Kelas 2) terdaftar di index.
+
+## 6a. Sisa Pekerjaan
+- Tidak ada untuk PSTF 1. Butir lama (JN periksa Rev B, konfirmasi T-101, unggah Rev B) selesai di LOG-039, LOG-081 dan LOG-142.
+- PSTF 2: jalankan ulang validator setiap kali P&ID naik revisi atau tag baru (booster S-114, SIS) ditambahkan.
 ## 7. Log Revisi
 | Rev | Tanggal | Penulis | Deskripsi |
 | :--- | :--- | :--- | :--- |
@@ -99,3 +102,4 @@ Sumber: Master Instrument Index (59 tag), C&E, Alarm DB, mirror FDS-IC-DME-REA-0
 | 0.2 | 2026-11-04 | Claude Code (AI) | Dijalankan pada Draf P&ID asli `PID-IC-DME-REA-001` (56 ERROR, 40 WARNING); laporan mencatat nama file + sha256, bukan path absolut (LOG-034). |
 | 0.3 | 2026-11-04 | Claude Code (AI) | Draf P&ID Rev B + index dari gambar → 0 ERROR, 1 WARNING; validator: gelembung dua teks, singkatan A/B/C, item perpipaan (LOG-036). |
 | 0.4 | 2026-12-20 | Claude Code (AI) | Hasil keempat: 0 ERROR, 0 WARNING setelah `TAL-104` dan `LAH-105` masuk index dan alarm database (LOG-137). |
+| 0.5 | 2026-12-21 | Claude Code (Rakai) | Hasil kelima: P&ID PID-IC-DME-REA-001 Rev 1 dengan `--dxf`, 0 ERROR, 0 WARNING; source_data dan sisa pekerjaan diperbarui; status ACC Pembimbing (LOG-148). |

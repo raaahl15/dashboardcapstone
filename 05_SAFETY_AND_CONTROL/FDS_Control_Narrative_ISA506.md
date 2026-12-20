@@ -9,14 +9,16 @@ source_data:
   - "PLACEHOLDER — master sekarang di Google Docs (registry key: fds, LOG-010)"
 author: "Altaf Ramadhan Parvez (PIC)"
 reviewer: "Jonathan Pangihutan Michael Siahaan"
-status: "Draft"
-review_evidence: ""
+status: "Revisi"
+review_evidence: "Digantikan FDS-IC-DME-REA-001 Rev 1 (IFU) di Google Docs dan mirror 06_COLLABORATIVE_WORKSPACE/mirrors/FDS-IC-DME-REA-001.md (LOG-148)"
 google_ref: "https://docs.google.com/document/d/1PFiIfHzHZzQxRegLekQ-NUGTXEvloy-lQOi0O3T34wg/edit"
-last_updated: "2026-11-03"
+last_updated: "2026-12-21"
 tags: ["FDS", "Control Narrative", "ISA-5.06"]
 ---
 
 # Functional Design Specification (FDS) & Control Narrative
+
+> ⛔ **ARSIP, TIDAK BERLAKU (LOG-148, 21 Des 2026).** Isi berkas ini adalah kerangka Rev 0.2 (November 2026) dan memakai tag lama (mis. ESDV-101). Dokumen yang berlaku adalah **FDS-IC-DME-REA-001 Rev 1 (IFU)**: Google Docs terkendali dan mirror `06_COLLABORATIVE_WORKSPACE/mirrors/FDS-IC-DME-REA-001.md`. Padanan tag lama: ESDV-101 = XV-102/XY-102.
 **Standar Acuan:** ISA-5.06.01 / NAMUR NA 35  
 **Proyek:** Pabrik Dimethyl Ether (DME) Berbasis Dehidrasi Metanol  
 **No. Dokumen:** FDS-IC-DME-REA-001

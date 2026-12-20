@@ -9,16 +9,16 @@ inputs:
         status: ASUMSI}
   rho: {value: 992.2, unit: kg/m3, symbol: rho, label: Densitas air 40 °C, source: "Tabel sifat air jenuh (Perry, 40 °C)", status: LITERATUR}
   mu:  {value: 0.653, unit: cP, symbol: mu, label: Viskositas air 40 °C, source: "Tabel sifat air jenuh (Perry, 40 °C)", status: LITERATUR}
-  T1:  {value: 40, unit: degC, symbol: T1, label: Suhu CW kembali, source: "Basis utilitas CW 30/40 °C (FDS Rev 0)", status: ASUMSI}
+  T1:  {value: 40, unit: degC, symbol: T1, label: Suhu CW kembali, source: "Basis utilitas CW 30/40 °C (FDS Rev 1)", status: ASUMSI}
   P1:  {value: 4.0, unit: bar(a), symbol: P1, label: Tekanan hulu, source: "Header CW kembali ~4 bar(a) di hulu katup", status: ASUMSI}
-  dP:  {value: 0.7, unit: bar, symbol: dP, label: Beda tekanan katup normal, source: "FDS Rev 0 §1.1: dP normal minimum 0,7 bar", status: ASUMSI}
-  flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju maksimum, source: "FDS Rev 0 §1.1", status: ASUMSI}
-  flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju minimum, source: "FDS Rev 0 §1.1", status: ASUMSI}
+  dP:  {value: 0.7, unit: bar, symbol: dP, label: Beda tekanan katup normal, source: "FDS Rev 1 §1.1: dP normal minimum 0,7 bar", status: ASUMSI}
+  flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju maksimum, source: "FDS Rev 1 §1.1", status: ASUMSI}
+  flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju minimum, source: "FDS Rev 1 §1.1", status: ASUMSI}
   Pv:  {value: 0.0738, unit: bar(a), symbol: Pv, label: Tekanan uap air 40 °C, source: "Tabel uap (IAPWS-IF97), 40 °C", status: LITERATUR}
   Pc:  {value: 220.64, unit: bar, symbol: Pc, label: Tekanan kritis air, source: "IAPWS", status: LITERATUR}
   FL:  {value: 0.70, unit: "-", symbol: FL, label: Faktor pemulihan tekanan, source: "IEC 60534-2-1 Lampiran A, butterfly berkinerja tinggi (tipikal); ganti data vendor", status: ASUMSI}
   Fd:  {value: 0.57, unit: "-", symbol: Fd, label: Valve style modifier, source: "IEC 60534-2-1 Lampiran A, butterfly (tipikal)", status: ASUMSI}
-  D:   {value: 202.72, unit: mm, symbol: D, label: Diameter dalam pipa, source: "NPS 8 Sch 40: 281,8 m3/h -> 2,4 m/s; line CW belum diberi nomor di P&ID Rev 0", status: ASUMSI}
+  D:   {value: 202.72, unit: mm, symbol: D, label: Diameter dalam pipa, source: "NPS 8 Sch 40: 281,8 m3/h -> 2,4 m/s; line CW belum diberi nomor di P&ID Rev 1", status: ASUMSI}
   d_valve: {value: 202.72, unit: mm, symbol: d, label: Ukuran katup, source: "Kv dihitung pada Fp = 1", status: ASUMSI}
   cv_per_in2: {value: 25, unit: "Cv/in2", label: Cv rated per NPS^2 (butterfly), source: "Aturan praktis butterfly berkarakteristik Cv ~ 25 x NPS^2 (LOG-144)", status: ASUMSI}
   rangeability: {value: 50, unit: "-", label: Rangeability, source: "Butterfly berkarakteristik equal percentage", status: ASUMSI}

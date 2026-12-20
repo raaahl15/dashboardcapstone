@@ -5,7 +5,7 @@ calculator: psv_vessel
 description: PSV-102 proteksi tekanan lebih T-101 (set 19 barg, buang ke flare), skenario overfill cair dan kebakaran
 standard: API 520 Part I / API 521 / API 526
 inputs:
-  P_set:  {value: 19.0, unit: bar(g), symbol: P_set, label: Set pressure, source: "FDS Rev 0 §1.1 / P&ID Rev 0: set = tekanan desain T-101 19 barg", status: ASUMSI}
+  P_set:  {value: 19.0, unit: bar(g), symbol: P_set, label: Set pressure, source: "FDS Rev 1 §1.1 / P&ID Rev 1: set = tekanan desain T-101 19 barg", status: ASUMSI}
   P_atm:  {value: 1.01325, unit: bar(a), label: Tekanan atmosfer, source: "Atmosfer standar", status: STANDAR}
   P_back: {value: 2.0, unit: bar(a), label: Tekanan balik (header flare), source: "Header flare 2,0 bar(a); katup konvensional (Kb = 1, Kw = 1)", status: ASUMSI}
   W_liq:  {value: 13195, unit: kg/h, symbol: W_l, label: Laju relief cair (overfill),

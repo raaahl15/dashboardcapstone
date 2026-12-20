@@ -8,7 +8,7 @@ target_files:
   - "inputs/NPV-001.yaml"
 generated_by: "tools/calc/npv.py (npm run calc)"
 source_data:
-  - "tools/calc/bab4_ekonomi.py → CALC_Bab4_Ekonomi_Area1.csv (Index IDX-IC-DME-REA-001 Rev 1 + HMB + harga referensi Dosen Koordinator + harga publik 2026)"
+  - "tools/calc/bab4_ekonomi.py → CALC_Bab4_Ekonomi_Area1.csv (Index IDX-IC-DME-REA-001 Rev 2 + HMB + harga referensi Dosen Koordinator + harga publik 2026)"
 author: "Heidi Falina Brilian (PIC)"
 reviewer: "Rahul Ghulam Hidayatulloh (PM)"
 status: "ACC Pembimbing"

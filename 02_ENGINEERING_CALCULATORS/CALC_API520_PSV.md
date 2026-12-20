@@ -14,9 +14,9 @@ source_data:
 author: "Altaf Ramadhan Parvez (PIC)"
 reviewer: "Rahul Ghulam Hidayatulloh (PM)"
 status: "ACC Pembimbing"
-review_evidence: "Sizing awal disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; diperiksa PM Rahul Ghulam Hidayatulloh (LOG-144, 20 Des 2026). PSV-101 tetap PLACEHOLDER (set pressure TBD-01, lingkup PSTF 2)."
+review_evidence: "Sizing awal disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; diperiksa PM Rahul Ghulam Hidayatulloh (LOG-144, 20 Des 2026). PSV-101 dihitung ulang LOG-148 (disetujui PM/dosen) dengan set asumsi 16,1 barg dan tekanan balik flare 2,0 bar(a); set akhir tetap TBD-01 (PSTF 2)."
 google_ref: ""
-last_updated: "2026-12-20"
+last_updated: "2026-12-21"
 tags: ["Safety", "PSV", "Relief", "Area-100"]
 ---
 
@@ -26,7 +26,7 @@ tags: ["Safety", "PSV", "Relief", "Area-100"]
 >
 > ✅ **LOG-144 (2026-12-20): disetujui Dosen Pembimbing.** PSV-102 (T-101, set 19 barg) kini dihitung dengan dua skenario API 521 (overfill cair dan kebakaran); orifice **E** (126,5 mm²), status data ASUMSI. PSV-101 tidak berubah: tetap PLACEHOLDER karena set pressure R-101 = TBD-01 (lingkup PSTF 2 menurut FDS Rev 0).
 >
-> ⚠️ **Status data PSV-101: PLACEHOLDER** karena set pressure 16,0 bar(g) masih data contoh dari index. Skenario relief (blocked outlet) dan tekanan balik masih ASUMSI. Belum boleh dikutip ke laporan.
+> ✅ **LOG-148 (2026-12-21): PSV-101 dihitung ulang (keputusan PM, disetujui dosen).** Set 16,0 bar(g) "data contoh" diganti asumsi awal **16,1 barg**, yaitu set minimum agar alarm H PT-103 15,5 bar(a) (= 14,5 barg) tetap ≤ 90 % set (FDS Rev 1 §6.2). Tekanan balik diganti dari atmosfer ke **flare 2,0 bar(a)** (DBS Rev 2). Hasil: orifice tetap **K** (880,1 mm² → 1.185,8 mm², margin 35 %). Status data ASUMSI; set akhir = tekanan desain R-101 (TBD-01, PSTF 2).
 
 ## 1. Cakupan
 Menentukan laju relief, luas orifice efektif (API 520 Part I), dan huruf orifice API 526 untuk PSV **Area 1**: saat ini **PSV-101** (proteksi R-101, fase uap). PSV-201/202 di CSV lama adalah lingkup Area 2/3 dan sudah dikeluarkan. Kajian skenario relief lengkap (API 521: kebakaran, kegagalan pendingin, runaway reaction) belum dikerjakan dan **wajib** sebelum hasil final.
@@ -43,17 +43,17 @@ dengan $P_1 = P_{set}(1 + \text{overpressure}) + P_{atm}$; aliran kritis bila $P
 | Skenario | Blocked outlet R-101: laju relief = laju masuk normal (S-104) | ASUMSI (API 521 §4.4.2) |
 | $W$, $T$ | 10.553,2 kg/h; 250,0 °C | HMB (S-104) |
 | $M$, $Z$, $k$ | 31,90 kg/kmol; 0,935; 1,215 | HMB (S-104 fase uap) |
-| Set pressure | 16,0 bar(g) | PLACEHOLDER (index) |
+| Set pressure | 16,1 bar(g) | ASUMSI (≥ 14,5 barg / 0,9; TBD-01) |
 | Overpressure | 10 % | STANDAR (API 520, satu katup, non-kebakaran) |
 | $K_d$ | 0,975 | STANDAR (sizing awal gas) |
-| Tekanan balik, $K_b$, $K_c$ | 1,013 bar(a); 1,0; 1,0 | ASUMSI |
+| Tekanan balik, $K_b$, $K_c$ | 2,0 bar(a) (flare; 6 % set, konvensional); 1,0; 1,0 | ASUMSI |
 
 | Hasil | Nilai |
 | :--- | ---: |
-| $P_1$ relief | 18,61 bar(a) |
-| Rezim | kritis ($P_{cf}$ = 10,45 bar(a)) |
-| Luas efektif $A$ | 885,3 mm² |
-| Orifice API 526 | **K** (1.185,8 mm², margin 34 %) |
+| $P_1$ relief | 18,72 bar(a) |
+| Rezim | kritis ($P_{cf}$ = 10,52 bar(a)) |
+| Luas efektif $A$ | 880,1 mm² |
+| Orifice API 526 | **K** (1.185,8 mm², margin 35 %) |
 
 **Uji verifikasi:** API 520 Part I contoh 1 (kritis, 3.698 mm²) dan contoh 2 (subkritis, 4.248 mm²) direproduksi lewat modul `psv.py` utuh (termasuk penentuan rezim), selisih < 0,1 %.
 
@@ -65,7 +65,7 @@ Modul `psv_vessel.py` menghitung dua skenario dan mengambil luas terbesar dari s
 
 | Input / hasil | Nilai | Status |
 | :--- | ---: | :---: |
-| Set pressure / tekanan balik | 19 barg / 2,0 bar(a) (flare) | ASUMSI (FDS Rev 0 §1.1) |
+| Set pressure / tekanan balik | 19 barg / 2,0 bar(a) (flare) | ASUMSI (FDS Rev 1 §1.1) |
 | Laju overfill | 13.195 kg/h (1,25 × (8.321,3 + 2.234,7)), ρ 790,7 kg/m³ | ASUMSI / HMB |
 | Tekanan relief overfill | 21,91 bar(a) | – |
 | Luas efektif overfill | 100,5 mm² | ASUMSI |
@@ -85,7 +85,7 @@ Skenario lain (kegagalan PIC-116 membuka N2 penuh, blow-by gas) dikaji di HAZOP 
 
 ## 5. SOP
 1. Identifikasi seluruh skenario relief per peralatan berdasarkan API 521; pilih skenario dengan laju terbesar, lalu perbarui `relief_case` dan `W` di `inputs/PSV-101.yaml`.
-2. Tetapkan set pressure dari tekanan desain R-101 (ganti PLACEHOLDER) dan tekanan balik dari sistem buang (atmosfer/flare).
+2. Tetapkan set pressure dari tekanan desain R-101 (ganti asumsi 16,1 barg; jaga alarm H PT-103 ≤ 90 % set) dan tekanan balik dari data flare header.
 3. Hitung manual luas orifice, pilih huruf orifice API 526 ≥ luas terhitung; tuliskan di laporan PSTF 2 Bab 2.
 4. `npm run calc` sebagai verifikasi silang (library `fluids.safety_valve`); selisih < 0,5 %.
 
@@ -96,3 +96,4 @@ Skenario lain (kegagalan PIC-116 membuka N2 penuh, blow-by gas) dikaji di HAZOP 
 | 0.2 | 2026-11-03 | Claude Code (AI) | Status → Draft; penandaan PLACEHOLDER; catatan PSV-101 undersized (LOG-004). |
 | 1.0 | 2026-11-03 | Claude Code (AI) | Kalkulator skrip `tools/calc/psv.py`; PSV-101 dari HMB S-104 → orifice K; PSV Area 2/3 dikeluarkan; uji API 520 (LOG-020). |
 | 2.0 | 2026-12-20 | Claude Code (AI) | Disetujui Dosen Pembimbing (status ACC Pembimbing). PSV-102 (T-101) ditambahkan lewat `psv_vessel.py`: overfill cair + kebakaran API 521 (Lee-Kesler/Watson), orifice E. PSV-101 tetap PLACEHOLDER (TBD-01, PSTF 2) (LOG-144). |
+| 2.1 | 2026-12-21 | Claude Code (Rakai) | PSV-101 dihitung ulang (LOG-148, keputusan PM/dosen): set 16,1 barg ASUMSI (syarat alarm H PT-103), tekanan balik flare 2,0 bar(a); orifice tetap K, luas 880,1 mm². |

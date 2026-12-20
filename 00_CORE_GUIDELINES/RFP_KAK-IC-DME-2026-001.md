@@ -13,10 +13,10 @@ source_data:
   - "PDF asli 77eeb36e85d06a588012c2367a0e7c00.pdf (Downloads PM), terbit 25-08-2026"
 author: "DTNTF FT UGM (penerbit); ringkasan oleh Claude Code (AI)"
 reviewer: "Rahul Ghulam Hidayatulloh"
-status: "WIP"
-review_evidence: ""
+status: "ACC Pembimbing"
+review_evidence: "Ringkasan dicek ulang terhadap PDF RFP dan dokumen terkendali Area 1 (LOG-147 audit, LOG-148 revisi), 21 Des 2026"
 google_ref: "https://drive.google.com/file/d/1kMWAbtpGL_Ez5ufpWGPKeM85rI4IVzzn/view"
-last_updated: "2026-11-03"
+last_updated: "2026-12-21"
 tags: ["RFP", "TOR", "KAK", "I&C", "FEED", "DED", "Lingkup"]
 ---
 
@@ -55,7 +55,7 @@ RFP memakai nama objek DWSIM/lama. Di dokumen firma wajib memakai tag pabrik (`t
 | REAC-01 | **R-101** | 1 | Reaktor dehidrasi (DWSIM RC-01) |
 | HEATER-01 | **E-101** | 1 | Pemanas umpan (DWSIM HEAT-01) |
 | PUMP-01 | **P-101** | 1 | Pompa umpan (DWSIM PUMP-01) |
-| ESDV saluran masuk umpan | **ESDV-101** | 1 | Sudah ada di index |
+| ESDV saluran masuk umpan | **XV-102** (solenoid **XY-102**) | 1 | Katup shutdown umpan SIS (TSHH-102 2oo3); nama lama ESDV-101 tidak dipakai sejak LOG-036 |
 | C-01 | – | 2 | Kolom distilasi 1 (DWSIM CSCOL-01), tag pabrik oleh Area 2 |
 | C-02, COOL-02, PUMP-02 | – | 3 | Distilasi 2 + loop recycle, tag pabrik oleh Area 3 |
 
@@ -74,12 +74,12 @@ Tabel 1 RFP mengutip fraksi mol "hasil simulasi DWSIM". Dibandingkan dengan `hmb
 ## 6. Serahan FEED (PSTF 1) menurut Tabel 3
 | No | Serahan | Format | Padanan di proyek |
 | :---: | :--- | :--- | :--- |
-| 1 | URS I&C | PDF & Word | Laporan Bab 1.3 |
-| 2 | PFD / P&ID I&C overlay | PDF & native DWG | Bab 3.1, 3.3, Lampiran A (P&ID JN) |
-| 3 | I&C Design Basis, Control Narrative & Philosophy | PDF & Word | Bab 2 + FDS-IC-DME-2026-001 |
-| 4 | Estimasi CAPEX & OPEX I&C (Class 2) | PDF & Excel | Bab 4 + `inputs/NPV-001.yaml` (§3.3.1: CAPEX = hardware/software kontrol, katup, kabel, panel; OPEX = kalibrasi, AMS, lisensi) |
+| 1 | URS I&C | PDF & Word | URS-IC-DME-REA-001 Rev 2 (IFU) + Laporan Bab 1.3 |
+| 2 | PFD / P&ID I&C overlay | PDF & native DWG | PFD-IC-DME-REA-001 Rev 1 (IFC), PID-IC-DME-REA-001 Rev 1 (IFC), BFD-IC-DME-REA-001 Rev 1, legenda LEG-IC-DME-GEN-001 Rev 3; Bab 3.1, 3.3, Lampiran A |
+| 3 | I&C Design Basis, Control Narrative & Philosophy | PDF & Word | DBS-IC-DME-REA-001 Rev 2 + FDS-IC-DME-REA-001 Rev 1 (IFU); Bab 2 |
+| 4 | Estimasi CAPEX & OPEX I&C (Class 2) | PDF & Excel | EST-IC-DME-REA-001 Rev 2 (IFU) + Bab 4 + `inputs/NPV-001.yaml` (§3.3.1: CAPEX = hardware/software kontrol, katup, kabel, panel; OPEX = kalibrasi, AMS, lisensi) |
 
-Serahan DED (PSTF 2): arsitektur DCS/SIS/FGS, Master Instrument Index & I/O List (Excel), datasheet & sizing, C&E, loop & hook-up, JB wiring & cable schedule, MR & TBE, BoM.
+Serahan DED (PSTF 2): arsitektur DCS/SIS/FGS, Master Instrument Index & I/O List (Excel; versi awal sudah terbit sebagai IDX-IC-DME-REA-001 Rev 2), datasheet & sizing, C&E, loop & hook-up, JB wiring & cable schedule, MR & TBE, BoM.
 
 ## 7. Dampak ke Dokumen Proyek
 | No | Temuan | Tindak lanjut | PIC |
@@ -96,3 +96,4 @@ Serahan DED (PSTF 2): arsitektur DCS/SIS/FGS, Master Instrument Index & I/O List
 | :--- | :--- | :--- | :--- |
 | 0.1 | 2026-11-03 | Claude Code (AI) | Ringkasan RFP, padanan tag, verifikasi data DWSIM, dampak ke dokumen (LOG-024). |
 | 0.2 | 2026-11-03 | Claude Code (AI) | Rujukan bab disesuaikan ke struktur 4 bab Panduan; HAZOP/LOPA dipindah ke PSTF 2 (LOG-025). |
+| 1.0 | 2026-12-21 | Claude Code (Rakai) | Final: padanan ESDV saluran umpan = XV-102/XY-102; §6 diberi nomor dokumen terkendali serahan (URS Rev 2, PFD/P&ID/BFD Rev 1, LEG Rev 3, DBS Rev 2, FDS Rev 1, EST Rev 2, IDX Rev 2) (LOG-148). |

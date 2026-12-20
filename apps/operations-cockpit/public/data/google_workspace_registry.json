@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "updated_at": "2026-12-21",
- "updated_by": "Claude Code (Rakai), LOG-133",
+ "updated_by": "Claude Code (Rakai), LOG-148",
  "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
  "drive": {
   "root": {
@@ -164,23 +164,43 @@
    },
    {
     "key": "pfd_ic_dme_rea_001_rev0_pdf",
-    "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3.pdf",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3_preLOG148.pdf",
     "id": "1Oa7dggpfR2pu6_--D_TFlaG0uEr8pe6s",
     "url": "https://drive.google.com/file/d/1Oa7dggpfR2pu6_--D_TFlaG0uEr8pe6s/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan pfd_ic_dme_rea_001_pfd_area1_rev1_a3_pdf_log148): PDF PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+    "sha256_16": "09ec2265f6c56bd8",
+    "archived": true
+   },
+   {
+    "key": "pfd_ic_dme_rea_001_pfd_area1_rev1_a3_pdf_log148",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev1_A3.pdf",
+    "id": "1GeSvVZV9QmrWCXp7m086Uzm-BlLfVKta",
+    "url": "https://drive.google.com/file/d/1GeSvVZV9QmrWCXp7m086Uzm-BlLfVKta/view",
     "folder": "03_CAD_DWG/pfd",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "PDF PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
-    "sha256_16": "09ec2265f6c56bd8"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3_preLOG148.pdf"
    },
    {
     "key": "pfd_ic_dme_rea_001_rev0_dwg",
-    "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3.dwg",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3_preLOG148.dwg",
     "id": "1zQ0URhbbwbq9oLSVGpyKUFpsAmM4mV_o",
     "url": "https://drive.google.com/file/d/1zQ0URhbbwbq9oLSVGpyKUFpsAmM4mV_o/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan pfd_ic_dme_rea_001_pfd_area1_rev1_a3_dwg_log148): DWG native (AutoCAD 2013/AC1027) PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+    "sha256_16": "b50b91f4ce2d9262",
+    "archived": true
+   },
+   {
+    "key": "pfd_ic_dme_rea_001_pfd_area1_rev1_a3_dwg_log148",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev1_A3.dwg",
+    "id": "1q891n0etevnWQqtKwJkCHuZqtD2wZmoB",
+    "url": "https://drive.google.com/file/d/1q891n0etevnWQqtKwJkCHuZqtD2wZmoB/view",
     "folder": "03_CAD_DWG/pfd",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DWG native (AutoCAD 2013/AC1027) PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
-    "sha256_16": "b50b91f4ce2d9262"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3_preLOG148.dwg"
    },
    {
     "key": "pfd_dme_pfd_001_revE_dxf",
@@ -228,13 +248,23 @@
    },
    {
     "key": "pfd_ic_dme_rea_001_rev0_dxf",
-    "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3.dxf",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3_preLOG148.dxf",
     "id": "1frNQM4GmZiVZfpcwHj3kiKWvTfY-ROTT",
     "url": "https://drive.google.com/file/d/1frNQM4GmZiVZfpcwHj3kiKWvTfY-ROTT/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan pfd_ic_dme_rea_001_pfd_area1_rev1_a3_dxf_log148): DXF (AC1027, disimpan AutoCAD) PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+    "sha256_16": "1cbfe49754b6983c",
+    "archived": true
+   },
+   {
+    "key": "pfd_ic_dme_rea_001_pfd_area1_rev1_a3_dxf_log148",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev1_A3.dxf",
+    "id": "1qymTlHc6fCQWUgwECN5qfpnpetCe-FBL",
+    "url": "https://drive.google.com/file/d/1qymTlHc6fCQWUgwECN5qfpnpetCe-FBL/view",
     "folder": "03_CAD_DWG/pfd",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DXF (AC1027, disimpan AutoCAD) PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
-    "sha256_16": "1cbfe49754b6983c"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3_preLOG148.dxf"
    },
    {
     "key": "pfd_ic_dme_rea_001_revE_dxf_log118",
@@ -293,13 +323,23 @@
    },
    {
     "key": "pfd_ic_dme_rea_001_rev0_png",
-    "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3_preview.png",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3_preview_preLOG148.png",
     "id": "1kbDrDXx04HU2cBG8vciCwo3SYRTxrhmE",
     "url": "https://drive.google.com/file/d/1kbDrDXx04HU2cBG8vciCwo3SYRTxrhmE/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan pfd_ic_dme_rea_001_pfd_area1_rev1_a3_preview_png_log148): Pratinjau PNG 200 dpi PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+    "sha256_16": "0eed905280678ba7",
+    "archived": true
+   },
+   {
+    "key": "pfd_ic_dme_rea_001_pfd_area1_rev1_a3_preview_png_log148",
+    "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev1_A3_preview.png",
+    "id": "1J_k78t8HS_Dr0YFyWkkO_1ZakUESSqwx",
+    "url": "https://drive.google.com/file/d/1J_k78t8HS_Dr0YFyWkkO_1ZakUESSqwx/view",
     "folder": "03_CAD_DWG/pfd",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Pratinjau PNG 200 dpi PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
-    "sha256_16": "0eed905280678ba7"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3_preview_preLOG148.png"
    },
    {
     "key": "pid_dme_pid_002_revE_pdf",
@@ -347,23 +387,43 @@
    },
    {
     "key": "pid_ic_dme_rea_001_rev0_pdf",
-    "title": "PID-IC-DME-REA-001_PID_Area1_Rev0_A3.pdf",
+    "title": "PID-IC-DME-REA-001_PID_Area1_Rev0_A3_preLOG148.pdf",
     "id": "12zaF9VgSQZf4SHSAWeBbyhy9xJIoslL0",
     "url": "https://drive.google.com/file/d/12zaF9VgSQZf4SHSAWeBbyhy9xJIoslL0/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan pid_ic_dme_rea_001_pid_area1_rev1_a3_pdf_log148): PDF P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "0d45ff9c3641d932",
+    "archived": true
+   },
+   {
+    "key": "pid_ic_dme_rea_001_pid_area1_rev1_a3_pdf_log148",
+    "title": "PID-IC-DME-REA-001_PID_Area1_Rev1_A3.pdf",
+    "id": "14-AZOyakT1w3TORn27xwFRbSEILaFBiW",
+    "url": "https://drive.google.com/file/d/14-AZOyakT1w3TORn27xwFRbSEILaFBiW/view",
     "folder": "03_CAD_DWG/pid",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "PDF P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
-    "sha256_16": "0d45ff9c3641d932"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan PID-IC-DME-REA-001_PID_Area1_Rev0_A3_preLOG148.pdf"
    },
    {
     "key": "pid_ic_dme_rea_001_rev0_dwg",
-    "title": "PID-IC-DME-REA-001_PID_Area1_Rev0_A3.dwg",
+    "title": "PID-IC-DME-REA-001_PID_Area1_Rev0_A3_preLOG148.dwg",
     "id": "1BD1_jicS3o4PPNXDRIFL5sX2TX5UdJGP",
     "url": "https://drive.google.com/file/d/1BD1_jicS3o4PPNXDRIFL5sX2TX5UdJGP/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan pid_ic_dme_rea_001_pid_area1_rev1_a3_dwg_log148): DWG native (AutoCAD 2013/AC1027) P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "8eb10204eb0da85a",
+    "archived": true
+   },
+   {
+    "key": "pid_ic_dme_rea_001_pid_area1_rev1_a3_dwg_log148",
+    "title": "PID-IC-DME-REA-001_PID_Area1_Rev1_A3.dwg",
+    "id": "1NxRfLD3vLALPXjQTu2Pdc4GUryzq6kxX",
+    "url": "https://drive.google.com/file/d/1NxRfLD3vLALPXjQTu2Pdc4GUryzq6kxX/view",
     "folder": "03_CAD_DWG/pid",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DWG native (AutoCAD 2013/AC1027) P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
-    "sha256_16": "8eb10204eb0da85a"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan PID-IC-DME-REA-001_PID_Area1_Rev0_A3_preLOG148.dwg"
    },
    {
     "key": "pid_dme_pid_002_revE_dxf",
@@ -411,13 +471,23 @@
    },
    {
     "key": "pid_ic_dme_rea_001_rev0_dxf",
-    "title": "PID-IC-DME-REA-001_PID_Area1_Rev0_A3.dxf",
+    "title": "PID-IC-DME-REA-001_PID_Area1_Rev0_A3_preLOG148.dxf",
     "id": "1chQ4XFoWW2YgYx1ufnBVeqWBJIhdK9Wn",
     "url": "https://drive.google.com/file/d/1chQ4XFoWW2YgYx1ufnBVeqWBJIhdK9Wn/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan pid_ic_dme_rea_001_pid_area1_rev1_a3_dxf_log148): DXF (AC1027, disimpan AutoCAD) P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "bd561a021e5a6d8a",
+    "archived": true
+   },
+   {
+    "key": "pid_ic_dme_rea_001_pid_area1_rev1_a3_dxf_log148",
+    "title": "PID-IC-DME-REA-001_PID_Area1_Rev1_A3.dxf",
+    "id": "1kfbtkTmwTGgLLXlpXOCit9KwABlPFk1p",
+    "url": "https://drive.google.com/file/d/1kfbtkTmwTGgLLXlpXOCit9KwABlPFk1p/view",
     "folder": "03_CAD_DWG/pid",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DXF (AC1027, disimpan AutoCAD) P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
-    "sha256_16": "bd561a021e5a6d8a"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan PID-IC-DME-REA-001_PID_Area1_Rev0_A3_preLOG148.dxf"
    },
    {
     "key": "pid_ic_dme_rea_001_revE_dxf_log118",
@@ -476,13 +546,23 @@
    },
    {
     "key": "pid_ic_dme_rea_001_rev0_png",
-    "title": "PID-IC-DME-REA-001_PID_Area1_Rev0_A3_preview.png",
+    "title": "PID-IC-DME-REA-001_PID_Area1_Rev0_A3_preview_preLOG148.png",
     "id": "1aYwGjwzlWUGtAJnhGP821ab0bN7f5rdR",
     "url": "https://drive.google.com/file/d/1aYwGjwzlWUGtAJnhGP821ab0bN7f5rdR/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan pid_ic_dme_rea_001_pid_area1_rev1_a3_preview_png_log148): Pratinjau PNG 300 dpi P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "50d391bf9d51e7ad",
+    "archived": true
+   },
+   {
+    "key": "pid_ic_dme_rea_001_pid_area1_rev1_a3_preview_png_log148",
+    "title": "PID-IC-DME-REA-001_PID_Area1_Rev1_A3_preview.png",
+    "id": "1CVkshcgpI44OjZMh9mDm4y_B-aEfM_uG",
+    "url": "https://drive.google.com/file/d/1CVkshcgpI44OjZMh9mDm4y_B-aEfM_uG/view",
     "folder": "03_CAD_DWG/pid",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Pratinjau PNG 300 dpi P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
-    "sha256_16": "50d391bf9d51e7ad"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan PID-IC-DME-REA-001_PID_Area1_Rev0_A3_preview_preLOG148.png"
    },
    {
     "key": "bfd_dme_bfd_001_png",
@@ -504,48 +584,98 @@
    },
    {
     "key": "bfd_ic_dme_rea_001_rev0_pdf",
-    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3.pdf",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3_preLOG148.pdf",
     "id": "187MG2tFDvbcflBbSJdAX16L47eGlDgLW",
     "url": "https://drive.google.com/file/d/187MG2tFDvbcflBbSJdAX16L47eGlDgLW/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan bfd_ic_dme_rea_001_bfd_area1_rev1_a3_pdf_log148): BFD Area 1 Rev 0 (IFU), A3 di TPL Rev 2; sha256 9e2757c8b8033bda (LOG-138)",
+    "archived": true
+   },
+   {
+    "key": "bfd_ic_dme_rea_001_bfd_area1_rev1_a3_pdf_log148",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev1_A3.pdf",
+    "id": "1NUoh53sZYp7tj0H3QiDS1drU-SoSOGI7",
+    "url": "https://drive.google.com/file/d/1NUoh53sZYp7tj0H3QiDS1drU-SoSOGI7/view",
     "folder": "03_CAD_DWG/bfd",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "BFD Area 1 Rev 0 (IFU), A3 di TPL Rev 2; sha256 9e2757c8b8033bda (LOG-138)"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3_preLOG148.pdf"
    },
    {
     "key": "bfd_ic_dme_rea_001_rev0_dwg",
-    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3.dwg",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3_preLOG148.dwg",
     "id": "1EqTu4Vz4BtHpnqgNE1scy_JAbqP_VDVn",
     "url": "https://drive.google.com/file/d/1EqTu4Vz4BtHpnqgNE1scy_JAbqP_VDVn/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan bfd_ic_dme_rea_001_bfd_area1_rev1_a3_dwg_log148): DWG AC1027; sha256 d082692f80442875 (LOG-138)",
+    "archived": true
+   },
+   {
+    "key": "bfd_ic_dme_rea_001_bfd_area1_rev1_a3_dwg_log148",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev1_A3.dwg",
+    "id": "1rLeHtWuWF8lSZxZjlX878qvovKgxapIV",
+    "url": "https://drive.google.com/file/d/1rLeHtWuWF8lSZxZjlX878qvovKgxapIV/view",
     "folder": "03_CAD_DWG/bfd",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DWG AC1027; sha256 d082692f80442875 (LOG-138)"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3_preLOG148.dwg"
    },
    {
     "key": "bfd_ic_dme_rea_001_rev0_dxf",
-    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3.dxf",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3_preLOG148.dxf",
     "id": "1xx0ZYgiDnimZzhmIYTPKrehCWzor5Pcw",
     "url": "https://drive.google.com/file/d/1xx0ZYgiDnimZzhmIYTPKrehCWzor5Pcw/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan bfd_ic_dme_rea_001_bfd_area1_rev1_a3_dxf_log148): DXF AC1027; sha256 7b6c3139cbc88657 (LOG-138)",
+    "archived": true
+   },
+   {
+    "key": "bfd_ic_dme_rea_001_bfd_area1_rev1_a3_dxf_log148",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev1_A3.dxf",
+    "id": "1m2YdcyjsUaxFqLrs5Gup5W_Y1W4ffWik",
+    "url": "https://drive.google.com/file/d/1m2YdcyjsUaxFqLrs5Gup5W_Y1W4ffWik/view",
     "folder": "03_CAD_DWG/bfd",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DXF AC1027; sha256 7b6c3139cbc88657 (LOG-138)"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3_preLOG148.dxf"
    },
    {
     "key": "bfd_ic_dme_rea_001_rev0_png",
-    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3_preview.png",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3_preview_preLOG148.png",
     "id": "1ynhLFT63vPRJYBU04v7f4npOW9SjoY9I",
     "url": "https://drive.google.com/file/d/1ynhLFT63vPRJYBU04v7f4npOW9SjoY9I/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan bfd_ic_dme_rea_001_bfd_area1_rev1_a3_preview_png_log148): Pratinjau 200 dpi dari PDF; sha256 74fb9bce17923fa2 (LOG-138)",
+    "archived": true
+   },
+   {
+    "key": "bfd_ic_dme_rea_001_bfd_area1_rev1_a3_preview_png_log148",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev1_A3_preview.png",
+    "id": "110HMue1mbRslAs46Fp-tW_Tmn40eLwgq",
+    "url": "https://drive.google.com/file/d/110HMue1mbRslAs46Fp-tW_Tmn40eLwgq/view",
     "folder": "03_CAD_DWG/bfd",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Pratinjau 200 dpi dari PDF; sha256 74fb9bce17923fa2 (LOG-138)"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3_preview_preLOG148.png"
    },
    {
     "key": "bfd_ic_dme_rea_001_rev0_pdf_serahan",
-    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3.pdf",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3_serahan_preLOG148.pdf",
     "id": "1xHYkbui-8zKsCken3h7_7wgJjVz8gzld",
     "url": "https://drive.google.com/file/d/1xHYkbui-8zKsCken3h7_7wgJjVz8gzld/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-148 (digantikan bfd_ic_dme_rea_001_bfd_area1_rev1_a3_pdf_log148): Salinan serahan BFD Rev 0 menggantikan draf PNG BFD-IC-DME-REA-001_Area1_draft.png (diarsipkan _preLOG138) (LOG-138)",
+    "archived": true
+   },
+   {
+    "key": "bfd_ic_dme_rea_001_bfd_area1_rev1_a3_pdf_log148",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev1_A3.pdf",
+    "id": "12c_9x5GCEZd5ysdcYvyKkBtv61tUQ6je",
+    "url": "https://drive.google.com/file/d/12c_9x5GCEZd5ysdcYvyKkBtv61tUQ6je/view",
     "folder": "02_PSTF1_SERAHAN/04_PENDUKUNG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Salinan serahan BFD Rev 0 menggantikan draf PNG BFD-IC-DME-REA-001_Area1_draft.png (diarsipkan _preLOG138) (LOG-138)"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3_serahan_preLOG148.pdf"
    },
    {
     "key": "logo_ugm_laporan_png",
@@ -667,13 +797,23 @@
    },
    {
     "key": "serahan_dbs_rev1_pdf",
-    "title": "A7_DBS-IC-DME-REA-001_Rev1.pdf",
+    "title": "A7_DBS-IC-DME-REA-001_Rev1_preLOG148.pdf",
     "id": "1Oy7z4rOcUI-ze74baghfgliWkuzpZ1sA",
     "url": "https://drive.google.com/file/d/1Oy7z4rOcUI-ze74baghfgliWkuzpZ1sA/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-148 (digantikan a7_dbs_ic_dme_rea_001_rev2_pdf_log148): Lampiran A.7 I&C Design Basis Rev 1 (IFU), 21 Des 2026, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.: rujukan URS Rev 1, FDS Rev 0, PFD/P&ID Rev 0, IDX Rev 1, EST Rev 1, Alarm DB Rev 0.6; Bab 7 hasil sizing awal LOG-144; tanpa nilai desain baru (LOG-146); 7 hlm A4",
+    "sha256_16": "25f43831c243a177",
+    "archived": true
+   },
+   {
+    "key": "a7_dbs_ic_dme_rea_001_rev2_pdf_log148",
+    "title": "A7_DBS-IC-DME-REA-001_Rev2.pdf",
+    "id": "1v7qSxe5w5_-jaeAtfaPnGKpAhTyQm-cL",
+    "url": "https://drive.google.com/file/d/1v7qSxe5w5_-jaeAtfaPnGKpAhTyQm-cL/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Lampiran A.7 I&C Design Basis Rev 1 (IFU), 21 Des 2026, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.: rujukan URS Rev 1, FDS Rev 0, PFD/P&ID Rev 0, IDX Rev 1, EST Rev 1, Alarm DB Rev 0.6; Bab 7 hasil sizing awal LOG-144; tanpa nilai desain baru (LOG-146); 7 hlm A4",
-    "sha256_16": "25f43831c243a177"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A7_DBS-IC-DME-REA-001_Rev1_preLOG148.pdf"
    },
    {
     "key": "template_dokumen_terkendali_gdocs",
@@ -708,13 +848,23 @@
    },
    {
     "key": "serahan_urs_rev1_pdf",
-    "title": "A1_URS-IC-DME-REA-001_Rev1.pdf",
+    "title": "A1_URS-IC-DME-REA-001_Rev1_preLOG148.pdf",
     "id": "1_JV5ncn0JJgZKsfQt4jPE022tfpALPuS",
     "url": "https://drive.google.com/file/d/1_JV5ncn0JJgZKsfQt4jPE022tfpALPuS/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-148 (digantikan a1_urs_ic_dme_rea_001_rev2_pdf_log148): Lampiran A.1 URS Area 1 Rev 1 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan PFD Rev 0, BFD Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6, TBD-08 booster S-114 (LOG-140)",
+    "sha256_16": "9862aca3b48a1c64",
+    "archived": true
+   },
+   {
+    "key": "a1_urs_ic_dme_rea_001_rev2_pdf_log148",
+    "title": "A1_URS-IC-DME-REA-001_Rev2.pdf",
+    "id": "1QLebw4SbUDMdqpiSFhSsZ-ZYwbEDwL3m",
+    "url": "https://drive.google.com/file/d/1QLebw4SbUDMdqpiSFhSsZ-ZYwbEDwL3m/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Lampiran A.1 URS Area 1 Rev 1 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan PFD Rev 0, BFD Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6, TBD-08 booster S-114 (LOG-140)",
-    "sha256_16": "9862aca3b48a1c64"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A1_URS-IC-DME-REA-001_Rev1_preLOG148.pdf"
    },
    {
     "key": "fds_rev054_terkendali_pdf_log111",
@@ -740,13 +890,23 @@
    },
    {
     "key": "serahan_fds_rev0_pdf",
-    "title": "A2_FDS-IC-DME-REA-001_Rev0.pdf",
+    "title": "A2_FDS-IC-DME-REA-001_Rev0_preLOG148.pdf",
     "id": "1uLUbVkfoS7BQ7XCZFnkXpLX2TKNzF4AH",
     "url": "https://drive.google.com/file/d/1uLUbVkfoS7BQ7XCZFnkXpLX2TKNzF4AH/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-148 (digantikan a2_fds_ic_dme_rea_001_rev1_pdf_log148): Lampiran A.2 FDS Area 1 Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan URS Rev 1, PFD Rev 0, BFD Rev 0, DBS Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6 (LOG-141)",
+    "sha256_16": "440624d7e6035c81",
+    "archived": true
+   },
+   {
+    "key": "a2_fds_ic_dme_rea_001_rev1_pdf_log148",
+    "title": "A2_FDS-IC-DME-REA-001_Rev1.pdf",
+    "id": "1HZ--QHanUwSFbc-7_lUrOntf878FXOmq",
+    "url": "https://drive.google.com/file/d/1HZ--QHanUwSFbc-7_lUrOntf878FXOmq/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Lampiran A.2 FDS Area 1 Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan URS Rev 1, PFD Rev 0, BFD Rev 0, DBS Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6 (LOG-141)",
-    "sha256_16": "440624d7e6035c81"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A2_FDS-IC-DME-REA-001_Rev0_preLOG148.pdf"
    },
    {
     "key": "fds_rev054_master_pdf_log111",
@@ -772,13 +932,23 @@
    },
    {
     "key": "serahan_fds_master_rev0_pdf",
-    "title": "FDS-IC-DME-REA-001_Master_Rev0.pdf",
+    "title": "FDS-IC-DME-REA-001_Master_Rev0_preLOG148.pdf",
     "id": "1OoVPu38htdVHbayrt2lk-nEbDsKyvySf",
     "url": "https://drive.google.com/file/d/1OoVPu38htdVHbayrt2lk-nEbDsKyvySf/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-148 (digantikan fds_ic_dme_rea_001_master_rev1_pdf_log148): PDF master FDS Area 1 Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan URS Rev 1, PFD Rev 0, BFD Rev 0, DBS Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6 (LOG-141)",
+    "sha256_16": "dd8081dbb10c9690",
+    "archived": true
+   },
+   {
+    "key": "fds_ic_dme_rea_001_master_rev1_pdf_log148",
+    "title": "FDS-IC-DME-REA-001_Master_Rev1.pdf",
+    "id": "1rhM1AVdTEF-1c9sELDWkn-Rjo3Okfhh-",
+    "url": "https://drive.google.com/file/d/1rhM1AVdTEF-1c9sELDWkn-Rjo3Okfhh-/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/04_PENDUKUNG",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "PDF master FDS Area 1 Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan URS Rev 1, PFD Rev 0, BFD Rev 0, DBS Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6 (LOG-141)",
-    "sha256_16": "dd8081dbb10c9690"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan FDS-IC-DME-REA-001_Master_Rev0_preLOG148.pdf"
    },
    {
     "key": "idx_revD_pdf_log111",
@@ -815,13 +985,23 @@
    },
    {
     "key": "serahan_idx_rev1_pdf",
-    "title": "A5_IDX-IC-DME-REA-001_Rev1.pdf",
+    "title": "A5_IDX-IC-DME-REA-001_Rev1_preLOG148.pdf",
     "id": "1FmJXgYbmEK_AO7f4J6Ob6kKK8NiJ7pN0",
     "url": "https://drive.google.com/file/d/1FmJXgYbmEK_AO7f4J6Ob6kKK8NiJ7pN0/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-148 (digantikan a5_idx_ic_dme_rea_001_rev2_pdf_log148): Lampiran A.5 Master Instrument Index & IO List Rev 1 (IFU), 20 Des 2026: Rev 0 + hasil sizing awal yang disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. (Kv/ukuran badan 9 katup kendali, orifice PSV-102 E); 59 tag, 29 I/O fisik (LOG-144); 8 hlm A4 landscape, bagian IO List",
+    "sha256_16": "d6899c505880f286",
+    "archived": true
+   },
+   {
+    "key": "a5_idx_ic_dme_rea_001_rev2_pdf_log148",
+    "title": "A5_IDX-IC-DME-REA-001_Rev2.pdf",
+    "id": "1ZYY2ZrSPhIaa9vWuqpLmS5ayzPQDOPtN",
+    "url": "https://drive.google.com/file/d/1ZYY2ZrSPhIaa9vWuqpLmS5ayzPQDOPtN/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Lampiran A.5 Master Instrument Index & IO List Rev 1 (IFU), 20 Des 2026: Rev 0 + hasil sizing awal yang disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. (Kv/ukuran badan 9 katup kendali, orifice PSV-102 E); 59 tag, 29 I/O fisik (LOG-144); 8 hlm A4 landscape, bagian IO List",
-    "sha256_16": "d6899c505880f286"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A5_IDX-IC-DME-REA-001_Rev1_preLOG148.pdf"
    },
    {
     "key": "est_rev0_pdf_log111",
@@ -847,13 +1027,23 @@
    },
    {
     "key": "serahan_est_rev1_pdf",
-    "title": "A6_EST-IC-DME-REA-001_Rev1.pdf",
+    "title": "A6_EST-IC-DME-REA-001_Rev1_preLOG148.pdf",
     "id": "1Y6-KZ9MA_CGEL8tvU_fWPemX2_pmLdsI",
     "url": "https://drive.google.com/file/d/1Y6-KZ9MA_CGEL8tvU_fWPemX2_pmLdsI/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-148 (digantikan a6_est_ic_dme_rea_001_rev2_pdf_log148): Lampiran A.6 Estimasi CAPEX/OPEX I&C Rev 1 (IFU), 20 Des 2026, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.: harga perangkat lapangan dari referensi Dosen Koordinator, Index Rev 1; CAPEX I&C 655.641 USD, CAPEX Area 1 2.070.338 USD, NPV 1.255.859 USD, IRR 18,2 % (LOG-145); 7 hlm A4",
+    "sha256_16": "ad509f8dd732c627",
+    "archived": true
+   },
+   {
+    "key": "a6_est_ic_dme_rea_001_rev2_pdf_log148",
+    "title": "A6_EST-IC-DME-REA-001_Rev2.pdf",
+    "id": "1Y8XPu6xzescoHM2TNJoifoWdiA8I9pjF",
+    "url": "https://drive.google.com/file/d/1Y8XPu6xzescoHM2TNJoifoWdiA8I9pjF/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Lampiran A.6 Estimasi CAPEX/OPEX I&C Rev 1 (IFU), 20 Des 2026, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.: harga perangkat lapangan dari referensi Dosen Koordinator, Index Rev 1; CAPEX I&C 655.641 USD, CAPEX Area 1 2.070.338 USD, NPV 1.255.859 USD, IRR 18,2 % (LOG-145); 7 hlm A4",
-    "sha256_16": "ad509f8dd732c627"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A6_EST-IC-DME-REA-001_Rev1_preLOG148.pdf"
    },
    {
     "key": "folder_latex_sources_pstf1",
@@ -887,7 +1077,7 @@
    },
    {
     "key": "urs_ic_dme_rea_001_rev0_gdoc",
-    "title": "URS-IC-DME-REA-001 Rev 1 (Google Docs)",
+    "title": "URS-IC-DME-REA-001 Rev 2 User Requirements Specification Area 1",
     "id": "1wVMCjUf0FbZP_cxqLE5VHV7LDf1cPkXeJvry8roGBEg",
     "url": "https://docs.google.com/document/d/1wVMCjUf0FbZP_cxqLE5VHV7LDf1cPkXeJvry8roGBEg/edit",
     "folder": "07_FINAL_DELIVERABLES_PDF/SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1",
@@ -907,7 +1097,7 @@
    },
    {
     "key": "fds_rev054_controlled_gdoc",
-    "title": "FDS-IC-DME-REA-001 Rev 0 salinan terkendali (Google Docs)",
+    "title": "FDS-IC-DME-REA-001 Rev 1 (salinan terkendali) Functional Design Specification Area 1",
     "id": "11xu46-sUSRcGhJn4pdar2oPNgRn4ELebSl1nAJUJZB8",
     "url": "https://docs.google.com/document/d/11xu46-sUSRcGhJn4pdar2oPNgRn4ELebSl1nAJUJZB8/edit",
     "folder": "07_FINAL_DELIVERABLES_PDF/SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1",
@@ -1135,13 +1325,23 @@
    },
    {
     "key": "tpl_ic_dme_gen_001_rev2_dwt",
-    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.dwt",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev2_A3_preLOG148.dwt",
     "id": "1Pb3-plFXI8qJ5TbyWsRdo8X5SMA0GAHx",
     "url": "https://drive.google.com/file/d/1Pb3-plFXI8qJ5TbyWsRdo8X5SMA0GAHx/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-148 (digantikan tpl_ic_dme_gen_001_master_template_rev3_a3_dwt_log148): Template gambar A3 bersama Area 1-3 Rev 2: lineweight teks 0,18/0,25 mm, logo 0,00 mm, lineweight layer eksplisit, rujukan LIB-IC-DME-GEN-001/002; .dwt AutoCAD 2018 (LOG-123)",
+    "sha256_16": "887fdde8b3fc5b1e",
+    "archived": true
+   },
+   {
+    "key": "tpl_ic_dme_gen_001_master_template_rev3_a3_dwt_log148",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev3_A3.dwt",
+    "id": "110MfMjNK8mO7e8QKphU2oue_ehzHPIz8",
+    "url": "https://drive.google.com/file/d/110MfMjNK8mO7e8QKphU2oue_ehzHPIz8/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Template gambar A3 bersama Area 1-3 Rev 2: lineweight teks 0,18/0,25 mm, logo 0,00 mm, lineweight layer eksplisit, rujukan LIB-IC-DME-GEN-001/002; .dwt AutoCAD 2018 (LOG-123)",
-    "sha256_16": "887fdde8b3fc5b1e"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan TPL-IC-DME-GEN-001_Master_Template_Rev2_A3_preLOG148.dwt"
    },
    {
     "key": "cad_master_template_rev1_dwg",
@@ -1167,13 +1367,23 @@
    },
    {
     "key": "tpl_ic_dme_gen_001_rev2_dwg",
-    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.dwg",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev2_A3_preLOG148.dwg",
     "id": "1MqhiF_9wel0bg0Uptq5o5242VJUfM5fx",
     "url": "https://drive.google.com/file/d/1MqhiF_9wel0bg0Uptq5o5242VJUfM5fx/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-148 (digantikan tpl_ic_dme_gen_001_master_template_rev3_a3_dwg_log148): Template A3 TPL-IC-DME-GEN-001 Rev 2, .dwg AutoCAD 2018 (LOG-123)",
+    "sha256_16": "e9d8a64b563b0ee9",
+    "archived": true
+   },
+   {
+    "key": "tpl_ic_dme_gen_001_master_template_rev3_a3_dwg_log148",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev3_A3.dwg",
+    "id": "12zd0BnAdN4D0RF_eWH2DRT8hQupah9nb",
+    "url": "https://drive.google.com/file/d/12zd0BnAdN4D0RF_eWH2DRT8hQupah9nb/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Template A3 TPL-IC-DME-GEN-001 Rev 2, .dwg AutoCAD 2018 (LOG-123)",
-    "sha256_16": "e9d8a64b563b0ee9"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan TPL-IC-DME-GEN-001_Master_Template_Rev2_A3_preLOG148.dwg"
    },
    {
     "key": "cad_master_template_rev1_dxf",
@@ -1199,13 +1409,23 @@
    },
    {
     "key": "tpl_ic_dme_gen_001_rev2_dxf",
-    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.dxf",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev2_A3_preLOG148.dxf",
     "id": "1Ou-4kiqrT546IUdnc77ExRrPXytguVxA",
     "url": "https://drive.google.com/file/d/1Ou-4kiqrT546IUdnc77ExRrPXytguVxA/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-148 (digantikan tpl_ic_dme_gen_001_master_template_rev3_a3_dxf_log148): Template A3 TPL-IC-DME-GEN-001 Rev 2, .dxf (LOG-123)",
+    "sha256_16": "23d294b948c6527e",
+    "archived": true
+   },
+   {
+    "key": "tpl_ic_dme_gen_001_master_template_rev3_a3_dxf_log148",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev3_A3.dxf",
+    "id": "1yLNh2vWvmkKocVl355KB9piFMkDvYMwm",
+    "url": "https://drive.google.com/file/d/1yLNh2vWvmkKocVl355KB9piFMkDvYMwm/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Template A3 TPL-IC-DME-GEN-001 Rev 2, .dxf (LOG-123)",
-    "sha256_16": "23d294b948c6527e"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan TPL-IC-DME-GEN-001_Master_Template_Rev2_A3_preLOG148.dxf"
    },
    {
     "key": "cad_master_template_rev1_pdf",
@@ -1231,13 +1451,23 @@
    },
    {
     "key": "tpl_ic_dme_gen_001_rev2_pdf",
-    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev2_A3.pdf",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev2_A3_preLOG148.pdf",
     "id": "11Xx3QQGoBKTOnIhq9GWw8mRlwXTIupBz",
     "url": "https://drive.google.com/file/d/11Xx3QQGoBKTOnIhq9GWw8mRlwXTIupBz/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-148 (digantikan tpl_ic_dme_gen_001_master_template_rev3_a3_pdf_log148): Plot PDF A3 template TPL-IC-DME-GEN-001 Rev 2 dari AutoCAD (LOG-123)",
+    "sha256_16": "cf43e4dd9969c43d",
+    "archived": true
+   },
+   {
+    "key": "tpl_ic_dme_gen_001_master_template_rev3_a3_pdf_log148",
+    "title": "TPL-IC-DME-GEN-001_Master_Template_Rev3_A3.pdf",
+    "id": "1klWWtq5Ttx4T5PplIE3OFv-TO5pwDbM5",
+    "url": "https://drive.google.com/file/d/1klWWtq5Ttx4T5PplIE3OFv-TO5pwDbM5/view",
     "folder": "03_CAD_DWG/templates",
     "group": "Template & Library CAD",
-    "note": "Plot PDF A3 template TPL-IC-DME-GEN-001 Rev 2 dari AutoCAD (LOG-123)",
-    "sha256_16": "cf43e4dd9969c43d"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan TPL-IC-DME-GEN-001_Master_Template_Rev2_A3_preLOG148.pdf"
    },
    {
     "key": "cad_master_template_dwt",
@@ -1290,13 +1520,23 @@
    },
    {
     "key": "lib_ic_dme_gen_001_rev0_dxf",
-    "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev0.dxf",
+    "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev0_preLOG148.dxf",
     "id": "1ZxwxNzThY_CKPEwNoNFn6MhLeDV0bkl8",
     "url": "https://drive.google.com/file/d/1ZxwxNzThY_CKPEwNoNFn6MhLeDV0bkl8/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "2025dba6bee7891c",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-001 Rev 0 (IFU): library simbol peralatan ISO 10628-2 (296 blok, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_001_iso10628_equipment_symbols_rev1_dxf_log148): LIB-IC-DME-GEN-001 Rev 0 (IFU): library simbol peralatan ISO 10628-2 (296 blok, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_001_iso10628_equipment_symbols_rev1_dxf_log148",
+    "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev1.dxf",
+    "id": "182fNg5W4iERYKYT3ebqCgV20JDBqpQ1g",
+    "url": "https://drive.google.com/file/d/182fNg5W4iERYKYT3ebqCgV20JDBqpQ1g/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev0_preLOG148.dxf"
    },
    {
     "key": "lib_ic_dme_gen_001_revc_preLOG132_dxf",
@@ -1310,13 +1550,23 @@
    },
    {
     "key": "lib_ic_dme_gen_001_rev0_dwg",
-    "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev0.dwg",
+    "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev0_preLOG148.dwg",
     "id": "140jRNHOaFhKiVrrTTzUPeI5io9XX8U6K",
     "url": "https://drive.google.com/file/d/140jRNHOaFhKiVrrTTzUPeI5io9XX8U6K/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "4f01b38e95c824bf",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-001 Rev 0 (IFU) versi DWG: library simbol peralatan ISO 10628-2 (296 blok, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_001_iso10628_equipment_symbols_rev1_dwg_log148): LIB-IC-DME-GEN-001 Rev 0 (IFU) versi DWG: library simbol peralatan ISO 10628-2 (296 blok, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_001_iso10628_equipment_symbols_rev1_dwg_log148",
+    "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev1.dwg",
+    "id": "1s7-rkDKxsaKG0LJ8XNS8QUK5WTeozhHT",
+    "url": "https://drive.google.com/file/d/1s7-rkDKxsaKG0LJ8XNS8QUK5WTeozhHT/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev0_preLOG148.dwg"
    },
    {
     "key": "lib_ic_dme_gen_001_revc_preLOG132_dwg",
@@ -1330,13 +1580,23 @@
    },
    {
     "key": "lib_ic_dme_gen_001_rev0_pdf",
-    "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev0.pdf",
+    "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev0_preLOG148.pdf",
     "id": "1VROATnn_a6qyfyzsXOakbRSesT7iXcdP",
     "url": "https://drive.google.com/file/d/1VROATnn_a6qyfyzsXOakbRSesT7iXcdP/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "07b29ca60404fde8",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-001 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library simbol peralatan ISO 10628-2 (296 blok, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_001_iso10628_equipment_symbols_rev1_pdf_log148): LIB-IC-DME-GEN-001 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library simbol peralatan ISO 10628-2 (296 blok, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_001_iso10628_equipment_symbols_rev1_pdf_log148",
+    "title": "LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev1.pdf",
+    "id": "1v_0HKJwndJANYi1i4qLLcxwgfB-h96_8",
+    "url": "https://drive.google.com/file/d/1v_0HKJwndJANYi1i4qLLcxwgfB-h96_8/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-001_ISO10628_Equipment_Symbols_Rev0_preLOG148.pdf"
    },
    {
     "key": "lib_ic_dme_gen_001_revc_preLOG132_pdf",
@@ -1368,13 +1628,23 @@
    },
    {
     "key": "lib_ic_dme_gen_002_rev0_dxf",
-    "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev0.dxf",
+    "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev0_preLOG148.dxf",
     "id": "1oc-5V43I2-ui_ftqIIOxhXBIojZ_XQab",
     "url": "https://drive.google.com/file/d/1oc-5V43I2-ui_ftqIIOxhXBIojZ_XQab/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "cd75b2b9d9a29018",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-002 Rev 0 (IFU): library simbol instrumen ANSI/ISA-5.1-2024 (287 ISA + 19 PRJ, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_002_isa51_instrument_symbols_rev1_dxf_log148): LIB-IC-DME-GEN-002 Rev 0 (IFU): library simbol instrumen ANSI/ISA-5.1-2024 (287 ISA + 19 PRJ, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_002_isa51_instrument_symbols_rev1_dxf_log148",
+    "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev1.dxf",
+    "id": "1NGUjwE-jex8sevvxFR1pTlYCt8FjzPMw",
+    "url": "https://drive.google.com/file/d/1NGUjwE-jex8sevvxFR1pTlYCt8FjzPMw/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev0_preLOG148.dxf"
    },
    {
     "key": "lib_ic_dme_gen_002_reva_preLOG132_dxf",
@@ -1388,13 +1658,23 @@
    },
    {
     "key": "lib_ic_dme_gen_002_rev0_dwg",
-    "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev0.dwg",
+    "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev0_preLOG148.dwg",
     "id": "1CbDbxcoAiCZzNr3H1NBeH3UUtpki1dZi",
     "url": "https://drive.google.com/file/d/1CbDbxcoAiCZzNr3H1NBeH3UUtpki1dZi/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "acf9fe25ea64b340",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-002 Rev 0 (IFU) versi DWG: library simbol instrumen ANSI/ISA-5.1-2024 (287 ISA + 19 PRJ, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_002_isa51_instrument_symbols_rev1_dwg_log148): LIB-IC-DME-GEN-002 Rev 0 (IFU) versi DWG: library simbol instrumen ANSI/ISA-5.1-2024 (287 ISA + 19 PRJ, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_002_isa51_instrument_symbols_rev1_dwg_log148",
+    "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev1.dwg",
+    "id": "10xJzHD7MK0Z7wedILiZcpOifK7iJ-g9e",
+    "url": "https://drive.google.com/file/d/10xJzHD7MK0Z7wedILiZcpOifK7iJ-g9e/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev0_preLOG148.dwg"
    },
    {
     "key": "lib_ic_dme_gen_002_reva_preLOG132_dwg",
@@ -1408,13 +1688,23 @@
    },
    {
     "key": "lib_ic_dme_gen_002_rev0_pdf",
-    "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev0.pdf",
+    "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev0_preLOG148.pdf",
     "id": "1d69JiCsRz9DSwuHQRe9MBATzCul6hAbi",
     "url": "https://drive.google.com/file/d/1d69JiCsRz9DSwuHQRe9MBATzCul6hAbi/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "4e5f2032dcc42896",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-002 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library simbol instrumen ANSI/ISA-5.1-2024 (287 ISA + 19 PRJ, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_002_isa51_instrument_symbols_rev1_pdf_log148): LIB-IC-DME-GEN-002 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library simbol instrumen ANSI/ISA-5.1-2024 (287 ISA + 19 PRJ, 13 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_002_isa51_instrument_symbols_rev1_pdf_log148",
+    "title": "LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev1.pdf",
+    "id": "18F78QLxfOEjKvqiKUS0Mxr3_Y31h3Jsx",
+    "url": "https://drive.google.com/file/d/18F78QLxfOEjKvqiKUS0Mxr3_Y31h3Jsx/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-002_ISA51_Instrument_Symbols_Rev0_preLOG148.pdf"
    },
    {
     "key": "lib_ic_dme_gen_002_reva_preLOG132_pdf",
@@ -1437,13 +1727,23 @@
    },
    {
     "key": "lib_ic_dme_gen_003_rev0_dxf",
-    "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev0.dxf",
+    "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev0_preLOG148.dxf",
     "id": "1TBuTGyVy3NbvzsvNCKU9hkX2tqxeRXcV",
     "url": "https://drive.google.com/file/d/1TBuTGyVy3NbvzsvNCKU9hkX2tqxeRXcV/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "04045026604e6878",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-003 Rev 0 (IFU): library simbol logika biner ISA-5.2 (43 ISA52 + 7 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_003_isa52_logic_symbols_rev1_dxf_log148): LIB-IC-DME-GEN-003 Rev 0 (IFU): library simbol logika biner ISA-5.2 (43 ISA52 + 7 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_003_isa52_logic_symbols_rev1_dxf_log148",
+    "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev1.dxf",
+    "id": "18F_wRX6-kdnF1eGQ8lBj2hKZRaJ1VeLD",
+    "url": "https://drive.google.com/file/d/18F_wRX6-kdnF1eGQ8lBj2hKZRaJ1VeLD/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev0_preLOG148.dxf"
    },
    {
     "key": "lib_ic_dme_gen_003_reva_preLOG132_dxf",
@@ -1457,13 +1757,23 @@
    },
    {
     "key": "lib_ic_dme_gen_003_rev0_dwg",
-    "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev0.dwg",
+    "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev0_preLOG148.dwg",
     "id": "1B2VvyPOcFG3f5h_GseDNgSYOXkvYqfXg",
     "url": "https://drive.google.com/file/d/1B2VvyPOcFG3f5h_GseDNgSYOXkvYqfXg/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "6c29512904f6dc14",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-003 Rev 0 (IFU) versi DWG: library simbol logika biner ISA-5.2 (43 ISA52 + 7 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_003_isa52_logic_symbols_rev1_dwg_log148): LIB-IC-DME-GEN-003 Rev 0 (IFU) versi DWG: library simbol logika biner ISA-5.2 (43 ISA52 + 7 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_003_isa52_logic_symbols_rev1_dwg_log148",
+    "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev1.dwg",
+    "id": "1u50hn7Z1Q9hIcR3RVv5iz5pjuzhnbrKz",
+    "url": "https://drive.google.com/file/d/1u50hn7Z1Q9hIcR3RVv5iz5pjuzhnbrKz/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev0_preLOG148.dwg"
    },
    {
     "key": "lib_ic_dme_gen_003_reva_preLOG132_dwg",
@@ -1477,13 +1787,23 @@
    },
    {
     "key": "lib_ic_dme_gen_003_rev0_pdf",
-    "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev0.pdf",
+    "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev0_preLOG148.pdf",
     "id": "1zeX2lqLrfduOuW_Vv75NBiT85-EetNqZ",
     "url": "https://drive.google.com/file/d/1zeX2lqLrfduOuW_Vv75NBiT85-EetNqZ/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "53bb146ef5dc7729",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-003 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library simbol logika biner ISA-5.2 (43 ISA52 + 7 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_003_isa52_logic_symbols_rev1_pdf_log148): LIB-IC-DME-GEN-003 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library simbol logika biner ISA-5.2 (43 ISA52 + 7 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_003_isa52_logic_symbols_rev1_pdf_log148",
+    "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev1.pdf",
+    "id": "1bLkEQkpL9GS1lvv2zzbk1tWJGNDiLiuN",
+    "url": "https://drive.google.com/file/d/1bLkEQkpL9GS1lvv2zzbk1tWJGNDiLiuN/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_Rev0_preLOG148.pdf"
    },
    {
     "key": "lib_ic_dme_gen_003_reva_preLOG132_pdf",
@@ -1506,13 +1826,23 @@
    },
    {
     "key": "lib_ic_dme_gen_004_rev0_dxf",
-    "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev0.dxf",
+    "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev0_preLOG148.dxf",
     "id": "1r0vy04FiJRmUfZboKZxdpgBkaHFW_b56",
     "url": "https://drive.google.com/file/d/1r0vy04FiJRmUfZboKZxdpgBkaHFW_b56/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "9263ad2d520c42e1",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-004 Rev 0 (IFU): library elemen loop diagram ISA-5.4 (20 ISA54 + 8 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_004_isa54_loop_diagram_elements_rev1_dxf_log148): LIB-IC-DME-GEN-004 Rev 0 (IFU): library elemen loop diagram ISA-5.4 (20 ISA54 + 8 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_004_isa54_loop_diagram_elements_rev1_dxf_log148",
+    "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev1.dxf",
+    "id": "1d4vf8p9DIUjiMjP3SdrpG9e1zTCp1G15",
+    "url": "https://drive.google.com/file/d/1d4vf8p9DIUjiMjP3SdrpG9e1zTCp1G15/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev0_preLOG148.dxf"
    },
    {
     "key": "lib_ic_dme_gen_004_reva_preLOG132_dxf",
@@ -1526,13 +1856,23 @@
    },
    {
     "key": "lib_ic_dme_gen_004_rev0_dwg",
-    "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev0.dwg",
+    "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev0_preLOG148.dwg",
     "id": "1NUrNGmrPX6bRsLQoq9URpuEBqQL48zJv",
     "url": "https://drive.google.com/file/d/1NUrNGmrPX6bRsLQoq9URpuEBqQL48zJv/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "a95dd57563816938",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-004 Rev 0 (IFU) versi DWG: library elemen loop diagram ISA-5.4 (20 ISA54 + 8 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_004_isa54_loop_diagram_elements_rev1_dwg_log148): LIB-IC-DME-GEN-004 Rev 0 (IFU) versi DWG: library elemen loop diagram ISA-5.4 (20 ISA54 + 8 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_004_isa54_loop_diagram_elements_rev1_dwg_log148",
+    "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev1.dwg",
+    "id": "1MTSC-Jo4wcr_fW-f9ZOvmsZLddBk5tzb",
+    "url": "https://drive.google.com/file/d/1MTSC-Jo4wcr_fW-f9ZOvmsZLddBk5tzb/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev0_preLOG148.dwg"
    },
    {
     "key": "lib_ic_dme_gen_004_reva_preLOG132_dwg",
@@ -1546,13 +1886,23 @@
    },
    {
     "key": "lib_ic_dme_gen_004_rev0_pdf",
-    "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev0.pdf",
+    "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev0_preLOG148.pdf",
     "id": "13bCkPvBh3TzOEM7_j-W3VOdbcAPHhvdC",
     "url": "https://drive.google.com/file/d/13bCkPvBh3TzOEM7_j-W3VOdbcAPHhvdC/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "2de572359161adbb",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-004 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library elemen loop diagram ISA-5.4 (20 ISA54 + 8 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_004_isa54_loop_diagram_elements_rev1_pdf_log148): LIB-IC-DME-GEN-004 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library elemen loop diagram ISA-5.4 (20 ISA54 + 8 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_004_isa54_loop_diagram_elements_rev1_pdf_log148",
+    "title": "LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev1.pdf",
+    "id": "1koSEYuZAP3QBBnYrmFPb7mAhTbS9lRSN",
+    "url": "https://drive.google.com/file/d/1koSEYuZAP3QBBnYrmFPb7mAhTbS9lRSN/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-004_ISA54_Loop_Diagram_Elements_Rev0_preLOG148.pdf"
    },
    {
     "key": "lib_ic_dme_gen_004_reva_preLOG132_pdf",
@@ -1605,13 +1955,23 @@
    },
    {
     "key": "lib_ic_dme_gen_006_rev0_dxf",
-    "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev0.dxf",
+    "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev0_preLOG148.dxf",
     "id": "1Alz0udqHJv5QhYdTc_cKSiNUaUZ9UL79",
     "url": "https://drive.google.com/file/d/1Alz0udqHJv5QhYdTc_cKSiNUaUZ9UL79/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "ac85c7b214c9e7ce",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-006 Rev 0 (IFU): library elemen HMI ISA-101.01 (55 HMI101 + 4 PRJ, 6 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_006_isa101_hmi_elements_rev1_dxf_log148): LIB-IC-DME-GEN-006 Rev 0 (IFU): library elemen HMI ISA-101.01 (55 HMI101 + 4 PRJ, 6 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_006_isa101_hmi_elements_rev1_dxf_log148",
+    "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev1.dxf",
+    "id": "12Dq0a_j3XcrPWMA8gIUCr8cAVyQ-NxcL",
+    "url": "https://drive.google.com/file/d/12Dq0a_j3XcrPWMA8gIUCr8cAVyQ-NxcL/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev0_preLOG148.dxf"
    },
    {
     "key": "lib_ic_dme_gen_006_reva_preLOG132_dxf",
@@ -1625,13 +1985,23 @@
    },
    {
     "key": "lib_ic_dme_gen_006_rev0_dwg",
-    "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev0.dwg",
+    "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev0_preLOG148.dwg",
     "id": "1aYMQYZ82iKWVtiUl_9QRZmRFFBP7kUBs",
     "url": "https://drive.google.com/file/d/1aYMQYZ82iKWVtiUl_9QRZmRFFBP7kUBs/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "5dd9507bade913fd",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-006 Rev 0 (IFU) versi DWG: library elemen HMI ISA-101.01 (55 HMI101 + 4 PRJ, 6 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_006_isa101_hmi_elements_rev1_dwg_log148): LIB-IC-DME-GEN-006 Rev 0 (IFU) versi DWG: library elemen HMI ISA-101.01 (55 HMI101 + 4 PRJ, 6 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_006_isa101_hmi_elements_rev1_dwg_log148",
+    "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev1.dwg",
+    "id": "1_2B_KpJoERj8VAErKTYxIOB5TPfuF4og",
+    "url": "https://drive.google.com/file/d/1_2B_KpJoERj8VAErKTYxIOB5TPfuF4og/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev0_preLOG148.dwg"
    },
    {
     "key": "lib_ic_dme_gen_006_reva_preLOG132_dwg",
@@ -1645,13 +2015,23 @@
    },
    {
     "key": "lib_ic_dme_gen_006_rev0_pdf",
-    "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev0.pdf",
+    "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev0_preLOG148.pdf",
     "id": "1Sf-OgFaWhAECi2qkpJQdodXcTQ-YtDKO",
     "url": "https://drive.google.com/file/d/1Sf-OgFaWhAECi2qkpJQdodXcTQ-YtDKO/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "49031a3d2bd94e1c",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-006 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library elemen HMI ISA-101.01 (55 HMI101 + 4 PRJ, 6 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_006_isa101_hmi_elements_rev1_pdf_log148): LIB-IC-DME-GEN-006 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library elemen HMI ISA-101.01 (55 HMI101 + 4 PRJ, 6 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_006_isa101_hmi_elements_rev1_pdf_log148",
+    "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev1.pdf",
+    "id": "15uqNNEAaAbdGOfyAt4bjKAdICTSVOgFD",
+    "url": "https://drive.google.com/file/d/15uqNNEAaAbdGOfyAt4bjKAdICTSVOgFD/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-006_ISA101_HMI_Elements_Rev0_preLOG148.pdf"
    },
    {
     "key": "lib_ic_dme_gen_006_reva_preLOG132_pdf",
@@ -1674,13 +2054,23 @@
    },
    {
     "key": "lib_ic_dme_gen_007_rev0_dxf",
-    "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev0.dxf",
+    "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev0_preLOG148.dxf",
     "id": "1VEIDhpBSWxf973St00VClHe_xDD4qkOB",
     "url": "https://drive.google.com/file/d/1VEIDhpBSWxf973St00VClHe_xDD4qkOB/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "3052e01e24c34b10",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-007 Rev 0 (IFU): library elemen zone & conduit ISA/IEC 62443 (30 SEC62443 + 5 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_007_isa62443_zone_conduit_elements_rev1_dxf_log148): LIB-IC-DME-GEN-007 Rev 0 (IFU): library elemen zone & conduit ISA/IEC 62443 (30 SEC62443 + 5 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_007_isa62443_zone_conduit_elements_rev1_dxf_log148",
+    "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev1.dxf",
+    "id": "1pHMV-WCTea8rdy7-cVOptt7qq8Nhh54w",
+    "url": "https://drive.google.com/file/d/1pHMV-WCTea8rdy7-cVOptt7qq8Nhh54w/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev0_preLOG148.dxf"
    },
    {
     "key": "lib_ic_dme_gen_007_reva_preLOG132_dxf",
@@ -1694,13 +2084,23 @@
    },
    {
     "key": "lib_ic_dme_gen_007_rev0_dwg",
-    "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev0.dwg",
+    "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev0_preLOG148.dwg",
     "id": "1eVNCKBLDJVfD-RwLngV1PECEZmoyzJ6X",
     "url": "https://drive.google.com/file/d/1eVNCKBLDJVfD-RwLngV1PECEZmoyzJ6X/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "6edf0e6d8d124978",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-007 Rev 0 (IFU) versi DWG: library elemen zone & conduit ISA/IEC 62443 (30 SEC62443 + 5 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_007_isa62443_zone_conduit_elements_rev1_dwg_log148): LIB-IC-DME-GEN-007 Rev 0 (IFU) versi DWG: library elemen zone & conduit ISA/IEC 62443 (30 SEC62443 + 5 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_007_isa62443_zone_conduit_elements_rev1_dwg_log148",
+    "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev1.dwg",
+    "id": "1EB4Va6fS9O3uuEm2_bZ6q1YD6ZVTnYkE",
+    "url": "https://drive.google.com/file/d/1EB4Va6fS9O3uuEm2_bZ6q1YD6ZVTnYkE/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev0_preLOG148.dwg"
    },
    {
     "key": "lib_ic_dme_gen_007_reva_preLOG132_dwg",
@@ -1714,13 +2114,23 @@
    },
    {
     "key": "lib_ic_dme_gen_007_rev0_pdf",
-    "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev0.pdf",
+    "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev0_preLOG148.pdf",
     "id": "1Y2PwxnXKPzWG-mv0Tw4NLKxPk9SbeziX",
     "url": "https://drive.google.com/file/d/1Y2PwxnXKPzWG-mv0Tw4NLKxPk9SbeziX/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "8e3a3086cc476807",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-007 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library elemen zone & conduit ISA/IEC 62443 (30 SEC62443 + 5 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_007_isa62443_zone_conduit_elements_rev1_pdf_log148): LIB-IC-DME-GEN-007 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library elemen zone & conduit ISA/IEC 62443 (30 SEC62443 + 5 PRJ, 5 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_007_isa62443_zone_conduit_elements_rev1_pdf_log148",
+    "title": "LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev1.pdf",
+    "id": "1VAeqdPnohL15fqdfWtJwlAcyxWb8pj5D",
+    "url": "https://drive.google.com/file/d/1VAeqdPnohL15fqdfWtJwlAcyxWb8pj5D/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-007_ISA62443_Zone_Conduit_Elements_Rev0_preLOG148.pdf"
    },
    {
     "key": "lib_ic_dme_gen_007_reva_preLOG132_pdf",
@@ -1743,13 +2153,23 @@
    },
    {
     "key": "lib_ic_dme_gen_005_rev0_dxf",
-    "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev0.dxf",
+    "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev0_preLOG148.dxf",
     "id": "1Uy9E5YM8ABB0kSNEFZxjLYl55EBqaIxf",
     "url": "https://drive.google.com/file/d/1Uy9E5YM8ABB0kSNEFZxjLYl55EBqaIxf/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "36b743551b25f860",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-005 Rev 0 (IFU): library detail hook-up API RP 551 (44 HK551 + 6 PRJ, 7 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_005_apirp551_hookup_details_rev1_dxf_log148): LIB-IC-DME-GEN-005 Rev 0 (IFU): library detail hook-up API RP 551 (44 HK551 + 6 PRJ, 7 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_005_apirp551_hookup_details_rev1_dxf_log148",
+    "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev1.dxf",
+    "id": "1BZl9_QJSdl1KcJcjoQ3SyG8qWmg83ozI",
+    "url": "https://drive.google.com/file/d/1BZl9_QJSdl1KcJcjoQ3SyG8qWmg83ozI/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev0_preLOG148.dxf"
    },
    {
     "key": "lib_ic_dme_gen_005_reva_preLOG132_dxf",
@@ -1763,13 +2183,23 @@
    },
    {
     "key": "lib_ic_dme_gen_005_rev0_dwg",
-    "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev0.dwg",
+    "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev0_preLOG148.dwg",
     "id": "1VNgSX3Zai9qNEl5rnkokBtIzTfoanotV",
     "url": "https://drive.google.com/file/d/1VNgSX3Zai9qNEl5rnkokBtIzTfoanotV/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "11e7ad8574030272",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-005 Rev 0 (IFU) versi DWG: library detail hook-up API RP 551 (44 HK551 + 6 PRJ, 7 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_005_apirp551_hookup_details_rev1_dwg_log148): LIB-IC-DME-GEN-005 Rev 0 (IFU) versi DWG: library detail hook-up API RP 551 (44 HK551 + 6 PRJ, 7 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_005_apirp551_hookup_details_rev1_dwg_log148",
+    "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev1.dwg",
+    "id": "1va1-sgWujdFnGmQ4PqrsH6oyatTFTCXY",
+    "url": "https://drive.google.com/file/d/1va1-sgWujdFnGmQ4PqrsH6oyatTFTCXY/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev0_preLOG148.dwg"
    },
    {
     "key": "lib_ic_dme_gen_005_reva_preLOG132_dwg",
@@ -1783,13 +2213,23 @@
    },
    {
     "key": "lib_ic_dme_gen_005_rev0_pdf",
-    "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev0.pdf",
+    "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev0_preLOG148.pdf",
     "id": "13rnivvrbzfVKEdAuiB1TJA5iNNpArB1-",
     "url": "https://drive.google.com/file/d/13rnivvrbzfVKEdAuiB1TJA5iNNpArB1-/view",
-    "folder": "03_CAD_DWG/symbol_libraries",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
     "sha256_16": "5ce609ea49feb9fb",
     "group": "Template & Library CAD",
-    "note": "LIB-IC-DME-GEN-005 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library detail hook-up API RP 551 (44 HK551 + 6 PRJ, 7 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)"
+    "note": "ARSIP LOG-148 (digantikan lib_ic_dme_gen_005_apirp551_hookup_details_rev1_pdf_log148): LIB-IC-DME-GEN-005 Rev 0 (IFU) plot PDF AutoCAD (diplot dari Model space per lembar): library detail hook-up API RP 551 (44 HK551 + 6 PRJ, 7 lembar A3); terbit untuk PSTF 1 & 2 setelah disetujui dosen, kop diseragamkan (baris Rev 0 RH RH RH OK OK) (LOG-132)",
+    "archived": true
+   },
+   {
+    "key": "lib_ic_dme_gen_005_apirp551_hookup_details_rev1_pdf_log148",
+    "title": "LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev1.pdf",
+    "id": "1sYeHhFcgnk8xY9Ur0cV8RosIWp_PYAAi",
+    "url": "https://drive.google.com/file/d/1sYeHhFcgnk8xY9Ur0cV8RosIWp_PYAAi/view",
+    "folder": "03_CAD_DWG/symbol_libraries",
+    "group": "Template & Library CAD",
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LIB-IC-DME-GEN-005_APIRP551_Hookup_Details_Rev0_preLOG148.pdf"
    },
    {
     "key": "lib_ic_dme_gen_005_reva_preLOG132_pdf",
@@ -1964,13 +2404,23 @@
    },
    {
     "key": "serahan_pfd_rev0_pdf",
-    "title": "A3_PFD-IC-DME-REA-001_Rev0_A3.pdf",
+    "title": "A3_PFD-IC-DME-REA-001_Rev0_A3_preLOG148.pdf",
     "id": "1qMj3uZ8tfM7NbKzqHrsZyy4F4M2Ks6Wh",
     "url": "https://drive.google.com/file/d/1qMj3uZ8tfM7NbKzqHrsZyy4F4M2Ks6Wh/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-148 (digantikan a3_pfd_ic_dme_rea_001_rev1_a3_pdf_log148): Lampiran A.3 PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+    "sha256_16": "09ec2265f6c56bd8",
+    "archived": true
+   },
+   {
+    "key": "a3_pfd_ic_dme_rea_001_rev1_a3_pdf_log148",
+    "title": "A3_PFD-IC-DME-REA-001_Rev1_A3.pdf",
+    "id": "1x22JjFGxGEs9X4kvBHsyMoc003oJSNLi",
+    "url": "https://drive.google.com/file/d/1x22JjFGxGEs9X4kvBHsyMoc003oJSNLi/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Serahan PSTF 1",
-    "note": "Lampiran A.3 PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
-    "sha256_16": "09ec2265f6c56bd8"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A3_PFD-IC-DME-REA-001_Rev0_A3_preLOG148.pdf"
    },
    {
     "key": "serahan_pid_pdf",
@@ -2017,13 +2467,23 @@
    },
    {
     "key": "serahan_pid_rev0_pdf",
-    "title": "A4_PID-IC-DME-REA-001_Rev0_A3.pdf",
+    "title": "A4_PID-IC-DME-REA-001_Rev0_A3_preLOG148.pdf",
     "id": "1tt72kfXre6Ozb3IATyZ577Bysay1avR4",
     "url": "https://drive.google.com/file/d/1tt72kfXre6Ozb3IATyZ577Bysay1avR4/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-148 (digantikan a4_pid_ic_dme_rea_001_rev1_a3_pdf_log148): Lampiran A.4 P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "0d45ff9c3641d932",
+    "archived": true
+   },
+   {
+    "key": "a4_pid_ic_dme_rea_001_rev1_a3_pdf_log148",
+    "title": "A4_PID-IC-DME-REA-001_Rev1_A3.pdf",
+    "id": "1MVqH8HK_1LWku5lgQ-YLJJis2cs5zWwn",
+    "url": "https://drive.google.com/file/d/1MVqH8HK_1LWku5lgQ-YLJJis2cs5zWwn/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Serahan PSTF 1",
-    "note": "Lampiran A.4 P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
-    "sha256_16": "0d45ff9c3641d932"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A4_PID-IC-DME-REA-001_Rev0_A3_preLOG148.pdf"
    },
    {
     "key": "serahan_pfd_dxf",
@@ -2070,23 +2530,43 @@
    },
    {
     "key": "serahan_pfd_rev0_dxf",
-    "title": "A3_PFD-IC-DME-REA-001_Rev0_A3.dxf",
+    "title": "A3_PFD-IC-DME-REA-001_Rev0_A3_preLOG148.dxf",
     "id": "1qPEyZ9IlTVbzyiEzMkpZD781B2Yi_cA5",
     "url": "https://drive.google.com/file/d/1qPEyZ9IlTVbzyiEzMkpZD781B2Yi_cA5/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-148 (digantikan a3_pfd_ic_dme_rea_001_rev1_a3_dxf_log148): Native DXF PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+    "sha256_16": "1cbfe49754b6983c",
+    "archived": true
+   },
+   {
+    "key": "a3_pfd_ic_dme_rea_001_rev1_a3_dxf_log148",
+    "title": "A3_PFD-IC-DME-REA-001_Rev1_A3.dxf",
+    "id": "1luolX6Vu01o56QefhgmTWFwvJAVZEV5J",
+    "url": "https://drive.google.com/file/d/1luolX6Vu01o56QefhgmTWFwvJAVZEV5J/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "Native DXF PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
-    "sha256_16": "1cbfe49754b6983c"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A3_PFD-IC-DME-REA-001_Rev0_A3_preLOG148.dxf"
    },
    {
     "key": "serahan_pfd_rev0_dwg",
-    "title": "A3_PFD-IC-DME-REA-001_Rev0_A3.dwg",
+    "title": "A3_PFD-IC-DME-REA-001_Rev0_A3_preLOG148.dwg",
     "id": "1sHpYxZiq43r5tyi_pFp4giuuS2NR02kW",
     "url": "https://drive.google.com/file/d/1sHpYxZiq43r5tyi_pFp4giuuS2NR02kW/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-148 (digantikan a3_pfd_ic_dme_rea_001_rev1_a3_dwg_log148): Native DWG PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+    "sha256_16": "b50b91f4ce2d9262",
+    "archived": true
+   },
+   {
+    "key": "a3_pfd_ic_dme_rea_001_rev1_a3_dwg_log148",
+    "title": "A3_PFD-IC-DME-REA-001_Rev1_A3.dwg",
+    "id": "1MXNqR0IHjc7dzSyDXvBGpAOih1ZY_Vzp",
+    "url": "https://drive.google.com/file/d/1MXNqR0IHjc7dzSyDXvBGpAOih1ZY_Vzp/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "Native DWG PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
-    "sha256_16": "b50b91f4ce2d9262"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A3_PFD-IC-DME-REA-001_Rev0_A3_preLOG148.dwg"
    },
    {
     "key": "serahan_pfd_dxf_log118",
@@ -2144,23 +2624,43 @@
    },
    {
     "key": "serahan_pid_rev0_dxf",
-    "title": "A4_PID-IC-DME-REA-001_Rev0_A3.dxf",
+    "title": "A4_PID-IC-DME-REA-001_Rev0_A3_preLOG148.dxf",
     "id": "12Sd9ykHJNicwbOh5nnR0FUXdx2opjcfG",
     "url": "https://drive.google.com/file/d/12Sd9ykHJNicwbOh5nnR0FUXdx2opjcfG/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-148 (digantikan a4_pid_ic_dme_rea_001_rev1_a3_dxf_log148): Native DXF P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "bd561a021e5a6d8a",
+    "archived": true
+   },
+   {
+    "key": "a4_pid_ic_dme_rea_001_rev1_a3_dxf_log148",
+    "title": "A4_PID-IC-DME-REA-001_Rev1_A3.dxf",
+    "id": "1z-Istf1yxBXDbWuXUaHGY46z9OFOTGYE",
+    "url": "https://drive.google.com/file/d/1z-Istf1yxBXDbWuXUaHGY46z9OFOTGYE/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "Native DXF P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
-    "sha256_16": "bd561a021e5a6d8a"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A4_PID-IC-DME-REA-001_Rev0_A3_preLOG148.dxf"
    },
    {
     "key": "serahan_pid_rev0_dwg",
-    "title": "A4_PID-IC-DME-REA-001_Rev0_A3.dwg",
+    "title": "A4_PID-IC-DME-REA-001_Rev0_A3_preLOG148.dwg",
     "id": "1zVjjvV3GEhuzwvhThS3y1TEtHVc-G0jH",
     "url": "https://drive.google.com/file/d/1zVjjvV3GEhuzwvhThS3y1TEtHVc-G0jH/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-148 (digantikan a4_pid_ic_dme_rea_001_rev1_a3_dwg_log148): Native DWG P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "8eb10204eb0da85a",
+    "archived": true
+   },
+   {
+    "key": "a4_pid_ic_dme_rea_001_rev1_a3_dwg_log148",
+    "title": "A4_PID-IC-DME-REA-001_Rev1_A3.dwg",
+    "id": "1gbbxob-Wg83ZbJndFet8n8vu7IBskHws",
+    "url": "https://drive.google.com/file/d/1gbbxob-Wg83ZbJndFet8n8vu7IBskHws/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "Native DWG P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
-    "sha256_16": "8eb10204eb0da85a"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A4_PID-IC-DME-REA-001_Rev0_A3_preLOG148.dwg"
    },
    {
     "key": "serahan_pid_dxf_log118",
@@ -2185,13 +2685,23 @@
    },
    {
     "key": "serahan_est_rev1_xlsx",
-    "title": "A6_CALC_Bab4_Ekonomi_Area1_Rev1.xlsx",
+    "title": "A6_CALC_Bab4_Ekonomi_Area1_Rev1_preLOG148.xlsx",
     "id": "1tdP0SdMxQegmZDLlNVS0vpFhpPhffLhm",
     "url": "https://drive.google.com/file/d/1tdP0SdMxQegmZDLlNVS0vpFhpPhffLhm/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-148 (digantikan a6_calc_bab4_ekonomi_area1_rev2_xlsx_log148): Native Excel (tab Info, CAPEX_IC, OPEX_IC, CAPEX_A1, Ekonomi, Sensitivitas, Input, Ref_Harga_Koordinator, Peta_Harga) dari CALC_Bab4_Ekonomi_Area1.csv; Estimasi CAPEX/OPEX I&C Rev 1 (IFU), 20 Des 2026, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.: harga perangkat lapangan dari referensi Dosen Koordinator, Index Rev 1; CAPEX I&C 655.641 USD, CAPEX Area 1 2.070.338 USD, NPV 1.255.859 USD, IRR 18,2 % (LOG-145)",
+    "sha256_16": "65e252b2d9df25d4",
+    "archived": true
+   },
+   {
+    "key": "a6_calc_bab4_ekonomi_area1_rev2_xlsx_log148",
+    "title": "A6_CALC_Bab4_Ekonomi_Area1_Rev2.xlsx",
+    "id": "1BG9baF0DXlK7ud2KBPOGCayN0THQFecc",
+    "url": "https://drive.google.com/file/d/1BG9baF0DXlK7ud2KBPOGCayN0THQFecc/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "Native Excel (tab Info, CAPEX_IC, OPEX_IC, CAPEX_A1, Ekonomi, Sensitivitas, Input, Ref_Harga_Koordinator, Peta_Harga) dari CALC_Bab4_Ekonomi_Area1.csv; Estimasi CAPEX/OPEX I&C Rev 1 (IFU), 20 Des 2026, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.: harga perangkat lapangan dari referensi Dosen Koordinator, Index Rev 1; CAPEX I&C 655.641 USD, CAPEX Area 1 2.070.338 USD, NPV 1.255.859 USD, IRR 18,2 % (LOG-145)",
-    "sha256_16": "65e252b2d9df25d4"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A6_CALC_Bab4_Ekonomi_Area1_Rev1_preLOG148.xlsx"
    },
    {
     "key": "serahan_urs_docx",
@@ -2216,13 +2726,23 @@
    },
    {
     "key": "serahan_urs_rev1_docx",
-    "title": "A1_URS-IC-DME-REA-001_Rev1.docx",
+    "title": "A1_URS-IC-DME-REA-001_Rev1_preLOG148.docx",
     "id": "1T1M1kti3Td13g1phQKH3p3HbAwKt42NW",
     "url": "https://drive.google.com/file/d/1T1M1kti3Td13g1phQKH3p3HbAwKt42NW/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-148 (digantikan a1_urs_ic_dme_rea_001_rev2_docx_log148): Native Word URS Area 1 Rev 1 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan PFD Rev 0, BFD Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6, TBD-08 booster S-114 (LOG-140)",
+    "sha256_16": "d4477b4cd3c605f7",
+    "archived": true
+   },
+   {
+    "key": "a1_urs_ic_dme_rea_001_rev2_docx_log148",
+    "title": "A1_URS-IC-DME-REA-001_Rev2.docx",
+    "id": "1cp_UI54uGT7BDTH-dcW1jUXuMlaYvW5u",
+    "url": "https://drive.google.com/file/d/1cp_UI54uGT7BDTH-dcW1jUXuMlaYvW5u/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "Native Word URS Area 1 Rev 1 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan PFD Rev 0, BFD Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6, TBD-08 booster S-114 (LOG-140)",
-    "sha256_16": "d4477b4cd3c605f7"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A1_URS-IC-DME-REA-001_Rev1_preLOG148.docx"
    },
    {
     "key": "serahan_fds_docx",
@@ -2247,13 +2767,23 @@
    },
    {
     "key": "serahan_fds_rev0_docx",
-    "title": "A2_FDS-IC-DME-REA-001_Rev0.docx",
+    "title": "A2_FDS-IC-DME-REA-001_Rev0_preLOG148.docx",
     "id": "1jlqltFbAjEr5fjyi5FFtx7F1zsc7dq4J",
     "url": "https://drive.google.com/file/d/1jlqltFbAjEr5fjyi5FFtx7F1zsc7dq4J/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-148 (digantikan a2_fds_ic_dme_rea_001_rev1_docx_log148): Native Word FDS Area 1 Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan URS Rev 1, PFD Rev 0, BFD Rev 0, DBS Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6 (LOG-141)",
+    "sha256_16": "b0f0a27020b3ea83",
+    "archived": true
+   },
+   {
+    "key": "a2_fds_ic_dme_rea_001_rev1_docx_log148",
+    "title": "A2_FDS-IC-DME-REA-001_Rev1.docx",
+    "id": "1FNTQVCnKTym-KXGsC8zug11JKUX-HgPB",
+    "url": "https://drive.google.com/file/d/1FNTQVCnKTym-KXGsC8zug11JKUX-HgPB/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "Native Word FDS Area 1 Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan URS Rev 1, PFD Rev 0, BFD Rev 0, DBS Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6 (LOG-141)",
-    "sha256_16": "b0f0a27020b3ea83"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A2_FDS-IC-DME-REA-001_Rev0_preLOG148.docx"
    },
    {
     "key": "serahan_idx_xlsx",
@@ -2289,13 +2819,23 @@
    },
    {
     "key": "serahan_idx_rev1_xlsx",
-    "title": "A5_Master_Instrument_Index_IO_List_Rev1.xlsx",
+    "title": "A5_Master_Instrument_Index_IO_List_Rev1_preLOG148.xlsx",
     "id": "1kbZ4ua8cZEtAiTyiuilvndY_l_UPukOi",
     "url": "https://drive.google.com/file/d/1kbZ4ua8cZEtAiTyiuilvndY_l_UPukOi/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-148 (digantikan a5_master_instrument_index_io_list_rev2_xlsx_log148): Native Excel (tab Info, Instrument_Index, IO_List) dibangkitkan dari snapshot Sheets; Master Instrument Index & IO List Rev 1 (IFU), 20 Des 2026: Rev 0 + hasil sizing awal yang disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. (Kv/ukuran badan 9 katup kendali, orifice PSV-102 E); 59 tag, 29 I/O fisik (LOG-144)",
+    "sha256_16": "9bcc086f8fc55de3",
+    "archived": true
+   },
+   {
+    "key": "a5_master_instrument_index_io_list_rev2_xlsx_log148",
+    "title": "A5_Master_Instrument_Index_IO_List_Rev2.xlsx",
+    "id": "198SA1eQIVbRZ1pRdQofZn8Jn41TVdqsz",
+    "url": "https://drive.google.com/file/d/198SA1eQIVbRZ1pRdQofZn8Jn41TVdqsz/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "Native Excel (tab Info, Instrument_Index, IO_List) dibangkitkan dari snapshot Sheets; Master Instrument Index & IO List Rev 1 (IFU), 20 Des 2026: Rev 0 + hasil sizing awal yang disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. (Kv/ukuran badan 9 katup kendali, orifice PSV-102 E); 59 tag, 29 I/O fisik (LOG-144)",
-    "sha256_16": "9bcc086f8fc55de3"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A5_Master_Instrument_Index_IO_List_Rev1_preLOG148.xlsx"
    },
    {
     "key": "serahan_dwsim",
@@ -2401,13 +2941,23 @@
    },
    {
     "key": "serahan_dbs_rev1_docx",
-    "title": "A7_DBS-IC-DME-REA-001_Rev1.docx",
+    "title": "A7_DBS-IC-DME-REA-001_Rev1_preLOG148.docx",
     "id": "1EEFtokJm1i3_Aio56Z5IPkF-1AR0Q15z",
     "url": "https://drive.google.com/file/d/1EEFtokJm1i3_Aio56Z5IPkF-1AR0Q15z/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-148 (digantikan a7_dbs_ic_dme_rea_001_rev2_docx_log148): Word I&C Design Basis Rev 1 (IFU), 21 Des 2026, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.: rujukan URS Rev 1, FDS Rev 0, PFD/P&ID Rev 0, IDX Rev 1, EST Rev 1, Alarm DB Rev 0.6; Bab 7 hasil sizing awal LOG-144; tanpa nilai desain baru (LOG-146); dibangun build_cdoc.py dari DBS-IC-DME-REA-001.md (generator build_DBS-IC-DME-REA-001_Rev1_2026-12-20.py)",
+    "sha256_16": "2363e2556d81e309",
+    "archived": true
+   },
+   {
+    "key": "a7_dbs_ic_dme_rea_001_rev2_docx_log148",
+    "title": "A7_DBS-IC-DME-REA-001_Rev2.docx",
+    "id": "1w3ZUoLWk-N-RmCOe4sotVIlIZ0Gj4eyL",
+    "url": "https://drive.google.com/file/d/1w3ZUoLWk-N-RmCOe4sotVIlIZ0Gj4eyL/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "Word I&C Design Basis Rev 1 (IFU), 21 Des 2026, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.: rujukan URS Rev 1, FDS Rev 0, PFD/P&ID Rev 0, IDX Rev 1, EST Rev 1, Alarm DB Rev 0.6; Bab 7 hasil sizing awal LOG-144; tanpa nilai desain baru (LOG-146); dibangun build_cdoc.py dari DBS-IC-DME-REA-001.md (generator build_DBS-IC-DME-REA-001_Rev1_2026-12-20.py)",
-    "sha256_16": "2363e2556d81e309"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan A7_DBS-IC-DME-REA-001_Rev1_preLOG148.docx"
    },
    {
     "key": "pro_ic_dme_gen_001_gdoc",
@@ -2451,12 +3001,22 @@
    },
    {
     "key": "pro_ic_dme_gen_001_revE_gdoc",
-    "title": "PRO-IC-DME-GEN-001 Aturan Penomoran Dokumen dan Gambar Rev E",
+    "title": "PRO-IC-DME-GEN-001 Aturan Penomoran Dokumen dan Gambar Rev E_preLOG148",
     "id": "1NynD1fhud6nJbtbRJ1SoLI4rlVOGQaHXGTNXkFBOvGo",
     "url": "https://docs.google.com/document/d/1NynD1fhud6nJbtbRJ1SoLI4rlVOGQaHXGTNXkFBOvGo/edit",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-148 (digantikan pro_ic_dme_gen_001_aturan_penomoran_dokumen_dan_gambar_rev_f_log148): Aturan penomoran Rev E: kode jenis LIB, tujuh library simbol DXF = LIB-IC-DME-GEN-001..007; draf menunggu PM Area 2/3 dan dosen (LOG-122)",
+    "archived": true
+   },
+   {
+    "key": "pro_ic_dme_gen_001_aturan_penomoran_dokumen_dan_gambar_rev_f_log148",
+    "title": "PRO-IC-DME-GEN-001 Aturan Penomoran Dokumen dan Gambar Rev F",
+    "id": "1bL1Y8v4L1X8jN2idJqFWFhrcYYHxPxVSwt5R5CnHFN0",
+    "url": "https://docs.google.com/document/d/1bL1Y8v4L1X8jN2idJqFWFhrcYYHxPxVSwt5R5CnHFN0/edit",
     "folder": "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Aturan penomoran Rev E: kode jenis LIB, tujuh library simbol DXF = LIB-IC-DME-GEN-001..007; draf menunggu PM Area 2/3 dan dosen (LOG-122)"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan PRO-IC-DME-GEN-001 Aturan Penomoran Dokumen dan Gambar Rev E_preLOG148"
    },
    {
     "key": "pro_ic_dme_gen_001_pdf",
@@ -2504,13 +3064,23 @@
    },
    {
     "key": "pro_ic_dme_gen_001_revE_pdf",
-    "title": "PRO-IC-DME-GEN-001_RevE.pdf",
+    "title": "PRO-IC-DME-GEN-001_RevE_preLOG148.pdf",
     "id": "1o-dkgBEgXjIWR0ZAa7MttiHjulS--hpf",
     "url": "https://drive.google.com/file/d/1o-dkgBEgXjIWR0ZAa7MttiHjulS--hpf/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-148 (digantikan pro_ic_dme_gen_001_revf_pdf_log148): PDF Aturan Penomoran Rev E, 5 hlm (LOG-122)",
+    "sha256_16": "5196c7dd1104bd6d",
+    "archived": true
+   },
+   {
+    "key": "pro_ic_dme_gen_001_revf_pdf_log148",
+    "title": "PRO-IC-DME-GEN-001_RevF.pdf",
+    "id": "1wGjSywHS2PtutbEthh4xeVlEnHCuxhvj",
+    "url": "https://drive.google.com/file/d/1wGjSywHS2PtutbEthh4xeVlEnHCuxhvj/view",
     "folder": "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "PDF Aturan Penomoran Rev E, 5 hlm (LOG-122)",
-    "sha256_16": "5196c7dd1104bd6d"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan PRO-IC-DME-GEN-001_RevE_preLOG148.pdf"
    },
    {
     "key": "legend_leg_ic_dme_gen_001_rev1_dxf",
@@ -2580,43 +3150,83 @@
    },
    {
     "key": "legend_leg_ic_dme_gen_001_rev2_dwg",
-    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2.dwg",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2_preLOG148.dwg",
     "id": "1caaA9FE92P-dyLA3lKlr_LSIIm7NXDjh",
     "url": "https://drive.google.com/file/d/1caaA9FE92P-dyLA3lKlr_LSIIm7NXDjh/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-148 (digantikan leg_ic_dme_gen_001_pid_master_legend_rev3_dwg_log148): Legenda P&ID/PFD bersama Area 1-3 Rev 2 (IFU, 20-12-26), 5 lembar A3 di TPL Rev 2; semua simbol diimpor dari LIB-IC-DME-GEN-001..007 Rev 0 (135 blok); isi disinkronkan dengan RFP, DWSIM tag_map, Master Instrument Index dan PID Rev E (LOG-135)",
+    "sha256_16": "4313f3c70f62f617",
+    "archived": true
+   },
+   {
+    "key": "leg_ic_dme_gen_001_pid_master_legend_rev3_dwg_log148",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev3.dwg",
+    "id": "1TOfdP422zObSTYRTbX_yFAs4gcXu1R1S",
+    "url": "https://drive.google.com/file/d/1TOfdP422zObSTYRTbX_yFAs4gcXu1R1S/view",
     "folder": "03_CAD_DWG/legend",
     "group": "Template & Library CAD",
-    "note": "Legenda P&ID/PFD bersama Area 1-3 Rev 2 (IFU, 20-12-26), 5 lembar A3 di TPL Rev 2; semua simbol diimpor dari LIB-IC-DME-GEN-001..007 Rev 0 (135 blok); isi disinkronkan dengan RFP, DWSIM tag_map, Master Instrument Index dan PID Rev E (LOG-135)",
-    "sha256_16": "4313f3c70f62f617"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2_preLOG148.dwg"
    },
    {
     "key": "legend_leg_ic_dme_gen_001_rev2_dxf",
-    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2.dxf",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2_preLOG148.dxf",
     "id": "1lLR1WLSsa9uCPGgYPy4sXDvCW5aRTV-Q",
     "url": "https://drive.google.com/file/d/1lLR1WLSsa9uCPGgYPy4sXDvCW5aRTV-Q/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-148 (digantikan leg_ic_dme_gen_001_pid_master_legend_rev3_dxf_log148): DXF AC1027 (AutoCAD SaveAs) legenda Rev 2 (LOG-135)",
+    "sha256_16": "2d8177fed9fd5f73",
+    "archived": true
+   },
+   {
+    "key": "leg_ic_dme_gen_001_pid_master_legend_rev3_dxf_log148",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev3.dxf",
+    "id": "1zQDQS6y-7yjc9oqgTVMptVNEiTdd3AkY",
+    "url": "https://drive.google.com/file/d/1zQDQS6y-7yjc9oqgTVMptVNEiTdd3AkY/view",
     "folder": "03_CAD_DWG/legend",
     "group": "Template & Library CAD",
-    "note": "DXF AC1027 (AutoCAD SaveAs) legenda Rev 2 (LOG-135)",
-    "sha256_16": "2d8177fed9fd5f73"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2_preLOG148.dxf"
    },
    {
     "key": "legend_leg_ic_dme_gen_001_rev2_pdf",
-    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2.pdf",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2_preLOG148.pdf",
     "id": "1CXGQF-00Bk5t81RruUoDvpUDs3QiypX8",
     "url": "https://drive.google.com/file/d/1CXGQF-00Bk5t81RruUoDvpUDs3QiypX8/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-148 (digantikan leg_ic_dme_gen_001_pid_master_legend_rev3_pdf_log148): PDF legenda Rev 2, 5 hlm A3, plot AutoCAD monochrome dari Model space (LOG-135)",
+    "sha256_16": "b5bfc5c11dc49967",
+    "archived": true
+   },
+   {
+    "key": "leg_ic_dme_gen_001_pid_master_legend_rev3_pdf_log148",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev3.pdf",
+    "id": "1VWbgdSJJLIEO8blgfVUd1qcegk94q2mJ",
+    "url": "https://drive.google.com/file/d/1VWbgdSJJLIEO8blgfVUd1qcegk94q2mJ/view",
     "folder": "03_CAD_DWG/legend",
     "group": "Template & Library CAD",
-    "note": "PDF legenda Rev 2, 5 hlm A3, plot AutoCAD monochrome dari Model space (LOG-135)",
-    "sha256_16": "b5bfc5c11dc49967"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2_preLOG148.pdf"
    },
    {
     "key": "legend_leg_ic_dme_gen_001_rev2_png",
-    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2_preview.png",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2_preview_preLOG148.png",
     "id": "1pXYlPUysFIqrySprDEM9_lQ2wXm3EZM0",
     "url": "https://drive.google.com/file/d/1pXYlPUysFIqrySprDEM9_lQ2wXm3EZM0/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Template & Library CAD",
+    "note": "ARSIP LOG-148 (digantikan leg_ic_dme_gen_001_pid_master_legend_rev3_preview_png_log148): Pratinjau PNG lembar 1 legenda Rev 2, 150 dpi (LOG-135)",
+    "sha256_16": "9a2109f68c5b8cb4",
+    "archived": true
+   },
+   {
+    "key": "leg_ic_dme_gen_001_pid_master_legend_rev3_preview_png_log148",
+    "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev3_preview.png",
+    "id": "1A0-9yCQ0_bP7vQ3VasRvRVPShvk7X9UI",
+    "url": "https://drive.google.com/file/d/1A0-9yCQ0_bP7vQ3VasRvRVPShvk7X9UI/view",
     "folder": "03_CAD_DWG/legend",
     "group": "Template & Library CAD",
-    "note": "Pratinjau PNG lembar 1 legenda Rev 2, 150 dpi (LOG-135)",
-    "sha256_16": "9a2109f68c5b8cb4"
+    "note": "LOG-148 (21 Des 2026): revisi final setelah audit lintas dokumen LOG-147, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; menggantikan LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2_preview_preLOG148.png"
    },
    {
     "key": "std_iso_10628_1_2015",

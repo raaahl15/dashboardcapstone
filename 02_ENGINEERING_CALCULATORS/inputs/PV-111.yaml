@@ -12,12 +12,12 @@ inputs:
   Z:   {value: 0.90, unit: "-", symbol: Z, label: Faktor kompresibilitas kukus jenuh 21 bar, source: "Dari volume spesifik tabel uap (Z ~ 0,90)", status: LITERATUR}
   k:   {value: 1.30, unit: "-", symbol: k, label: Rasio kalor spesifik kukus, source: "Nilai lazim kukus jenuh (k ~ 1,3)", status: LITERATUR}
   mu:  {value: 0.0159, unit: cP, symbol: mu, label: Viskositas kukus jenuh, source: "IAPWS, uap jenuh 215 °C", status: LITERATUR}
-  flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju maksimum, source: "FDS Rev 0 §1.1", status: ASUMSI}
-  flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju minimum, source: "FDS Rev 0 §1.1", status: ASUMSI}
+  flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju maksimum, source: "FDS Rev 1 §1.1", status: ASUMSI}
+  flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju minimum, source: "FDS Rev 1 §1.1", status: ASUMSI}
   FL:  {value: 0.90, unit: "-", symbol: FL, label: FL, source: "IEC 60534-2-1 Lampiran A, globe single-port", status: ASUMSI}
   Fd:  {value: 0.46, unit: "-", symbol: Fd, label: Fd, source: "IEC 60534-2-1 Lampiran A, globe single-port", status: ASUMSI}
   xT:  {value: 0.72, unit: "-", symbol: xT, label: Faktor rasio beda tekanan, source: "IEC 60534-2-1 Lampiran A, globe single-port parabolik", status: ASUMSI}
-  D:   {value: 52.51, unit: mm, symbol: D, label: Diameter dalam pipa, source: "NPS 2 Sch 40 (kukus ~ 25 m/s); line kukus belum diberi nomor di P&ID Rev 0", status: ASUMSI}
+  D:   {value: 52.51, unit: mm, symbol: D, label: Diameter dalam pipa, source: "NPS 2 Sch 40 (kukus ~ 25 m/s); line kukus belum diberi nomor di P&ID Rev 1", status: ASUMSI}
   d_valve: {value: 52.51, unit: mm, symbol: d, label: Ukuran katup, source: "Kv dihitung pada Fp = 1", status: ASUMSI}
   cv_per_in2: {value: 12, unit: "Cv/in2", label: Cv rated per NPS^2 (globe), source: "Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144)", status: ASUMSI}
   rangeability: {value: 50, unit: "-", label: Rangeability, source: "Tipikal globe", status: ASUMSI}

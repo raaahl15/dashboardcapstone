@@ -32,7 +32,13 @@ $docs = @(
   "IDX-IC-DME-REA-001_Rev1",
   "EST-IC-DME-REA-001_Rev1",
   "DBS-IC-DME-REA-001_Rev0",
-  "DBS-IC-DME-REA-001_Rev1"
+  "DBS-IC-DME-REA-001_Rev1",
+  "URS-IC-DME-REA-001_Rev2",
+  "FDS-IC-DME-REA-001_Terkendali_Rev1",
+  "FDS-IC-DME-REA-001_Master_Rev1",
+  "IDX-IC-DME-REA-001_Rev2",
+  "EST-IC-DME-REA-001_Rev2",
+  "DBS-IC-DME-REA-001_Rev2"
 )
 Push-Location (Join-Path $root "dokumen_terkendali")
 try {

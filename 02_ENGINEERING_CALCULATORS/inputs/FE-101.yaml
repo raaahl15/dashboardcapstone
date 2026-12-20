@@ -15,7 +15,7 @@ inputs:
   mu:    {stream: S-102, field: props_by_phase.liquid.mu, unit: cP, symbol: mu, label: Viskositas cairan}
   phase: {value: liquid, unit: "-", source: "hmb_streams.json S-102 vapor_fraction = 0", status: HMB, label: Fase fluida}
   D:     {value: 52.51, unit: mm, symbol: D, label: Diameter dalam pipa,
-          source: "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev 0)",
+          source: "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev 1)",
           status: ASUMSI}
   dP:    {value: 25.0, unit: kPa, symbol: dP, label: Beda tekanan desain pada skala penuh q_m_FS,
           source: "FDS-IC-DME-REA-001 §1.1 (disetujui PM 13-12-26): 25 kPa pada skala penuh 11.000 kg/h, konvensi rentang DP 0-100 inH2O (0-25 kPa); beta 0,2-0,7. Dulu 25 kPa pada laju normal (LOG-102)",

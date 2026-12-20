@@ -293,6 +293,58 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-148] 2026-12-21 WIB — Revisi final semua dokumen Area 1 (kecuali Laporan) menindaklanjuti audit LOG-147, lalu audit ulang: tidak ada sisa revisi
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("okeey semua keputusan revisi disetujui, lakukan revisi untuk memfinalisasi dan memfiksasi semua dokumen dan berkas yang dibuat (kecuali laporan ...), jika sudah merevisi lakukan audit, cek, dan recheck ulang"). Keputusan revisi disetujui PM dan Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.
+* **Rev** (29 dari 30 butir `AUDIT_LINTAS_DOKUMEN_LOG147.md` selesai; butir 29 ditunda):
+  * Gambar dan pustaka CAD:
+    * TPL-IC-DME-GEN-001 Rev 3 (IFU).
+    * LEG-IC-DME-GEN-001 Rev 3 (IFU): DME >99.99 mol%, PT-103 H, TAL/TAH-104 dan kode baru.
+    * LIB-IC-DME-GEN-001..007 Rev 1 (IFU), dengan rujukan TPL Rev 3 dan antar-library Rev 1.
+    * PFD-IC-DME-REA-001 Rev 1 (IFC), PID-IC-DME-REA-001 Rev 1 (IFC) dan BFD-IC-DME-REA-001 Rev 1 (IFU), termasuk lembar serahan A3/A4.
+  * Dokumen terkendali:
+    * URS Rev 2.
+    * FDS Rev 1, terkendali dan master. Kedua Gdoc diedit di tempat, lalu mirror, tex dan docx dibangun ulang.
+    * IDX Rev 2 (Sheets, CSV, tex dan xlsx). PSV-101 set 16,1 barg ASUMSI orifice K, PSV-102 mengikuti CALC_API520 rev 2.1.
+    * EST Rev 2: angka tetap (CAPEX I&C 655.641, CAPEX Area 1 2.070.338, NPV 1.255.859 USD, IRR 18,2 %), hanya rujukan.
+    * DBS Rev 2: PSV-101 orifice K 1.185,8 mm² (perlu 880,1 mm²), Alarm DB Rev 0.
+    * PRO-IC-DME-GEN-001 Rev F: tabel status IFR/IFA/IFC/IFU, tabel revisi berlaku diperbarui, baris IDX ganda dihapus. Gdoc baru dibuat dan PDF diekspor dari Gdoc.
+  * Data dan kalkulator:
+    * Alarm DB naik Rev 0 (IFU), dengan PAH-106 17,5 bar(a) dan PT-103 H 15,5 bar(a) di Class 2. C&E diselaraskan.
+    * `tag_map` 1.4 (P-101A/B FINAL, deskripsi T-101 16,7 bar(a)/19 barg/MAWP 21,3 barg); `hmb_streams.md` dan `DME.md` 1.1.
+    * RFP md 1.0: ESDV = XV-102/XY-102, §6 memuat nomor dokumen serahan.
+    * CALC_API520 rev 2.1: PSV-101 dihitung ulang, set 16,1 barg dan tekanan balik flare 2,0 bar(a).
+    * 13 input yaml: rujukan Rev 0 diubah ke Rev 1. `npm run calc` dijalankan ulang, angka tidak berubah.
+    * CALC_ASME_VIII companion 1.1 (hold-up 11,3 menit).
+    * SYMBOL_LIBRARIES.md dan TPL md merujuk PRO Rev F.
+    * `tag_validation_report` 0.5 terhadap P&ID Rev 1 DXF: 0 ERROR, 0 WARNING.
+  * Matrix Daftar Dokumen dan Template Bersama diperbarui. Baris 33 (zip LaTeX) diberi status "Perlu revisi", menunggu Laporan.
+  * `google_workspace_registry.json`: 61 entri lama ditandai arsip, entri baru `*_log148` ditambahkan, dan `build_manifest` menyalin ke cockpit.
+  * `build_all_latex.ps1`: tex Rev baru ditambahkan. Tex lama tetap ada karena Laporan masih merujuknya.
+* **Cek ulang**:
+  * Grep repo untuk "Rev E", "Rev 0" lama, "IDX Rev 1", "CALC_API520 rev 2.0" dan "16.0 barg": yang tersisa hanya baris riwayat revisi dan tex revisi lama yang dipakai Laporan.
+  * Teks DXF P&ID/PFD/BFD Rev 1, LEG Rev 3 dan TPL Rev 3 dipindai: rujukan lama hanya muncul di baris tabel revisi. "TAG / SIZING TBD" di BFD adalah booster S-114, lingkup PSTF 2.
+  * `validate_tags.py --dxf` P&ID Rev 1: 0 ERROR, 0 WARNING.
+  * IDX Rev 2 diunggah ulang setelah ditemukan PSV-102 masih "rev 2.0". FDS Rev 1 juga diunggah ulang untuk CALC_API520 2.1. Unggahan pertama keduanya diarsip `_superseded_LOG148`.
+* **Berkas Drive** (ID lengkap ada di scratchpad `log148_ids.txt`, tidak dimasukkan repo):
+  * TPL Rev 3 dwt `110MfM…`; LEG Rev 3 pdf `1VWbgd…`; PFD Rev 1 pdf `1GeSvV…`; P&ID Rev 1 pdf `14-AZO…`; BFD Rev 1 pdf `1NUoh5…`.
+  * LIB Rev 1 pdf: 001 `1v_0Hk…`, 002 `18F78Q…`, 003 `1bLkEQ…`, 004 `1koSEY…`, 005 `1sYeHh…`, 006 `15uqNN…`, 007 `1VAeqd…`.
+  * Serahan 02_LAMPIRAN_PDF/03_NATIVE:
+    * PFD A3 `1x22Jj…`, P&ID A4 `1MVqH8…`, BFD `12c_9x…`.
+    * URS Rev 2 pdf `1QLebw…`/docx `1cp_UI…`.
+    * FDS Rev 1 pdf `1HZ--Q…`/docx `1FNTQV…`/master `1rhM1A…`.
+    * IDX Rev 2 pdf `1ZYY2Z…`/xlsx `198SA1…`; EST Rev 2 pdf `1Y8XPu…`/xlsx `1BG9ba…`; DBS Rev 2 pdf `1v7qSx…`/docx `1w3ZUo…`.
+  * PRO Rev F: gdoc `1bL1Y8…`, pdf `1wGjSy…`.
+  * Ada 64 berkas revisi lama yang dipindah ke `01_PROJECT_WORKSPACE/99_ARSIP` dengan akhiran `_preLOG148` atau `_superseded_LOG148`. Tidak ada yang dihapus.
+  * Generator ada di `CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\` (`build_IDX/EST/DBS-..._Rev2_2026-12-21.py` dan builder gambar Rev 1/Rev 3). docx dibuat di `controlled_docs_2026-12-13\out\`.
+* **Terbuka**:
+  * Laporan belum diperbarui, menunggu perintah PM. Laporan masih merujuk revisi lama (P&ID/PFD Rev E, Lampiran A Rev 0/1).
+  * Butir 29, zip LaTeX native, dibangun ulang setelah Laporan selesai.
+  * PRO Rev F masih menunggu persetujuan PM Area 2/3 untuk kode seksi DS1/DS2.
+  * Baris riwayat revisi lama di beberapa companion CALC/Index masih memakai penulis "Claude Code (AI)". Ini riwayat dan tidak diubah.
+  * Pembekuan dokumen ("siap dikumpulkan") menunggu perintah PM.
+
+---
+
 ### [LOG-147] 2026-12-21 WIB — Audit lintas dokumen Area 1 sebelum Laporan diperbarui: 30 butir revisi didaftar, belum ada dokumen yang diubah
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("sebelum mengerjakan laporan, lakukan cek, recheck dan audit ke semua dokumen ... jangan lakukan revisi dulu, tapi list apa aja yang direvisi (semua dokumen kecuali laporan)").
 * **Cek ulang** (cara):
