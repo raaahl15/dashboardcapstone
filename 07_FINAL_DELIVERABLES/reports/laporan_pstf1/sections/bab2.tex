@@ -1,13 +1,13 @@
 \chapter{FUNCTIONAL DESIGN SPECIFICATION / CONTROL NARRATIVE}
 
-Bab ini menjabarkan logika kendali Area 1 (area 100) secara sekuensial, mulai dari kesiapan instrumen dan kalibrasi dasar, strategi kendali regulatori, urutan start-up, operasi normal, sampai shutdown dan interlock, dengan format redaksi mengikuti ANSI/\allowbreak{}ISA-5.06.01 sesuai Panduan PSTF 1 (Lampiran 3A). Isi diturunkan dari FDS-IC-DME-REA-001 Rev 0.5.4 (master, PIC Altaf Ramadhan Parvez) dan diselaraskan dengan PFD PFD-IC-DME-REA-001 Rev E, Draf P\&ID PID-IC-DME-REA-001 Rev E, serta Master Instrument Index (57 tag). Setpoint mengikuti HMB DWSIM (model DME.dwxmz tidak diubah). Nilai bertanda [TBD] belum boleh dikutip sebagai hasil desain. Label [TBD PSTF 2] menandai butir yang memang masuk lingkup PSTF 2 (data vendor katalis, disiplin proses, HAZOP/\allowbreak{}LOPA, atau komisioning), sedangkan label [TBD sebelum G2] dipakai untuk butir yang harus ditutup tim sebelum Evaluasi PSTF 1; per 13 Des 2026 tidak ada lagi butir dengan label ini. Batas alarm dan toleransi loop pada bab ini adalah keputusan proyek (Rev 0.5.1, 13 Des 2026) dan diverifikasi ulang pada rasionalisasi alarm PSTF 2.
+Bab ini menjabarkan logika kendali Area 1 (area 100) secara sekuensial, mulai dari kesiapan instrumen dan kalibrasi dasar, strategi kendali regulatori, urutan start-up, operasi normal, sampai shutdown dan interlock, dengan format redaksi mengikuti ANSI/\allowbreak{}ISA-5.06.01 sesuai Panduan PSTF 1 (Lampiran 3A). Isi diturunkan dari FDS-IC-DME-REA-001 Rev 1 (Lampiran A.2; PIC Altaf Ramadhan Parvez, disetujui Dosen Pembimbing) dan selaras dengan PFD PFD-IC-DME-REA-001 Rev 1, P\&ID PID-IC-DME-REA-001 Rev 1, serta Master Instrument Index IDX-IC-DME-REA-001 Rev 2 (59 tag). Setpoint mengikuti HMB DWSIM (model DME.dwxmz tidak diubah). Nilai bertanda [TBD] belum boleh dikutip sebagai hasil desain. Label [TBD PSTF 2] menandai butir yang memang masuk lingkup PSTF 2 (data vendor katalis, disiplin proses, HAZOP/\allowbreak{}LOPA, atau komisioning), sedangkan label [TBD sebelum G2] dipakai untuk butir yang harus ditutup tim sebelum Evaluasi PSTF 1; per 13 Des 2026 tidak ada lagi butir dengan label ini. Batas alarm dan toleransi loop pada bab ini adalah keputusan proyek (FDS Rev 0.5.1, 13 Des 2026; kelas alarm mengikuti Master Alarm Database Rev 0) dan diverifikasi ulang pada rasionalisasi alarm PSTF 2.
 
 \section{Ruang Lingkup, Antarmuka, dan Dokumen Rujukan}
 Lingkup kendali mencakup seksi reaktor Area 1, mulai dari umpan metanol segar S-101 dari tangki OSBL sampai efluen S-107 yang keluar ke Area 2 (kolom distilasi 1), ditambah metanol daur ulang S-114 yang masuk dari Area 3. Peralatan dalam lingkup adalah P-101A/\allowbreak{}B, T-101, E-101, R-101 (termasuk sisi kukus), dan E-102. Fungsi SIS (TSHH-102, XV-102) hanya dirujuk; logika dan target SIL dirinci pada PSTF 2 (HAZOP dan LOPA). Kendali tekanan, refluks, dan kemurnian kolom distilasi 1 berada di lingkup Area 2.
 
 Antarmuka proses Area 1 adalah sebagai berikut. Efluen S-107 (dua fase, 89 $^\circ$C, 10,4 bar(a)) keluar battery limit melalui line 3"-EFF-10-1007-A1A-PP setelah katup tekanan balik PV-103. Daur ulang S-114 (2.234,7 kg/\allowbreak{}jam, 25,3 $^\circ$C) masuk T-101 melalui line 1-1/\allowbreak{}2"-ME-10-1014-A1A-NI; karena T-101 beroperasi sekitar 16,7 bar(a), S-114 perlu tiba pada tekanan minimal sekitar 16,9 bar(a). Firma Area 3 mengonfirmasi pada 13 Des 2026 bahwa S-114 dikirim pada 1.550 kPa (15,5 bar(a)), 25,3 $^\circ$C, 2.234,73 kg/\allowbreak{}jam (69,30 kmol/\allowbreak{}jam; 2,84 m$^{3}$/jam), sama dengan HMB DWSIM. Tekanan kirim ini kurang sekitar 1,4 bar dari kebutuhan T-101, sehingga firma mengusulkan pompa booster daur ulang pada S-114 di sisi Area 1 [TBD PSTF 2: sizing pompa, tag, dan revisi P\&ID]. Area 1 tidak mengendalikan laju S-114; perubahannya diserap LIC-105. Utilitas yang dipakai adalah minyak panas 300/\allowbreak{}200 $^\circ$C untuk E-101, air umpan ketel dan kukus 21 bar(a) untuk R-101, air pendingin 30/\allowbreak{}40 $^\circ$C untuk E-102, N2 untuk blanket T-101, serta flare untuk PSV-101, PSV-102, dan PV-116B.
 
-Dokumen rujukan: RFP KAK-IC-DME-2026-001; Bab 1 laporan ini (URS-011 sampai URS-054 dan Tabel 1.10 TBD); PFD PFD-IC-DME-REA-001 Rev E; Draf P\&ID PID-IC-DME-REA-001 Rev E; Master Instrument Index dan IO List (57 tag); HMB DWSIM DME.dwxmz; ANSI/\allowbreak{}ISA-5.06.01, ISA-5.1, ISA-18.2, ISA-101.01, dan IEC 61511. Dasar desain I\&C yang dipakai bab ini (kondisi antarmuka dan utilitas, arsitektur sistem kendali, kriteria instrumen lapangan, basis sizing, dan filosofi alarm) dihimpun dalam I\&C Design Basis DBS-IC-DME-REA-001 Rev 0 (Lampiran A.7). Singkatan mode kontroler: AUTO (otomatis), MAN (manual), CAS (kaskade); FC/\allowbreak{}FO = fail-closed/\allowbreak{}fail-open.
+Dokumen rujukan: RFP KAK-IC-DME-2026-001; Bab 1 laporan ini (URS-011 sampai URS-054 dan Tabel 1.10 TBD); PFD PFD-IC-DME-REA-001 Rev 1; P\&ID PID-IC-DME-REA-001 Rev 1; Master Instrument Index dan IO List IDX-IC-DME-REA-001 Rev 2 (59 tag); Master Alarm Database Rev 0; HMB DWSIM DME.dwxmz; ANSI/\allowbreak{}ISA-5.06.01, ISA-5.1, ISA-18.2, ISA-101.01, dan IEC 61511. Dasar desain I\&C yang dipakai bab ini (kondisi antarmuka dan utilitas, arsitektur sistem kendali, kriteria instrumen lapangan, basis sizing, dan filosofi alarm) dihimpun dalam I\&C Design Basis DBS-IC-DME-REA-001 Rev 2 (Lampiran A.7). Singkatan mode kontroler: AUTO (otomatis), MAN (manual), CAS (kaskade); FC/\allowbreak{}FO = fail-closed/\allowbreak{}fail-open.
 
 \section{Kesiapan Instrumen dan Kalibrasi Dasar}
 Sebelum injeksi proses, seluruh instrumen loop harus siap dan katup kendali berada pada posisi aman. Sesuai RFP \S2.3 (URS-035), seluruh transmitter berprotokol HART (atau Foundation Fieldbus) dan terhubung ke Asset Management System (AMS), sehingga konfigurasi rentang dan status diagnostik transmitter dapat diperiksa dari ruang kendali. Rentang tiap transmitter ditetapkan pada Master Instrument Index (Tabel 2.4) dengan aturan sizing berikut: transmitter aliran (DP) bekerja pada 70--80 \% span saat laju normal dan tidak lebih dari 95 \% pada laju maksimum; transmitter tekanan dan suhu bekerja pada 30--75 \% span dan rentangnya mencakup batas alarm, trip, dan set PSV; gauge lokal bekerja tidak lebih dari 75 \% skala penuh (FDS \S1.1). Orifice FE-101 di S-102 di-sizing untuk 25 kPa pada skala penuh 11.000 kg/\allowbreak{}jam (ISO 5167-2).
@@ -22,7 +22,7 @@ Kalibrasi berkala dianggarkan satu kali per tahun untuk 29 instrumen (Bab 4, Tab
 \hline
 \textbf{Katup} & \textbf{Posisi aman} & \textbf{Dampak proses} \\ \hline\hline
 \endfirsthead
-\multicolumn{3}{l}{\textit{\small Lanjutan Posisi aman katup kendali Area 1}} \\
+\multicolumn{3}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Katup} & \textbf{Posisi aman} & \textbf{Dampak proses} \\ \hline\hline
 \endhead
@@ -54,7 +54,7 @@ Suhu umpan reaktor dari E-101 dikendalikan terpisah oleh TIC-104 (TT-104) melalu
 \hline
 \textbf{Loop} & \textbf{CV} & \textbf{MV (elemen akhir, posisi aman)} & \textbf{DV (gangguan utama)} & \textbf{SP / mode normal} \\ \hline\hline
 \endfirsthead
-\multicolumn{5}{l}{\textit{\small Lanjutan Daftar loop kendali regulatori Area 1 (CV, MV, DV)}} \\
+\multicolumn{5}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Loop} & \textbf{CV} & \textbf{MV (elemen akhir, posisi aman)} & \textbf{DV (gangguan utama)} & \textbf{SP / mode normal} \\ \hline\hline
 \endhead
@@ -84,7 +84,7 @@ Urutan pada Tabel 2.3 disusun pada tingkat konseptual (FEED) untuk beban nominal
 \hline
 \textbf{No} & \textbf{Langkah} & \textbf{Kondisi izin (permissive)} & \textbf{Mode kontroler} \\ \hline\hline
 \endfirsthead
-\multicolumn{4}{l}{\textit{\small Lanjutan Urutan start-up Area 1}} \\
+\multicolumn{4}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{No} & \textbf{Langkah} & \textbf{Kondisi izin (permissive)} & \textbf{Mode kontroler} \\ \hline\hline
 \endhead
@@ -113,7 +113,7 @@ Pada operasi normal, TIC-101 berada pada AUTO dan FIC-101 pada CAS; loop lain be
 \hline
 \textbf{Loop} & \textbf{Variabel} & \textbf{Setpoint} & \textbf{Toleransi} & \textbf{Rentang alat (MII)} & \textbf{Sumber} \\ \hline\hline
 \endfirsthead
-\multicolumn{6}{l}{\textit{\small Lanjutan Setpoint, toleransi, dan rentang alat per loop}} \\
+\multicolumn{6}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Loop} & \textbf{Variabel} & \textbf{Setpoint} & \textbf{Toleransi} & \textbf{Rentang alat (MII)} & \textbf{Sumber} \\ \hline\hline
 \endhead
@@ -142,7 +142,7 @@ Batas alarm (Tabel 2.5) ditetapkan di luar pita toleransi Tabel 2.4 dan cukup ja
 \hline
 \textbf{Instrumen} & \textbf{L} & \textbf{H} & \textbf{HH} \\ \hline\hline
 \endfirsthead
-\multicolumn{4}{l}{\textit{\small Lanjutan Batas alarm Area 1}} \\
+\multicolumn{4}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Instrumen} & \textbf{L} & \textbf{H} & \textbf{HH} \\ \hline\hline
 \endhead
@@ -152,7 +152,7 @@ Batas alarm (Tabel 2.5) ditetapkan di luar pita toleransi Tabel 2.4 dan cukup ja
 TT-101 (bed R-101) & TAL-101: 240 $^\circ$C & TAH-101: 360 $^\circ$C & TAHH-101: 400 $^\circ$C; trip TSHH-102 terpisah [PSTF 2] \\ \hline
 TT-104 (keluaran E-101) & TAL-104: 240 $^\circ$C & TAH-104: 260 $^\circ$C & -- \\ \hline
 LT-105 (level T-101) & LAL-105: 25 \% & LAH-105: 75 \% & -- \\ \hline
-PT-103 (tekanan R-101) & -- & 15,5 bar(a), sah bila set PSV-101 $\ge$ sekitar 16,1 barg [TBD-01, PSTF 2] & -- \\ \hline
+PT-103 (tekanan R-101) & -- & 15,5 bar(a), berlaku dengan set PSV-101 asumsi 16,1 barg (dikonfirmasi pada TBD-01, PSTF 2) & -- \\ \hline
 PT-106 (tekanan T-101) & -- & PAH-106: 17,5 bar(a) & -- \\ \hline
 PDT-112 ($\Delta$P unggun R-101) & -- & PDAH-112: +25 kPa di atas unggun bersih & -- \\ \hline
 LT-113 (level air ketel R-101) & LAL-113: 30 \% & -- & -- \\ \hline
@@ -167,7 +167,7 @@ LT-113 (level air ketel R-101) & LAL-113: 30 \% & -- & -- \\ \hline
 \hline
 \textbf{Gangguan} & \textbf{Tanggapan sistem kendali} & \textbf{Tindakan operator} \\ \hline\hline
 \endfirsthead
-\multicolumn{3}{l}{\textit{\small Lanjutan Tanggapan terhadap gangguan umum}} \\
+\multicolumn{3}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Gangguan} & \textbf{Tanggapan sistem kendali} & \textbf{Tindakan operator} \\ \hline\hline
 \endhead
@@ -208,7 +208,7 @@ Trip high-high suhu reaktor TSHH-102 memakai tiga elemen TE-102A/\allowbreak{}B/
 \hline
 \textbf{Pemicu} & \textbf{Aksi} & \textbf{Waktu respons} \\ \hline\hline
 \endfirsthead
-\multicolumn{3}{l}{\textit{\small Lanjutan Aksi SIS TSHH-102}} \\
+\multicolumn{3}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Pemicu} & \textbf{Aksi} & \textbf{Waktu respons} \\ \hline\hline
 \endhead
@@ -222,5 +222,5 @@ TSHH-102 & XA-102 tampil di HMI & < 1 detik \\ \hline
 }
 
 \section{Butir Terbuka}
-Butir berikut masih [TBD] dan tidak boleh dikutip sebagai hasil desain. Butir sebelum Evaluasi PSTF 1 (G2), yaitu konfirmasi tekanan kirim S-114 dengan firma Area 3, sudah ditutup pada 13 Des 2026: S-114 tiba pada 15,5 bar(a), sekitar 1,4 bar di bawah kebutuhan T-101, sehingga pompa booster daur ulang pada S-114 diusulkan dan dirancang pada PSTF 2. Durasi stabilisasi start-up (3 $\times$ $\tau$th R-101) kini berupa perkiraan awal sekitar 95 menit (subbab 1.2.5, TBD-05) dan dikonfirmasi vendor katalis di PSTF 2. Yang masuk lingkup PSTF 2 adalah laju dan metode pemanasan awal R-101 (data vendor katalis, disiplin proses); setpoint TSHH-102 dan target SIL (HAZOP/\allowbreak{}LOPA); set PSV-101 (TBD-01) yang menjadi syarat alarm H PT-103; prosedur kalibrasi awal dan loop check (komisioning); serta rincian shutdown normal, termasuk perintah penutupan normal XV-102 (disiplin proses).
+Butir berikut masih [TBD] dan tidak boleh dikutip sebagai hasil desain. Butir sebelum Evaluasi PSTF 1 (G2), yaitu konfirmasi tekanan kirim S-114 dengan firma Area 3, sudah ditutup pada 13 Des 2026: S-114 tiba pada 15,5 bar(a), sekitar 1,4 bar di bawah kebutuhan T-101, sehingga pompa booster daur ulang pada S-114 diusulkan dan dirancang pada PSTF 2. Durasi stabilisasi start-up (3 $\times$ $\tau$th R-101) kini berupa perkiraan awal sekitar 95 menit (subbab 1.2.5, TBD-05) dan dikonfirmasi vendor katalis di PSTF 2. Yang masuk lingkup PSTF 2 adalah laju dan metode pemanasan awal R-101 (data vendor katalis, disiplin proses); setpoint TSHH-102 dan target SIL (HAZOP/\allowbreak{}LOPA); konfirmasi set PSV-101 (TBD-01; asumsi 16,1 barg menjadi dasar alarm H PT-103); sizing, tag, dan revisi P\&ID pompa booster S-114 (TBD-08); prosedur kalibrasi awal dan loop check (komisioning); serta rincian shutdown normal, termasuk perintah penutupan normal XV-102 (disiplin proses).
 

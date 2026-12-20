@@ -13,6 +13,7 @@
 \usepackage{setspace}
 \usepackage{array,tabularx,longtable,xltabular,multirow}
 \usepackage{ragged2e}
+\usepackage{indentfirst}
 \usepackage{graphicx}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath,amssymb}
@@ -114,6 +115,11 @@
 \newcommand{\namaD}[1]{\gdef\@namaD{#1}} \newcommand{\nimD}[1]{\gdef\@nimD{#1}}
 \newcommand{\namaE}[1]{\gdef\@namaE{#1}} \newcommand{\nimE}[1]{\gdef\@nimE{#1}}
 \newcommand{\koordinator}[1]{\gdef\@koordinator{#1}}
+\newcommand{\koordinatorgelar}[1]{\gdef\@koordinatorgelar{#1}}
+\newcommand{\pembimbinggelar}[1]{\gdef\@pembimbinggelar{#1}}
+\newcommand{\nipkoordinator}[1]{\gdef\@nipkoordinator{#1}}
+\newcommand{\pembimbing}[1]{\gdef\@pembimbing{#1}}
+\newcommand{\nippembimbing}[1]{\gdef\@nippembimbing{#1}}
 \newcommand{\kajur}[1]{\gdef\@kajur{#1}}
 \newcommand{\nipkajur}[1]{\gdef\@nipkajur{#1}}
 
@@ -162,19 +168,22 @@
       4. & \@namaD & (\@nimD) \\
       5. & \@namaE & (\@nimE) \\
     \end{tabularx}
-    \vspace{0.6cm}
+    \vspace{0.4cm}
     \begin{center} Telah diperiksa dan disetujui pada tanggal \@tglujian \end{center}
-    \vspace{0.6cm}
+    \vspace{0.2cm}
+    \begin{center} \textbf{Tim Penilai:} \end{center}
+    \noindent
+    \begin{tabularx}{\textwidth}{C C}
+      Dosen Koordinator, & Dosen Pembimbing, \\[2.0cm]
+      \uline{\@koordinator} & \uline{\@pembimbing} \\
+      \uline{\@koordinatorgelar} & \uline{\@pembimbinggelar} \\
+      NIP. \@nipkoordinator & NIP. \@nippembimbing
+    \end{tabularx}
 
-    \begin{center}
-      \textbf{Tim Penilai:}\\[0.4cm]
-      Dosen Koordinator: \@koordinator
-    \end{center}
-
-    \vspace{1.6cm}
+    \vspace{0.8cm}
     \begin{center}
       Mengetahui, \\
-      Ketua Departemen Teknik Nuklir dan Teknik Fisika \\ Fakultas Teknik UGM \\[2.4cm]
+      Ketua Departemen Teknik Nuklir dan Teknik Fisika \\ Fakultas Teknik UGM \\[2.0cm]
       \uline{\@kajur} \\ NIP. \@nipkajur
     \end{center}
   \end{onehalfspace}\clearpage
@@ -263,10 +272,15 @@
 \namaE{Altaf Ramadhan Parvez}              \nimE{23/516814/TK/56822}
 
 \thselesai{2026}
-\tglpenulisan{\underline{\hspace{4.5cm}}}
-\tglujian{\underline{\hspace{4.5cm}}}
+\tglpenulisan{21 Desember 2026}
+\tglujian{21 Desember 2026}
 
-\koordinator{\underline{\hspace{6cm}}}
+\koordinator{Dr.-Ing. Ir. Awang Noor Indra Wardana,}
+\koordinatorgelar{S.T., M.T., M.Sc., IPM}
+\nipkoordinator{197804012014041001}
+\pembimbing{Dr. Ir. Thomas Oka Pratama,}
+\pembimbinggelar{S.T., M.Eng.}
+\nippembimbing{111199610202201101}
 \kajur{Prof. Dr. Ir. Faridah, S.T., M.Sc., IPU. ASEAN Eng}
 \nipkajur{197602142002122001}
 
@@ -301,6 +315,7 @@
 \input{sections/bab2.tex}
 \input{sections/bab3.tex}
 \input{sections/bab4.tex}
+\input{sections/pustaka.tex}
 \input{sections/lampiran.tex}
 \end{onehalfspace}
 

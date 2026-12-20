@@ -14,67 +14,63 @@
   \endgroup
   \pdfpagewidth=210mm \pdfpageheight=297mm \paperwidth=210mm \paperheight=297mm
 }
+% Sisip halaman PDF landscape yang diputar 90 derajat ke halaman portrait (isi tidak diubah):
+% #1 lebar portrait mm, #2 tinggi portrait mm, #3 berkas, #4 halaman, #5 entri daftar isi
+\newcommand{\sisipputar}[5]{%
+  \clearpage
+  \begingroup
+  \pdfpagewidth=#1mm \pdfpageheight=#2mm \paperwidth=#1mm \paperheight=#2mm
+  \thispagestyle{empty}\mbox{}%
+  \if\relax\detokenize{#5}\relax\else\phantomsection\addcontentsline{toc}{section}{#5}\fi
+  \begin{tikzpicture}[remember picture, overlay]
+    \node[inner sep=0pt] at (current page.center) {\includegraphics[page=#4,width=#2mm,height=#1mm,keepaspectratio,angle=90]{#3}};
+  \end{tikzpicture}%
+  \clearpage
+  \endgroup
+  \pdfpagewidth=210mm \pdfpageheight=297mm \paperwidth=210mm \paperheight=297mm
+}
+% Sisip seluruh halaman satu dokumen: #1 makro (\sisiphalaman/\sisipputar), #2 lebar, #3 tinggi, #4 berkas, #5 jumlah halaman, #6 entri daftar isi
+\newcommand{\sisipdokumen}[6]{%
+  #1{#2}{#3}{#4}{1}{#6}%
+  \foreach \hal in {2,...,#5}{#1{#2}{#3}{#4}{\hal}{}}%
+}
 
 % =====================================================================
-% LAMPIRAN A — DOKUMEN TERKENDALI (termasuk Draf P&ID A3)
+% LAMPIRAN A — DOKUMEN TERKENDALI (urutan A1–A7 mengikuti Matrix Kelengkapan, tab Daftar Dokumen)
 % =====================================================================
 \chapter{DOKUMEN TERKENDALI}
-Sesuai arahan Dosen Koordinator (kuliah Pertemuan 13), dokumen proyek dilampirkan sebagai dokumen terkendali. Header dan footer tiap dokumen memuat judul, nomor dokumen, revisi, tanggal, halaman x dari y, serta penyusun, pemeriksa, dan penyetuju; gambar PFD dan P\&ID memakai title block standar A3. Draf P\&ID A3 yang diwajibkan Panduan (Lampiran 3A) disajikan sebagai A.4. Ketujuh dokumen dilampirkan utuh pada halaman-halaman berikut dengan penomoran halaman masing-masing. Berkas PDF tersimpan di folder serahan Google Drive 02\_PSTF1\_SERAHAN\_KELOMPOK1\_AREA1/\allowbreak{}02\_LAMPIRAN\_PDF, dan format aslinya terdaftar pada Lampiran C.
+Sesuai arahan Dosen Koordinator (kuliah Pertemuan 13), dokumen proyek dilampirkan sebagai dokumen terkendali dengan header dan footer berisi judul, nomor dokumen, revisi, tanggal, halaman, serta penyusun, pemeriksa, dan penyetuju. Gambar PFD dan P\&ID memakai title block A3 TPL-IC-DME-GEN-001 Rev 3; P\&ID pada A.4 memenuhi Draf P\&ID yang diwajibkan Panduan (Lampiran 3A). Halaman berorientasi lanskap (A.3, A.4, dan A.5) diputar 90$^\circ$ ke orientasi potret tanpa mengubah isi. Seluruh dokumen disetujui Dosen Pembimbing dan tersimpan di folder serahan 02\_LAMPIRAN\_PDF; format aslinya terdaftar pada Lampiran C.
 
-A.1 \textbf{URS-IC-DME-REA-001 Rev 1}: User Requirements Specification Sistem I\&C Seksi Reaktor (isi sama dengan subbab 1.3; struktur mengikuti templat URS bersama Area 1, 2, dan 3); disusun Ihsaan Zauhair Tsaqif Prawira.
+\begin{enumerate}[label=A.\arabic*, leftmargin=2.6em, itemsep=2pt]
+\item \textbf{URS-IC-DME-REA-001 Rev 2 (IFU)}: User Requirements Specification (isi sama dengan subbab 1.3); disusun Ihsaan Zauhair Tsaqif Prawira.
+\item \textbf{FDS-IC-DME-REA-001 Rev 1 (IFU)}: Functional Design Specification dan Control Narrative (diringkas pada Bab 2); disusun Altaf Ramadhan Parvez.
+\item \textbf{PFD-IC-DME-REA-001 Rev 1 (IFC)}: Process Flow Diagram dengan neraca massa dan panas (ISO 10628), A3; disusun Ihsaan Zauhair Tsaqif Prawira.
+\item \textbf{PID-IC-DME-REA-001 Rev 1 (IFC)}: P\&ID Area 1 (ANSI/\allowbreak{}ISA-5.1), A3, 59 tag; disusun Jonathan Pangihutan Michael Siahaan.
+\item \textbf{IDX-IC-DME-REA-001 Rev 2 (IFU)}: Master Instrument Index dan IO List (59 tag, 29 titik I/\allowbreak{}O fisik); disusun Jonathan Pangihutan Michael Siahaan.
+\item \textbf{EST-IC-DME-REA-001 Rev 2 (IFU)}: Estimasi CAPEX dan OPEX Sistem I\&C (isi sama dengan Bab 4); disusun Heidi Falina Brilian.
+\item \textbf{DBS-IC-DME-REA-001 Rev 2 (IFU)}: I\&C Design Basis (RFP Tabel 3 No. 3), menghimpun dasar desain A.1, A.2, A.5, dan A.6; disusun Rahul Ghulam Hidayatulloh.
+\end{enumerate}
 
-A.2 \textbf{FDS-IC-DME-REA-001 Rev 0 (IFU)}: Functional Design Specification dan Control Narrative, salinan terkendali; disusun Altaf Ramadhan Parvez, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.
+% Halaman dokumen terkendali (jumlah halaman sesuai PDF beku LOG-155; sesuaikan bila PDF berubah)
+\sisipdokumen{\sisiphalaman}{210}{297}{../dokumen_terkendali/URS-IC-DME-REA-001_Rev2.pdf}{12}{A.1 URS-IC-DME-REA-001 Rev 2}
+\sisipdokumen{\sisiphalaman}{210}{297}{../dokumen_terkendali/FDS-IC-DME-REA-001_Terkendali_Rev1.pdf}{12}{A.2 FDS-IC-DME-REA-001 Rev 1}
+\sisipputar{297}{420}{figures/PFD-IC-DME-REA-001_Rev1_A3.pdf}{1}{A.3 PFD-IC-DME-REA-001 Rev 1}
 
-A.3 \textbf{PFD-IC-DME-REA-001 Rev E}: Process Flow Diagram Area 1 dengan neraca massa dan panas, A3 (title block standar); disusun Ihsaan Zauhair Tsaqif Prawira.
-
-A.4 \textbf{PID-IC-DME-REA-001 Rev E}: Draf P\&ID Area 1 (ISA-5.1), A3 (title block standar), diselaraskan dengan PFD Rev E dan Master Instrument Index Rev D (57 tag); disusun Jonathan Pangihutan Michael Siahaan.
-
-A.5 \textbf{IDX-IC-DME-REA-001 Rev 1 (IFU)}: Master Instrument Index dan IO List (59 tag, 29 titik I/O fisik), selaras P\&ID Rev 0; disusun Jonathan Pangihutan Michael Siahaan, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.
-
-A.6 \textbf{EST-IC-DME-REA-001 Rev 1 (IFU)}: Estimasi CAPEX dan OPEX Sistem I\&C (isi sama dengan Bab 4; harga perangkat lapangan dari referensi Dosen Koordinator); disusun Heidi Falina Brilian, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.
-
-A.7 \textbf{DBS-IC-DME-REA-001 Rev 0}: I\&C Design Basis (RFP Tabel 3 No. 3), menghimpun dasar desain dari A.1, A.2, A.5, dan A.6 tanpa nilai desain baru; disusun Rahul Ghulam Hidayatulloh.
-
-% Halaman dokumen terkendali (dibangkitkan dari jumlah halaman PDF; jalankan ulang bila jumlah halaman berubah)
-\sisiphalaman{210}{297}{../dokumen_terkendali/URS-IC-DME-REA-001_Rev1.pdf}{1}{A.1 URS-IC-DME-REA-001 Rev 1}
-\sisiphalaman{210}{297}{../dokumen_terkendali/URS-IC-DME-REA-001_Rev1.pdf}{2}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/URS-IC-DME-REA-001_Rev1.pdf}{3}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/URS-IC-DME-REA-001_Rev1.pdf}{4}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/URS-IC-DME-REA-001_Rev1.pdf}{5}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/URS-IC-DME-REA-001_Rev1.pdf}{6}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/URS-IC-DME-REA-001_Rev1.pdf}{7}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/URS-IC-DME-REA-001_Rev1.pdf}{8}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/URS-IC-DME-REA-001_Rev1.pdf}{9}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/URS-IC-DME-REA-001_Rev1.pdf}{10}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/URS-IC-DME-REA-001_Rev1.pdf}{11}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/FDS-IC-DME-REA-001_Terkendali_Rev0.pdf}{1}{A.2 FDS-IC-DME-REA-001 Rev 0}
-\sisiphalaman{210}{297}{../dokumen_terkendali/FDS-IC-DME-REA-001_Terkendali_Rev0.pdf}{2}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/FDS-IC-DME-REA-001_Terkendali_Rev0.pdf}{3}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/FDS-IC-DME-REA-001_Terkendali_Rev0.pdf}{4}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/FDS-IC-DME-REA-001_Terkendali_Rev0.pdf}{5}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/FDS-IC-DME-REA-001_Terkendali_Rev0.pdf}{6}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/FDS-IC-DME-REA-001_Terkendali_Rev0.pdf}{7}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/FDS-IC-DME-REA-001_Terkendali_Rev0.pdf}{8}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/FDS-IC-DME-REA-001_Terkendali_Rev0.pdf}{9}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/FDS-IC-DME-REA-001_Terkendali_Rev0.pdf}{10}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/FDS-IC-DME-REA-001_Terkendali_Rev0.pdf}{11}{}
-\sisiphalaman{420}{297}{figures/PFD-IC-DME-REA-001_RevE_A3.pdf}{1}{A.3 PFD-IC-DME-REA-001 Rev E}
-
-% A.4 Draf P&ID A3 (juga masuk Daftar Gambar sebagai Gambar A.1)
+% A.4 P&ID A3 (juga masuk Daftar Gambar sebagai Gambar A.1), diputar ke A3 potret
 \clearpage
 \begingroup
-\pdfpagewidth=420mm
-\pdfpageheight=297mm
-\paperwidth=420mm
-\paperheight=297mm
+\pdfpagewidth=297mm
+\pdfpageheight=420mm
+\paperwidth=297mm
+\paperheight=420mm
 \thispagestyle{empty}
 \mbox{}%
-\phantomsection\addcontentsline{toc}{section}{A.4 PID-IC-DME-REA-001 Rev E}%
+\phantomsection\addcontentsline{toc}{section}{A.4 PID-IC-DME-REA-001 Rev 1}%
 \begin{tikzpicture}[remember picture, overlay]
-  \node at (current page.center) {\includegraphics[width=412mm,height=289mm,keepaspectratio]{figures/PID-IC-DME-REA-001_RevE_A3.pdf}};
+  \node[inner sep=0pt] at (current page.center) {\includegraphics[width=420mm,height=297mm,keepaspectratio,angle=90]{figures/PID-IC-DME-REA-001_Rev1_A3.pdf}};
 \end{tikzpicture}%
 \refstepcounter{figure}%
-\addcontentsline{lof}{figure}{\protect\numberline{\thefigure}Draf P\&ID Area 1 PID-IC-DME-REA-001 Rev E (ISA-5.1, A3)}%
+\addcontentsline{lof}{figure}{\protect\numberline{\thefigure}P\&ID Area 1 PID-IC-DME-REA-001 Rev 1 (ISA-5.1, A3)}%
 \label{fig:A-1}
 \clearpage
 \endgroup
@@ -83,26 +79,9 @@ A.7 \textbf{DBS-IC-DME-REA-001 Rev 0}: I\&C Design Basis (RFP Tabel 3 No. 3), me
 \paperwidth=210mm
 \paperheight=297mm
 
-\sisiphalaman{297}{210}{../dokumen_terkendali/IDX-IC-DME-REA-001_Rev1.pdf}{1}{A.5 IDX-IC-DME-REA-001 Rev 1}
-\sisiphalaman{297}{210}{../dokumen_terkendali/IDX-IC-DME-REA-001_Rev1.pdf}{2}{}
-\sisiphalaman{297}{210}{../dokumen_terkendali/IDX-IC-DME-REA-001_Rev1.pdf}{3}{}
-\sisiphalaman{297}{210}{../dokumen_terkendali/IDX-IC-DME-REA-001_Rev1.pdf}{4}{}
-\sisiphalaman{297}{210}{../dokumen_terkendali/IDX-IC-DME-REA-001_Rev1.pdf}{5}{}
-\sisiphalaman{297}{210}{../dokumen_terkendali/IDX-IC-DME-REA-001_Rev1.pdf}{6}{}
-\sisiphalaman{297}{210}{../dokumen_terkendali/IDX-IC-DME-REA-001_Rev1.pdf}{7}{}
-\sisiphalaman{297}{210}{../dokumen_terkendali/IDX-IC-DME-REA-001_Rev1.pdf}{8}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/EST-IC-DME-REA-001_Rev1.pdf}{1}{A.6 EST-IC-DME-REA-001 Rev 1}
-\sisiphalaman{210}{297}{../dokumen_terkendali/EST-IC-DME-REA-001_Rev1.pdf}{2}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/EST-IC-DME-REA-001_Rev1.pdf}{3}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/EST-IC-DME-REA-001_Rev1.pdf}{4}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/EST-IC-DME-REA-001_Rev1.pdf}{5}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/EST-IC-DME-REA-001_Rev1.pdf}{6}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/EST-IC-DME-REA-001_Rev1.pdf}{7}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/DBS-IC-DME-REA-001_Rev0.pdf}{1}{A.7 DBS-IC-DME-REA-001 Rev 0}
-\sisiphalaman{210}{297}{../dokumen_terkendali/DBS-IC-DME-REA-001_Rev0.pdf}{2}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/DBS-IC-DME-REA-001_Rev0.pdf}{3}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/DBS-IC-DME-REA-001_Rev0.pdf}{4}{}
-\sisiphalaman{210}{297}{../dokumen_terkendali/DBS-IC-DME-REA-001_Rev0.pdf}{5}{}
+\sisipdokumen{\sisipputar}{210}{297}{../dokumen_terkendali/IDX-IC-DME-REA-001_Rev2.pdf}{8}{A.5 IDX-IC-DME-REA-001 Rev 2}
+\sisipdokumen{\sisiphalaman}{210}{297}{../dokumen_terkendali/EST-IC-DME-REA-001_Rev2.pdf}{7}{A.6 EST-IC-DME-REA-001 Rev 2}
+\sisipdokumen{\sisiphalaman}{210}{297}{../dokumen_terkendali/DBS-IC-DME-REA-001_Rev2.pdf}{8}{A.7 DBS-IC-DME-REA-001 Rev 2}
 
 % =====================================================================
 % LAMPIRAN B — LOGBOOK
@@ -123,20 +102,20 @@ RFP KAK-IC-DME-2026-001 Tabel 3 meminta serahan dalam format PDF dan format asli
 \hline
 \textbf{No} & \textbf{Nama berkas} & \textbf{Format} & \textbf{Pasangan} & \textbf{Dasar} \\ \hline\hline
 \endfirsthead
-\multicolumn{5}{l}{\textit{\small Lanjutan Daftar dokumen native serahan PSTF 1}} \\
+\multicolumn{5}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{No} & \textbf{Nama berkas} & \textbf{Format} & \textbf{Pasangan} & \textbf{Dasar} \\ \hline\hline
 \endhead
 \multicolumn{5}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
 \endfoot
 \endlastfoot
-1 & A1\_URS-IC-DME-REA-001\_Rev0.docx & Word & A.1 & RFP Tabel 3 No. 1 \\ \hline
-2 & A2\_FDS-IC-DME-REA-001\_Rev0.docx & Word & A.2 & RFP Tabel 3 No. 3 \\ \hline
-3 & A3\_PFD-IC-DME-REA-001\_RevE\_A3.dwg dan .dxf & AutoCAD & A.3 & RFP Tabel 3 No. 2; Koordinator P14 \\ \hline
-4 & A4\_PID-IC-DME-REA-001\_RevE\_A3.dwg dan .dxf & AutoCAD & A.4 & RFP Tabel 3 No. 2; Koordinator P14 \\ \hline
-5 & A5\_Master\_\allowbreak{}Instrument\_\allowbreak{}Index\_\allowbreak{}IO\_List\_\allowbreak{}RevD.xlsx & Excel & A.5 & RFP (Index dan I/\allowbreak{}O List dalam Excel) \\ \hline
-6 & A6\_CALC\_\allowbreak{}Bab4\_\allowbreak{}Ekonomi\_\allowbreak{}Area1\_\allowbreak{}RevE.xlsx & Excel & A.6 & RFP Tabel 3 No. 4 \\ \hline
-7 & A7\_DBS-IC-DME-REA-001\_Rev0.docx & Word & A.7 & RFP Tabel 3 No. 3 \\ \hline
+1 & A1\_URS-IC-DME-REA-001\_Rev2.docx & Word & A.1 & RFP Tabel 3 No. 1 \\ \hline
+2 & A2\_FDS-IC-DME-REA-001\_Rev1.docx & Word & A.2 & RFP Tabel 3 No. 3 \\ \hline
+3 & A3\_PFD-IC-DME-REA-001\_Rev1\_A3.dwg dan .dxf & AutoCAD & A.3 & RFP Tabel 3 No. 2; Koordinator P14 \\ \hline
+4 & A4\_PID-IC-DME-REA-001\_Rev1\_A3.dwg dan .dxf & AutoCAD & A.4 & RFP Tabel 3 No. 2; Koordinator P14 \\ \hline
+5 & A5\_Master\_\allowbreak{}Instrument\_\allowbreak{}Index\_\allowbreak{}IO\_List\_\allowbreak{}Rev2.xlsx & Excel & A.5 & RFP (Index dan I/\allowbreak{}O List dalam Excel) \\ \hline
+6 & A6\_CALC\_\allowbreak{}Bab4\_\allowbreak{}Ekonomi\_\allowbreak{}Area1\_\allowbreak{}Rev2.xlsx & Excel & A.6 & RFP Tabel 3 No. 4 \\ \hline
+7 & A7\_DBS-IC-DME-REA-001\_Rev2.docx & Word & A.7 & RFP Tabel 3 No. 3 \\ \hline
 8 & DME.dwxmz & DWSIM & Bab 3 (HMB) & Model referensi RFP, tidak diubah \\ \hline
 \end{xltabular}
 }

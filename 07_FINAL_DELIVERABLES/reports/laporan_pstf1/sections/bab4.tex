@@ -1,19 +1,19 @@
 \chapter{KAJIAN TEKNO-EKONOMI}
 
 \section{Capital Expenditure (CAPEX)}
-Estimasi biaya disusun dalam dua lapis. Lapis pertama adalah CAPEX dan OPEX sistem I\&C sesuai lingkup RFP \S3.3.1, yaitu perangkat keras dan lunak sistem kontrol, instrumen, katup, kabel, dan panel. Lapis kedua adalah CAPEX seluruh Area 1 (peralatan proses ditambah I\&C) yang dipakai untuk analisis kelayakan berbasis penjualan produk sesuai arahan Bimbingan 6. Seluruh perhitungan dijalankan oleh skrip tools/\allowbreak{}calc/\allowbreak{}bab4\_ekonomi.py dengan hasil di CALC\_Bab4\_Ekonomi\_Area1.csv (lampiran perhitungan: \href{https://drive.google.com/file/d/1tdP0SdMxQegmZDLlNVS0vpFhpPhffLhm/view}{A6\_CALC\_Bab4\_Ekonomi\_Area1\_Rev1.xlsx}; dokumen terkendali EST-IC-DME-REA-001 Rev 1, Lampiran A.6), dan setiap masukan dicatat bersama sumber serta statusnya (SUMBER atau ASUMSI). Kurs yang dipakai Rp 18.058/\allowbreak{}USD (JISDOR, 31 Juli 2026).
+Estimasi biaya disusun dalam dua lapis. Lapis pertama adalah CAPEX dan OPEX sistem I\&C sesuai lingkup RFP \S3.3.1, yaitu perangkat keras dan lunak sistem kontrol, instrumen, katup, kabel, dan panel. Lapis kedua adalah CAPEX seluruh Area 1 (peralatan proses ditambah I\&C) yang dipakai untuk analisis kelayakan berbasis penjualan produk sesuai arahan Bimbingan 6. Seluruh perhitungan dijalankan oleh skrip tools/\allowbreak{}calc/\allowbreak{}bab4\_ekonomi.py dengan hasil di CALC\_Bab4\_Ekonomi\_Area1.csv (lampiran perhitungan: \href{https://drive.google.com/file/d/1RVEAa3UQooU-OKOO-sct36fQrZOIgaow/view}{A6\_CALC\_Bab4\_Ekonomi\_Area1\_Rev2.xlsx}; dokumen terkendali EST-IC-DME-REA-001 Rev 2, Lampiran A.6), dan setiap masukan dicatat bersama sumber serta statusnya (SUMBER atau ASUMSI). Kurs yang dipakai Rp 18.058/\allowbreak{}USD (JISDOR, 31 Juli 2026).
 
-CAPEX I\&C dihitung bottom-up dari Master Instrument Index IDX-IC-DME-REA-001 Rev 1 yang selaras dengan P\&ID PID-IC-DME-REA-001 Rev 0 (59 tag, 29 titik I/\allowbreak{}O fisik: 14 AI, 9 AO, 3 DI, 3 DO). Harga satuan perangkat lapangan diambil dari daftar harga referensi Dosen Koordinator (Lampiran A.6 EST-IC-DME-REA-001 Rev 1, Tabel 2.1; satuan harga dianggap USD). Daftar tersebut memberi satu harga untuk katup kendali, sehingga kesembilan katup (badan 1--8" hasil sizing CALC\_ISA75 rev 2.0) dihargai sama; TT-104/\allowbreak{}TT-109 dan TE-102A/\allowbreak{}B/\allowbreak{}C dihargai transmitter suhu ditambah termokopel, sedangkan elemen enam titik TE-101 dihargai enam termokopel. Daftar referensi tidak memuat DCS, logic solver SIS, kabel, dan jasa, sehingga item tersebut tetap memakai basis Rev 0 (status ASUMSI): biaya DCS terdiri atas biaya dasar sistem kecil ditambah biaya per titik I/\allowbreak{}O terpasang (USD 500 per titik pada 2001 atau USD 714 pada 2017 menurut Chemical Processing 2018, dieskalasi $\pm$30 \% ke 2026) dengan cadangan I/\allowbreak{}O 20 \%. Pemasangan dan komisioning instrumen diambil 40 \% dari harga perangkat lapangan (Peters dkk.: 25--60 \%), jasa rekayasa 15 \%, dan kontingensi 15 \%.
+CAPEX I\&C dihitung bottom-up dari Master Instrument Index IDX-IC-DME-REA-001 Rev 2 yang selaras dengan P\&ID PID-IC-DME-REA-001 Rev 1 (59 tag, 29 titik I/\allowbreak{}O fisik: 14 AI, 9 AO, 3 DI, 3 DO). Harga satuan perangkat lapangan diambil dari daftar harga referensi Dosen Koordinator (Lampiran A.6 EST-IC-DME-REA-001 Rev 2, Tabel 2.1; satuan harga dianggap USD). Daftar tersebut memberi satu harga untuk katup kendali, sehingga kesembilan katup (badan 1--8" hasil sizing CALC\_ISA75 rev 2.0) dihargai sama; TT-104/\allowbreak{}TT-109 dan TE-102A/\allowbreak{}B/\allowbreak{}C dihargai transmitter suhu ditambah termokopel, sedangkan elemen enam titik TE-101 dihargai enam termokopel. Daftar referensi tidak memuat DCS, logic solver SIS, kabel, dan jasa, sehingga item tersebut tetap memakai basis EST Rev 0 (status ASUMSI): biaya DCS terdiri atas biaya dasar sistem kecil ditambah biaya per titik I/\allowbreak{}O terpasang (USD 500 per titik pada 2001 atau USD 714 pada 2017 menurut Chemical Processing 2018, dieskalasi $\pm$30 \% ke 2026) dengan cadangan I/\allowbreak{}O 20 \%. Pemasangan dan komisioning instrumen diambil 40 \% dari harga perangkat lapangan (Peters dkk.: 25--60 \%), jasa rekayasa 15 \%, dan kontingensi 15 \%.
 
 \nopagebreak[4]{
 \setstretch{1.08}\small
 \setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\textwidth}{|>{\hsize=1.716\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.422\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.539\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.637\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.686\hsize\RaggedRight\arraybackslash}X|}
-\caption{CAPEX I\&C Area 1 (bottom-up dari Index Rev 1, harga referensi Dosen Koordinator)}\label{tab:4-1} \\
+\caption{CAPEX I\&C Area 1 (bottom-up dari Index Rev 2, harga referensi Dosen Koordinator)}\label{tab:4-1} \\
 \hline
 \textbf{Item} & \textbf{Tag} & \textbf{Jumlah} & \textbf{Harga satuan (USD)} & \textbf{Total (USD)} \\ \hline\hline
 \endfirsthead
-\multicolumn{5}{l}{\textit{\small Lanjutan CAPEX I\&C Area 1 (bottom-up dari Index Rev 1, harga referensi Dosen Koordinator)}} \\
+\multicolumn{5}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Item} & \textbf{Tag} & \textbf{Jumlah} & \textbf{Harga satuan (USD)} & \textbf{Total (USD)} \\ \hline\hline
 \endhead
@@ -45,7 +45,7 @@ Kontingensi (15 \%) &  &  &  & 85.518 \\ \hline
 \end{xltabular}
 }
 
-Total CAPEX I\&C adalah USD 655.641 (Rp 11,84 miliar), naik 2,0 \% dari Rev 0 (USD 643.092). Perangkat lapangan naik dari USD 139.800 menjadi USD 146.578 karena harga referensi transmitter dan PSV lebih tinggi, sedangkan katup kendali besar dan ESDV lebih rendah daripada asumsi Rev 0. Komponen terbesar tetap DCS (USD 182.550, 28 \%), diikuti katup kendali, logic solver SIS, dan pemasangan. Ketelitian estimasi setara AACE Class 3--4; RFP menargetkan Class 2, yang dapat dicapai pada tahap DED setelah penawaran vendor untuk DCS, SIS, kabel, dan katup besar (TV-104 6", TV-109 8") diperoleh.
+Total CAPEX I\&C adalah USD 655.641 (Rp 11,84 miliar), naik 2,0 \% dari EST Rev 0 (USD 643.092). Perangkat lapangan naik dari USD 139.800 menjadi USD 146.578 karena harga referensi transmitter dan PSV lebih tinggi, sedangkan katup kendali besar dan ESDV lebih rendah daripada asumsi EST Rev 0. Komponen terbesar tetap DCS (USD 182.550, 28 \%), diikuti katup kendali, logic solver SIS, dan pemasangan. Ketelitian estimasi setara AACE Class 3--4; RFP menargetkan Class 2, yang dapat dicapai pada tahap DED setelah penawaran vendor untuk DCS, SIS, kabel, dan katup besar (TV-104 6", TV-109 8") diperoleh.
 
 Untuk analisis kelayakan, CAPEX Area 1 dihitung secara faktorial. Harga beli peralatan utama (PCE) dihitung dengan korelasi Towler dan Sinnott (basis Januari 2010), lalu dieskalasi dengan indeks CEPCI:
 
@@ -68,7 +68,7 @@ Ukuran peralatan diturunkan dari HMB dan sizing awal. Luas E-101, E-102, dan per
 \hline
 \textbf{Peralatan / komponen} & \textbf{Basis ukuran (asumsi)} & \textbf{Biaya (USD)} \\ \hline\hline
 \endfirsthead
-\multicolumn{3}{l}{\textit{\small Lanjutan CAPEX Area 1 (estimasi faktorial)}} \\
+\multicolumn{3}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Peralatan / komponen} & \textbf{Basis ukuran (asumsi)} & \textbf{Biaya (USD)} \\ \hline\hline
 \endhead
@@ -101,7 +101,7 @@ OPEX I\&C mengikuti RFP \S3.3.1, yaitu kalibrasi berkala, lisensi Asset Manageme
 \hline
 \textbf{Komponen} & \textbf{Basis} & \textbf{USD/\allowbreak{}tahun} \\ \hline\hline
 \endfirsthead
-\multicolumn{3}{l}{\textit{\small Lanjutan OPEX I\&C Area 1}} \\
+\multicolumn{3}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Komponen} & \textbf{Basis} & \textbf{USD/\allowbreak{}tahun} \\ \hline\hline
 \endhead
@@ -127,7 +127,7 @@ OPEX I\&C adalah USD 48.702 per tahun (Rp 879 juta). OPEX Area 1 secara keseluru
 \hline
 \textbf{Komponen} & \textbf{Basis} & \textbf{USD/\allowbreak{}tahun} \\ \hline\hline
 \endfirsthead
-\multicolumn{3}{l}{\textit{\small Lanjutan OPEX Area 1}} \\
+\multicolumn{3}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Komponen} & \textbf{Basis} & \textbf{USD/\allowbreak{}tahun} \\ \hline\hline
 \endhead
@@ -166,7 +166,7 @@ Model memakai arus kas konstan sebelum pajak tanpa eskalasi, sama dengan kalkula
 \hline
 \textbf{Parameter} & \textbf{Nilai} & \textbf{Sumber / status} \\ \hline\hline
 \endfirsthead
-\multicolumn{3}{l}{\textit{\small Lanjutan Basis ekonomi}} \\
+\multicolumn{3}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Parameter} & \textbf{Nilai} & \textbf{Sumber / status} \\ \hline\hline
 \endhead
@@ -195,7 +195,7 @@ Harga perangkat lapangan & Lampiran A.6, Tabel 2.1 & Daftar harga referensi Dose
 \hline
 \textbf{Indikator} & \textbf{Nilai} & \textbf{Kriteria} \\ \hline\hline
 \endfirsthead
-\multicolumn{3}{l}{\textit{\small Lanjutan Hasil kelayakan Area 1 (kasus dasar)}} \\
+\multicolumn{3}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Indikator} & \textbf{Nilai} & \textbf{Kriteria} \\ \hline\hline
 \endhead
@@ -214,7 +214,7 @@ Payback sederhana & 5,3 tahun & Dilaporkan sebagai informasi (RFP dan Panduan ti
 \end{xltabular}
 }
 
-Pada kasus dasar, Area 1 layak: NPV USD 1,26 juta pada i = 10 \% dan IRR 18,2 \% (di atas BI-Rate 5,75 \% dan suku bunga diskonto 10 \%). Payback sederhana 5,3 tahun dilaporkan sebagai informasi karena RFP dan Panduan Pelaksanaan PSTF tidak menetapkan batas payback. Dibanding Rev 0 (NPV USD 1,27 juta, IRR 18,4 \%), perubahan harga referensi menaikkan CAPEX Area 1 sebesar USD 12.549 sehingga NPV turun USD 17.485. Tabel 4.7 menunjukkan sensitivitas terhadap suku bunga, harga produk, harga bahan baku, dan porsi alokasi.
+Pada kasus dasar, Area 1 layak: NPV USD 1,26 juta pada i = 10 \% dan IRR 18,2 \% (di atas BI-Rate 5,75 \% dan suku bunga diskonto 10 \%). Payback sederhana 5,3 tahun dilaporkan sebagai informasi karena RFP dan Panduan Pelaksanaan PSTF tidak menetapkan batas payback. Dibanding EST Rev 0 (NPV USD 1,27 juta, IRR 18,4 \%), perubahan harga referensi menaikkan CAPEX Area 1 sebesar USD 12.549 sehingga NPV turun USD 17.485. Tabel 4.7 menunjukkan sensitivitas terhadap suku bunga, harga produk, harga bahan baku, dan porsi alokasi.
 
 \nopagebreak[4]{
 \setstretch{1.08}\small
@@ -224,7 +224,7 @@ Pada kasus dasar, Area 1 layak: NPV USD 1,26 juta pada i = 10 \% dan IRR 18,2 \%
 \hline
 \textbf{Parameter yang diubah} & \textbf{Nilai} & \textbf{NPV (USD)} & \textbf{IRR (\%)} \\ \hline\hline
 \endfirsthead
-\multicolumn{4}{l}{\textit{\small Lanjutan Analisis sensitivitas NPV dan IRR Area 1}} \\
+\multicolumn{4}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Parameter yang diubah} & \textbf{Nilai} & \textbf{NPV (USD)} & \textbf{IRR (\%)} \\ \hline\hline
 \endhead

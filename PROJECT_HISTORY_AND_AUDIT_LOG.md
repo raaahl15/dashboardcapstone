@@ -293,6 +293,44 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-156] 2026-12-21 WIB — Revisi Laporan PSTF 1 sesuai dokumen teknis beku dan arahan PM
+
+Rencana LOG-155 (L-01..L-14) sudah dikerjakan, ditambah arahan PM berikut.
+
+**1. Lembar Pengesahan**
+- Ditambahkan tanda tangan dan NIP Dosen Koordinator (Dr.-Ing. Ir. Awang Noor Indra Wardana, S.T., M.T., M.Sc., IPM; 197804012014041001) dan Dosen Pembimbing (Dr. Ir. Thomas Oka Pratama, S.T., M.Eng.; 111199610202201101) di bawah "Tim Penilai".
+- Tanggal "Telah diperiksa dan disetujui" diisi 21 Desember 2026. Tanggal Pakta Integritas juga diisi 21 Desember 2026.
+
+**2. Ringkasan Eksekutif** dipadatkan menjadi 1 halaman.
+
+**3. Daftar Pustaka** Bab 1 dipindah ke bab tersendiri `sections/pustaka.tex`, sebelum lampiran.
+
+**4. Lampiran**
+- Halaman lanskap diputar ke potret dengan makro `\sisipputar`; isinya tidak diubah. Ini berlaku untuk A.3 PFD dan A.4 P&ID (A3 potret) serta A.5 IDX (A4 potret).
+- Urutan lampiran mengikuti Matrix Daftar Dokumen: A.1 URS Rev 2, A.2 FDS Rev 1, A.3 PFD Rev 1, A.4 P&ID Rev 1, A.5 IDX Rev 2, A.6 EST Rev 2, A.7 DBS Rev 2, B Logbook, C Native. Tabel C memakai nama berkas native Rev beku.
+
+**5. Indentasi.** Ditambahkan paket `indentfirst`, sehingga paragraf pertama setelah judul bab atau subbab ikut menjorok.
+
+**6. Isi bab**
+- Bab 1: baris URS-012/015/024/025/053 dan tabel TBD-01..07 disalin dari URS Rev 2; TBD-08 (booster S-114) ditambahkan. Rujukan URS Rev 2 dan catatan T-101 diperbarui.
+- Bab 2: rujukan diganti ke FDS Rev 1, PFD/P&ID Rev 1, IDX Rev 2 (59 tag) dan DBS Rev 2. Alarm H PT-103 berlaku dengan asumsi PSV-101 16,1 barg.
+- Bab 3: PFD/P&ID Rev 1 IFC; gambar PFD dan BFD Rev 1; status sizing LOG-144; catatan status di Tabel 3.3; teks matriks pembobot diperbarui.
+- Bab 4: rujukan EST/IDX Rev 2 dan link xlsx Rev 2.
+
+**7. Kerapian**
+- Header "Lanjutan Tabel x.y" dipendekkan, sehingga tidak ada lagi overfull tabel.
+- Kolom Tabel 3.10 diseimbangkan.
+- Halaman yang hampir kosong di akhir Bab 3 dan di Lampiran A sudah dihilangkan.
+
+**Hasil:** 113 halaman, 0 error, 0 overfull ≥10 pt.
+
+**Drive**
+- PDF baru: `1C11_zku-1CWQagU4XQYMRNn2niDF45P2` (02_PSTF1_SERAHAN).
+- PDF lama `1HgUGv…` diarsipkan ke 99_ARSIP sebagai `_superseded_LOG156`.
+- Matrix baris 6 dan link G6 diperbarui, begitu juga registry.
+
+**Belum dikerjakan:** zip sumber LaTeX (Matrix no. 24) belum diperbarui. Logbook berparaf, tanda tangan basah atau e-meterai, dan slide masih tugas PM.
+
 ### [LOG-155] 2026-12-21 WIB — Pembekuan dokumen teknis Area 1 dan rencana revisi Laporan
 
 **Pembekuan.** Atas perintah PM, dokumen teknis Area 1 (selain Laporan) dibekukan pada keadaan LOG-154 (commit `5255597`). Tag git: `freeze-dokumen-teknis-2026-12-21`. Isi folder serahan di Drive menjadi acuan: 02 berisi 7 berkas, 03 berisi 9 berkas, 04 berisi 4 berkas.
