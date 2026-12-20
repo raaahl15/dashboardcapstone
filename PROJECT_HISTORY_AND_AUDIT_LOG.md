@@ -293,6 +293,45 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-146] 2026-12-21 WIB — I&C Design Basis difinalkan (disetujui dosen): DBS-IC-DME-REA-001 naik Rev 1 (IFU), diselaraskan dengan RFP, HMB DWSIM, PFD/P&ID Rev 0, FDS Rev 0, URS Rev 1, IDX Rev 1, EST Rev 1, Alarm DB Rev 0.6 dan sizing LOG-144
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("lanjut check dan recheck DBS, lakukan finalisasi dan fiksasi (sudah disetujui dosen), sesuaikan dengan dokumen dokumen yang sesuai seperti RFP, DWISIM, PFD, P&ID, FDS, URS, dan lain lain, jangan memperbarui laporan dulu"). DBS dinyatakan sudah disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.
+* **Cek ulang** DBS Rev 0 (LOG-115):
+  * Sama dengan sumber (tidak ada nilai yang salah):
+    * HMB DWSIM: S-102 8.321,3 kg/jam 25,33 °C 15,5 bar(a); S-103 10.553,2; S-114 2.234,7 kg/jam 25,33 °C; S-107 89 °C 10,4 bar(a); beban E-101 4.726 kW, E-102 3.246 kW.
+    * FDS Rev 0: §1.1 (aturan sizing, FE-101, FV-101/LV-105, T-101 19 barg), §6.2 batas alarm, §7.3 posisi aman (FC/FO sama dengan P&ID Rev 0), utilitas (minyak panas 300/200 °C, kukus 21 bar(a)/214,9 °C, CW 30/40 °C).
+    * URS Rev 1: URS-021..025, 031..035, 041..044, 051..054 sama isinya; nomor jalur 6"-ME-10-1004-A3A-IH dan 3"-EFF-10-1007-A1A-PP sama dengan P&ID Rev 0.
+  * Yang tidak sinkron:
+    * Rujukan masih URS Rev 0, FDS 0.5.4, PFD/P&ID Rev E, IDX Rev D (57 tag), EST Rev 0; BFD Rev 0, LEG Rev 2, Alarm DB dan kalkulator sizing tidak dirujuk; ISA-5.1 tanpa edisi 2024.
+    * Bab 7 hanya memuat FE-101, FV-101, LV-105 dan T-101; hasil sizing awal yang disetujui dosen (LOG-144) belum ada: 7 katup lain, PSV-101 K, PSV-102 E, line, TW-104, kalkulator bejana T-101.
+    * S-114: masih "diusulkan"; FDS Rev 0 sudah mencatat keputusan PM 20 Des 2026 (booster di sisi Area 1, URS TBD-08). Konfirmasi S-107 oleh Area 2 belum dicatat.
+    * Prioritas alarm hanya empat tingkat URS-053 tanpa pemetaan kelas Alarm DB Rev 0.6; tabel batas alarm tidak ada (hanya TT-101).
+    * Tabel persetujuan: nama approver kosong; Matrix mencatat "penyusun/pemeriksa menunggu konfirmasi PM"; riwayat revisi memakai inisial "RG (PM)".
+* **Rev**:
+  * Generator baru `CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/build_DBS-IC-DME-REA-001_Rev1_2026-12-20.py`: satu sumber isi → `DBS-IC-DME-REA-001_Rev1.tex` (repo) dan `controlled_docs_2026-12-13/DBS-IC-DME-REA-001.md` + `spec_dbs_rev1.json` (Word lewat `build_cdoc.py`, dvenv python-docx). Md Rev 0 disalin `DBS-IC-DME-REA-001_Rev0_preLOG146.md`.
+  * Isi Rev 1 (tanpa nilai desain baru):
+    * Bab 2 rujukan lengkap (dokumen proyek di atas + PRO-IC-DME-GEN-001; standar + ISO 10628-2, ISA-5.1-2024, API 526, ASME VIII UG-32/UG-99, ASME PTC 19.3 TW).
+    * Bab 3 penomoran dokumen JENIS-IC-DME-SEKSI-NNN dan kode status IFR/IFA/IFC/IFU.
+    * Bab 4 keputusan booster S-114, konfirmasi S-107 Area 2, beban E-101/E-102, tekanan balik flare 2 bar(a).
+    * Bab 5 jumlah 59 tag (29 I/O fisik, 22 Soft, 8 Mechanical) dari IDX Rev 1.
+    * Tabel 6.1 + XV-102 (FC).
+    * Bab 7: Tabel 7.1 aturan sizing (+ equal % R 50, Cv rated awal k × NPS², hidraulik) dan Tabel 7.2 hasil sizing awal (FE-101, 9 katup, PSV-101/102, line, TW-104, T-101 MAWP 21,3 barg); temuan LV-105 3" pada line 2" dan TV-104 6" pada line 4".
+    * Bab 8: pemetaan Class 1/2/3 Alarm DB Rev 0.6, Tabel 8.1 batas alarm (FDS §6.2), PSV-102 orifice E.
+    * Bab 9: 9 butir terbuka (+ temuan sizing, data vendor, BoM ≤ USD 655.641).
+    * Persetujuan: penyusun Rahul Ghulam Hidayatulloh (PM), pemeriksa Altaf Ramadhan Parvez, approver Thomas Oka Pratama, S.T., M.Eng. (20 Desember 2026); status IFU.
+  * PDF 7 hlm, dicek visual (judul tabel dipindah ke kepala tabel agar tidak terpisah dari tabelnya). Word 11 tabel.
+  * Sesuai permintaan PM, Laporan tidak diubah: `lampiran.tex` A.7 tetap menunjuk `DBS-IC-DME-REA-001_Rev0.pdf`, jadi `DBS-IC-DME-REA-001_Rev0.tex` tetap di repo sampai Laporan dibangun ulang. `build_all_latex.ps1` membangun Rev 0 dan Rev 1.
+* **Berkas**:
+  * Drive serahan: `02_LAMPIRAN_PDF/A7_DBS-IC-DME-REA-001_Rev1.pdf` (`1Oy7z4rOcUI-ze74baghfgliWkuzpZ1sA`), `03_NATIVE/A7_DBS-IC-DME-REA-001_Rev1.docx` (`1EEFtokJm1i3_Aio56Z5IPkF-1AR0Q15z`).
+  * Diarsipkan ke 99_ARSIP: `A7_DBS-IC-DME-REA-001_Rev0_preLOG146.pdf`, `A7_DBS-IC-DME-REA-001_Rev0_preLOG146.docx`.
+  * Registry: `serahan_dbs_rev1_pdf`, `serahan_dbs_rev1_docx` baru; 2 entri Rev 0 diarsipkan.
+  * Matrix Daftar Dokumen (kolom A dibaca dulu): no. 8 (baris 14) dan no. 15 (baris 22) → Rev 1 + link baru; catatan "menunggu konfirmasi PM" diganti.
+* **Terbuka**:
+  * Laporan (Lampiran A.7, rujukan DBS di Bab 1/2) masih Rev 0; diperbarui saat Laporan dibangun ulang, lalu `DBS-IC-DME-REA-001_Rev0.tex` dikeluarkan dari repo dan dari `build_all_latex.ps1`.
+  * FDS Rev 0 masih merujuk "Draf P&ID Rev E", "IDX Rev D" dan "DBS Rev 0"; §1.1 belum memuat hasil sizing LOG-144 (masuk FDS Rev 1). URS Rev 1 rujukan no. 6 dan PRO Tabel 3 sama.
+  * Butir DBS Bab 9 (booster S-114, ISA S20, temuan LV-105/TV-104, udara instrumen, jaringan, PSV-101, HAZOP, dP isometrik, vendor) tetap lingkup PSTF 2.
+
+---
+
 ### [LOG-145] 2026-12-20 WIB — Estimasi CAPEX/OPEX dan kelayakan (NPV/IRR) difinalkan (disetujui dosen) dengan harga referensi Dosen Koordinator; EST-IC-DME-REA-001 naik Rev 1 (IFU)
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("lanjut cek dan recheck estimasi capex/opex dan ekonomi (NPV/IRR), lakukan finalisasi dan fiksasi ( sudah disetujui oleh dosen) serta sesuaikan dengan dokumen dokumen lainnya, dan ini terdapat referensi harga yang diberikan oleh dosen koordinator"). Lampiran PM: daftar harga perangkat dari Dosen Koordinator (xlsx, 50 item, kolom DEVICE PRICE tanpa satuan → dianggap USD). Estimasi dinyatakan sudah disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.
 * **Cek ulang**:

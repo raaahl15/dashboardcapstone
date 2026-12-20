@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "updated_by": "Claude Code (Rakai), LOG-133",
   "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
   "drive": {
@@ -656,13 +656,24 @@
       },
       {
         "key": "dbs_rev0_pdf_log117",
-        "title": "A7_DBS-IC-DME-REA-001_Rev0.pdf",
+        "title": "A7_DBS-IC-DME-REA-001_Rev0_preLOG146.pdf",
         "id": "1BcA_BxjXVGNF9Knu5GbOPZlSkdq9Y3_4",
         "url": "https://drive.google.com/file/d/1BcA_BxjXVGNF9Knu5GbOPZlSkdq9Y3_4/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+        "group": "Lampiran Dokumen Terkendali",
+        "note": "ARSIP LOG-146 (digantikan serahan_dbs_rev1_pdf): I&C Design Basis Rev 0 terkendali, rujukan nomor baru (LOG-117)",
+        "sha256_16": "315bc718bff95b70",
+        "archived": true
+      },
+      {
+        "key": "serahan_dbs_rev1_pdf",
+        "title": "A7_DBS-IC-DME-REA-001_Rev1.pdf",
+        "id": "1Oy7z4rOcUI-ze74baghfgliWkuzpZ1sA",
+        "url": "https://drive.google.com/file/d/1Oy7z4rOcUI-ze74baghfgliWkuzpZ1sA/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "I&C Design Basis Rev 0 terkendali, rujukan nomor baru (LOG-117)",
-        "sha256_16": "315bc718bff95b70"
+        "note": "Lampiran A.7 I&C Design Basis Rev 1 (IFU), 21 Des 2026, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.: rujukan URS Rev 1, FDS Rev 0, PFD/P&ID Rev 0, IDX Rev 1, EST Rev 1, Alarm DB Rev 0.6; Bab 7 hasil sizing awal LOG-144; tanpa nilai desain baru (LOG-146); 7 hlm A4",
+        "sha256_16": "25f43831c243a177"
       },
       {
         "key": "template_dokumen_terkendali_gdocs",
@@ -2379,13 +2390,24 @@
       },
       {
         "key": "serahan_dbs_docx_log117",
-        "title": "A7_DBS-IC-DME-REA-001_Rev0.docx",
+        "title": "A7_DBS-IC-DME-REA-001_Rev0_preLOG146.docx",
         "id": "1MrZAMl2xTdZBK9wDYXw14VuuYadUZ2pt",
         "url": "https://drive.google.com/file/d/1MrZAMl2xTdZBK9wDYXw14VuuYadUZ2pt/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+        "group": "Serahan PSTF 1",
+        "note": "ARSIP LOG-146 (digantikan serahan_dbs_rev1_docx): Word I&C Design Basis Rev 0, rujukan nomor baru (LOG-117)",
+        "sha256_16": "caecdabe710261ec",
+        "archived": true
+      },
+      {
+        "key": "serahan_dbs_rev1_docx",
+        "title": "A7_DBS-IC-DME-REA-001_Rev1.docx",
+        "id": "1EEFtokJm1i3_Aio56Z5IPkF-1AR0Q15z",
+        "url": "https://drive.google.com/file/d/1EEFtokJm1i3_Aio56Z5IPkF-1AR0Q15z/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
         "group": "Serahan PSTF 1",
-        "note": "Word I&C Design Basis Rev 0, rujukan nomor baru (LOG-117)",
-        "sha256_16": "caecdabe710261ec"
+        "note": "Word I&C Design Basis Rev 1 (IFU), 21 Des 2026, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.: rujukan URS Rev 1, FDS Rev 0, PFD/P&ID Rev 0, IDX Rev 1, EST Rev 1, Alarm DB Rev 0.6; Bab 7 hasil sizing awal LOG-144; tanpa nilai desain baru (LOG-146); dibangun build_cdoc.py dari DBS-IC-DME-REA-001.md (generator build_DBS-IC-DME-REA-001_Rev1_2026-12-20.py)",
+        "sha256_16": "2363e2556d81e309"
       },
       {
         "key": "pro_ic_dme_gen_001_gdoc",
