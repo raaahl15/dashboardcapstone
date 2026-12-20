@@ -32,7 +32,7 @@ Daftar alarm hasil rasionalisasi ISA-18.2: tag, tipe (L/H/LL/HH), setpoint, prio
 
 ## 2. Klasifikasi Prioritas (Rev 0; dirasionalisasi ulang di PSTF 2)
 - **Class 1 (Emergency/Critical)**: `TAHH-101` (suhu bed R-101 HH), `XA-102` (trip SIS R-101, lingkup PSTF 2).
-- **Class 2 (Medium)**: `TAH-101` (suhu bed R-101 H), `PT-103` H (tekanan R-101), `TAH-104` (keluaran E-101 H), `LAL-105` (level T-101 L), `PAH-106` (tekanan T-101 H), `LAL-113` (level air ketel R-101).
+- **Class 2 (High/Medium)**: `TAH-101` (suhu bed R-101 H), `PT-103` H (tekanan R-101), `TAH-104` (keluaran E-101 H), `LAL-105` (level T-101 L), `PAH-106` (tekanan T-101 H), `LAL-113` (level air ketel R-101).
 - **Class 3 (Low)**: `TAL-101` (suhu bed R-101 L), `TAL-104` (keluaran E-101 L), `LAH-105` (level T-101 H), `PDAH-112` (ΔP unggun, fouling).
 
 `TAL/TAH/TAHH-101` dimasukkan kembali (Rev 0.4) sebagai penanda L/H/HH pada `TT-101`, sesuai arahan Bimbingan 6 dan Instrument Index Rev C. Alarm contoh lama Area 2 (`PAH/PAHH-201`, `LAL/LALL-202`, `AAL-201`) tetap dikeluarkan. Bila Area 2 menetapkan alarm kemurnian DME (S-08), batasnya mengikuti RFP KAK-IC-DME-2026-001 §2.2 dan Tabel 1: **> 99,99 % mol** (DWSIM 0,999983); nilai lama 99,90 % tidak berlaku (keputusan PM 20 Des 2026, LOG-137).
@@ -40,7 +40,7 @@ Daftar alarm hasil rasionalisasi ISA-18.2: tag, tipe (L/H/LL/HH), setpoint, prio
 **Catatan nilai L:** sampai LOG-099, `TAL-101` (250 °C) sama dengan setpoint `TIC-101` (250 °C). Sejak 13 Des 2026, L = 240 °C, yaitu 10 °C di bawah SP `TIC-101` (SP tetap 250 °C), sehingga alarm tidak aktif saat operasi normal. Deadband dan penundaan waktu diatur saat rasionalisasi alarm.
 
 ## 3. Catatan Inkonsistensi (Re-audit 2026-11-03)
-1. `AAL-201` di kolom prioritas tertulis `High (Class 2)`, sedangkan alarm Class 2 lain tertulis `Medium (Class 2)`.
+1. `AAL-201` di kolom prioritas tertulis `High (Class 2)`, sedangkan alarm Class 2 lain tertulis `Medium (Class 2)` (Rev 0: diseragamkan `High / Medium (Class 2)`, LOG-153).
 2. `PAH-201` = 12,5 bar(a), sedangkan Master Instrument Index menulis alarm H `PIC-201` = 13,5 bar.
 3. Batas kemurnian DME: alarm `AAL-201` = 99,90% mol, sedangkan FDS menulis 99,99%. **Selesai (LOG-137):** mengikuti RFP, > 99,99 % mol; alarm milik Area 2.
 4. Peralatan `E-01`, `HEATER-01`, `PUMP-02` belum memakai tag pabrik dari `tag_map.csv`.

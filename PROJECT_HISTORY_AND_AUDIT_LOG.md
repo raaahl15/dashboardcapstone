@@ -293,6 +293,19 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-153] 2026-12-21 WIB — Revisi kelompok A audit eksternal (bagian dokumen): kelas alarm palet LIB-006, FDS Master, URS, EST; nomor Rev tidak berubah
+
+- **Keputusan PM:** kelas dan warna alarm mengikuti LIB-006: Class 1 Emergency/Critical (merah), Class 2 High/Medium (amber), Class 3 Low (kuning); diagnostik sistem abu-abu bukan alarm.
+- **R-02:** URS-053 (tex, md sumber docx, Gdoc), DBS Bagian 8 (generator → tex/md), Alarm DB CSV (6 baris `High / Medium (Class 2)`) dan md diseragamkan.
+- **R-01:** banner FDS Master tex "Master Rev 0" → "Master Rev 1" (Gdoc master tidak memuat teks itu).
+- **R-03:** URS Tabel 3.1 no. 14 jadi "target RFP Class 2; capaian FEED AACE Class 3–4" (tex + Gdoc); URS 2.2e tidak diubah.
+- **R-04:** tanggal approval dosen URS → 21 Desember 2026.
+- **R-06:** generator EST menulis α kasus dasar Tabel 4.7 sebagai 1/3; angka tidak berubah (NPV 1.255.859, IRR 18,21 %).
+- PDF dikompilasi ulang (URS 12, DBS 8, EST 7, FDS Master 11 hlm), docx URS/DBS dibangun ulang. Unggahan baru: URS pdf `15BesZ…`, EST pdf `1Df96L…`, DBS pdf `1XTx4g…` (02), FDS Master `1OlGZq…` (04), URS docx `1GxCgj…`, DBS docx `1Q3xik…` (03); unggahan lama diarsipkan `_superseded_LOG153`. Registry dan link Matrix diperbarui. EST xlsx tidak diunggah ulang (isi tidak berubah).
+- **Belum dikerjakan (bagian CAD, menunggu sesi berikut karena batas pemakaian):** R-10/R-11/R-12 (LEG Rev 3), R-14 (LIB-001/005/006/007), R-16 (P&ID), R-17 (BFD); perlu edit DXF + simpan DWG + plot PDF AutoCAD lalu unggah ulang.
+
+---
+
 ### [LOG-152] 2026-12-21 WIB — Penilaian audit eksternal `audit_lintas_dokumen_area1.md` (Antigravity "Raven", 32 butir R-01..R-32); belum ada revisi
 
 - **Perintah PM:** nilai apakah seluruh saran revisi di audit tersebut benar, jangan langsung dieksekusi.

@@ -65,7 +65,7 @@ Tanggal & 21 Desember 2026 (Rev 2); terbit pertama 13 Desember 2026 \\ \hline
 Penyusun & Ihsaan Zauhair Tsaqif Prawira &  &  \\ \hline
 Pemeriksa proses dan I\&C & Rahul Ghulam Hidayatulloh (PM) &  &  \\ \hline
 Pemeriksa kendali & Altaf Ramadhan Parvez &  &  \\ \hline
-Dosen Pembimbing (approver) & Thomas Oka Pratama, S.T., M.Eng. &  & 20 Desember 2026 \\ \hline
+Dosen Pembimbing (approver) & Thomas Oka Pratama, S.T., M.Eng. &  & 21 Desember 2026 \\ \hline
 \end{xltabular}
 }
 
@@ -159,7 +159,7 @@ Selain itu, berdasarkan \textbf{pembagian area pabrik} (bukan ketentuan RFP), ko
 11 & BFD-IC-DME-REA-001 Rev 1 (IFU) & Block Flow Diagram Area 1 \\ \hline
 12 & LEG-IC-DME-GEN-001 Rev 3 (IFU) & Legenda simbol dan penomoran P\&ID bersama Area 1 sampai 3 \\ \hline
 13 & DBS-IC-DME-REA-001 Rev 2 & I\&C Design Basis \\ \hline
-14 & EST-IC-DME-REA-001 Rev 2 & Estimasi CAPEX/\allowbreak{}OPEX I\&C (Class 2) \\ \hline
+14 & EST-IC-DME-REA-001 Rev 2 & Estimasi CAPEX/\allowbreak{}OPEX I\&C (target RFP Class 2; capaian FEED AACE Class 3--4) \\ \hline
 15 & Master Alarm Database ANSI/\allowbreak{}ISA-18.2 Rev 0 & Daftar alarm, setpoint, dan prioritas alarm Area 1 (IFU) \\ \hline
 \end{xltabular}
 }
@@ -418,7 +418,7 @@ URS-025 & Proteksi tekanan lebih drum T-101 & PSV-102 berpegas, set 19 barg = te
 \endlastfoot
 URS-051 & Desain tampilan stasiun kerja operator CCR & Latar abu-abu netral; warna kontras hanya untuk kondisi abnormal/\allowbreak{}alarm & ANSI/\allowbreak{}ISA-101.01 & M \\ \hline
 URS-052 & Laju pembaruan data HMI & Variabel proses $\le$ 500 ms; status biner katup/\allowbreak{}pompa $\le$ 250 ms & Kriteria respons HMI & M \\ \hline
-URS-053 & Hierarki prioritas alarm & Empat tingkat: Trip/\allowbreak{}Emergency (merah), High (kuning), Medium/\allowbreak{}Low (jingga/\allowbreak{}biru), Diagnostic (abu-abu). Alarm Area 1 menurut Alarm DB Rev 0: Class 1 (Trip/\allowbreak{}Emergency) TAHH-101, XA-102; Class 2 (High) TAH-101, TAH-104, LAL-105, LAL-113, alarm H PT-103, PAH-106; Class 3 (Medium/\allowbreak{}Low) TAL-101, TAL-104, LAH-105, PDAH-112. Prioritas final ditetapkan pada rasionalisasi alarm PSTF 2 & ANSI/\allowbreak{}ISA-18.2 & H \\ \hline
+URS-053 & Hierarki prioritas alarm & Tiga kelas ANSI/ISA-18.2 dengan palet warna LIB-IC-DME-GEN-006: Class 1 Emergency/\allowbreak{}Critical (merah), Class 2 High/\allowbreak{}Medium (amber), Class 3 Low (kuning); pesan diagnostik sistem (abu-abu) bukan alarm. Alarm Area 1 menurut Alarm DB Rev 0: Class 1 (Emergency/\allowbreak{}Critical) TAHH-101, XA-102; Class 2 (High/\allowbreak{}Medium) TAH-101, TAH-104, LAL-105, LAL-113, alarm H PT-103, PAH-106; Class 3 (Low) TAL-101, TAL-104, LAH-105, PDAH-112. Prioritas final ditetapkan pada rasionalisasi alarm PSTF 2 & ANSI/\allowbreak{}ISA-18.2 & H \\ \hline
 URS-054 & Pencegahan \textit{alarm flood} & Target operasi normal $\le$ 1--2 alarm per 10 menit per operator; > 10 alarm per 10 menit dianggap \textit{flood} dan diredam dengan \textit{dynamic suppression} saat start-up, shutdown, atau trip & ANSI/\allowbreak{}ISA-18.2; EEMUA 191 & H \\ \hline
 \end{xltabular}
 }
