@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T09:30+07:00",
-  "updated_by": "Claude Code (Rakai), LOG-125",
+  "updated_at": "2026-12-20T10:10+07:00",
+  "updated_by": "Claude Code (Rakai), LOG-126",
   "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
   "drive": {
     "root": {
@@ -1155,7 +1155,37 @@
         "url": "https://drive.google.com/file/d/1BEyYrEWk8mPYs-yr59qeO2xPt_jYsClf/view",
         "folder": "03_CAD_DWG/symbol_libraries",
         "group": "Template & Library CAD",
-        "note": "Library gerbang logika ISA-5.2"
+        "note": "Library gerbang logika ISA-5.2, nama lama (DWG-LIB-ISA52-001); digantikan lib_ic_dme_gen_003_reva_* (LOG-126). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
+      },
+      {
+        "key": "lib_ic_dme_gen_003_reva_dxf",
+        "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_RevA.dxf",
+        "id": "1z4OervyR6y_sSjzVUeojmSdudvpSvIl5",
+        "url": "https://drive.google.com/file/d/1z4OervyR6y_sSjzVUeojmSdudvpSvIl5/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "eed64c863d9c753b",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-003 Rev A, library simbol logika biner digambar ulang per ISA-5.2-1976 (R1992) sec. 4.1-4.9 (43 ISA52 + 7 PRJ non-ISA, 5 lembar A3, lineweight TPL Rev 2, tabel padanan ke LIB-002 T17) (LOG-126)"
+      },
+      {
+        "key": "lib_ic_dme_gen_003_reva_dwg",
+        "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_RevA.dwg",
+        "id": "1iQhR0lP9zvvnIVGcgKUnEXm939F18ZyB",
+        "url": "https://drive.google.com/file/d/1iQhR0lP9zvvnIVGcgKUnEXm939F18ZyB/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "687f8a6a3227fe8b",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-003 Rev A versi DWG (LOG-126)"
+      },
+      {
+        "key": "lib_ic_dme_gen_003_reva_pdf",
+        "title": "LIB-IC-DME-GEN-003_ISA52_Logic_Symbols_RevA.pdf",
+        "id": "1uYbdZi4N3Joe2FoHWANCXEKbY2F7MRZD",
+        "url": "https://drive.google.com/file/d/1uYbdZi4N3Joe2FoHWANCXEKbY2F7MRZD/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "99282891762bf3a2",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-003 Rev A plot PDF AutoCAD 5 lembar A3 (LOG-126)"
       },
       {
         "key": "lib_isa54",

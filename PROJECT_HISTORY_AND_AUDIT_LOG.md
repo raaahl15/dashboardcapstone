@@ -293,6 +293,72 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-126] 2026-12-20 WIB — LIB-IC-DME-GEN-003 ISA-5.2 Rev A diperiksa dan diunggah ke Drive
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek kesesuaian LIB-003 dengan referensi atau standardnya lalu buat promt revisi", lalu "cek"). Gambar dibuat Antigravity dari prompt Rakai; skripnya `03_CAD_DWG\_backup\build_LIB-003_RevA_2026-12-20.py`.
+* **Tinjauan berkas lama `ISA52_LogicGates.dxf`** (DWG-LIB-ISA52-001 Rev B, 5 lembar, 108 blok) terhadap ISA-5.2-1976 (R1992) §3–4:
+  * **Format CAD:** R12 (AC1009) tanpa lineweight, font TTF, 39.572 LINE dengan 19.462 duplikat, 118 polyline ber-width. Title block lama berinisial RHL dengan ejaan "DIMETHYLETHER". Kode rujukan buatan sendiri (`ISA:8.1`, `SIS:1.1`, `IEEE:91`, `DME:SIS`).
+  * **Simbol tidak sesuai standar:**
+    * input/output digambar sebagai kotak;
+    * NOT sebagai kotak + bulatan (standar: lingkaran);
+    * qualified OR hanya 6 dari 8 tanda;
+    * LS/MS/NS salah posisi;
+    * grafis waktu e1–f6 tidak mengikuti standar;
+    * 4.9 SPECIAL belum ada.
+  * **Isi bukan ISA-5.2:**
+    * gerbang IEEE 91 (§3.11);
+    * komparator, routine, contoh lampiran;
+    * contoh interlock "DME" yang bertentangan dengan Master Instrument Index: R-01/I-101/TT-101A-C/XV-101/SIL-3, sedangkan Index memakai TE-102A/B/C → TSHH-102 → XY-102 → XV-102 dengan SIL TBD;
+    * C-01 dan kompresor bukan lingkup Area 1.
+* **Isi Rev A**:
+  * 43 blok `ISA52_*` dengan cakupan §4 lengkap:
+    * 4.1 a/b, 4.2 a/b, 4.3, 4.4;
+    * 4.5 a–h (+ penerapan XOR, 1oo2, 2oo3, 2oo4);
+    * 4.6 (+ tangent);
+    * 4.7 a (dengan/tanpa D, override S/R), b (+ override), c (+ override), d;
+    * 4.8 a–d, e1, e2, f1–f6;
+    * 4.9.
+  * 7 blok `PRJ_LOG_*` non-ISA di lembar 3.
+  * Eng. Ref A–D (lembar 4):
+    * aturan §3;
+    * tabel memori;
+    * padanan ISA-5.2 ↔ LIB-002 T17 (nama blok cocok dengan indeks LIB-002);
+    * direktori lembar.
+  * Indeks 50 blok (lembar 5).
+  * 58 blok lama dihapus dengan alasan yang tercatat di `LIB-003_RevA_old_to_new_mapping.csv` (108 baris).
+  * Berkas lama diarsipkan di `symbol_libraries\_arsip_ISA52_preLOG126\`.
+* **Pemeriksaan Rakai (ezdxf + render PDF 5 lembar)**:
+  * AC1027, `$LWDISPLAY` 1, txt.shx width 0,85, layer TPL saja.
+  * 51 blok, semuanya di-insert; isi blok di layer 0 ByBlock.
+  * 0 polyline ber-width, 0 duplikat, 0 teks ganda.
+  * Lineweight teks lembar hanya 0,18/0,25 mm.
+  * REFERENCE DWG 5 baris sesuai prompt.
+  * Baris revisi A: RH/RH/RH, kolom dosen kosong.
+  * Tidak ada teks IEEE, IEC 61511, RHL, DIMETHYLETHER, IFA, maupun tag proyek.
+* **Catatan kecil (tidak menghalangi)**:
+  * Di lembar 2, GROUP 06 2/2 (kanan tengah) terletak lebih tinggi daripada 1/2 (kiri bawah).
+  * Eng. Ref C memuat satu kalimat berbahasa Indonesia (berasal dari prompt), sementara teks lain berbahasa Inggris.
+  * DWG berformat AC1032, sama seperti LIB-001/002.
+* **Drive (`03_CAD_DWG/symbol_libraries`)**:
+
+  | Berkas | Drive id | sha256 (16 awal) |
+  |---|---|---|
+  | dxf | `1z4OervyR6y_sSjzVUeojmSdudvpSvIl5` | eed64c863d9c753b |
+  | dwg | `1iQhR0lP9zvvnIVGcgKUnEXm939F18ZyB` | 687f8a6a3227fe8b |
+  | pdf | `1uYbdZi4N3Joe2FoHWANCXEKbY2F7MRZD` | 99282891762bf3a2 |
+
+  `ISA52_LogicGates.dxf` lama (`1BEyYrE…`) tidak bisa dipindah konektor; PM yang memindahkannya ke 99_ARSIP dengan akhiran `_preLOG126`.
+* **Matrix**: Template Bersama B no. 7, kolom bukti dan daftar yang masih kurang. Persentase tetap.
+* **Repo**:
+  * `SYMBOL_LIBRARIES.md`: external_files + 3 berkas Rev A, paragraf §1, rev 1.1.
+  * Registry: 3 entri `lib_ic_dme_gen_003_reva_*`; catatan `lib_isa52` menyebut penggantinya.
+* **Terbuka**:
+  * Revisi LIB-004..007.
+  * PRO Rev E Tabel 3: LIB-002 masih menyebut ISA-5.1-2009.
+  * Migrasi blok P&ID.
+  * PM memindahkan library lama di Drive ke 99_ARSIP.
+
+---
+
 ### [LOG-125] 2026-12-20 WIB — LIB-IC-DME-GEN-002 ISA-5.1 Rev A diperiksa dan diunggah ke Drive
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek kesesuaian LIB-002 dengan sumber dokumen pdfnya", lalu "cek" setelah perbaikan). Gambar dibuat Antigravity dari dua prompt Rakai: gambar ulang Rev A dan perbaikan fix1. Skripnya `03_CAD_DWG\_backup\build_LIB-002_RevA_2026-12-20.py`.
 * **Isi Rev A**:
