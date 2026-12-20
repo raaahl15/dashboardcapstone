@@ -293,6 +293,19 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-151] 2026-12-21 WIB — Perbaikan temuan audit LOG-150 (F1–F6): IDX rujukan native, daftar isi serahan, Matrix Kelengkapan; nomor Rev tidak berubah
+
+- **Perintah PM:** "langsung kerjakan F1-F6 saja".
+- **F1 (IDX Rev 2):** string tabel info di generator `CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\build_IDX-IC-DME-REA-001_Rev2_2026-12-21.py` diganti `..._IO_List_Rev1.xlsx` → `..._Rev2.xlsx`; tex dibangkitkan ulang, PDF dikompilasi ulang (8 hlm, tidak ada lagi "Rev1.xlsx"). Isi xlsx hasil generator sama dengan unggahan LOG-149 (0 baris beda), jadi xlsx tidak diunggah ulang. PDF baru `A5_IDX-IC-DME-REA-001_Rev2.pdf` di 02_LAMPIRAN_PDF (id `1lps-zY3Srjo-g-xGNgNOhXrX6fssqIEY`); unggahan LOG-149 (`1u8KBCl5…`) dipindah ke 99_ARSIP sebagai `..._Rev2_superseded_LOG151.pdf`. Registry diperbarui.
+- **F2 (Gdoc `00_DAFTAR_ISI_SERAHAN_PSTF1`):** isi 01–05 ditulis ulang sesuai isi folder sekarang (A1–A7 revisi final dengan jumlah halaman, native docx/xlsx/dwg/dxf, BFD Rev 1, FDS master Rev 1); Laporan, zip LaTeX dan slide ditandai akan diganti/menyusul. Diedit di tempat (link tetap).
+- **F3/F4 (simbol § di Matrix):** "Daftar Dokumen" H9 (FDS), H32 (BFD), H43 (LEG) dan "Template Bersama A-D" G18 (DBS) diganti "Bagian". Sel G15 tab Template (sel tersembunyi di bawah judul gabungan bagian C) yang sempat tertulis dikosongkan kembali. Pindai ulang: 0 simbol § di kedua tab.
+- **F5:** catatan no. 8 DBS jadi 8 hlm; catatan no. 6 IDX ditambah keterangan LOG-151.
+- **F6:** header kedua tab jadi "dicek 21 Desember 2026 (LOG-151)"; catatan no. 25 daftar isi diperbarui.
+- **Temuan tambahan saat memperbaiki:** link "Buka" Matrix no. 2, 3, 6, 7, 8 (PDF A1/A2/A5/A6/A7), no. 9, 10, 13, 14, 15 (native docx/xlsx) dan no. 21 (FDS master) masih mengarah ke unggahan LOG-148 yang sudah diarsipkan di LOG-149; semua diganti ke id berkas yang berlaku (formula HYPERLINK, pemisah ';'). Link PFD/P&ID, BFD, LIB, LEG, folder dan daftar isi sudah benar.
+- Laporan tidak disentuh.
+
+---
+
 ### [LOG-150] 2026-12-21 WIB — Audit ulang menyeluruh semua dokumen dan berkas Area 1 (kecuali Laporan) sebelum pembekuan; temuan dilaporkan ke PM, belum ada revisi
 
 - **Perintah PM:** audit, cek dan cek ulang semua dokumen dan berkas kecuali Laporan; laporkan revisi lebih dulu; beri persentase pengerjaan per dokumen; tentukan apakah siap dibekukan.
