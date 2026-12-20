@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:41:47.874Z",
+ "generated_at": "2026-12-20T16:54:29.794Z",
  "calculators": [
   {
    "file": "CALC_API520_PSV.csv",
@@ -1581,62 +1581,67 @@
       },
       {
        "section": "CAPEX_IC",
-       "value": "1500",
+       "value": "460.0",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "24000",
+       "value": "13800.0",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "30000",
+       "value": "60750.0",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "6000",
+       "value": "5760.0",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "9600",
+       "value": "4140.0",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "18000",
+       "value": "15300.0",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "18000",
+       "value": "5750.0",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "6000",
+       "value": "230.0",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "4300",
+       "value": "13800.0",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "1500",
+       "value": "15180.0",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "900",
+       "value": "10200.0",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "20000",
+       "value": "690.0",
+       "unit": "USD"
+      },
+      {
+       "section": "CAPEX_IC",
+       "value": "517.5",
        "unit": "USD"
       },
       {
@@ -1656,27 +1661,27 @@
       },
       {
        "section": "CAPEX_IC",
-       "value": "55920.0",
+       "value": "58631.0",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "486270.0",
+       "value": "495758.5",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "72940.5",
+       "value": "74363.775",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "83881.575",
+       "value": "85518.3412",
        "unit": "USD"
       },
       {
        "section": "CAPEX_IC",
-       "value": "643092.075",
+       "value": "655640.6162",
        "unit": "USD"
       },
       {
@@ -1696,7 +1701,7 @@
       },
       {
        "section": "OPEX_IC",
-       "value": "4194.0",
+       "value": "4397.325",
        "unit": "USD/tahun"
       },
       {
@@ -1706,7 +1711,7 @@
       },
       {
        "section": "OPEX_IC",
-       "value": "48499.0",
+       "value": "48702.325",
        "unit": "USD/tahun"
       },
       {
@@ -1751,7 +1756,7 @@
       },
       {
        "section": "CAPEX_A1",
-       "value": "2057789.3183",
+       "value": "2070337.8596",
        "unit": "USD"
       },
       {
@@ -1806,137 +1811,137 @@
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "61733.6795",
+       "value": "62110.1358",
        "unit": "USD/tahun"
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "1305920.2797",
+       "value": "1306500.0609",
        "unit": "USD/tahun"
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "391273.6729",
+       "value": "390693.8917",
        "unit": "USD/tahun"
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "1273344.0279",
+       "value": "1255859.4821",
        "unit": "USD"
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "18.3613",
+       "value": "18.2057",
        "unit": "%"
       },
       {
        "section": "EKONOMI_BASE",
-       "value": "5.2592",
+       "value": "5.2991",
        "unit": "tahun"
       },
       {
        "section": "SENS_RATE",
-       "value": "2522609.2641",
+       "value": "2503273.5829",
        "unit": "USD"
       },
       {
        "section": "SENS_RATE",
-       "value": "1783793.279",
+       "value": "1765552.36",
        "unit": "USD"
       },
       {
        "section": "SENS_RATE",
-       "value": "1273344.0279",
+       "value": "1255859.4821",
        "unit": "USD"
       },
       {
        "section": "SENS_RATE",
-       "value": "864807.3232",
+       "value": "847928.1386",
        "unit": "USD"
       },
       {
        "section": "SENS_RATE",
-       "value": "391322.2974",
+       "value": "375144.7132",
        "unit": "USD"
       },
       {
        "section": "SENS_DME",
-       "value": "-6751916.8639",
+       "value": "-6769401.4096",
        "unit": "USD"
       },
       {
        "section": "SENS_DME",
-       "value": "1273344.0279",
+       "value": "1255859.4821",
        "unit": "USD"
       },
       {
        "section": "SENS_DME",
-       "value": "13311235.3655",
+       "value": "13293750.8197",
        "unit": "USD"
       },
       {
        "section": "SENS_DME",
-       "value": "26686670.185",
+       "value": "26669185.6393",
        "unit": "USD"
       },
       {
        "section": "SENS_DME",
-       "value": "38858315.8708",
+       "value": "38840831.3251",
        "unit": "USD"
       },
       {
        "section": "SENS_MEOH",
-       "value": "8830002.294",
+       "value": "8812517.7483",
        "unit": "USD"
       },
       {
        "section": "SENS_MEOH",
-       "value": "1273344.0279",
+       "value": "1255859.4821",
        "unit": "USD"
       },
       {
        "section": "SENS_MEOH",
-       "value": "-13839972.5045",
+       "value": "-13857457.0503",
        "unit": "USD"
       },
       {
        "section": "SENS_MEOH",
-       "value": "-28953289.0369",
+       "value": "-28970773.5826",
        "unit": "USD"
       },
       {
        "section": "SENS_MEOH",
-       "value": "-44066605.5692",
+       "value": "-44084090.115",
        "unit": "USD"
       },
       {
        "section": "SENS_ALPHA",
-       "value": "-2338948.1872",
+       "value": "-2356432.7329",
        "unit": "USD"
       },
       {
        "section": "SENS_ALPHA",
-       "value": "1273344.0279",
+       "value": "1255859.4821",
        "unit": "USD"
       },
       {
        "section": "SENS_ALPHA",
-       "value": "4163177.7999",
+       "value": "4145693.2541",
        "unit": "USD"
       },
       {
        "section": "SENS_ALPHA",
-       "value": "8497928.4579",
+       "value": "8480443.9121",
        "unit": "USD"
       },
       {
        "section": "SKENARIO",
-       "value": "-27615745.5549",
+       "value": "-27633230.1007",
        "unit": "USD"
       },
       {
        "section": "IMPAS",
-       "value": "535.0951",
+       "value": "535.132",
        "unit": "USD/t"
       },
       {
@@ -1946,7 +1951,7 @@
       },
       {
        "section": "IMPAS",
-       "value": "550.48",
+       "value": "550.6107",
        "unit": "USD/t"
       }
      ]
@@ -8372,16 +8377,16 @@
        "section": "INPUT",
        "parameter": "CAPEX Area 1",
        "symbol": "",
-       "value": "2057789",
+       "value": "2070338",
        "unit": "USD",
-       "source": "bab4_ekonomi.py: PCE Towler & Sinnott x CEPCI 797,9/532,9 x (Lang 4,74 - 0,36) + CAPEX I&C 643.092 USD; Rev D: T-101 bejana tekan, P-101A/B 2 unit (LOG-103); Rev E: T-101 19 barg pelat 16 mm, motor P-101 6,6 kW (LOG-105, FDS §1.1)",
+       "source": "bab4_ekonomi.py: PCE Towler & Sinnott x CEPCI 797,9/532,9 x (Lang 4,74 - 0,36) + CAPEX I&C 655.641 USD (Index Rev 1, harga perangkat referensi Dosen Koordinator, LOG-145); T-101 19 barg pelat 16 mm (CALC_ASME_VIII_Vessel), P-101A/B 2 unit, motor 6,6 kW (FDS Rev 0 §1.1)",
        "status": "ASUMSI"
       },
       {
        "section": "INPUT",
        "parameter": "OPEX Area 1 per tahun",
        "symbol": "",
-       "value": "1305920",
+       "value": "1306500",
        "unit": "USD",
        "source": "bab4_ekonomi.py: bahan bakar minyak panas, kredit kukus, CW, listrik, gaji, pemeliharaan 3 %, OPEX I&C",
        "status": "ASUMSI"
@@ -8426,7 +8431,7 @@
        "section": "HASIL",
        "parameter": "Arus kas bersih tahunan",
        "symbol": "CF",
-       "value": "391274",
+       "value": "390694",
        "unit": "USD/tahun",
        "source": "pendapatan - OPEX",
        "status": "ASUMSI"
@@ -8435,7 +8440,7 @@
        "section": "HASIL",
        "parameter": "Net Present Value",
        "symbol": "NPV",
-       "value": "1273347",
+       "value": "1255860",
        "unit": "USD",
        "source": "sum CF_t/(1+i)^t, t=0..20",
        "status": "ASUMSI"
@@ -8444,7 +8449,7 @@
        "section": "HASIL",
        "parameter": "Internal Rate of Return",
        "symbol": "IRR",
-       "value": "18.3613",
+       "value": "18.2057",
        "unit": "%",
        "source": "NPV(IRR) = 0",
        "status": "ASUMSI"
@@ -8453,7 +8458,7 @@
        "section": "HASIL",
        "parameter": "Payback sederhana",
        "symbol": "PBP",
-       "value": "5.2592",
+       "value": "5.29913",
        "unit": "tahun",
        "source": "CAPEX / CF; informasi, tanpa target (RFP/Panduan tidak menetapkan batas)",
        "status": "ASUMSI"
@@ -8462,7 +8467,7 @@
        "section": "HASIL",
        "parameter": "Payback terdiskonto",
        "symbol": "DPBP",
-       "value": "7.83768",
+       "value": "7.92327",
        "unit": "tahun",
        "source": "kumulatif PV = 0; informasi, tanpa target",
        "status": "ASUMSI"
@@ -8473,7 +8478,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "NPV = 1,273,347 [kriteria kelayakan]",
+       "source": "NPV = 1,255,860 [kriteria kelayakan]",
        "status": "ASUMSI"
       },
       {
@@ -8482,7 +8487,7 @@
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "IRR = 18.36 % vs 10.0 % [kriteria kelayakan]",
+       "source": "IRR = 18.21 % vs 10.0 % [kriteria kelayakan]",
        "status": "ASUMSI"
       },
       {

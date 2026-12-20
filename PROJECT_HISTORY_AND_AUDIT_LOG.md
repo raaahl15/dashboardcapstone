@@ -293,6 +293,50 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-145] 2026-12-20 WIB — Estimasi CAPEX/OPEX dan kelayakan (NPV/IRR) difinalkan (disetujui dosen) dengan harga referensi Dosen Koordinator; EST-IC-DME-REA-001 naik Rev 1 (IFU)
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("lanjut cek dan recheck estimasi capex/opex dan ekonomi (NPV/IRR), lakukan finalisasi dan fiksasi ( sudah disetujui oleh dosen) serta sesuaikan dengan dokumen dokumen lainnya, dan ini terdapat referensi harga yang diberikan oleh dosen koordinator"). Lampiran PM: daftar harga perangkat dari Dosen Koordinator (xlsx, 50 item, kolom DEVICE PRICE tanpa satuan → dianggap USD). Estimasi dinyatakan sudah disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.
+* **Cek ulang**:
+  * Model `bab4_ekonomi.py` dijalankan ulang pada basis lama: sama dengan Rev E (CAPEX I&C 643.092, NPV 1.273.344). NPV-001 (`npv.py`) cocok.
+  * Yang tidak sinkron:
+    * Docstring dan peta tag masih "Index Rev D, 57 tag"; TE-101 dan XY-102 tidak dihargai (dianggap termasuk TT-101/ESDV).
+    * Harga instrumen sebagian asumsi (CV_S/CV_M/CV_L, ESDV 18.000, PSV 3.000, LG 1.500), tidak memakai referensi koordinator.
+    * Ukuran badan katup hasil LOG-144 (LV-105 3", TV-104 6") tidak cocok dengan kelompok harga lama (≤ 2", 3–4").
+    * Companion `CALC_Bab4_Ekonomi_Area1` dan `CALC_TeknoEkonomi_NPV` masih Draft; EST Rev 0 dan Laporan Bab 4 merujuk Index Rev D / P&ID Rev E dan xlsx Rev E.
+* **Rev**:
+  * Baru `02_ENGINEERING_CALCULATORS/inputs/REF_HARGA_KOORDINATOR.csv` (50 baris NO, DEVICE_DESCRIPTION, DEVICE_PRICE_USD), dibaca langsung oleh skrip.
+  * `tools/calc/bab4_ekonomi.py`: harga perangkat lapangan dari referensi (fungsi `ref()`), peta tag Index Rev 1 (59 tag), kategori baru TX_DP, TE_MULTI, CV (satu harga), XV, XY; daftar `NO_CABLE`/`NO_CAL` (kabel tetap 24 perangkat, kalibrasi tetap 29). DCS, SIS, kabel, faktor pemasangan/rekayasa/kontingensi tetap ASUMSI (tidak ada di referensi). T-101 merujuk CALC_ASME_VIII_Vessel.
+  * Pemetaan harga (USD/unit): PT ×4 no. 38 3.450; FT/PDT/LT ×4 no. 39 3.450; TT-104/109 no. 41+42 5.100; TT-101 no. 41 4.140; TE-101 6 × no. 42 5.760 (jumlah titik ASUMSI); TE-102A/B/C no. 41+42 5.100 (tanpa premi SIL); FE-101 no. 15 460; 9 CV no. 7 6.750; XV-102 no. 43 5.750; XY-102 no. 45 230; PSV-101/102 no. 44 7.590; PI ×3 no. 11 172,5; LG-105 no. 9 690.
+  * Hasil (Rev E dalam kurung):
+
+    | Besaran | Nilai |
+    | :--- | ---: |
+    | Perangkat lapangan | 146.578 (139.800) USD |
+    | CAPEX I&C | 655.641 (643.092) USD = Rp 11,84 miliar |
+    | OPEX I&C | 48.702 (48.499) USD/tahun |
+    | CAPEX Area 1 | 2.070.338 (2.057.789) USD |
+    | OPEX Area 1 | 1.306.500 (1.305.920) USD/tahun |
+    | CF Area 1 | 390.694 (391.274) USD/tahun |
+    | NPV i 10 %, 20 th / IRR / PBP | 1.255.859 (1.273.344) USD / 18,21 (18,36) % / 5,30 (5,26) th |
+    | DME NPV = 0 / skenario Q3 | 550,6 (550,5) USD/t / −27,6 juta USD |
+
+  * `inputs/NPV-001.yaml`: CAPEX 2.070.338, OPEX 1.306.500 → NPV 1.255.860, IRR 18,21 %, DPBP 7,92 th (cocok, selisih pembulatan 1 USD). `npm run calc` semua PASS; `npm run test:py` 52 lulus.
+  * Companion `CALC_Bab4_Ekonomi_Area1.md` rev 1.0 dan `CALC_TeknoEkonomi_NPV.md` rev 2.0: status ACC Pembimbing, reviewer PM, review_evidence LOG-145; tabel pemetaan harga; target_files + REF_HARGA_KOORDINATOR.csv.
+  * Dokumen terkendali `EST-IC-DME-REA-001_Rev1.tex` (7 hlm, IFU, approver Thomas Oka Pratama, S.T., M.Eng.) dibangkitkan dari CSV oleh `CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/build_EST-IC-DME-REA-001_Rev1_2026-12-20.py` (juga xlsx native 9 tab). Tabel 2.1 baru: harga referensi yang dipakai. Rev 0 tex/pdf dikeluarkan dari repo, disimpan lokal di `_backup/out_EST_Rev1/_preLOG145`. `build_all_latex.ps1` dan Lampiran A.6 (`lampiran.tex`, 7 halaman) → Rev 1.
+  * Laporan `bab4.tex` dibangun ulang dari isi EST Rev 1 (Tabel 4.1–4.7, tautan xlsx Rev 1); `ringkasan.tex` angka baru; draft compile Laporan tanpa error. Batas BoM PSTF 2 di `Arahan_Koordinator_Pertemuan13_14.md` dan Blueprint → USD 655.641.
+* **Berkas**:
+  * Drive serahan: `02_LAMPIRAN_PDF/A6_EST-IC-DME-REA-001_Rev1.pdf` (`1Y6-KZ9MA_CGEL8tvU_fWPemX2_pmLdsI`), `03_NATIVE/A6_CALC_Bab4_Ekonomi_Area1_Rev1.xlsx` (`1tdP0SdMxQegmZDLlNVS0vpFhpPhffLhm`).
+  * Diarsipkan ke 99_ARSIP: `A6_EST-IC-DME-REA-001_Rev0_preLOG145.pdf`, `A6_CALC_Bab4_Ekonomi_Area1_RevE_preLOG145.xlsx`, `CALC_Bab4_Ekonomi_Area1_RevE_preLOG145.xlsx` (salinan 06_LIVING_REPORTS_GDOCS).
+  * Registry: `serahan_est_rev1_pdf`, `serahan_est_rev1_xlsx` baru; entri lama diarsipkan; Gdoc EST Rev 0 ditandai usang.
+  * Matrix Daftar Dokumen (kolom A dibaca dulu): no. 7 (baris 13) dan no. 14 (baris 21) → Rev 1 + link baru.
+* **Terbuka**:
+  * Satuan harga referensi dianggap USD (berkas koordinator tidak menyebut mata uang); konfirmasi ke Dosen Koordinator.
+  * Referensi memberi satu harga Control Valve untuk 1"–8"; TV-104 6" dan TV-109 8" kemungkinan lebih mahal pada penawaran vendor. Premi SIL TE-102A/B/C belum ada.
+  * DCS, logic solver SIS, kabel dan faktor tetap ASUMSI → penawaran vendor (AACE Class 2) di PSTF 2; BoM PSTF 2 ≤ USD 655.641.
+  * Booster S-114 (URS TBD-08) belum masuk CAPEX. α = 1/3 masih menunggu Area 2/3.
+  * PDF Laporan belum dibangun ulang dan belum diunggah (bersama rebuild PFD/P&ID Rev 0 yang tertunda). FDS Rev 1 / DBS Rev 1 masih tertunda (LOG-144).
+
+---
+
 ### [LOG-144] 2026-12-20 WIB — Sizing awal difinalkan (disetujui dosen): 9 katup kendali, FE-101, PSV-101/102, line, TW-104 dan bejana T-101; IDX-IC-DME-REA-001 naik Rev 1
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek dan recheck sizing awal mulai dari FE, Katup, Vessel, dan lain lain. Lakukan fiksasi dan finalisasi Sizing, sesuaikan dengan dokumen yang dibutuhkan"). Lingkup dipilih PM: "Lengkap"; sizing dinyatakan sudah disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.
 * **Cek ulang**:

@@ -825,13 +825,24 @@
    },
    {
     "key": "est_rev0_pdf_log117",
-    "title": "A6_EST-IC-DME-REA-001_Rev0.pdf",
+    "title": "A6_EST-IC-DME-REA-001_Rev0_preLOG145.pdf",
     "id": "15S_jR2FvdBI0gpyNG-581SFetXIbfR-E",
     "url": "https://drive.google.com/file/d/15S_jR2FvdBI0gpyNG-581SFetXIbfR-E/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-145 (digantikan serahan_est_rev1_pdf): Estimasi CAPEX/OPEX I&C Rev 0 terkendali, rujukan nomor baru (LOG-117)",
+    "sha256_16": "e7e2f35ddc0324f6",
+    "archived": true
+   },
+   {
+    "key": "serahan_est_rev1_pdf",
+    "title": "A6_EST-IC-DME-REA-001_Rev1.pdf",
+    "id": "1Y6-KZ9MA_CGEL8tvU_fWPemX2_pmLdsI",
+    "url": "https://drive.google.com/file/d/1Y6-KZ9MA_CGEL8tvU_fWPemX2_pmLdsI/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Estimasi CAPEX/OPEX I&C Rev 0 terkendali, rujukan nomor baru (LOG-117)",
-    "sha256_16": "e7e2f35ddc0324f6"
+    "note": "Lampiran A.6 Estimasi CAPEX/OPEX I&C Rev 1 (IFU), 20 Des 2026, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.: harga perangkat lapangan dari referensi Dosen Koordinator, Index Rev 1; CAPEX I&C 655.641 USD, CAPEX Area 1 2.070.338 USD, NPV 1.255.859 USD, IRR 18,2 % (LOG-145); 7 hlm A4",
+    "sha256_16": "ad509f8dd732c627"
    },
    {
     "key": "folder_latex_sources_pstf1",
@@ -930,7 +941,8 @@
     "url": "https://docs.google.com/document/d/1x8Wg0QSXKntIUfBUeGy6GLZCcLz7-R212YSzas9t5_A/edit",
     "folder": "07_FINAL_DELIVERABLES_PDF/SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Versi Google Docs estimasi terkendali (LOG-109)"
+    "note": "USANG (LOG-145): isi Rev 0, digantikan EST-IC-DME-REA-001 Rev 1 (LaTeX, serahan_est_rev1_pdf); tidak diperbarui. Versi Google Docs estimasi terkendali (LOG-109)",
+    "obsolete": true
    },
    {
     "key": "pfd_dme_pfd_001_revD_png",
@@ -2152,12 +2164,23 @@
    },
    {
     "key": "serahan_calc_xlsx",
-    "title": "A6_CALC_Bab4_Ekonomi_Area1_RevE.xlsx",
+    "title": "A6_CALC_Bab4_Ekonomi_Area1_RevE_preLOG145.xlsx",
     "id": "1vcK4XSJpptxI1Meh1aGeukOF-iXA9K03",
     "url": "https://drive.google.com/file/d/1vcK4XSJpptxI1Meh1aGeukOF-iXA9K03/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-145 (digantikan serahan_est_rev1_xlsx): Salinan lembar hitung ekonomi Rev E (LOG-112)",
+    "archived": true
+   },
+   {
+    "key": "serahan_est_rev1_xlsx",
+    "title": "A6_CALC_Bab4_Ekonomi_Area1_Rev1.xlsx",
+    "id": "1tdP0SdMxQegmZDLlNVS0vpFhpPhffLhm",
+    "url": "https://drive.google.com/file/d/1tdP0SdMxQegmZDLlNVS0vpFhpPhffLhm/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "Salinan lembar hitung ekonomi Rev E (LOG-112)"
+    "note": "Native Excel (tab Info, CAPEX_IC, OPEX_IC, CAPEX_A1, Ekonomi, Sensitivitas, Input, Ref_Harga_Koordinator, Peta_Harga) dari CALC_Bab4_Ekonomi_Area1.csv; Estimasi CAPEX/OPEX I&C Rev 1 (IFU), 20 Des 2026, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.: harga perangkat lapangan dari referensi Dosen Koordinator, Index Rev 1; CAPEX I&C 655.641 USD, CAPEX Area 1 2.070.338 USD, NPV 1.255.859 USD, IRR 18,2 % (LOG-145)",
+    "sha256_16": "65e252b2d9df25d4"
    },
    {
     "key": "serahan_urs_docx",
@@ -2662,6 +2685,16 @@
     "folder": "03_CAD_DWG/symbol_libraries",
     "group": "Template & Library CAD",
     "note": "Dokumen eksternal rujukan library ISA62443_Security (panduan); diunggah PM, diganti nama pola STD_/REF_ (PRO-IC-DME-GEN-001 Rev D, LOG-121). Hak cipta penerbit, hanya rujukan internal"
+   },
+   {
+    "key": "calc_bab4_xlsx_revE_living_reports",
+    "title": "CALC_Bab4_Ekonomi_Area1_RevE_preLOG145.xlsx",
+    "id": "1IswGCLhp63KZp3bGET4KEoXIAwO7EY0O",
+    "url": "https://drive.google.com/file/d/1IswGCLhp63KZp3bGET4KEoXIAwO7EY0O/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-145: salinan lembar hitung ekonomi Rev E dari 06_LIVING_REPORTS_GDOCS (dulu ditautkan Laporan Bab 4); digantikan serahan_est_rev1_xlsx",
+    "archived": true
    }
   ],
   "file_groups": [

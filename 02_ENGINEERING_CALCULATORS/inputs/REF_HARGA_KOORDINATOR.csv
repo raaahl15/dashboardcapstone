@@ -1,0 +1,51 @@
+NO,DEVICE_DESCRIPTION,DEVICE_PRICE_USD
+1,Analyzer,11500.0
+2,"Analyzer, Oxygen",32200.0
+3,"Analyzer, pH",4600.0
+4,"Arrestor, Flame",34500.0
+5,"Assembly, Bubbler Well Pipe",2070.0
+6,"Controller, PID, Panel Mnt",3450.0
+7,Control Valve,6750.0
+8,"Glass, Flow",2300.0
+9,"Glass, Level",690.0
+10,"Indicator, Digital",920.0
+11,"Indicator, Gauge",172.5
+12,"Meter, Purge",115.0
+13,"Motor, Fixed Spd w/ HOA",230.0
+14,"Motor, VSD w/ Tach & HOA",230.0
+15,"Orifice, Restriction",460.0
+16,"Regulator, Pressure",1495.0
+17,Relay,110.4
+18,"Relay, Interposing",55.2
+19,"Relay, Timer",276.0
+20,Rotameter,1840.0
+21,RTD,690.0
+22,Rupture Disk,230.0
+23,"Switch, Flow",2760.0
+24,"Switch, Level, Capacitance",2300.0
+25,"Switch, Level, Tuning Fork",1725.0
+26,"Switch, Position",230.0
+27,"Switch, Pressure",1150.0
+28,"Switch, Selector",345.0
+29,"Switch, Temp",1150.0
+30,"Switch, Vibration",9775.0
+31,Totalizer,5750.0
+32,"Transmitter, Conductivity",1840.0
+33,"Transmitter, Current",1150.0
+34,"Transmitter, Flow (Mag)",4600.0
+35,"Transmitter, Flow (Mass)",13800.0
+36,"Transmitter, Level, DP Bubbler",3450.0
+37,"Transmitter, Level, Usonic",4600.0
+38,"Transmitter, Pressure",3450.0
+39,"Transmitter, Pressure Diff",3450.0
+40,"Transmitter, Speed",1150.0
+41,"Transmitter, Temp",4140.0
+42,Thermocouple,960.0
+43,"Valve, On/ Off W/ Limit Sw",5750.0
+44,"Valve, Pressure Relief",7590.0
+45,"Valve, Solenoid",230.0
+46,"Valve, Throttling",8050.0
+47,"Vent, Conservation",8050.0
+48,"Weigh Scale, Load Cell",18400.0
+49,"Weigh Scale, Platform",11500.0
+50,Weigh Feeder System (Vendor),3450.0

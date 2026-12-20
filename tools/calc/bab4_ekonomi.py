@@ -2,7 +2,8 @@
 bab4_ekonomi.py - Model Bab 4 Kajian Tekno-Ekonomi Area 1 (WO-027, LOG-083).
 
 Dua lapis (keputusan PM 2026-11-12):
-  Lapis 1 (RFP §3.3.1): CAPEX & OPEX I&C, bottom-up dari Master Instrument Index (Rev D, 57 tag; LOG-103).
+  Lapis 1 (RFP §3.3.1): CAPEX & OPEX I&C, bottom-up dari Master Instrument Index IDX-IC-DME-REA-001 Rev 1 (59 tag, 29 I/O; LOG-144),
+          harga perangkat lapangan dari referensi Dosen Koordinator (LOG-145).
   Lapis 2 (arahan Bimbingan 6): kelayakan Area 1 = porsi margin penjualan DME pabrik
           dikurangi OPEX Area 1, terhadap CAPEX Area 1 (faktorial peralatan + I&C bottom-up).
 
@@ -52,20 +53,35 @@ IN = {
 }
 V = {k: v[0] for k, v in IN.items()}
 
-# Harga satuan I&C (USD, harga distributor 2026; status ASUMSI bila bukan harga katalog)
+# Harga satuan perangkat lapangan (LOG-145): daftar harga referensi Dosen Koordinator (DEVICE PRICE, dianggap USD),
+# disimpan di 02_ENGINEERING_CALCULATORS/inputs/REF_HARGA_KOORDINATOR.csv dan dibaca langsung (nomor baris = NO referensi).
+REF_CSV = ROOT / "02_ENGINEERING_CALCULATORS" / "inputs" / "REF_HARGA_KOORDINATOR.csv"
+REF = {int(r["NO"]): (r["DEVICE_DESCRIPTION"], float(r["DEVICE_PRICE_USD"])) for r in csv.DictReader(open(REF_CSV, encoding="utf-8"))}
+REF_SRC = "Referensi harga Dosen Koordinator (Des 2026)"
+
+
+def ref(*nos, mult=None):
+    """Harga satuan dari referensi: jumlah item no. (dengan pengali opsional) dan teks sumbernya."""
+    mult = mult or [1] * len(nos)
+    price = sum(REF[n][1] * m for n, m in zip(nos, mult))
+    txt = " + ".join(f"{m} × " * (m != 1) + f"no. {n} '{REF[n][0]}' {REF[n][1]:,.2f}" for n, m in zip(nos, mult))
+    return price, f"{REF_SRC}: {txt} USD"
+
+
 UP = {
-    "TX_P": (3000, "Transmitter tekanan/DP HART (Rosemount 3051T: 3.013,80 USD, Transcat 2026)", "SUMBER"),
-    "TX_T": (2150, "Transmitter suhu HART (Rosemount 644: 1.345,57 USD, Transcat) + termokopel & thermowell 800 USD", "ASUMSI"),
-    "TX_T_MULTI": (6000, "TT-101 multi-titik (6 titik) + transmitter multi-input", "ASUMSI"),
-    "TX_SIS": (3200, "Transmitter suhu bersertifikat SIL (1,5 × transmitter biasa)", "ASUMSI"),
-    "FE": (1500, "Orifice plate + flange tap", "ASUMSI"),
-    "CV_S": (5000, "Katup kendali globe ≤2\" + aktuator + positioner (Fisher 2\": 4.730,95 USD, dealer)", "SUMBER"),
-    "CV_M": (9000, "Katup kendali 3-4\" + aktuator + positioner (skala dari 2\")", "ASUMSI"),
-    "CV_L": (20000, "Katup kendali 8\" (CW E-102) + aktuator + positioner", "ASUMSI"),
-    "ESDV": (18000, "ESDV 6\" + solenoid + limit switch (XV/XY-102)", "ASUMSI"),
-    "PSV": (3000, "Katup pengaman pegas", "ASUMSI"),
-    "PI": (300, "Pressure gauge lokal", "ASUMSI"),
-    "LG": (1500, "Gelas penduga level", "ASUMSI"),
+    "TX_P": (*ref(38), "SUMBER"),
+    "TX_DP": (*ref(39), "SUMBER"),
+    "TX_T": (*ref(41, 42), "SUMBER"),                       # transmitter + elemen termokopel (tanpa tag TE terpisah)
+    "TX_T_MULTI": (*ref(41), "SUMBER"),                     # TT-101 transmitter; elemen multi-titik = TE-101
+    "TE_MULTI": (*ref(42, mult=[6]), "ASUMSI"),             # TE-101 6 titik termokopel (jumlah titik ASUMSI)
+    "TX_SIS": (*ref(41, 42), "SUMBER"),                     # TE-102A/B/C: termokopel + transmitter; premi SIL belum ada di referensi
+    "FE": (*ref(15), "SUMBER"),
+    "CV": (*ref(7), "SUMBER"),                              # satu harga untuk semua ukuran badan (referensi tidak membedakan ukuran)
+    "XV": (*ref(43), "SUMBER"),
+    "XY": (*ref(45), "SUMBER"),
+    "PSV": (*ref(44), "SUMBER"),
+    "PI": (*ref(11), "SUMBER"),
+    "LG": (*ref(9), "SUMBER"),
     "DCS_BASE": (150000, "DCS kecil: kontroler redundan, 2 operator station, 1 engineering station, lisensi", "ASUMSI"),
     "DCS_IO": (930, "Per titik I/O terpasang di luar instrumen lapangan (500 USD/titik 2001 → 714 USD 2017, Chemical Processing 2018; eskalasi ±30 % ke 2026)", "SUMBER"),
     "SIS_LS": (60000, "Logic solver SIS kecil bersertifikat SIL (lingkup PSTF 2, tetap dianggarkan)", "ASUMSI"),
@@ -76,23 +92,23 @@ F_ENG = 0.15       # jasa rekayasa FEED/DED I&C
 F_CONT = 0.15      # kontingensi
 SPARE_IO = 0.20
 
-# Peta tag -> kategori harga (Index Rev D, LOG-103: + PT-116, PV-116A/B, PI-108A/B; LV-105 kini 2" Kv 14,8 -> CV_S)
+# Peta tag -> kategori harga (Index IDX-IC-DME-REA-001 Rev 1, 59 tag, LOG-144; ukuran badan katup dari CALC_ISA75 rev 2.0)
 CAT = {
-    "FT-101": "TX_P", "PT-103": "TX_P", "PT-106": "TX_P", "PT-111": "TX_P", "PDT-112": "TX_P", "LT-105": "TX_P", "LT-113": "TX_P",
-    "PT-116": "TX_P",
-    "TT-101": "TX_T_MULTI", "TT-104": "TX_T", "TT-109": "TX_T",
+    "PT-103": "TX_P", "PT-106": "TX_P", "PT-111": "TX_P", "PT-116": "TX_P",
+    "FT-101": "TX_DP", "PDT-112": "TX_DP", "LT-105": "TX_DP", "LT-113": "TX_DP",
+    "TT-101": "TX_T_MULTI", "TE-101": "TE_MULTI", "TT-104": "TX_T", "TT-109": "TX_T",
     "TE-102A": "TX_SIS", "TE-102B": "TX_SIS", "TE-102C": "TX_SIS",
     "FE-101": "FE",
-    "FV-101": "CV_S", "PV-111": "CV_S", "LV-113": "CV_S", "LV-105": "CV_S", "PV-116A": "CV_S", "PV-116B": "CV_S",
-    "PV-103": "CV_M", "TV-104": "CV_M",
-    "TV-109": "CV_L",
-    "XV-102": "ESDV",
+    "FV-101": "CV", "LV-105": "CV", "TV-104": "CV", "PV-103": "CV", "TV-109": "CV", "PV-111": "CV", "LV-113": "CV",
+    "PV-116A": "CV", "PV-116B": "CV",
+    "XV-102": "XV", "XY-102": "XY",
     "PSV-101": "PSV", "PSV-102": "PSV",
     "PI-107": "PI", "PI-108A": "PI", "PI-108B": "PI", "LG-105": "LG",
 }
-# elemen yang harganya sudah termasuk di item lain: TE-101 (dalam TT-101), XY-102 (dalam ESDV); fungsi Soft = 0
-# HS/YL-115A/B: kontak MCC, biaya hanya I/O DCS (DI/DO) dan kabel tidak dihitung terpisah
-# T-101 Rev E (LOG-105, FDS §1.1): drum bertekanan, P desain 19 barg (dulu 17 barg, LOG-103); holdup 10 menit S-103 (13,3 m3/jam) pada level 50 %
+NO_CABLE = ("PSV", "PI", "LG", "FE", "TE_MULTI", "XY")   # tidak dikabel terpisah (TE-101 lewat TT-101, XY-102 satu loop dengan XV-102)
+NO_CAL = ("PI", "LG", "TE_MULTI", "XY")                   # tidak dikalibrasi terpisah (PI/LG dihitung +2 kalibrasi ringan)
+# fungsi Soft = 0; HS/YL-115A/B: kontak MCC, biaya hanya I/O DCS (DI/DO)
+# T-101 (FDS Rev 0 §1.1; dicek CALC_ASME_VIII_Vessel LOG-144: UG-27 14,6 mm < 16 mm, MAWP 21,3 barg, massa kosong 2.110 kg): drum bertekanan, P desain 19 barg (dulu 17 barg, LOG-103); holdup 10 menit S-103 (13,3 m3/jam) pada level 50 %
 T101_P = 19                                     # barg
 T101_D, T101_L, T101_T = 1.4, 2.8, 0.016       # m, m (T/T), m: ASME VIII-1 UG-27 t = PR/(SE-0,6P) = 11,4 mm + CA 3 mm = 14,4 -> pelat 16 mm (SA-516-70, S 138 MPa, E 0,85); dulu 14 mm @ 17 barg
 # Daya P-101 (LOG-105, FDS §1.1): hidraulik S-102/S-103 (50 m ekuivalen per line, dP E-101 0,8 bar, R-101 14,7 bar(a)) -> dP pompa ~17,0 bar, daya ~6,6 kW (DWSIM 14,5 bar / 5,65 kW)
@@ -126,13 +142,13 @@ def main():
         price, src, st = UP[c]
         cost = price * len(tags)
         hw += cost
-        add("CAPEX_IC", f"{c}: {', '.join(tags)}", cost, "USD", f"{len(tags)} × {price:,} USD; {src}", st)
+        add("CAPEX_IC", f"{c}: {', '.join(tags)}", cost, "USD", f"{len(tags)} × {price:,.2f} USD; {src}", st)
     io_spare = math.ceil(n_io * (1 + SPARE_IO))
     dcs = UP["DCS_BASE"][0] + UP["DCS_IO"][0] * io_spare
     add("CAPEX_IC", "DCS (dasar + I/O)", dcs, "USD", f"{UP['DCS_BASE'][0]:,} + {io_spare} I/O ({n_io} + 20 % cadangan) × {UP['DCS_IO'][0]} USD; {UP['DCS_IO'][1]}", "ASUMSI")
     sis = UP["SIS_LS"][0]
     add("CAPEX_IC", "Logic solver SIS", sis, "USD", UP["SIS_LS"][1], "ASUMSI")
-    n_conn = sum(len(t) for c, t in boq.items() if c not in ("PSV", "PI", "LG", "FE"))
+    n_conn = sum(len(t) for c, t in boq.items() if c not in NO_CABLE)
     cable = UP["CABLE"][0] * n_conn
     add("CAPEX_IC", "Kabel, JB, marshalling", cable, "USD", f"{n_conn} perangkat tersambung × {UP['CABLE'][0]:,} USD", "ASUMSI")
     inst = F_INSTALL * hw
@@ -146,7 +162,7 @@ def main():
     add("CAPEX_IC", "Kontingensi", cont, "USD", f"{F_CONT:.0%} × (langsung + rekayasa)", "ASUMSI")
     add("CAPEX_IC", "TOTAL CAPEX I&C", capex_ic, "USD", f"= Rp {capex_ic * V['kurs'] / 1e9:,.2f} miliar", "")
     # ------------------------------------------------ OPEX I&C
-    n_cal = sum(len(t) for c, t in boq.items() if c not in ("PI", "LG")) + 2  # +PI/LG kalibrasi ringan
+    n_cal = sum(len(t) for c, t in boq.items() if c not in NO_CAL) + 2  # +PI/LG kalibrasi ringan
     opex_ic = {
         "Kalibrasi berkala": (n_cal * 250, f"{n_cal} instrumen × 250 USD/tahun (1×/tahun, jasa + sertifikat)"),
         "Lisensi & dukungan AMS (HART)": (10000, "Asset Management System, lisensi tahunan"),

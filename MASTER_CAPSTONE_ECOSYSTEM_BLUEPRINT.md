@@ -189,7 +189,7 @@ Sumber: [`00_CORE_GUIDELINES/kuliah_koordinator/Arahan_Koordinator_Pertemuan13_1
 | 5 | Instrument Loop Diagram ISA-5.4 | Wajib | Satu per loop/titik monitoring; nomor loop dan JB dikoordinasikan dengan Area 2 dan 3 |
 | 6 | System Communication Network Diagram | Wajib | Level 1 PLC/kontroler, Level 2 SCADA/DCS, Level 3, opsional Level 4 |
 | 7 | Implementasi HMI (CODESYS atau perangkat lunak gratis lain) | Wajib | Selaras ISA-101 (URS-051 s.d. 054) |
-| 8 | Bill of Material instrumentasi (merek riil, harga estimasi) | Wajib | Total ≤ CAPEX I&C PSTF 1 **USD 643.092** (EST-IC-DME-REA-001) |
+| 8 | Bill of Material instrumentasi (merek riil, harga estimasi) | Wajib | Total ≤ CAPEX I&C PSTF 1 **USD 655.641** (EST-IC-DME-REA-001 Rev 1, LOG-145) |
 | 9 | Pompa booster daur ulang S-114 | Wajib (dari PSTF 1) | Area 3 kirim 15,5 bar(a) vs kebutuhan ±16,9 bar(a) (LOG-107) |
 | 10 | SIL / LOPA (IEC 61511) | **Opsional** | Lingkup mahasiswa BPCS; TSHH-102 2oo3 tetap di P&ID |
 | 11 | JB wiring dan cable schedule | Opsional | "Mungkin masih bisa" (P13) |

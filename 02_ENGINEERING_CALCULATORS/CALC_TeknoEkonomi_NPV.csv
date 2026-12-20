@@ -1,16 +1,16 @@
 TAG,SECTION,PARAMETER,SYMBOL,VALUE,UNIT,SOURCE,DATA_STATUS
 NPV-001,INFO,Deskripsi,,Kelayakan Area 1 - porsi margin penjualan DME (alpha = 1/3) vs CAPEX Area 1 (faktorial + I&C bottom-up),,"Analisis arus kas terdiskonto (sebelum pajak, tanpa eskalasi)",ASUMSI
-NPV-001,INPUT,CAPEX Area 1,,2057789,USD,"bab4_ekonomi.py: PCE Towler & Sinnott x CEPCI 797,9/532,9 x (Lang 4,74 - 0,36) + CAPEX I&C 643.092 USD; Rev D: T-101 bejana tekan, P-101A/B 2 unit (LOG-103); Rev E: T-101 19 barg pelat 16 mm, motor P-101 6,6 kW (LOG-105, FDS §1.1)",ASUMSI
-NPV-001,INPUT,OPEX Area 1 per tahun,,1305920,USD,"bab4_ekonomi.py: bahan bakar minyak panas, kredit kukus, CW, listrik, gaji, pemeliharaan 3 %, OPEX I&C",ASUMSI
+NPV-001,INPUT,CAPEX Area 1,,2070338,USD,"bab4_ekonomi.py: PCE Towler & Sinnott x CEPCI 797,9/532,9 x (Lang 4,74 - 0,36) + CAPEX I&C 655.641 USD (Index Rev 1, harga perangkat referensi Dosen Koordinator, LOG-145); T-101 19 barg pelat 16 mm (CALC_ASME_VIII_Vessel), P-101A/B 2 unit, motor 6,6 kW (FDS Rev 0 §1.1)",ASUMSI
+NPV-001,INPUT,OPEX Area 1 per tahun,,1306500,USD,"bab4_ekonomi.py: bahan bakar minyak panas, kredit kukus, CW, listrik, gaji, pemeliharaan 3 %, OPEX I&C",ASUMSI
 NPV-001,INPUT,Porsi Area 1 atas margin penjualan DME per tahun,,1697194,USD,alpha 1/3 x (47.132 t DME x 560 USD/t - 66.570 t metanol x 320 USD/t); harga IMARC Q1 2026 & S&P Global Platts,ASUMSI
 NPV-001,INPUT,Suku bunga diskonto,,10,%,"BI-Rate 5,75 % (RDG BI 20-21 Okt 2026) + premi risiko 4,25 %",ASUMSI
 NPV-001,INPUT,Umur ekonomi,,20,tahun,Towler & Sinnott (umur pabrik kimia tipikal),ASUMSI
 NPV-001,INPUT,Batas IRR minimum,,10,%,"Sama dengan suku bunga diskonto (BI-Rate 5,75 % + premi 4,25 %)",ASUMSI
-NPV-001,HASIL,Arus kas bersih tahunan,CF,391274,USD/tahun,pendapatan - OPEX,ASUMSI
-NPV-001,HASIL,Net Present Value,NPV,1273347,USD,"sum CF_t/(1+i)^t, t=0..20",ASUMSI
-NPV-001,HASIL,Internal Rate of Return,IRR,18.3613,%,NPV(IRR) = 0,ASUMSI
-NPV-001,HASIL,Payback sederhana,PBP,5.2592,tahun,"CAPEX / CF; informasi, tanpa target (RFP/Panduan tidak menetapkan batas)",ASUMSI
-NPV-001,HASIL,Payback terdiskonto,DPBP,7.83768,tahun,"kumulatif PV = 0; informasi, tanpa target",ASUMSI
-NPV-001,CEK,NPV > 0,,PASS,,"NPV = 1,273,347 [kriteria kelayakan]",ASUMSI
-NPV-001,CEK,IRR > batas minimum,,PASS,,IRR = 18.36 % vs 10.0 % [kriteria kelayakan],ASUMSI
+NPV-001,HASIL,Arus kas bersih tahunan,CF,390694,USD/tahun,pendapatan - OPEX,ASUMSI
+NPV-001,HASIL,Net Present Value,NPV,1255860,USD,"sum CF_t/(1+i)^t, t=0..20",ASUMSI
+NPV-001,HASIL,Internal Rate of Return,IRR,18.2057,%,NPV(IRR) = 0,ASUMSI
+NPV-001,HASIL,Payback sederhana,PBP,5.29913,tahun,"CAPEX / CF; informasi, tanpa target (RFP/Panduan tidak menetapkan batas)",ASUMSI
+NPV-001,HASIL,Payback terdiskonto,DPBP,7.92327,tahun,"kumulatif PV = 0; informasi, tanpa target",ASUMSI
+NPV-001,CEK,NPV > 0,,PASS,,"NPV = 1,255,860 [kriteria kelayakan]",ASUMSI
+NPV-001,CEK,IRR > batas minimum,,PASS,,IRR = 18.21 % vs 10.0 % [kriteria kelayakan],ASUMSI
 NPV-001,KESIMPULAN,Hasil,,PASS,,Kelayakan bergantung pada status input,ASUMSI
