@@ -293,6 +293,68 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-127] 2026-12-20 WIB — LIB-IC-DME-GEN-004 ISA-5.4 Rev A diperiksa dan diunggah ke Drive
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("lanjut lib-004 cek terhadap referensi atau standarnya lalu buat promt perbaikan antigravitynya", lalu "cek"). Gambar dibuat Antigravity dari prompt Rakai; skripnya `03_CAD_DWG\_backup\build_LIB-004_RevA_2026-12-20.py`.
+* **Tinjauan berkas lama `ISA54_LoopDiagrams.dxf`** (DWG-LIB-ISA54-001 Rev B, 5 lembar, 108 blok) terhadap ISA-5.4-1991 §5–8:
+  * **Format CAD:** R12 (AC1009) tanpa lineweight, font TTF, 15 tinggi teks, 1.166 polyline ber-width, entitas blok di luar layer 0, 27 skala insert berbeda. Title block lama berinisial RHL, status IFA, ejaan "DIMETHYLETHER".
+  * **Kode `ISA-5.4-01…108`** hanya nomor urut, bukan pasal standar. Beberapa judul grup mengutip pasal yang tidak cocok atau IEC 60079-11, dan urutan grup di lembar 1–2 tidak runtut.
+  * **Isi bukan ISA-5.4:**
+    * tapping, transmitter, katup dan HMI adalah simbol ISA-5.1 (sudah ada di LIB-002);
+    * manifold, root valve, seal pot dan AFR adalah detail hook-up (LIB-005);
+    * barrier IS (IEC 60079) dan kotak teks "loop assembly".
+  * **Data proyek palsu** (grup 13 dan Eng. Ref D) bertentangan dengan Master Instrument Index:
+    * R-01 (seharusnya R-101);
+    * FIC-101 0–50.000 kg/h (Index 0–11.000 kg/h);
+    * TIC-101 0–400 °C (Index 0–500 °C);
+    * I-101 trip 285 °C SIL-3 (Index: TSHH-102 2oo3 → XV-102, SIL TBD);
+    * PIC-201/LIC-202/C-01 di luar Area 1;
+    * model vendor dan alamat I/O buatan.
+  * **Eng. Ref lama** memuat klaim yang tidak ada di ISA-5.4: IEEE 1100, ISO 8573, tabel AWG/tubing, parameter IS, dan zona Ex dengan "contoh" pabrik.
+* **Isi Rev A**:
+  * 20 blok `ISA54_*`:
+    * 7.2 strip terminal/bulkhead 2/4/6;
+    * 7.3 port 1/2;
+    * 7.4.1 ES AC (+ varian DC), 7.4.2 AS, 7.4.3 HS;
+    * 7.5 DIR/REV;
+    * 5.2 4) label konduktor + warna, pasangan, multikabel, tube bundle, ground, shield folded back, resistor;
+    * 6.4 header section lokasi;
+    * 5.3 tabel data komponen.
+  * 8 blok `PRJ_ILD_*` non-ISA di lembar 3: kanal I/O AI/AO/DI/DO, fuse, MCB, PSU, isolator.
+  * Eng. Ref A–D (lembar 4):
+    * checklist §5.2/§5.3 beserta blok yang dipakai tiap butir;
+    * format §6 + syarat ILD koordinator P14, ditandai sebagai syarat proyek;
+    * padanan elemen loop ↔ LIB-002;
+    * direktori dan standar CAD.
+  * Indeks 28 blok (lembar 5).
+  * 81 dari 108 blok lama dihapus, dengan alasan tercatat di `LIB-004_RevA_old_to_new_mapping.csv` (108 baris: 16 ISA-5.4, 11 NON-ISA, 81 REMOVED).
+  * Berkas lama diarsipkan di `symbol_libraries\_arsip_ISA54_preLOG127\`.
+* **Pemeriksaan Rakai (ezdxf + render PDF 5 lembar)**:
+  * AC1027, `$LWDISPLAY` 1, txt.shx width 0,85, layer TPL saja.
+  * 29 blok, semuanya di-insert; isi blok di layer 0 ByBlock.
+  * 0 polyline ber-width, 0 duplikat.
+  * Lineweight teks lembar hanya 0,18/0,25 mm; tinggi teks sama dengan LIB-003.
+  * REFERENCE DWG 5 baris sesuai prompt; baris revisi A RH/RH/RH, kolom dosen kosong.
+  * Ke-22 nama blok LIB-002 yang dikutip Eng. Ref C ada di indeks LIB-002.
+  * Tidak ada tag proyek, contoh tag dari gambar standar, nama vendor, IEC 60079, IEEE, ISO 8573, R2000, RHL, DIMETHYLETHER, maupun IFA.
+* **Catatan kecil (tidak menghalangi)**:
+  * Contoh ATTRIB ES ditulis "120 VAC, 50 Hz"; suplai lokal lebih tepat 230 VAC 50 Hz. Nilai ini placeholder dan diisi per loop.
+  * DWG berformat AC1032, sama seperti LIB-001/002/003.
+* **Drive (`03_CAD_DWG/symbol_libraries`)**:
+
+  | Berkas | Drive id | sha256 (16 awal) |
+  |---|---|---|
+  | dxf | `1SIoKWwAMLfliAA2zrDSzNZY5d1c3ZXxi` | 0ec292ca12c56e37 |
+  | dwg | `1Z-R5_1pa_eY-SD-pKbtqCcsuuGa0OWJl` | ccf8d5fe91f91529 |
+  | pdf | `1URaSX5m1AFeae8G09P3GzT3PuD-wquVp` | 81a9a3f52533cd5e |
+
+  `ISA54_LoopDiagrams.dxf` lama (`1hWYy00…`) tidak bisa dipindah konektor; PM yang memindahkannya ke 99_ARSIP dengan akhiran `_preLOG127`.
+* **Matrix**: Template Bersama B no. 7, kolom bukti dan daftar yang masih kurang. Persentase tetap.
+* **Repo**:
+  * `SYMBOL_LIBRARIES.md`: external_files + 3 berkas Rev A, paragraf §1, rev 1.2.
+  * Registry: 3 entri `lib_ic_dme_gen_004_reva_*`; catatan `lib_isa54` menyebut penggantinya.
+
+---
+
 ### [LOG-126] 2026-12-20 WIB — LIB-IC-DME-GEN-003 ISA-5.2 Rev A diperiksa dan diunggah ke Drive
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek kesesuaian LIB-003 dengan referensi atau standardnya lalu buat promt revisi", lalu "cek"). Gambar dibuat Antigravity dari prompt Rakai; skripnya `03_CAD_DWG\_backup\build_LIB-003_RevA_2026-12-20.py`.
 * **Tinjauan berkas lama `ISA52_LogicGates.dxf`** (DWG-LIB-ISA52-001 Rev B, 5 lembar, 108 blok) terhadap ISA-5.2-1976 (R1992) §3–4:
