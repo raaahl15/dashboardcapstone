@@ -1,6 +1,6 @@
 SECTION,ITEM,VALUE,UNIT,BASIS,STATUS
 INPUT,hours,8000,jam/tahun,Jam operasi pabrik kimia kontinu (Turton dkk.; Towler & Sinnott: 8.000 jam),ASUMSI
-INPUT,life,20,tahun,Umur ekonomi pabrik kimia tipikal (Towler & Sinnott §9),ASUMSI
+INPUT,life,20,tahun,Umur ekonomi pabrik kimia tipikal (Towler & Sinnott Bab 9),ASUMSI
 INPUT,rate,10.0,%,"BI-Rate 5,75 % (RDG BI 20-21 Okt 2026) + premi risiko proyek 4,25 %",ASUMSI
 INPUT,bi_rate,5.75,%,"Bank Indonesia, RDG 20-21 Okt 2026 (BI-Rate tetap 5,75 %)",SUMBER
 INPUT,kurs,18058,Rp/USD,JISDOR Bank Indonesia 31 Jul 2026,SUMBER
@@ -49,7 +49,7 @@ OPEX_IC,Suku cadang instrumen,4397.325,USD/tahun,3 %/tahun × perangkat lapangan
 OPEX_IC,Listrik DCS & instrumen,2800.0,USD/tahun,5 kW × jam operasi × tarif listrik,ASUMSI
 OPEX_IC,TOTAL OPEX I&C,48702.325,USD/tahun,= Rp 879 juta/tahun,
 CAPEX_A1,P-101A/B pompa sentrifugal (2 unit),17259.1599,USD (2010),"Towler & Sinnott ed. 2 Tab. 6.6; 2 × (S = 2.92 L/s; a=8.000 b=240 n=0,9); 1 operasi + 1 siaga",ASUMSI
-CAPEX_A1,P-101A/B motor (2 unit),10830.9372,USD (2010),"Towler & Sinnott ed. 2 Tab. 6.6; 2 × (S = 6,6 kW, dP pompa ~17,0 bar FDS §1.1; a=-1.100 b=2.100 n=0,6)",ASUMSI
+CAPEX_A1,P-101A/B motor (2 unit),10830.9372,USD (2010),"Towler & Sinnott ed. 2 Tab. 6.6; 2 × (S = 6,6 kW, dP pompa ~17,0 bar FDS Bagian 1.1; a=-1.100 b=2.100 n=0,6)",ASUMSI
 CAPEX_A1,T-101 drum pencampur bertekanan (= M-101),36087.6764,USD (2010),"Towler & Sinnott ed. 2 Tab. 6.6; bejana tekan vertikal CS SA-516-70, P desain 19 barg; D 1.4 m × L 2.8 m T/T, t 16 mm; massa ±2,300 kg; a=11.600 b=34 n=0,85",ASUMSI
 CAPEX_A1,E-101 U-tube,44015.0192,USD (2010),"Towler & Sinnott ed. 2 Tab. 6.6; A = 158 m² (U 300 W/m²K, LMTD minyak panas 300/200 °C); a=24.000 b=46 n=1,2",ASUMSI
 CAPEX_A1,E-102 U-tube,29586.8916,USD (2010),"Towler & Sinnott ed. 2 Tab. 6.6; A = 55 m² (U 500 W/m²K, CW 30/40 °C)",ASUMSI

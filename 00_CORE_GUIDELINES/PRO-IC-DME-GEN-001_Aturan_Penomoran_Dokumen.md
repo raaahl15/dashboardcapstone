@@ -6,8 +6,8 @@ standard: "Arahan Dosen Koordinator P13; RFP KAK-IC-DME-2026-001 Tabel 3"
 target_files: []
 external_files:
   - path: "01_PROJECT_WORKSPACE/00_CORE_GUIDELINES/PRO-IC-DME-GEN-001_RevF.pdf (Google Drive)"
-    sha256: "70debcb566f78743"
-    size: "239949 B, 5 halaman"
+    sha256: "ef95f1f0c8e0f12f"
+    size: "239489 B, 5 halaman"
 generated_by: "build_cdoc.py (CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/controlled_docs_2026-12-13)"
 source_data:
   - "LOG-117: pemetaan nomor lama ke pola JENIS-IC-DME-SEKSI-NNN, pilihan PM 19-12-2026"
@@ -59,7 +59,7 @@ tags: ["Penomoran", "Dokumen Terkendali", "Lintas Area", "Template"]
 
 Aturan ini menetapkan satu pola nomor untuk semua dokumen terkendali dan gambar proyek sistem I&C Pabrik DME, supaya nomor di kop dokumen, title block gambar, rujukan silang, nama berkas di Google Drive, dan daftar lampiran Laporan selalu sama.
 
-Aturan berlaku untuk dokumen terkendali (URS, FDS, Design Basis, Instrument Index, estimasi biaya, dan sejenisnya), gambar (BFD, PFD, P&ID, dan gambar PSTF 2), serta nama berkas serahan. Catatan kerja internal (LOG, MoM, logbook, work order) tidak diberi nomor dokumen dan tidak ditulis ulang. Nomor tag instrumen, nomor jalur pipa, dan tag peralatan diatur di I&C Design Basis tiap area (Area 1: DBS-IC-DME-REA-001 §3), bukan di sini.
+Aturan berlaku untuk dokumen terkendali (URS, FDS, Design Basis, Instrument Index, estimasi biaya, dan sejenisnya), gambar (BFD, PFD, P&ID, dan gambar PSTF 2), serta nama berkas serahan. Catatan kerja internal (LOG, MoM, logbook, work order) tidak diberi nomor dokumen dan tidak ditulis ulang. Nomor tag instrumen, nomor jalur pipa, dan tag peralatan diatur di I&C Design Basis tiap area (Area 1: DBS-IC-DME-REA-001 Bagian 3), bukan di sini.
 
 # 2. Pola Nomor
 

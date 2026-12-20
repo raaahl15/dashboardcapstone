@@ -40,7 +40,7 @@
 Nomor dokumen & DBS-IC-DME-REA-001 \\ \hline
 Versi / status & Rev 2 / IFU (Issued for Use), disetujui Dosen Pembimbing \\ \hline
 Dasar & RFP KAK-IC-DME-2026-001 Tabel 3 No. 3 (I\&C Design Basis, Control Narrative \& Philosophy; PDF dan Word) \\ \hline
-Sumber isi & URS-IC-DME-REA-001 Rev 2; FDS-IC-DME-REA-001 Rev 1 (\S1, \S1.1, \S4, \S6.2, \S7.3); PFD-IC-DME-REA-001 Rev 1 dan PID-IC-DME-REA-001 Rev 1; IDX-IC-DME-REA-001 Rev 2; EST-IC-DME-REA-001 Rev 2; Master Alarm Database Rev 0; HMB DWSIM; kalkulator sizing awal (LOG-144, CALC\_API520 2.1 LOG-148) \\ \hline
+Sumber isi & URS-IC-DME-REA-001 Rev 2; FDS-IC-DME-REA-001 Rev 1 (Bagian 1, 1.1, 4, 6.2, 7.3); PFD-IC-DME-REA-001 Rev 1 dan PID-IC-DME-REA-001 Rev 1; IDX-IC-DME-REA-001 Rev 2; EST-IC-DME-REA-001 Rev 2; Master Alarm Database Rev 0; HMB DWSIM; kalkulator sizing awal (LOG-144, CALC\_API520 2.1 LOG-148) \\ \hline
 Pasangan & Control narrative dan filosofi operasi ada di FDS-IC-DME-REA-001 (Lampiran A.2). Dokumen ini memuat dasar desain yang dipakai FDS, P\&ID, Instrument Index, sizing instrumen, dan estimasi biaya. \\ \hline
 \end{xltabular}
 \tabelselesai
@@ -85,7 +85,7 @@ Rev 2 & 21 Desember 2026 & Rujukan final setelah audit lintas dokumen LOG-147 (L
 \section*{1. Tujuan dan Ruang Lingkup}\addcontentsline{toc}{section}{1. Tujuan dan Ruang Lingkup}
 Dokumen ini menetapkan dasar desain sistem instrumentasi dan kendali (I\&C) seksi reaktor Area 1 (area 100) Pabrik DME berbasis dehidrasi metanol. Dasar desain ini menjadi acuan bersama bagi FDS dan control narrative, PFD dan P\&ID, Master Instrument Index dan IO List, sizing instrumen, estimasi CAPEX/\allowbreak{}OPEX, serta pekerjaan DED pada PSTF 2.
 
-Lingkup mencakup umpan metanol segar S-101 dari tangki OSBL sampai efluen S-107 yang keluar ke Area 2 (kolom distilasi 1), ditambah metanol daur ulang S-114 yang masuk dari Area 3. Peralatan dalam lingkup: P-101A/\allowbreak{}B, T-101, E-101, R-101 (termasuk sisi kukus), dan E-102. Kendali kolom distilasi berada di lingkup Area 2 dan 3. Di luar lingkup sesuai RFP \S1.3: sipil/\allowbreak{}struktur, mekanikal bejana tekan, perpipaan non-instrumen, pengadaan fisik, pabrikasi panel, instalasi, konstruksi, dan komisioning.
+Lingkup mencakup umpan metanol segar S-101 dari tangki OSBL sampai efluen S-107 yang keluar ke Area 2 (kolom distilasi 1), ditambah metanol daur ulang S-114 yang masuk dari Area 3. Peralatan dalam lingkup: P-101A/\allowbreak{}B, T-101, E-101, R-101 (termasuk sisi kukus), dan E-102. Kendali kolom distilasi berada di lingkup Area 2 dan 3. Di luar lingkup sesuai RFP Bagian 1.3: sipil/\allowbreak{}struktur, mekanikal bejana tekan, perpipaan non-instrumen, pengadaan fisik, pabrikasi panel, instalasi, konstruksi, dan komisioning.
 
 % ---------------------------------------------------------------------
 \section*{2. Dokumen Rujukan dan Standar}\addcontentsline{toc}{section}{2. Dokumen Rujukan dan Standar}
@@ -103,7 +103,7 @@ Lingkup mencakup umpan metanol segar S-101 dari tangki OSBL sampai efluen S-107 
 \multicolumn{2}{|l|}{\textbf{Dokumen proyek}} \\ \hline
 RFP KAK-IC-DME-2026-001 & Lingkup, persyaratan proses dan I\&C, serahan \\ \hline
 URS-IC-DME-REA-001 Rev 2 (A.1) & Persyaratan pengguna URS-011 sampai URS-054; butir TBD-01 sampai TBD-08 \\ \hline
-FDS-IC-DME-REA-001 Rev 1 (A.2) & Control narrative, setpoint, batas alarm, posisi aman, basis sizing (\S1.1), antarmuka (\S4) \\ \hline
+FDS-IC-DME-REA-001 Rev 1 (A.2) & Control narrative, setpoint, batas alarm, posisi aman, basis sizing (Bagian 1.1), antarmuka (Bagian 4) \\ \hline
 BFD-IC-DME-REA-001 Rev 1; PFD-IC-DME-REA-001 Rev 1 IFC (A.3) & Blok proses, konfigurasi proses, neraca massa dan energi \\ \hline
 PID-IC-DME-REA-001 Rev 1 IFC (A.4); LEG-IC-DME-GEN-001 Rev 3 & Tag instrumen, nomor jalur, simbol dan legenda \\ \hline
 IDX-IC-DME-REA-001 Rev 2 (A.5) & 59 tag, jenis I/\allowbreak{}O, rentang, hasil sizing per tag \\ \hline
@@ -131,7 +131,7 @@ IEC 60079; IEC 60529 & Area berbahaya; proteksi selungkup \\ \hline
 \section*{3. Satuan dan Konvensi Penomoran}\addcontentsline{toc}{section}{3. Satuan dan Konvensi Penomoran}
 \begin{itemize}
   \item \textbf{Satuan:} laju massa kg/\allowbreak{}jam; tekanan bar(a) atau barg (selalu disebut), kPa untuk beda tekanan; suhu $^\circ$C; level dalam \% rentang transmitter; koefisien katup Kv (m$^{3}$/jam pada 1 bar).
-  \item \textbf{Tag instrumen:} ANSI/\allowbreak{}ISA-5.1-2024, nomor loop seri 1xx untuk area 100 (Area 1). Tag peralatan mengikuti tag pabrik pada RFP \S4 (R-101, E-101, P-101, dan seterusnya).
+  \item \textbf{Tag instrumen:} ANSI/\allowbreak{}ISA-5.1-2024, nomor loop seri 1xx untuk area 100 (Area 1). Tag peralatan mengikuti tag pabrik pada RFP Bagian 4 (R-101, E-101, P-101, dan seterusnya).
   \item \textbf{Nomor jalur pipa:} format enam segmen, contoh 6"-ME-10-1004-A3A-IH (ukuran, fluida, area, nomor urut, kelas pipa, isolasi).
   \item \textbf{Nomor dokumen:} JENIS-IC-DME-SEKSI-NNN (PRO-IC-DME-GEN-001), misalnya URS-IC-DME-REA-001; gambar PFD-IC-DME-REA-001 dan PID-IC-DME-REA-001. Kode status IFR/\allowbreak{}IFA/\allowbreak{}IFC/\allowbreak{}IFU.
   \item \textbf{Butir terbuka:} [TBD PSTF 2] menandai nilai yang ditetapkan pada tahap DED dan belum boleh dikutip sebagai hasil desain.
@@ -171,7 +171,7 @@ Catu daya sistem kendali & Catu daya ganda dengan UPS untuk DCS dan SIS (URS-032
   \item \textbf{BPCS (DCS):} kontroler redundan dengan dua operator station dan satu engineering station (EST Rev 2). Ketersediaan DCS dan logic solver SIS $\ge$ 99,99 \% per tahun (URS-031). CPU, catu daya, dan bus komunikasi redundan 1oo2 hot standby (URS-032).
   \item \textbf{SIS:} logic solver terpisah dari DCS; modul I/\allowbreak{}O SIS terisolasi galvanis dari kartu kendali regulatori (URS-034). Fungsi trip tidak dapat dibatalkan operator saat operasi normal; bypass hanya melalui prosedur maintenance override terotorisasi.
   \item \textbf{FGS:} detektor gas metanol/\allowbreak{}DME di sekitar P-101, E-101, R-101, dan flens utama (URS-044); jumlah, lokasi, dan ambang ditetapkan pada FGS philosophy [TBD PSTF 2].
-  \item \textbf{Manajemen aset:} seluruh transmitter HART (atau Foundation Fieldbus) terhubung ke Asset Management System (URS-035, RFP \S2.3).
+  \item \textbf{Manajemen aset:} seluruh transmitter HART (atau Foundation Fieldbus) terhubung ke Asset Management System (URS-035, RFP Bagian 2.3).
   \item \textbf{HMI:} ANSI/\allowbreak{}ISA-101.01, latar abu-abu netral, warna kontras hanya untuk kondisi abnormal (URS-051); pembaruan variabel proses $\le$ 500 ms dan status biner $\le$ 250 ms (URS-052).
   \item \textbf{Jumlah I/\allowbreak{}O:} 59 tag (IDX Rev 2): 29 titik I/\allowbreak{}O fisik (14 AI, 9 AO, 3 DI, 3 DO), 22 fungsi Soft di DCS, dan 8 perangkat mekanikal. Dengan cadangan 20 \%, kapasitas DCS 35 I/\allowbreak{}O (EST Rev 2). Diagram jaringan komunikasi (Level 1 sampai 3) disusun pada PSTF 2.
 \end{itemize}
@@ -201,11 +201,11 @@ Jenis sensor & Pemilihan jenis sensor dan justifikasinya dilakukan pada Instrume
 
 \tabelmulai
 \begin{xltabular}{\textwidth}{|>{\hsize=0.45\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.45\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.10\hsize\RaggedRight\arraybackslash}X|}
-\multicolumn{3}{l}{\textit{\small\textbf{Tabel 6.1 Posisi aman katup kendali (FDS \S7.3, P\&ID Rev 1)}}} \\
+\multicolumn{3}{l}{\textit{\small\textbf{Tabel 6.1 Posisi aman katup kendali (FDS Bagian 7.3, P\&ID Rev 1)}}} \\
 \hline
 \textbf{Katup} & \textbf{Posisi aman} & \textbf{Dampak proses} \\ \hline\hline
 \endfirsthead
-\multicolumn{3}{l}{\textit{\small Lanjutan Tabel 6.1 Posisi aman katup kendali (FDS \S7.3, P\&ID Rev 1)}} \\
+\multicolumn{3}{l}{\textit{\small Lanjutan Tabel 6.1 Posisi aman katup kendali (FDS Bagian 7.3, P\&ID Rev 1)}} \\
 \hline
 \textbf{Katup} & \textbf{Posisi aman} & \textbf{Dampak proses} \\ \hline\hline
 \endhead
@@ -226,7 +226,7 @@ XV-102 & FC & Umpan reaktor S-104 terisolasi (SIS, solenoid XY-102 de-energize) 
 
 % ---------------------------------------------------------------------
 \section*{7. Basis Sizing Instrumen}\addcontentsline{toc}{section}{7. Basis Sizing Instrumen}
-Aturan sizing disetujui PM pada 13 Desember 2026 (FDS \S1.1). Hasil sizing awal dihitung dengan kalkulator proyek dan disetujui Dosen Pembimbing pada 20 Desember 2026 (LOG-144). Sizing final dengan data vendor dihitung pada PSTF 2 sesuai rubrik Panduan; kalkulator dipakai untuk verifikasi silang.
+Aturan sizing disetujui PM pada 13 Desember 2026 (FDS Bagian 1.1). Hasil sizing awal dihitung dengan kalkulator proyek dan disetujui Dosen Pembimbing pada 20 Desember 2026 (LOG-144). Sizing final dengan data vendor dihitung pada PSTF 2 sesuai rubrik Panduan; kalkulator dipakai untuk verifikasi silang.
 
 \tabelmulai
 \begin{xltabular}{\textwidth}{|>{\hsize=0.62\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.55\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.83\hsize\RaggedRight\arraybackslash}X|}
@@ -241,11 +241,11 @@ Aturan sizing disetujui PM pada 13 Desember 2026 (FDS \S1.1). Hasil sizing awal 
 \multicolumn{3}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
 \endfoot
 \endlastfoot
-Faktor laju & Maks. 1,25 $\times$ normal; min. 0,5 $\times$ normal & Keputusan proyek (FDS \S1.1) \\ \hline
+Faktor laju & Maks. 1,25 $\times$ normal; min. 0,5 $\times$ normal & Keputusan proyek (FDS Bagian 1.1) \\ \hline
 Orifice & dP 25 kPa pada skala penuh; $\beta$ 0,2--0,7; flange taps & ISO 5167-2 \\ \hline
 Katup kendali & dP normal $\ge$ 0,7 bar dan $\ge$ 20 \% dP sistem; bukaan 20--80 \% antara laju min. dan maks.; Cv terpasang $\ge$ 1,2 $\times$ Cv maks.; karakteristik equal \% (R 50); Cv rated awal = k $\times$ NPS$^{2}$ (globe 12, butterfly 25, ASUMSI sampai data vendor) & ISA-75.01 / IEC 60534-2-1 \\ \hline
 Rentang transmitter & Aliran (DP): normal 70--80 \% span, maks. $\le$ 95 \%. Tekanan dan suhu: normal 30--75 \% span, rentang mencakup alarm, trip, dan set PSV. Gauge lokal: normal $\le$ 75 \% skala penuh & Edwards \& Otterson (2014) \\ \hline
-Hidraulik & Panjang ekuivalen 50 m per jalur (isometrik belum ada), dP E-101 0,8 bar, dP bed katalis dan beda elevasi diabaikan; P-101 dP sekitar 17,0 bar, daya sekitar 6,6 kW & FDS \S1.1 \\ \hline
+Hidraulik & Panjang ekuivalen 50 m per jalur (isometrik belum ada), dP E-101 0,8 bar, dP bed katalis dan beda elevasi diabaikan; P-101 dP sekitar 17,0 bar, daya sekitar 6,6 kW & FDS Bagian 1.1 \\ \hline
 \end{xltabular}
 \tabelselesai
 
@@ -294,11 +294,11 @@ Temuan untuk PSTF 2: badan LV-105 (3") lebih besar dari line S-103 (2") dan bada
 
 \tabelmulai
 \begin{xltabular}{\textwidth}{|>{\hsize=1.05\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.60\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.70\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.65\hsize\RaggedRight\arraybackslash}X|}
-\multicolumn{4}{l}{\textit{\small\textbf{Tabel 8.1 Batas alarm Area 1 (FDS Rev 1 \S6.2)}}} \\
+\multicolumn{4}{l}{\textit{\small\textbf{Tabel 8.1 Batas alarm Area 1 (FDS Rev 1 Bagian 6.2)}}} \\
 \hline
 \textbf{Instrumen} & \textbf{L} & \textbf{H} & \textbf{HH} \\ \hline\hline
 \endfirsthead
-\multicolumn{4}{l}{\textit{\small Lanjutan Tabel 8.1 Batas alarm Area 1 (FDS Rev 1 \S6.2)}} \\
+\multicolumn{4}{l}{\textit{\small Lanjutan Tabel 8.1 Batas alarm Area 1 (FDS Rev 1 Bagian 6.2)}} \\
 \hline
 \textbf{Instrumen} & \textbf{L} & \textbf{H} & \textbf{HH} \\ \hline\hline
 \endhead

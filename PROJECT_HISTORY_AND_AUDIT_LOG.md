@@ -293,6 +293,39 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-149] 2026-12-21 WIB — Revisi minor editorial: simbol § di dokumen serahan diganti "Bagian", nomor Rev tidak berubah
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("ada revisi minor di beberapa dokumen berkas terdapat simbol §, perbaiki tanpa mengubah status rev nya").
+* **Rev**: tidak ada kenaikan Rev dan tidak ada baris riwayat revisi baru, karena perubahannya hanya penulisan rujukan. "§1.1" menjadi "Bagian 1.1"; daftar "§1, §1.1, §4" menjadi "Bagian 1, 1.1, 4". Angka dan isi teknis tidak berubah.
+  * Dokumen yang diperbaiki:
+    * URS Rev 2 (5 rujukan).
+    * FDS Rev 1, terkendali dan master (3).
+    * IDX Rev 2 (22, termasuk kolom SETPOINT_ALARM di Sheets dan CSV, 15 sel).
+    * EST Rev 2 (4 di tex, 2 di xlsx).
+    * DBS Rev 2 (15).
+    * PRO Rev F (1).
+  * Sumber yang ikut diperbaiki, supaya pembangunan ulang tidak memunculkan § lagi:
+    * Generator `_backup\build_{IDX,EST,DBS}-IC-DME-REA-001_Rev2_2026-12-21.py`.
+    * md sumber docx (URS, DBS, PRO) dan mirror FDS.
+    * `Master_Instrument_Index_DME.csv`.
+    * `tools/calc/bab4_ekonomi.py`: teks keterangan saja. CALC_Bab4 CSV dihasilkan ulang dan angkanya sama: CAPEX I&C 655.641, CAPEX Area 1 2.070.338, NPV 1.255.859 USD, IRR 18,21 %.
+  * Gdoc yang diedit di tempat (replaceAllText): FDS terkendali 3, FDS master 3, URS 5, PRO 1. Sheets Index kolom K2:K60 juga diperbarui.
+* **Cek ulang**:
+  * Generator IDX/EST/DBS dijalankan ulang. Tex hasilnya identik dengan tex yang diperbaiki langsung.
+  * Pindaian pymupdf pada 7 PDF serahan dan PDF PRO: 0 simbol §. docx dan xlsx juga 0.
+  * DXF gambar (PFD/P&ID/BFD Rev 1, LEG/TPL Rev 3, LIB Rev 1) sejak awal tidak memuat §.
+  * Jumlah halaman: URS 12, FDS 12/11, IDX 8, EST 7, DBS 8, PRO 5.
+* **Berkas Drive**: unggahan ulang memakai nama yang sama:
+  * 02_LAMPIRAN_PDF: URS `1i88wW…`, FDS `1khlzq…`, IDX `1u8KBC…`, EST `1Nm5Tf…`, DBS `1xOCS2…`.
+  * 03_NATIVE: URS docx `1KqjnK…`, FDS docx `1V7EsC…`, DBS docx `1P58TI…`, IDX xlsx `1CIxb9…`, EST xlsx `1RVEAa…`.
+  * 04_PENDUKUNG: FDS master `1NNOI6…`.
+  * 00_CORE_GUIDELINES: PRO pdf `1sAdEU…` (sha `ef95f1f0c8e0f12f`, 239.489 B).
+  * Ada 12 berkas lama yang dipindah ke 99_ARSIP dengan akhiran `_superseded_LOG149`. Tidak ada yang dihapus. Registry diperbarui (12 entri).
+* **Terbuka**:
+  * Masih ada § di berkas kerja internal yang bukan berkas serahan: companion CALC_*.md/csv, input yaml, kode kalkulator, blueprint, log riwayat, tex revisi lama yang dipakai Laporan. Ini tidak diubah.
+  * Laporan belum dikerjakan, menunggu perintah PM.
+
+---
+
 ### [LOG-148] 2026-12-21 WIB — Revisi final semua dokumen Area 1 (kecuali Laporan) menindaklanjuti audit LOG-147, lalu audit ulang: tidak ada sisa revisi
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("okeey semua keputusan revisi disetujui, lakukan revisi untuk memfinalisasi dan memfiksasi semua dokumen dan berkas yang dibuat (kecuali laporan ...), jika sudah merevisi lakukan audit, cek, dan recheck ulang"). Keputusan revisi disetujui PM dan Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.
 * **Rev** (29 dari 30 butir `AUDIT_LINTAS_DOKUMEN_LOG147.md` selesai; butir 29 ditunda):
