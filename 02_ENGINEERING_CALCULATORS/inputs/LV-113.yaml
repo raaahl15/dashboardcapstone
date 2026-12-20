@@ -1,0 +1,25 @@
+# Input kalkulator LV-113 (loop LIC-113, BFW ke sisi cangkang R-101 / pembangkit kukus), sizing awal LOG-144.
+tag: LV-113
+calculator: control_valve_liquid
+description: Control valve LV-113 air umpan ketel (BFW 105 °C) ke sisi cangkang R-101
+standard: IEC 60534-2-1 / ISA-75.01.01
+inputs:
+  q_m: {value: 1119, unit: kg/h, symbol: q_m, label: Laju BFW normal,
+        source: "Neraca energi: |Q R-101| 733,0 kW (HMB) / (h_g 21 bar 2.798,6 - h_f 105 °C 440,2 kJ/kg) = 1.119 kg/h",
+        status: ASUMSI}
+  rho: {value: 955.0, unit: kg/m3, symbol: rho, label: Densitas air 105 °C, source: "Tabel uap IAPWS-IF97, cair 105 °C", status: LITERATUR}
+  mu:  {value: 0.268, unit: cP, symbol: mu, label: Viskositas air 105 °C, source: "Tabel sifat air (105 °C)", status: LITERATUR}
+  T1:  {value: 105, unit: degC, symbol: T1, label: Suhu BFW, source: "P&ID Rev 0 / FDS Rev 0 (BFW 105 °C)", status: ASUMSI}
+  P1:  {value: 24.0, unit: bar(a), symbol: P1, label: Tekanan hulu (header BFW), source: "Header BFW = tekanan drum 21 bar(a) + dP katup + rugi jalur", status: ASUMSI}
+  dP:  {value: 2.0, unit: bar, symbol: dP, label: Beda tekanan katup normal, source: "FDS Rev 0 §1.1 (>= 0,7 bar); 2,0 bar untuk BFW", status: ASUMSI}
+  flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju maksimum, source: "FDS Rev 0 §1.1", status: ASUMSI}
+  flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju minimum, source: "FDS Rev 0 §1.1", status: ASUMSI}
+  Pv:  {value: 1.208, unit: bar(a), symbol: Pv, label: Tekanan uap air 105 °C, source: "Tabel uap IAPWS-IF97, 105 °C", status: LITERATUR}
+  Pc:  {value: 220.64, unit: bar, symbol: Pc, label: Tekanan kritis air, source: "IAPWS", status: LITERATUR}
+  FL:  {value: 0.90, unit: "-", symbol: FL, label: Faktor pemulihan tekanan cairan, source: "IEC 60534-2-1 Lampiran A, globe single-port parabolik", status: ASUMSI}
+  Fd:  {value: 0.46, unit: "-", symbol: Fd, label: Valve style modifier, source: "IEC 60534-2-1 Lampiran A, globe single-port parabolik", status: ASUMSI}
+  D:   {value: 26.64, unit: mm, symbol: D, label: Diameter dalam pipa, source: "NPS 1 Sch 40: 1,17 m3/h -> 0,6 m/s; line BFW belum diberi nomor di P&ID Rev 0", status: ASUMSI}
+  d_valve: {value: 26.64, unit: mm, symbol: d, label: Ukuran katup, source: "Kv dihitung pada Fp = 1", status: ASUMSI}
+  cv_per_in2: {value: 12, unit: "Cv/in2", label: Cv rated per NPS^2 (globe), source: "Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144)", status: ASUMSI}
+  rangeability: {value: 50, unit: "-", label: Rangeability equal percentage, source: "Tipikal globe", status: ASUMSI}
+  line_nps: {value: 1, unit: in, label: Ukuran pipa, source: "Pilihan line sizing awal (LOG-144)", status: ASUMSI}

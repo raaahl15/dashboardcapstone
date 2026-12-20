@@ -1,0 +1,29 @@
+# Input kalkulator TV-104 (loop TIC-104, minyak panas aliran balik E-101), sizing awal LOG-144.
+# Data utilitas minyak panas belum ada di HMB (DWSIM memodelkan E-101 sebagai heater berbeban tetap) -> ASUMSI.
+tag: TV-104
+calculator: control_valve_liquid
+description: Control valve TV-104 minyak panas aliran balik E-101 (300/200 °C), loop TIC-104
+standard: IEC 60534-2-1 / ISA-75.01.01
+inputs:
+  q_m: {value: 70890, unit: kg/h, symbol: q_m, label: Laju alir minyak panas normal,
+        source: "Neraca energi: Q E-101 4.726,08 kW (HMB) / (cp 2,4 kJ/kg K x (300 - 200) K) = 70.890 kg/h",
+        status: ASUMSI}
+  rho: {value: 850, unit: kg/m3, symbol: rho, label: Densitas minyak panas 200 °C,
+        source: "Tipikal minyak termal mineral/sintetis pada 200 °C (lembar data vendor generik); konfirmasi saat pemilihan fluida", status: ASUMSI}
+  mu:  {value: 0.8, unit: cP, symbol: mu, label: Viskositas minyak panas 200 °C, source: "Tipikal minyak termal pada 200 °C", status: ASUMSI}
+  T1:  {value: 200, unit: degC, symbol: T1, label: Suhu (aliran balik), source: "P&ID Rev 0 / FDS Rev 0: minyak panas 300/200 °C", status: ASUMSI}
+  P1:  {value: 4.0, unit: bar(a), symbol: P1, label: Tekanan hulu, source: "Sistem minyak panas bertekanan rendah, header balik ~4 bar(a)", status: ASUMSI}
+  dP:  {value: 1.0, unit: bar, symbol: dP, label: Beda tekanan katup normal,
+        source: "FDS Rev 0 §1.1: dP normal >= 0,7 bar dan >= 20 % dP sistem; 1,0 bar dipakai", status: ASUMSI}
+  flow_factor_max: {value: 1.25, unit: "-", label: Faktor laju maksimum, source: "FDS Rev 0 §1.1", status: ASUMSI}
+  flow_factor_min: {value: 0.5, unit: "-", label: Faktor laju minimum, source: "FDS Rev 0 §1.1", status: ASUMSI}
+  Pv:  {value: 0.1, unit: bar(a), symbol: Pv, label: Tekanan uap minyak panas 200 °C, source: "Tipikal minyak termal (< 0,1 bar pada 200 °C)", status: ASUMSI}
+  Pc:  {value: 25.0, unit: bar, symbol: Pc, label: Tekanan kritis (pendekatan), source: "Tipikal hidrokarbon berat (dampak kecil pada FF)", status: ASUMSI}
+  FL:  {value: 0.90, unit: "-", symbol: FL, label: Faktor pemulihan tekanan cairan, source: "IEC 60534-2-1 Lampiran A, globe single-port parabolik; ganti data vendor", status: ASUMSI}
+  Fd:  {value: 0.46, unit: "-", symbol: Fd, label: Valve style modifier, source: "IEC 60534-2-1 Lampiran A, globe single-port parabolik", status: ASUMSI}
+  D:   {value: 102.26, unit: mm, symbol: D, label: Diameter dalam pipa,
+        source: "NPS 4 Sch 40 (ASME B36.10M): 83,4 m3/h -> 2,8 m/s; line minyak panas belum diberi nomor di P&ID Rev 0", status: ASUMSI}
+  d_valve: {value: 102.26, unit: mm, symbol: d, label: Ukuran katup, source: "Kv dihitung pada Fp = 1", status: ASUMSI}
+  cv_per_in2: {value: 12, unit: "Cv/in2", label: Cv rated per NPS^2 (globe), source: "Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144)", status: ASUMSI}
+  rangeability: {value: 50, unit: "-", label: Rangeability equal percentage, source: "Tipikal globe equal percentage", status: ASUMSI}
+  line_nps: {value: 4, unit: in, label: Ukuran pipa, source: "Pilihan line sizing awal (LOG-144)", status: ASUMSI}

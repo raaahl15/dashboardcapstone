@@ -1,0 +1,30 @@
+# Input kalkulator PSV-102 (proteksi tekanan lebih T-101, buang ke flare), sizing awal LOG-144.
+# Skenario: (1) overfill / blocked outlet cair, (2) kebakaran eksternal (API 521). Huruf orifice dari skenario penentu.
+tag: PSV-102
+calculator: psv_vessel
+description: PSV-102 proteksi tekanan lebih T-101 (set 19 barg, buang ke flare), skenario overfill cair dan kebakaran
+standard: API 520 Part I / API 521 / API 526
+inputs:
+  P_set:  {value: 19.0, unit: bar(g), symbol: P_set, label: Set pressure, source: "FDS Rev 0 §1.1 / P&ID Rev 0: set = tekanan desain T-101 19 barg", status: ASUMSI}
+  P_atm:  {value: 1.01325, unit: bar(a), label: Tekanan atmosfer, source: "Atmosfer standar", status: STANDAR}
+  P_back: {value: 2.0, unit: bar(a), label: Tekanan balik (header flare), source: "Header flare 2,0 bar(a); katup konvensional (Kb = 1, Kw = 1)", status: ASUMSI}
+  W_liq:  {value: 13195, unit: kg/h, symbol: W_l, label: Laju relief cair (overfill),
+           source: "1,25 x (S-102 8.321,3 + S-114 2.234,7 kg/h, HMB) dengan LV-105 tertutup", status: ASUMSI}
+  rho_liq: {stream: S-103, field: props_by_phase.liquid.rho, unit: kg/m3, symbol: rho, label: Densitas cair}
+  op_liq: {value: 10, unit: "%", label: Overpressure skenario cair, source: "API 520 Part I: 10 % satu katup, non-kebakaran", status: STANDAR}
+  Kd_liq: {value: 0.65, unit: "-", label: Kd cair, source: "API 520 Part I sizing awal cair", status: STANDAR}
+  P_source: {value: 21.4, unit: bar(a), label: Tekanan shutoff sumber (P-101A/B), source: "Shutoff pompa sentrifugal ~1,2 x head beda (17 bar) + hisap 1 bar(a)", status: ASUMSI}
+  D_vessel: {value: 1.4, unit: m, label: Diameter dalam T-101, source: "CALC_ASME_VIII_Vessel T-101 / bab4_ekonomi.py", status: ASUMSI}
+  L_vessel: {value: 2.8, unit: m, label: Panjang T/T T-101, source: "CALC_ASME_VIII_Vessel T-101", status: ASUMSI}
+  level_frac: {value: 0.75, unit: "-", label: Level cair maksimum (HLL), source: "HLL 75 % diameter (Alarm DB LAH-105)", status: ASUMSI}
+  F_env:  {value: 1.0, unit: "-", label: Faktor lingkungan, source: "API 521: bejana tanpa insulasi, F = 1,0", status: STANDAR}
+  op_fire: {value: 21, unit: "%", label: Overpressure kebakaran, source: "API 520 Part I / ASME VIII: 21 % kasus kebakaran", status: STANDAR}
+  Tc:     {value: 512.6, unit: K, label: Suhu kritis metanol, source: "NIST Chemistry WebBook", status: LITERATUR}
+  Pc:     {value: 80.97, unit: bar, label: Tekanan kritis metanol, source: "NIST Chemistry WebBook", status: LITERATUR}
+  omega:  {value: 0.565, unit: "-", label: Faktor asentrik metanol, source: "Poling, Prausnitz & O'Connell, Lampiran A", status: LITERATUR}
+  Tb:     {value: 337.8, unit: K, label: Titik didih normal metanol, source: "NIST Chemistry WebBook", status: LITERATUR}
+  dHvap_nb: {value: 35.21, unit: kJ/mol, label: Kalor penguapan pada Tb, source: "NIST Chemistry WebBook", status: LITERATUR}
+  MW_v:   {value: 32.04, unit: kg/kmol, label: Berat molekul uap (metanol), source: "IUPAC; x metanol S-103 ~0,97", status: ASUMSI}
+  Z_v:    {value: 0.85, unit: "-", label: Faktor kompresibilitas uap relief, source: "Perkiraan uap metanol pada Tr ~0,92, Pr ~0,30", status: ASUMSI}
+  k_v:    {value: 1.20, unit: "-", label: Rasio kalor spesifik uap, source: "Tipikal uap metanol", status: ASUMSI}
+  Kd_gas: {value: 0.975, unit: "-", label: Kd gas, source: "API 520 Part I sizing awal gas", status: STANDAR}

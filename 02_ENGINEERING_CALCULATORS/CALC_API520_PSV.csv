@@ -23,3 +23,43 @@ PSV-101,HASIL,Margin luas,,33.9423,%,A_sel / A - 1,PLACEHOLDER
 PSV-101,CEK,Orifice API 526 tersedia (satu katup),,PASS,,A = 885.3 mm2 [API 526],PLACEHOLDER
 PSV-101,CEK,k fisik (1 < k < 2),,PASS,,k = 1.2147 [konsistensi data],PLACEHOLDER
 PSV-101,KESIMPULAN,Hasil,,PASS,,Skenario relief wajib dikaji ulang (API 521),PLACEHOLDER
+PSV-102,INFO,Deskripsi,,"PSV-102 proteksi tekanan lebih T-101 (set 19 barg, buang ke flare), skenario overfill cair dan kebakaran",,API 520 Part I / API 521 / API 526,ASUMSI
+PSV-102,INPUT,Set pressure,P_set,19,bar(g),FDS Rev 0 §1.1 / P&ID Rev 0: set = tekanan desain T-101 19 barg,ASUMSI
+PSV-102,INPUT,Tekanan atmosfer,,1.01325,bar(a),Atmosfer standar,STANDAR
+PSV-102,INPUT,Tekanan balik (header flare),,2,bar(a),"Header flare 2,0 bar(a); katup konvensional (Kb = 1, Kw = 1)",ASUMSI
+PSV-102,INPUT,Laju relief cair (overfill),W_l,13195,kg/h,"1,25 x (S-102 8.321,3 + S-114 2.234,7 kg/h, HMB) dengan LV-105 tertutup",ASUMSI
+PSV-102,INPUT,Densitas cair,rho,790.73,kg/m3,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.props_by_phase.liquid.rho",HMB
+PSV-102,INPUT,Overpressure skenario cair,,10,%,"API 520 Part I: 10 % satu katup, non-kebakaran",STANDAR
+PSV-102,INPUT,Kd cair,,0.65,-,API 520 Part I sizing awal cair,STANDAR
+PSV-102,INPUT,Tekanan shutoff sumber (P-101A/B),,21.4,bar(a),"Shutoff pompa sentrifugal ~1,2 x head beda (17 bar) + hisap 1 bar(a)",ASUMSI
+PSV-102,INPUT,Diameter dalam T-101,,1.4,m,CALC_ASME_VIII_Vessel T-101 / bab4_ekonomi.py,ASUMSI
+PSV-102,INPUT,Panjang T/T T-101,,2.8,m,CALC_ASME_VIII_Vessel T-101,ASUMSI
+PSV-102,INPUT,Level cair maksimum (HLL),,0.75,-,HLL 75 % diameter (Alarm DB LAH-105),ASUMSI
+PSV-102,INPUT,Faktor lingkungan,,1,-,"API 521: bejana tanpa insulasi, F = 1,0",STANDAR
+PSV-102,INPUT,Overpressure kebakaran,,21,%,API 520 Part I / ASME VIII: 21 % kasus kebakaran,STANDAR
+PSV-102,INPUT,Suhu kritis metanol,,512.6,K,NIST Chemistry WebBook,LITERATUR
+PSV-102,INPUT,Tekanan kritis metanol,,80.97,bar,NIST Chemistry WebBook,LITERATUR
+PSV-102,INPUT,Faktor asentrik metanol,,0.565,-,"Poling, Prausnitz & O'Connell, Lampiran A",LITERATUR
+PSV-102,INPUT,Titik didih normal metanol,,337.8,K,NIST Chemistry WebBook,LITERATUR
+PSV-102,INPUT,Kalor penguapan pada Tb,,35.21,kJ/mol,NIST Chemistry WebBook,LITERATUR
+PSV-102,INPUT,Berat molekul uap (metanol),,32.04,kg/kmol,"IUPAC; x metanol S-103 ~0,97",ASUMSI
+PSV-102,INPUT,Faktor kompresibilitas uap relief,,0.85,-,"Perkiraan uap metanol pada Tr ~0,92, Pr ~0,30",ASUMSI
+PSV-102,INPUT,Rasio kalor spesifik uap,,1.2,-,Tipikal uap metanol,ASUMSI
+PSV-102,INPUT,Kd gas,,0.975,-,API 520 Part I sizing awal gas,STANDAR
+PSV-102,SKENARIO OVERFILL,Tekanan relief,P1,21.9133,bar(a),P_set (1 + 10 %) + P_atm,ASUMSI
+PSV-102,SKENARIO OVERFILL,Kredibilitas,,kredibel,,tekanan shutoff sumber 21.4 bar(a) vs set 20.01 bar(a),ASUMSI
+PSV-102,SKENARIO OVERFILL,Luas efektif dibutuhkan,A_l,100.489,mm2,API 520 Part I §5.9 (cair),ASUMSI
+PSV-102,SKENARIO KEBAKARAN,Luas basah,A_w,9.80351,m2,"drum horizontal, level maks., head 2:1",ASUMSI
+PSV-102,SKENARIO KEBAKARAN,Kalor masuk,Q,280.813,kW,"API 521 pers. (6): Q = 43 200 F A^0,82 (W)",ASUMSI
+PSV-102,SKENARIO KEBAKARAN,Tekanan relief,P1,24.0032,bar(a),P_set (1 + 21 %) + P_atm,ASUMSI
+PSV-102,SKENARIO KEBAKARAN,Suhu jenuh pada P1,T_s,173.543,°C,korelasi Lee-Kesler,ASUMSI
+PSV-102,SKENARIO KEBAKARAN,Kalor laten pada T_s,lambda,758.583,kJ/kg,"korelasi Watson (n = 0,38)",ASUMSI
+PSV-102,SKENARIO KEBAKARAN,Laju relief uap,W_f,1332.65,kg/h,Q / lambda,ASUMSI
+PSV-102,SKENARIO KEBAKARAN,Luas efektif dibutuhkan,A_f,76.5599,mm2,API 520 Part I pers. (3),ASUMSI
+PSV-102,HASIL,Skenario penentu,,overfill cair,,luas terbesar dari skenario kredibel,ASUMSI
+PSV-102,HASIL,Huruf orifice API 526,,E,,API 526 Tabel 1,ASUMSI
+PSV-102,HASIL,Luas orifice terpilih,A_sel,126.451,mm2,API 526 Tabel 1,ASUMSI
+PSV-102,HASIL,Margin luas,,25.8357,%,A_sel / A - 1,ASUMSI
+PSV-102,CEK,Orifice API 526 tersedia (satu katup),,PASS,,A = 100.5 mm2 [API 526],ASUMSI
+PSV-102,CEK,Tsat di bawah suhu kritis,,PASS,,T_s 446.7 K vs Tc 512.6 K [Lee-Kesler],ASUMSI
+PSV-102,KESIMPULAN,Hasil,,PASS,,"Skenario lain (kegagalan PIC-116 N2, blowby) dikaji HAZOP PSTF 2",ASUMSI

@@ -8,6 +8,8 @@ Uji verifikasi mesin kalkulator (Blueprint §3.2 butir 5: minimal satu uji per k
 * NPV           : contoh buku teks yang dapat dihitung tangan.
 * Thermowell    : ASME PTC 19.3 TW-2016 contoh 8-1 & 8-2; pita operasi §6-8.4; batas dimensi Tabel 4-1-1.
 * Line sizing   : ID ASME B36.10M, nilai Colebrook diagram Moody, hitung tangan Darcy, konversi API RP 14E.
+* LOG-144       : IEC contoh 3 gas lewat modul, bukaan equal %, seleksi badan, Lee-Kesler/Watson,
+                  PSV cair API 520 hitung tangan, kalor kebakaran API 521, UG-27/UG-32 hitung tangan.
 * Mesin         : propagasi status, dan gagal-atomik bila satu input rusak.
 
 Jalankan: npm run test:py
@@ -16,16 +18,20 @@ import math
 
 import pytest
 import yaml
-from fluids.control_valve import size_control_valve_l
+from fluids.control_valve import size_control_valve_g, size_control_valve_l
 
 import common
 import control_valve
+import control_valve_gas
 import line_sizing
 import npv
 import orifice
 import psv
+import psv_vessel
 import run_all
 import thermowell
+import valve_common
+import vessel
 
 
 @pytest.fixture(scope="module")
@@ -267,6 +273,81 @@ def test_line_sizing_pilih_nps_terkecil_yang_lolos():
     assert o["chosen"]["nps"] == "6" and not o["candidates"][-2]["ok"]  # 4" ditolak (V 33 m/s > 30)
     with pytest.raises(common.CalcError, match="service"):
         line_sizing.evaluate({**g, "service": "slurry"})
+
+
+# ---------------------------------------------------------------- LOG-144: katup gas/dua fase, seleksi badan, PSV bejana, bejana
+def test_iec_60534_contoh3_gas_lewat_modul(tmp_path, hmb):
+    # IEC 60534-2-1 contoh 3 (CO2, 433 K): Q = 38/36 m3/s pada 273,15 K & 1 atm -> laju massa
+    m_h = 38 / 36 * 101325 * 44.01 / (8314.462618 * 273.15) * 3600
+    assert control_valve_gas.q_ref(m_h / 3600, 44.01) == pytest.approx(38 / 36, rel=1e-5)
+    doc = {"tag": "IEC-EX3", "calculator": "control_valve_gas", "inputs": {
+        "q_m": v(m_h, "kg/h"), "T1": v(433 - 273.15, "degC"), "P1": v(6.8, "bar(a)"), "P2": v(3.1, "bar(a)"),
+        "MW": v(44.01), "Z": v(0.988), "k": v(1.30), "mu": v(0.14665, "cP"), "flow_factor_max": v(1.0),
+        "FL": v(0.85), "Fd": v(0.42), "xT": v(0.60), "D": v(50.0, "mm"), "d_valve": v(50.0, "mm")}}
+    res = control_valve_gas.run(write_yaml(tmp_path, "g.yaml", doc), hmb)
+    ref = size_control_valve_g(T=433., MW=44.01, mu=1.4665E-4, gamma=1.30, Z=0.988, P1=680E3, P2=310E3,
+                               Q=38 / 36., D1=0.05, D2=0.05, d=0.05, FL=0.85, Fd=0.42, xT=0.60)
+    assert val(res, "Koefisien aliran Kv (normal)") == pytest.approx(ref, rel=1e-4)
+
+
+def test_bukaan_equal_percentage():
+    assert valve_common.opening(48, 48, 50) == pytest.approx(1.0)
+    assert valve_common.opening(48 / 50, 48, 50) == pytest.approx(0.0, abs=1e-12)
+
+
+def test_seleksi_badan_lewati_ukuran_di_atas_80_persen():
+    res = common.Result(tag="X")
+    p = {"cv_per_in2": common.Param("k", 12, "", "", "ASUMSI"), "rangeability": common.Param("R", 50, "", "", "ASUMSI")}
+    # Cv maks 26,5: badan 2" (Cv_r 48) bukaan ~85 % -> harus pindah ke 3" (Cv_r 108)
+    pick = valve_common.select_body(res, p, {"normal": 13.7, "maksimum": 26.5, "minimum": 5.1}, "ASUMSI")
+    assert pick["nps"] == 3.0 and pick["trim"] == 1.0
+    assert 0.2 <= pick["x_minimum"] and pick["x_maksimum"] <= 0.8
+    assert res.passed
+
+
+def test_lee_kesler_dan_watson_metanol_titik_didih_normal():
+    Tb = psv_vessel.tsat_lee_kesler(1.01325, 512.6, 80.97, 0.565)
+    assert Tb == pytest.approx(337.8, rel=0.01)                      # NIST 337,8 K
+    assert psv_vessel.watson(35.21, 337.8, 337.8, 512.6) == pytest.approx(35.21)
+
+
+def psv_vessel_doc():
+    return {"tag": "PSV-EX", "calculator": "psv_vessel", "inputs": {
+        "P_set": v(10.0, "bar(g)"), "P_atm": v(1.01325, "bar(a)"), "P_back": v(1.01325, "bar(a)"),
+        "W_liq": v(36000, "kg/h"), "rho_liq": v(999.0, "kg/m3"), "op_liq": v(10, "%"), "Kd_liq": v(0.65),
+        "P_source": v(20.0, "bar(a)"), "D_vessel": v(1.0, "m"), "L_vessel": v(2.0, "m"), "level_frac": v(0.5),
+        "F_env": v(1.0), "op_fire": v(21, "%"), "Tc": v(512.6, "K"), "Pc": v(80.97, "bar"), "omega": v(0.565),
+        "Tb": v(337.8, "K"), "dHvap_nb": v(35.21, "kJ/mol"), "MW_v": v(32.04), "Z_v": v(0.85), "k_v": v(1.2),
+        "Kd_gas": v(0.975)}}
+
+
+def test_psv_cair_api520_hitung_tangan(tmp_path, hmb):
+    # A = 11,78 Q / Kd sqrt(G / dP): Q 600 L/min, dP = 1201,325 - 101,325 kPa, G ~ 1
+    res = psv_vessel.run(write_yaml(tmp_path, "pv.yaml", psv_vessel_doc()), hmb)
+    hand = 11.78 * 600 / 0.65 * math.sqrt(1.0 / 1100.0)
+    assert val(res, "Luas efektif dibutuhkan") == pytest.approx(hand, rel=3e-3)
+
+
+def test_psv_kebakaran_api521_kalor(tmp_path, hmb):
+    res = psv_vessel.run(write_yaml(tmp_path, "pf.yaml", psv_vessel_doc()), hmb)
+    A_w = math.pi / 2 * 1.0 * 2.0 + 1.084 * 0.5      # level 50 %: setengah keliling shell + setengah luas head
+    assert val(res, "Luas basah") == pytest.approx(A_w, rel=1e-5)
+    assert val(res, "Kalor masuk") == pytest.approx(43.2 * A_w ** 0.82, rel=1e-5)
+
+
+def test_bejana_ug27_ug32_hitung_tangan(tmp_path, hmb):
+    doc = {"tag": "VES-EX", "calculator": "vessel", "inputs": {
+        "q_m": v(3600, "kg/h"), "rho": v(1e-9, "kg/m3"), "holdup_min": v(10, "min"), "level_frac": v(0.5),
+        "D": v(1.0, "m"), "L": v(3.0, "m"), "P_design": v(10.0, "bar(g)"), "T_design": v(50, "degC"),
+        "S": v(138, "MPa"), "E": v(1.0), "CA": v(0.0, "mm"), "t_nom": v(10, "mm"), "rho_steel": v(7850, "kg/m3")}}
+    # rho ~ 0 menghilangkan tekanan statik; q_v besar tidak relevan untuk tebal
+    doc["inputs"]["rho"] = v(1e-6, "kg/m3")
+    doc["inputs"]["q_m"] = v(1e-6, "kg/h")
+    res = vessel.run(write_yaml(tmp_path, "ves.yaml", doc), hmb)
+    assert val(res, "Tebal shell (tanpa CA)") == pytest.approx(1.0 * 500 / (138 - 0.6), rel=1e-5)
+    assert val(res, "Tebal head 2:1 (tanpa CA)") == pytest.approx(1.0 * 1000 / (276 - 0.2), rel=1e-5)
+    assert val(res, "MAWP shell (puncak bejana)") == pytest.approx(10 * 138 * 10 / (500 + 6), rel=1e-5)
+    assert val(res, "Volume total") == pytest.approx(math.pi / 4 * 3 + 2 * math.pi / 24, rel=1e-5)
 
 
 # ---------------------------------------------------------------- mesin

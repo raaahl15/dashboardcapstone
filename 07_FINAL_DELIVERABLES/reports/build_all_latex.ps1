@@ -29,7 +29,7 @@ $docs = @(
   "FDS-IC-DME-REA-001_Master_Rev0",
   "URS-IC-DME-REA-001_Rev1",
   "FDS-IC-DME-REA-001_Terkendali_Rev0",
-  "IDX-IC-DME-REA-001_Rev0",
+  "IDX-IC-DME-REA-001_Rev1",
   "EST-IC-DME-REA-001_Rev0",
   "DBS-IC-DME-REA-001_Rev0"
 )

@@ -11,16 +11,18 @@ source_data:
   - "hmb_streams.json → S-104 (ρ, μ fase uap, P, laju massa); diameter pipa dari CALC_LineSizing.csv; input lain di inputs/TW-104.yaml"
   - "ASME PTC 19.3 TW-2016 (salinan dari PM, 2026-11-04; tidak disimpan di Git)"
 author: "Jonathan Pangihutan Michael Siahaan (PIC)"
-reviewer: ""
-status: "Draft"
-review_evidence: ""
+reviewer: "Rahul Ghulam Hidayatulloh (PM)"
+status: "ACC Pembimbing"
+review_evidence: "Sizing awal disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; diperiksa PM Rahul Ghulam Hidayatulloh (LOG-144, 20 Des 2026). Nilai berstatus ASUMSI/PLACEHOLDER tetap ditandai dan dikonfirmasi pada PSTF 2."
 google_ref: ""
-last_updated: "2026-11-04"
+last_updated: "2026-12-20"
 tags: ["Temperature", "Thermowell", "Vibration", "Area-100"]
 ---
 
 # Panduan Penggunaan: CALC_ASME_Thermowell.csv
 
+> ✅ **LOG-144 (2026-12-20): TW-104 final, disetujui Dosen Pembimbing.** Hasil tidak berubah (semua cek ASME PTC 19.3 TW-2016 PASS). Status data tetap ASUMSI (geometri thermowell dan kecepatan dari line sizing) sampai data vendor PSTF 2.
+>
 > 🔄 **FILE HASIL GENERATE (LOG-035/036).** CSV ditulis ulang oleh `npm run calc` dari `inputs/TW-*.yaml` + `hmb_streams.json`. Jangan edit CSV; ubah input YAML.
 >
 > ⚠️ **Status data: ASUMSI.** Diameter pipa dari line sizing (6" Sch 40), geometri thermowell = desain agent dari sweep, E dan S F316 = nilai tabel kode menurut agent (belum dicocokkan dengan salinan ASME B31.3). Konfirmasi JN sebelum dikutip.
@@ -104,3 +106,4 @@ Catatan saat verifikasi: (a) G_RD dihitung dengan L_S² seperti contoh 8-2 (pers
 | 0.3 | 2026-11-03 | Claude Code (AI) | Angka bootstrap tanpa sumber dihapus; TW-201/202 (Area 2) dikeluarkan; REAC-01 → R-101; format CSV disamakan (LOG-021). |
 | 1.0 | 2026-11-04 | Claude Code (AI) | Kalkulator `tools/calc/thermowell.py` dari ASME PTC 19.3 TW-2016 (salinan dari PM); verifikasi contoh 8-1 & 8-2; input TW-103 (S-105); TW-101/102 bed katalis di luar cakupan standar (LOG-035). |
 | 1.1 | 2026-11-04 | Claude Code (AI) | Tambah cek §6-8.4 (pita lock-in) dan Tabel 4-1-1; TW-103 → **TW-104** (TT-104, S-104) sesuai P&ID; pipa 6" dari line sizing; geometri 31,8/22,2 mm, L 232,1/L₀ 157,1 mm; S_f *No welds* 93,8 MPa; E/S F316 dari tabel B31.3 (agent); status data PLACEHOLDER → ASUMSI (LOG-036). |
+| 2.0 | 2026-12-20 | Claude Code (AI) | Final, disetujui Dosen Pembimbing (status ACC Pembimbing); angka tidak berubah (LOG-144). |

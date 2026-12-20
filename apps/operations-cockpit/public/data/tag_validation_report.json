@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T19:06:56+07:00",
+  "generated_at": "2026-12-20T23:38:34+07:00",
   "validator": "tools/validate_tags.py",
   "firm_area": "1",
   "index_instruments": 59,
@@ -10,7 +10,7 @@
    {
     "source": "Master Instrument Index (kolom lokasi/layanan)",
     "path": "04_INSTRUMENTATION_ISA20\\Master_Instrument_Index_DME.csv",
-    "sha256": "8dc8a3db5a9e",
+    "sha256": "39f7c53bc650",
     "tags_found": 30
    },
    {

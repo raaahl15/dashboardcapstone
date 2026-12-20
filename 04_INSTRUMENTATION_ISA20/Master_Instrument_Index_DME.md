@@ -11,7 +11,7 @@ source_data:
 author: "Jonathan Pangihutan Michael Siahaan (PIC)"
 reviewer: "Altaf Ramadhan Parvez"
 status: "ACC Pembimbing"
-review_evidence: "Disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; diperiksa PM Rahul Ghulam Hidayatulloh (LOG-143, 20 Des 2026)"
+review_evidence: "Disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; diperiksa PM Rahul Ghulam Hidayatulloh (LOG-143, 20 Des 2026); Rev 1 sizing awal disetujui Dosen Pembimbing (LOG-144, 20 Des 2026)"
 google_ref: "https://docs.google.com/spreadsheets/d/1-BvV9mhCch-APvT72VyMZlRTp4wXACQ_lQA2tuYV5kM/edit"
 last_updated: "2026-12-20"
 tags: ["Instrument Index", "IO List", "ISA-5.1"]
@@ -19,14 +19,20 @@ tags: ["Instrument Index", "IO List", "ISA-5.1"]
 
 # Panduan Penggunaan: Master_Instrument_Index_DME.csv
 
+> ✅ **2026-12-20 (LOG-144): IDX-IC-DME-REA-001 Rev 1 (IFU)**, hasil finalisasi sizing awal yang disetujui Dosen Pembimbing. Hanya kolom `SETPOINT_ALARM` dan `DATA_STATUS` yang berubah (11 tag); jumlah tag dan I/O tetap (59 tag, 29 I/O fisik).
+> - Kv normal/maks./min., ukuran badan dan bukaan kini tercatat untuk semua 9 katup kendali (TV-104, PV-103, TV-109, PV-111, LV-113, PV-116A/B baru; FV-101, LV-105 ditambah ukuran badan), dari `CALC_ISA75_ControlValve` rev 2.0.
+> - PSV-102: orifice API 526 **E** (skenario penentu overfill cair; kebakaran lebih kecil), dari `CALC_API520_PSV` rev 2.0.
+> - `DATA_STATUS` PSV-102, PV-116A, PV-116B: PLACEHOLDER → ASUMSI. PLACEHOLDER tinggal PSV-101 (set TBD-01) dan TSHH-102 (HAZOP/LOPA), keduanya lingkup PSTF 2.
+> - Temuan: LV-105 butuh badan 3" pada line 2" dan TV-104 badan 6" pada line 4" (dikaji PSTF 2 dengan data vendor).
+>
 > ✅ **2026-12-20 (LOG-143): IDX-IC-DME-REA-001 Rev 0 (IFU)**, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. Isinya 59 tag: AI 14, AO 9, DI 3, DO 3 (29 I/O fisik), Soft 22 dan Mechanical 8. Index sudah dicek silang dengan P&ID Rev 0 (validator 0 ERROR 0 WARNING), HMB DWSIM (S-102 8.321 kg/h; S-104/S-105 250 °C dan 14,7 bar(a); S-107 89 °C), FDS Rev 0 (§1.1, Tabel 6.1, §6.2, §7.3 posisi gagal katup), URS Rev 1, dan Alarm DB Rev 0.6.
 > - Nilai teknis tidak berubah.
 > - Kolom `SETPOINT_ALARM` kini merujuk FDS Rev 0 dan P&ID Rev 0, menggantikan rujukan lama FDS Rev 0.5.1 dan Rev E.
 > - Alarm H PT-103 dan PAH-106 ditandai belum tercatat di Alarm DB Rev 0.6.
-> - Sizing katup yang masih TBD dan set PSV-101 (TBD-01) ditandai untuk PSTF 2.
+> - Sizing katup yang masih TBD dan set PSV-101 (TBD-01) ditandai untuk PSTF 2 (sizing katup diselesaikan di Rev 1, LOG-144).
 > - `DATA_STATUS` tetap ASUMSI/PLACEHOLDER karena nilainya diverifikasi lagi pada spesifikasi ISA S20 dan sizing PSTF 2.
 > - Tab `IO_List` (FILTER otomatis) dan `Catatan` di Sheets sudah diperbarui.
-> - Dokumen terkendali: `07_FINAL_DELIVERABLES/reports/dokumen_terkendali/IDX-IC-DME-REA-001_Rev0.tex` (Index + IO List). Native Excel: `A5_Master_Instrument_Index_IO_List_Rev0.xlsx` di Drive serahan.
+> - Dokumen terkendali: `07_FINAL_DELIVERABLES/reports/dokumen_terkendali/IDX-IC-DME-REA-001_Rev1.tex` (Index + IO List; Rev 0 diganti Rev 1 di LOG-144). Native Excel: `A5_Master_Instrument_Index_IO_List_Rev1.xlsx` di Drive serahan.
 
 > ✅ **2026-12-20 (LOG-137):** **59 tag**. Ditambah `TAL-104` (L 240 °C) dan `LAH-105` (H 75 %), yang sebelumnya hanya disebut di FDS §6.2 (WARNING `validate_tags.py`). CSV disinkron penuh dari Sheets via `pull:sheets`, sekaligus membawa setpoint alarm FDS Rev 0.5.1 (`PT-103` H, `TAH-104`, `LAL-105`, `PAH-106`, `LAL-113`, toleransi kontroler) yang sudah ada di Sheets sejak 13 Des tetapi belum ter-pull.
 
@@ -82,3 +88,4 @@ tags: ["Instrument Index", "IO List", "ISA-5.1"]
 | 1.2 | 2026-12-13 | Claude Code (AI) | Basis sizing FDS §1.1 (PM): FE-101 0–25 kPa, Kv FV-101/LV-105 normal/maks./min., PSV-102 set 19 barg, SP PIC-116 16,7 bar(a), PT-106 ~16,7 bar(a); Sheets ikut diperbarui (LOG-105). |
 | 1.3 | 2026-12-20 | Claude Code (AI) | 59 tag: + `TAL-104`, `LAH-105`; setpoint alarm FDS Rev 0.5.1 dari Sheets ikut tersinkron (LOG-137). |
 | Rev 0 | 2026-12-20 | Claude Code (AI) | Terbitan pertama IDX-IC-DME-REA-001 Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. Cek silang dengan P&ID Rev 0, HMB, FDS Rev 0, URS Rev 1, dan Alarm DB Rev 0.6. Kolom `SETPOINT_ALARM` (25 baris) kini merujuk FDS Rev 0 dan P&ID Rev 0. Alarm H PT-103 dan PAH-106 ditandai belum ada di Alarm DB. Item TBD ditandai PSTF 2. Tab `Catatan` Sheets diperbarui. Snapshot ditarik via `pull_sheets.js`. Nilai teknis tidak berubah (LOG-143). |
+| Rev 1 | 2026-12-20 | Claude Code (AI) | Rev 1 (IFU) setelah sizing awal disetujui Dosen Pembimbing: `SETPOINT_ALARM` 11 tag diisi Kv/ukuran badan/bukaan (CALC_ISA75 rev 2.0) dan orifice PSV-102 E (CALC_API520 rev 2.0); FE-101 merujuk CALC_ISO5167 rev 2.0; `DATA_STATUS` PSV-102, PV-116A/B → ASUMSI. Sheets diperbarui lalu snapshot ditarik via `pull_sheets.js` (LOG-144). |

@@ -793,13 +793,24 @@
    },
    {
     "key": "serahan_idx_rev0_pdf",
-    "title": "A5_IDX-IC-DME-REA-001_Rev0.pdf",
+    "title": "A5_IDX-IC-DME-REA-001_Rev0_preLOG144.pdf",
     "id": "1T9M4DhvWi82NThb8Vggwoq0odyozQ_zg",
     "url": "https://drive.google.com/file/d/1T9M4DhvWi82NThb8Vggwoq0odyozQ_zg/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-144 (digantikan serahan_idx_rev1_pdf): Lampiran A.5 Master Instrument Index & IO List Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; 59 tag, 29 I/O fisik (AI 14, AO 9, DI 3, DO 3), selaras P&ID Rev 0, HMB, FDS Rev 0, URS Rev 1, Alarm DB Rev 0.6 (LOG-143); 7 hlm A4 landscape, bagian IO List",
+    "sha256_16": "ae2a7ea7e61aa33e",
+    "archived": true
+   },
+   {
+    "key": "serahan_idx_rev1_pdf",
+    "title": "A5_IDX-IC-DME-REA-001_Rev1.pdf",
+    "id": "1FmJXgYbmEK_AO7f4J6Ob6kKK8NiJ7pN0",
+    "url": "https://drive.google.com/file/d/1FmJXgYbmEK_AO7f4J6Ob6kKK8NiJ7pN0/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Lampiran A.5 Master Instrument Index & IO List Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; 59 tag, 29 I/O fisik (AI 14, AO 9, DI 3, DO 3), selaras P&ID Rev 0, HMB, FDS Rev 0, URS Rev 1, Alarm DB Rev 0.6 (LOG-143); 7 hlm A4 landscape, bagian IO List",
-    "sha256_16": "ae2a7ea7e61aa33e"
+    "note": "Lampiran A.5 Master Instrument Index & IO List Rev 1 (IFU), 20 Des 2026: Rev 0 + hasil sizing awal yang disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. (Kv/ukuran badan 9 katup kendali, orifice PSV-102 E); 59 tag, 29 I/O fisik (LOG-144); 8 hlm A4 landscape, bagian IO List",
+    "sha256_16": "d6899c505880f286"
    },
    {
     "key": "est_rev0_pdf_log111",
@@ -2233,13 +2244,24 @@
    },
    {
     "key": "serahan_idx_rev0_xlsx",
-    "title": "A5_Master_Instrument_Index_IO_List_Rev0.xlsx",
+    "title": "A5_Master_Instrument_Index_IO_List_Rev0_preLOG144.xlsx",
     "id": "1D7oC6UzkvAyHwBykh9iWvMgspI33S25r",
     "url": "https://drive.google.com/file/d/1D7oC6UzkvAyHwBykh9iWvMgspI33S25r/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-144 (digantikan serahan_idx_rev1_xlsx): Native Excel (tab Info, Instrument_Index, IO_List) dibangkitkan dari snapshot Sheets; Master Instrument Index & IO List Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; 59 tag, 29 I/O fisik (AI 14, AO 9, DI 3, DO 3), selaras P&ID Rev 0, HMB, FDS Rev 0, URS Rev 1, Alarm DB Rev 0.6 (LOG-143)",
+    "sha256_16": "4b5c2328cc74c992",
+    "archived": true
+   },
+   {
+    "key": "serahan_idx_rev1_xlsx",
+    "title": "A5_Master_Instrument_Index_IO_List_Rev1.xlsx",
+    "id": "1kbZ4ua8cZEtAiTyiuilvndY_l_UPukOi",
+    "url": "https://drive.google.com/file/d/1kbZ4ua8cZEtAiTyiuilvndY_l_UPukOi/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "Native Excel (tab Info, Instrument_Index, IO_List) dibangkitkan dari snapshot Sheets; Master Instrument Index & IO List Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; 59 tag, 29 I/O fisik (AI 14, AO 9, DI 3, DO 3), selaras P&ID Rev 0, HMB, FDS Rev 0, URS Rev 1, Alarm DB Rev 0.6 (LOG-143)",
-    "sha256_16": "4b5c2328cc74c992"
+    "note": "Native Excel (tab Info, Instrument_Index, IO_List) dibangkitkan dari snapshot Sheets; Master Instrument Index & IO List Rev 1 (IFU), 20 Des 2026: Rev 0 + hasil sizing awal yang disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. (Kv/ukuran badan 9 katup kendali, orifice PSV-102 E); 59 tag, 29 I/O fisik (LOG-144)",
+    "sha256_16": "9bcc086f8fc55de3"
    },
    {
     "key": "serahan_dwsim",
@@ -2690,8 +2712,8 @@
    "target_folder": "04_INSTRUMENT_INDEX_SHEETS",
    "pic": "Jonathan Pangihutan Michael Siahaan",
    "status": "ACC Pembimbing",
-   "data_status": "REV 0 (IFU; nilai ASUMSI/PLACEHOLDER diverifikasi PSTF 2)",
-   "note": "Rev 0 IFU (LOG-143): 59 tag, 29 I/O fisik (AI 14, AO 9, DI 3, DO 3), Soft 22, Mechanical 8; selaras P&ID Rev 0 (validator 0/0), HMB, FDS Rev 0, URS Rev 1, Alarm DB Rev 0.6; rujukan SETPOINT_ALARM ke FDS Rev 0; tab Catatan diperbarui; P_AND_ID_NO = PID-IC-DME-REA-001"
+   "data_status": "REV 1 (IFU; nilai ASUMSI/PLACEHOLDER diverifikasi PSTF 2)",
+   "note": "Rev 1 IFU (LOG-144): Rev 0 (LOG-143) + SETPOINT_ALARM 11 tag diisi sizing awal disetujui dosen (Kv/ukuran badan/bukaan 9 katup, orifice PSV-102 E); DATA_STATUS PSV-102, PV-116A/B -> ASUMSI; 59 tag, 29 I/O fisik; validator 0/0; P_AND_ID_NO = PID-IC-DME-REA-001"
   },
   {
    "key": "fds",

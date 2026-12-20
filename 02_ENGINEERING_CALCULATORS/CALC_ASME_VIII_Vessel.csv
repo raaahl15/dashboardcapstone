@@ -1,0 +1,43 @@
+TAG,SECTION,PARAMETER,SYMBOL,VALUE,UNIT,SOURCE,DATA_STATUS
+T-101,INFO,Deskripsi,,"T-101 drum pencampur horizontal bertekanan (umpan segar + recycle), sizing awal ASME VIII Div. 1",,"ASME BPVC Section VIII Div. 1 (UG-27, UG-32, UG-99)",ASUMSI
+T-101,INPUT,Laju keluar normal (S-103),q_m,10553.2,kg/h,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.mass_flow",HMB
+T-101,INPUT,Densitas cair,rho,790.73,kg/m3,"hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.props_by_phase.liquid.rho",HMB
+T-101,INPUT,Hold-up minimum,,10,min,FDS Rev 0 §1.1 / bab4_ekonomi.py: 10 menit S-103 pada level 50 %,ASUMSI
+T-101,INPUT,Fraksi volume pada level operasi,,0.5,-,Level normal 50 % (SP LIC-105),ASUMSI
+T-101,INPUT,Diameter dalam,D,1.4,m,FDS Rev 0 §1.1 / bab4_ekonomi.py,ASUMSI
+T-101,INPUT,Panjang tangen-tangen,L,2.8,m,FDS Rev 0 §1.1 (L/D = 2),ASUMSI
+T-101,INPUT,Tekanan desain,P,19,bar(g),"FDS Rev 0 §1.1: 19 barg (operasi 16,7 bar(a))",ASUMSI
+T-101,INPUT,Suhu desain,T,65,degC,Operasi ~25 °C + margin; di bawah batas S tabel,ASUMSI
+T-101,INPUT,Tegangan izin SA-516 Gr 70,S,138,MPa,"ASME II-D Tabel 1A, SA-516 Gr 70 (138 MPa pada suhu desain)",STANDAR
+T-101,INPUT,Efisiensi sambungan,E,0.85,-,"UW-12: las butt tipe 1, RT spot",ASUMSI
+T-101,INPUT,Korosi diizinkan,CA,3,mm,FDS Rev 0 §1.1: CA 3 mm baja karbon,ASUMSI
+T-101,INPUT,Tebal pelat nominal,t_n,16,mm,FDS Rev 0 §1.1: pelat 16 mm,ASUMSI
+T-101,INPUT,Densitas baja karbon,,7850,kg/m3,Literatur umum,LITERATUR
+T-101,VOLUME,Laju volumetrik keluar,q_v,13.3461,m3/h,q_m / rho,ASUMSI
+T-101,VOLUME,Volume dibutuhkan,V_req,4.44871,m3,q_v x t_hold / fraksi level,ASUMSI
+T-101,VOLUME,Volume shell,V_s,4.31027,m3,pi D^2 L / 4,ASUMSI
+T-101,VOLUME,Volume satu head 2:1,V_h,0.359189,m3,pi D^3 / 24,ASUMSI
+T-101,VOLUME,Volume total,V,5.02864,m3,V_s + 2 V_h,ASUMSI
+T-101,VOLUME,Hold-up aktual pada level operasi,t,11.3036,min,V x fraksi / q_v,ASUMSI
+T-101,VOLUME,Rasio L/D,L/D,2,-,informasi (drum horizontal lazim 2-5),ASUMSI
+T-101,CEK,Volume total >= volume dibutuhkan,,PASS,,5.03 vs 4.45 m3 [FDS §1.1 (hold-up)],ASUMSI
+T-101,TEBAL,Tekanan statik cairan penuh,P_st,0.0108599,MPa,rho g D,ASUMSI
+T-101,TEBAL,Tekanan hitung,P,1.91086,MPa(g),P_desain + P_st,ASUMSI
+T-101,TEBAL,Tebal shell (tanpa CA),t_s,11.5652,mm,"UG-27(c)(1): P R / (S E - 0,6 P)",ASUMSI
+T-101,TEBAL,Tebal shell dibutuhkan,t_s+CA,14.5652,mm,+ CA,ASUMSI
+T-101,TEBAL,Tebal head 2:1 (tanpa CA),t_h,11.4708,mm,"UG-32(c): P D / (2 S E - 0,2 P)",ASUMSI
+T-101,TEBAL,Tebal head dibutuhkan,t_h+CA,14.4708,mm,+ CA; tambah toleransi forming dari fabrikator,ASUMSI
+T-101,CEK,Shell: tebal nominal >= dibutuhkan,,PASS,,16 vs 14.57 mm [ASME BPVC Section VIII Div. 1 UG-27],ASUMSI
+T-101,CEK,Head: tebal nominal >= dibutuhkan,,PASS,,16 vs 14.47 mm [ASME BPVC Section VIII Div. 1 UG-32],ASUMSI
+T-101,CEK,"Tebal minimum 1,5 mm (tanpa CA)",,PASS,,13 mm [ASME BPVC Section VIII Div. 1 UG-16(b)],ASUMSI
+T-101,CEK,"Rentang validitas UG-27 (P <= 0,385 S E)",,PASS,,1.911 vs 45.16 MPa [ASME BPVC Section VIII Div. 1],ASUMSI
+T-101,MAWP,MAWP shell (puncak bejana),,21.3447,bar(g),"UG-27 dibalik, minus statik",ASUMSI
+T-101,MAWP,MAWP head (puncak bejana),,21.5427,bar(g),"UG-32 dibalik, minus statik",ASUMSI
+T-101,MAWP,MAWP bejana,MAWP,21.3447,bar(g),minimum shell/head,ASUMSI
+T-101,MAWP,Tekanan uji hidrostatik,P_T,27.7481,bar(g),"UG-99(b): 1,3 MAWP (rasio S = 1)",ASUMSI
+T-101,CEK,MAWP >= tekanan desain,,PASS,,21.34 vs 19 bar(g) [ASME BPVC Section VIII Div. 1],ASUMSI
+T-101,MASSA,Massa shell,,1564.45,kg,pi D_m t L rho,ASUMSI
+T-101,MASSA,Massa dua head,,545.978,kg,"2 x 1,084 D_m^2 t rho (luas head 2:1)",ASUMSI
+T-101,MASSA,Massa kosong (tanpa nozzle/sadel),,2110.43,kg,+10-15 % untuk nozzle/sadel,ASUMSI
+T-101,MASSA,Massa operasi,,4098.58,kg,+ cairan pada level operasi,ASUMSI
+T-101,KESIMPULAN,Hasil,,PASS,,"Sizing awal; nozzle (UG-37), sadel (Zick), MDMT (UCS-66) dan PWHT dikaji fabrikator",ASUMSI

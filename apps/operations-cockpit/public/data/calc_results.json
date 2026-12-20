@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:41:32.709Z",
+ "generated_at": "2026-12-20T16:41:47.874Z",
  "calculators": [
   {
    "file": "CALC_API520_PSV.csv",
@@ -225,6 +225,374 @@
        "unit": "",
        "source": "Skenario relief wajib dikaji ulang (API 521)",
        "status": "PLACEHOLDER"
+      }
+     ]
+    },
+    {
+     "tag": "PSV-102",
+     "description": "PSV-102 proteksi tekanan lebih T-101 (set 19 barg, buang ke flare), skenario overfill cair dan kebakaran",
+     "result": "PASS",
+     "data_status": "ASUMSI",
+     "rows": [
+      {
+       "section": "INFO",
+       "parameter": "Deskripsi",
+       "symbol": "",
+       "value": "PSV-102 proteksi tekanan lebih T-101 (set 19 barg, buang ke flare), skenario overfill cair dan kebakaran",
+       "unit": "",
+       "source": "API 520 Part I / API 521 / API 526",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Set pressure",
+       "symbol": "P_set",
+       "value": "19",
+       "unit": "bar(g)",
+       "source": "FDS Rev 0 §1.1 / P&ID Rev 0: set = tekanan desain T-101 19 barg",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan atmosfer",
+       "symbol": "",
+       "value": "1.01325",
+       "unit": "bar(a)",
+       "source": "Atmosfer standar",
+       "status": "STANDAR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan balik (header flare)",
+       "symbol": "",
+       "value": "2",
+       "unit": "bar(a)",
+       "source": "Header flare 2,0 bar(a); katup konvensional (Kb = 1, Kw = 1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Laju relief cair (overfill)",
+       "symbol": "W_l",
+       "value": "13195",
+       "unit": "kg/h",
+       "source": "1,25 x (S-102 8.321,3 + S-114 2.234,7 kg/h, HMB) dengan LV-105 tertutup",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Densitas cair",
+       "symbol": "rho",
+       "value": "790.73",
+       "unit": "kg/m3",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.props_by_phase.liquid.rho",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Overpressure skenario cair",
+       "symbol": "",
+       "value": "10",
+       "unit": "%",
+       "source": "API 520 Part I: 10 % satu katup, non-kebakaran",
+       "status": "STANDAR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Kd cair",
+       "symbol": "",
+       "value": "0.65",
+       "unit": "-",
+       "source": "API 520 Part I sizing awal cair",
+       "status": "STANDAR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan shutoff sumber (P-101A/B)",
+       "symbol": "",
+       "value": "21.4",
+       "unit": "bar(a)",
+       "source": "Shutoff pompa sentrifugal ~1,2 x head beda (17 bar) + hisap 1 bar(a)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Diameter dalam T-101",
+       "symbol": "",
+       "value": "1.4",
+       "unit": "m",
+       "source": "CALC_ASME_VIII_Vessel T-101 / bab4_ekonomi.py",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Panjang T/T T-101",
+       "symbol": "",
+       "value": "2.8",
+       "unit": "m",
+       "source": "CALC_ASME_VIII_Vessel T-101",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Level cair maksimum (HLL)",
+       "symbol": "",
+       "value": "0.75",
+       "unit": "-",
+       "source": "HLL 75 % diameter (Alarm DB LAH-105)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor lingkungan",
+       "symbol": "",
+       "value": "1",
+       "unit": "-",
+       "source": "API 521: bejana tanpa insulasi, F = 1,0",
+       "status": "STANDAR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Overpressure kebakaran",
+       "symbol": "",
+       "value": "21",
+       "unit": "%",
+       "source": "API 520 Part I / ASME VIII: 21 % kasus kebakaran",
+       "status": "STANDAR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Suhu kritis metanol",
+       "symbol": "",
+       "value": "512.6",
+       "unit": "K",
+       "source": "NIST Chemistry WebBook",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan kritis metanol",
+       "symbol": "",
+       "value": "80.97",
+       "unit": "bar",
+       "source": "NIST Chemistry WebBook",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor asentrik metanol",
+       "symbol": "",
+       "value": "0.565",
+       "unit": "-",
+       "source": "Poling, Prausnitz & O'Connell, Lampiran A",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Titik didih normal metanol",
+       "symbol": "",
+       "value": "337.8",
+       "unit": "K",
+       "source": "NIST Chemistry WebBook",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Kalor penguapan pada Tb",
+       "symbol": "",
+       "value": "35.21",
+       "unit": "kJ/mol",
+       "source": "NIST Chemistry WebBook",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Berat molekul uap (metanol)",
+       "symbol": "",
+       "value": "32.04",
+       "unit": "kg/kmol",
+       "source": "IUPAC; x metanol S-103 ~0,97",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor kompresibilitas uap relief",
+       "symbol": "",
+       "value": "0.85",
+       "unit": "-",
+       "source": "Perkiraan uap metanol pada Tr ~0,92, Pr ~0,30",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rasio kalor spesifik uap",
+       "symbol": "",
+       "value": "1.2",
+       "unit": "-",
+       "source": "Tipikal uap metanol",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Kd gas",
+       "symbol": "",
+       "value": "0.975",
+       "unit": "-",
+       "source": "API 520 Part I sizing awal gas",
+       "status": "STANDAR"
+      },
+      {
+       "section": "SKENARIO OVERFILL",
+       "parameter": "Tekanan relief",
+       "symbol": "P1",
+       "value": "21.9133",
+       "unit": "bar(a)",
+       "source": "P_set (1 + 10 %) + P_atm",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SKENARIO OVERFILL",
+       "parameter": "Kredibilitas",
+       "symbol": "",
+       "value": "kredibel",
+       "unit": "",
+       "source": "tekanan shutoff sumber 21.4 bar(a) vs set 20.01 bar(a)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SKENARIO OVERFILL",
+       "parameter": "Luas efektif dibutuhkan",
+       "symbol": "A_l",
+       "value": "100.489",
+       "unit": "mm2",
+       "source": "API 520 Part I §5.9 (cair)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SKENARIO KEBAKARAN",
+       "parameter": "Luas basah",
+       "symbol": "A_w",
+       "value": "9.80351",
+       "unit": "m2",
+       "source": "drum horizontal, level maks., head 2:1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SKENARIO KEBAKARAN",
+       "parameter": "Kalor masuk",
+       "symbol": "Q",
+       "value": "280.813",
+       "unit": "kW",
+       "source": "API 521 pers. (6): Q = 43 200 F A^0,82 (W)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SKENARIO KEBAKARAN",
+       "parameter": "Tekanan relief",
+       "symbol": "P1",
+       "value": "24.0032",
+       "unit": "bar(a)",
+       "source": "P_set (1 + 21 %) + P_atm",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SKENARIO KEBAKARAN",
+       "parameter": "Suhu jenuh pada P1",
+       "symbol": "T_s",
+       "value": "173.543",
+       "unit": "°C",
+       "source": "korelasi Lee-Kesler",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SKENARIO KEBAKARAN",
+       "parameter": "Kalor laten pada T_s",
+       "symbol": "lambda",
+       "value": "758.583",
+       "unit": "kJ/kg",
+       "source": "korelasi Watson (n = 0,38)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SKENARIO KEBAKARAN",
+       "parameter": "Laju relief uap",
+       "symbol": "W_f",
+       "value": "1332.65",
+       "unit": "kg/h",
+       "source": "Q / lambda",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SKENARIO KEBAKARAN",
+       "parameter": "Luas efektif dibutuhkan",
+       "symbol": "A_f",
+       "value": "76.5599",
+       "unit": "mm2",
+       "source": "API 520 Part I pers. (3)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Skenario penentu",
+       "symbol": "",
+       "value": "overfill cair",
+       "unit": "",
+       "source": "luas terbesar dari skenario kredibel",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Huruf orifice API 526",
+       "symbol": "",
+       "value": "E",
+       "unit": "",
+       "source": "API 526 Tabel 1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Luas orifice terpilih",
+       "symbol": "A_sel",
+       "value": "126.451",
+       "unit": "mm2",
+       "source": "API 526 Tabel 1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Margin luas",
+       "symbol": "",
+       "value": "25.8357",
+       "unit": "%",
+       "source": "A_sel / A - 1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Orifice API 526 tersedia (satu katup)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "A = 100.5 mm2 [API 526]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tsat di bawah suhu kritis",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "T_s 446.7 K vs Tc 512.6 K [Lee-Kesler]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "KESIMPULAN",
+       "parameter": "Hasil",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Skenario lain (kegagalan PIC-116 N2, blowby) dikaji HAZOP PSTF 2",
+       "status": "ASUMSI"
       }
      ]
     }
@@ -696,6 +1064,397 @@
        "value": "PASS",
        "unit": "",
        "source": "Tanpa corrosion allowance (§6-2); rating flens P_f (§6-13 langkah 3) dicek terpisah di companion .md",
+       "status": "ASUMSI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "CALC_ASME_VIII_Vessel.csv",
+   "items": [
+    {
+     "tag": "T-101",
+     "description": "T-101 drum pencampur horizontal bertekanan (umpan segar + recycle), sizing awal ASME VIII Div. 1",
+     "result": "PASS",
+     "data_status": "ASUMSI",
+     "rows": [
+      {
+       "section": "INFO",
+       "parameter": "Deskripsi",
+       "symbol": "",
+       "value": "T-101 drum pencampur horizontal bertekanan (umpan segar + recycle), sizing awal ASME VIII Div. 1",
+       "unit": "",
+       "source": "ASME BPVC Section VIII Div. 1 (UG-27, UG-32, UG-99)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Laju keluar normal (S-103)",
+       "symbol": "q_m",
+       "value": "10553.2",
+       "unit": "kg/h",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.mass_flow",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Densitas cair",
+       "symbol": "rho",
+       "value": "790.73",
+       "unit": "kg/m3",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-103.props_by_phase.liquid.rho",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Hold-up minimum",
+       "symbol": "",
+       "value": "10",
+       "unit": "min",
+       "source": "FDS Rev 0 §1.1 / bab4_ekonomi.py: 10 menit S-103 pada level 50 %",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Fraksi volume pada level operasi",
+       "symbol": "",
+       "value": "0.5",
+       "unit": "-",
+       "source": "Level normal 50 % (SP LIC-105)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Diameter dalam",
+       "symbol": "D",
+       "value": "1.4",
+       "unit": "m",
+       "source": "FDS Rev 0 §1.1 / bab4_ekonomi.py",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Panjang tangen-tangen",
+       "symbol": "L",
+       "value": "2.8",
+       "unit": "m",
+       "source": "FDS Rev 0 §1.1 (L/D = 2)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan desain",
+       "symbol": "P",
+       "value": "19",
+       "unit": "bar(g)",
+       "source": "FDS Rev 0 §1.1: 19 barg (operasi 16,7 bar(a))",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Suhu desain",
+       "symbol": "T",
+       "value": "65",
+       "unit": "degC",
+       "source": "Operasi ~25 °C + margin; di bawah batas S tabel",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tegangan izin SA-516 Gr 70",
+       "symbol": "S",
+       "value": "138",
+       "unit": "MPa",
+       "source": "ASME II-D Tabel 1A, SA-516 Gr 70 (138 MPa pada suhu desain)",
+       "status": "STANDAR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Efisiensi sambungan",
+       "symbol": "E",
+       "value": "0.85",
+       "unit": "-",
+       "source": "UW-12: las butt tipe 1, RT spot",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Korosi diizinkan",
+       "symbol": "CA",
+       "value": "3",
+       "unit": "mm",
+       "source": "FDS Rev 0 §1.1: CA 3 mm baja karbon",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tebal pelat nominal",
+       "symbol": "t_n",
+       "value": "16",
+       "unit": "mm",
+       "source": "FDS Rev 0 §1.1: pelat 16 mm",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Densitas baja karbon",
+       "symbol": "",
+       "value": "7850",
+       "unit": "kg/m3",
+       "source": "Literatur umum",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "VOLUME",
+       "parameter": "Laju volumetrik keluar",
+       "symbol": "q_v",
+       "value": "13.3461",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "VOLUME",
+       "parameter": "Volume dibutuhkan",
+       "symbol": "V_req",
+       "value": "4.44871",
+       "unit": "m3",
+       "source": "q_v x t_hold / fraksi level",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "VOLUME",
+       "parameter": "Volume shell",
+       "symbol": "V_s",
+       "value": "4.31027",
+       "unit": "m3",
+       "source": "pi D^2 L / 4",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "VOLUME",
+       "parameter": "Volume satu head 2:1",
+       "symbol": "V_h",
+       "value": "0.359189",
+       "unit": "m3",
+       "source": "pi D^3 / 24",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "VOLUME",
+       "parameter": "Volume total",
+       "symbol": "V",
+       "value": "5.02864",
+       "unit": "m3",
+       "source": "V_s + 2 V_h",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "VOLUME",
+       "parameter": "Hold-up aktual pada level operasi",
+       "symbol": "t",
+       "value": "11.3036",
+       "unit": "min",
+       "source": "V x fraksi / q_v",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "VOLUME",
+       "parameter": "Rasio L/D",
+       "symbol": "L/D",
+       "value": "2",
+       "unit": "-",
+       "source": "informasi (drum horizontal lazim 2-5)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Volume total >= volume dibutuhkan",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "5.03 vs 4.45 m3 [FDS §1.1 (hold-up)]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "TEBAL",
+       "parameter": "Tekanan statik cairan penuh",
+       "symbol": "P_st",
+       "value": "0.0108599",
+       "unit": "MPa",
+       "source": "rho g D",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "TEBAL",
+       "parameter": "Tekanan hitung",
+       "symbol": "P",
+       "value": "1.91086",
+       "unit": "MPa(g)",
+       "source": "P_desain + P_st",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "TEBAL",
+       "parameter": "Tebal shell (tanpa CA)",
+       "symbol": "t_s",
+       "value": "11.5652",
+       "unit": "mm",
+       "source": "UG-27(c)(1): P R / (S E - 0,6 P)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "TEBAL",
+       "parameter": "Tebal shell dibutuhkan",
+       "symbol": "t_s+CA",
+       "value": "14.5652",
+       "unit": "mm",
+       "source": "+ CA",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "TEBAL",
+       "parameter": "Tebal head 2:1 (tanpa CA)",
+       "symbol": "t_h",
+       "value": "11.4708",
+       "unit": "mm",
+       "source": "UG-32(c): P D / (2 S E - 0,2 P)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "TEBAL",
+       "parameter": "Tebal head dibutuhkan",
+       "symbol": "t_h+CA",
+       "value": "14.4708",
+       "unit": "mm",
+       "source": "+ CA; tambah toleransi forming dari fabrikator",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Shell: tebal nominal >= dibutuhkan",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "16 vs 14.57 mm [ASME BPVC Section VIII Div. 1 UG-27]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Head: tebal nominal >= dibutuhkan",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "16 vs 14.47 mm [ASME BPVC Section VIII Div. 1 UG-32]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tebal minimum 1,5 mm (tanpa CA)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "13 mm [ASME BPVC Section VIII Div. 1 UG-16(b)]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Rentang validitas UG-27 (P <= 0,385 S E)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "1.911 vs 45.16 MPa [ASME BPVC Section VIII Div. 1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "MAWP",
+       "parameter": "MAWP shell (puncak bejana)",
+       "symbol": "",
+       "value": "21.3447",
+       "unit": "bar(g)",
+       "source": "UG-27 dibalik, minus statik",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "MAWP",
+       "parameter": "MAWP head (puncak bejana)",
+       "symbol": "",
+       "value": "21.5427",
+       "unit": "bar(g)",
+       "source": "UG-32 dibalik, minus statik",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "MAWP",
+       "parameter": "MAWP bejana",
+       "symbol": "MAWP",
+       "value": "21.3447",
+       "unit": "bar(g)",
+       "source": "minimum shell/head",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "MAWP",
+       "parameter": "Tekanan uji hidrostatik",
+       "symbol": "P_T",
+       "value": "27.7481",
+       "unit": "bar(g)",
+       "source": "UG-99(b): 1,3 MAWP (rasio S = 1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "MAWP >= tekanan desain",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "21.34 vs 19 bar(g) [ASME BPVC Section VIII Div. 1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "MASSA",
+       "parameter": "Massa shell",
+       "symbol": "",
+       "value": "1564.45",
+       "unit": "kg",
+       "source": "pi D_m t L rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "MASSA",
+       "parameter": "Massa dua head",
+       "symbol": "",
+       "value": "545.978",
+       "unit": "kg",
+       "source": "2 x 1,084 D_m^2 t rho (luas head 2:1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "MASSA",
+       "parameter": "Massa kosong (tanpa nozzle/sadel)",
+       "symbol": "",
+       "value": "2110.43",
+       "unit": "kg",
+       "source": "+10-15 % untuk nozzle/sadel",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "MASSA",
+       "parameter": "Massa operasi",
+       "symbol": "",
+       "value": "4098.58",
+       "unit": "kg",
+       "source": "+ cairan pada level operasi",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "KESIMPULAN",
+       "parameter": "Hasil",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Sizing awal; nozzle (UG-37), sadel (Zick), MDMT (UCS-66) dan PWHT dikaji fabrikator",
        "status": "ASUMSI"
       }
      ]
@@ -1362,7 +2121,7 @@
        "symbol": "D",
        "value": "52.51",
        "unit": "mm",
-       "source": "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev D)",
+       "source": "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev 0)",
        "status": "ASUMSI"
       },
       {
@@ -1373,6 +2132,33 @@
        "unit": "mm",
        "source": "Sementara sama dengan pipa (tanpa reducer, Fp = 1); setelah Kv diketahui pilih ukuran katup lalu hitung ulang",
        "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Cv rated per NPS^2 (globe)",
+       "symbol": "",
+       "value": "12",
+       "unit": "Cv/in2",
+       "source": "Aturan praktis globe single-seat trim penuh Cv ~ 12 x NPS^2 (LOG-144); ganti data vendor PSTF 2",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rangeability karakteristik equal percentage",
+       "symbol": "",
+       "value": "50",
+       "unit": "-",
+       "source": "Equal percentage R = 50 (tipikal globe; IEC 60534-2-4); ganti data vendor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran pipa",
+       "symbol": "",
+       "value": "2",
+       "unit": "in",
+       "source": "P&ID PID-IC-DME-REA-001 Rev 0 (line 2\")",
+       "status": "HMB"
       },
       {
        "section": "HASIL",
@@ -1609,12 +2395,84 @@
        "status": "ASUMSI"
       },
       {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan katup terpilih",
+       "symbol": "NPS",
+       "value": "2\"",
+       "unit": "in",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Cv rated (equal %)",
+       "symbol": "Cv_r",
+       "value": "48",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv_r = 12 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (minimum)",
+       "symbol": "x",
+       "value": "42.0194",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (normal)",
+       "symbol": "x",
+       "value": "61.9072",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (maksimum)",
+       "symbol": "x",
+       "value": "69.4501",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Cv_r >= 1,2 x Cv maks",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "48 vs 17.4 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Bukaan 20-80 % (min s.d. maks)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "42-69 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan dibanding pipa",
+       "symbol": "",
+       "value": "sama dengan pipa",
+       "unit": "",
+       "source": "line 2\"; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",
+       "status": "ASUMSI"
+      },
+      {
        "section": "KESIMPULAN",
        "parameter": "Hasil",
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "Kv dipakai memilih ukuran katup dari katalog vendor (bukan bagian skrip)",
+       "source": "Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, FL, Fd) pada PSTF 2",
        "status": "ASUMSI"
       }
      ]
@@ -1784,7 +2642,7 @@
        "symbol": "D",
        "value": "52.51",
        "unit": "mm",
-       "source": "CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1003 (P&ID Rev D)",
+       "source": "CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1003 (P&ID Rev 0)",
        "status": "ASUMSI"
       },
       {
@@ -1795,6 +2653,33 @@
        "unit": "mm",
        "source": "Sementara sama dengan pipa (tanpa reducer, Fp = 1); setelah Kv diketahui pilih ukuran katup lalu hitung ulang",
        "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Cv rated per NPS^2 (globe)",
+       "symbol": "",
+       "value": "12",
+       "unit": "Cv/in2",
+       "source": "Aturan praktis globe single-seat trim penuh Cv ~ 12 x NPS^2 (LOG-144); ganti data vendor PSTF 2",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rangeability karakteristik equal percentage",
+       "symbol": "",
+       "value": "50",
+       "unit": "-",
+       "source": "Equal percentage R = 50 (tipikal globe; IEC 60534-2-4); ganti data vendor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran pipa",
+       "symbol": "",
+       "value": "2",
+       "unit": "in",
+       "source": "P&ID PID-IC-DME-REA-001 Rev 0 (line 2\")",
+       "status": "HMB"
       },
       {
        "section": "HASIL",
@@ -2031,12 +2916,3335 @@
        "status": "ASUMSI"
       },
       {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan katup terpilih",
+       "symbol": "NPS",
+       "value": "3\"",
+       "unit": "in",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Cv rated (equal %)",
+       "symbol": "Cv_r",
+       "value": "108",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv_r = 12 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (minimum)",
+       "symbol": "x",
+       "value": "22.1798",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (normal)",
+       "symbol": "x",
+       "value": "47.268",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (maksimum)",
+       "symbol": "x",
+       "value": "64.0901",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Cv_r >= 1,2 x Cv maks",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "108 vs 31.8 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Bukaan 20-80 % (min s.d. maks)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "22-64 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan dibanding pipa",
+       "symbol": "",
+       "value": "lebih besar dari pipa (perlu ekspansi/perbesar line)",
+       "unit": "",
+       "source": "line 2\"; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",
+       "status": "ASUMSI"
+      },
+      {
        "section": "KESIMPULAN",
        "parameter": "Hasil",
        "symbol": "",
        "value": "PASS",
        "unit": "",
-       "source": "Kv dipakai memilih ukuran katup dari katalog vendor (bukan bagian skrip)",
+       "source": "Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, FL, Fd) pada PSTF 2",
+       "status": "ASUMSI"
+      }
+     ]
+    },
+    {
+     "tag": "LV-113",
+     "description": "Control valve LV-113 air umpan ketel (BFW 105 °C) ke sisi cangkang R-101",
+     "result": "PASS",
+     "data_status": "ASUMSI",
+     "rows": [
+      {
+       "section": "INFO",
+       "parameter": "Deskripsi",
+       "symbol": "",
+       "value": "Control valve LV-113 air umpan ketel (BFW 105 °C) ke sisi cangkang R-101",
+       "unit": "",
+       "source": "IEC 60534-2-1 / ISA-75.01.01",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Laju BFW normal",
+       "symbol": "q_m",
+       "value": "1119",
+       "unit": "kg/h",
+       "source": "Neraca energi: |Q R-101| 733,0 kW (HMB) / (h_g 21 bar 2.798,6 - h_f 105 °C 440,2 kJ/kg) = 1.119 kg/h",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Densitas air 105 °C",
+       "symbol": "rho",
+       "value": "955",
+       "unit": "kg/m3",
+       "source": "Tabel uap IAPWS-IF97, cair 105 °C",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Viskositas air 105 °C",
+       "symbol": "mu",
+       "value": "0.268",
+       "unit": "cP",
+       "source": "Tabel sifat air (105 °C)",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Suhu BFW",
+       "symbol": "T1",
+       "value": "105",
+       "unit": "degC",
+       "source": "P&ID Rev 0 / FDS Rev 0 (BFW 105 °C)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan hulu (header BFW)",
+       "symbol": "P1",
+       "value": "24",
+       "unit": "bar(a)",
+       "source": "Header BFW = tekanan drum 21 bar(a) + dP katup + rugi jalur",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Beda tekanan katup normal",
+       "symbol": "dP",
+       "value": "2",
+       "unit": "bar",
+       "source": "FDS Rev 0 §1.1 (>= 0,7 bar); 2,0 bar untuk BFW",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju maksimum",
+       "symbol": "",
+       "value": "1.25",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju minimum",
+       "symbol": "",
+       "value": "0.5",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan uap air 105 °C",
+       "symbol": "Pv",
+       "value": "1.208",
+       "unit": "bar(a)",
+       "source": "Tabel uap IAPWS-IF97, 105 °C",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan kritis air",
+       "symbol": "Pc",
+       "value": "220.64",
+       "unit": "bar",
+       "source": "IAPWS",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor pemulihan tekanan cairan",
+       "symbol": "FL",
+       "value": "0.9",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port parabolik",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Valve style modifier",
+       "symbol": "Fd",
+       "value": "0.46",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port parabolik",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Diameter dalam pipa",
+       "symbol": "D",
+       "value": "26.64",
+       "unit": "mm",
+       "source": "NPS 1 Sch 40: 1,17 m3/h -> 0,6 m/s; line BFW belum diberi nomor di P&ID Rev 0",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran katup",
+       "symbol": "d",
+       "value": "26.64",
+       "unit": "mm",
+       "source": "Kv dihitung pada Fp = 1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Cv rated per NPS^2 (globe)",
+       "symbol": "",
+       "value": "12",
+       "unit": "Cv/in2",
+       "source": "Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rangeability equal percentage",
+       "symbol": "",
+       "value": "50",
+       "unit": "-",
+       "source": "Tipikal globe",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran pipa",
+       "symbol": "",
+       "value": "1",
+       "unit": "in",
+       "source": "Pilihan line sizing awal (LOG-144)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan uap pada T1",
+       "symbol": "Pv",
+       "value": "120.8",
+       "unit": "kPa",
+       "source": "input Pv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan katup (normal)",
+       "symbol": "dP",
+       "value": "2",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (normal)",
+       "symbol": "Q",
+       "value": "1.17173",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (normal)",
+       "symbol": "Kv",
+       "value": "0.810043",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (normal)",
+       "symbol": "Cv",
+       "value": "0.93641",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (normal)",
+       "symbol": "FF",
+       "value": "0.939282",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (normal)",
+       "symbol": "Re_v",
+       "value": "159063",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (normal)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 2.0 bar vs FL^2 (P1 - FF Pv) = 18.521 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (normal)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 1.59e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan katup (maksimum)",
+       "symbol": "dP",
+       "value": "2",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (maksimum)",
+       "symbol": "Q",
+       "value": "1.46466",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (maksimum)",
+       "symbol": "Kv",
+       "value": "1.01255",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (maksimum)",
+       "symbol": "Cv",
+       "value": "1.17051",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (maksimum)",
+       "symbol": "FF",
+       "value": "0.939282",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (maksimum)",
+       "symbol": "Re_v",
+       "value": "177854",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (maksimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 2.0 bar vs FL^2 (P1 - FF Pv) = 18.521 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (maksimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 1.78e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan katup (minimum)",
+       "symbol": "dP",
+       "value": "2",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (minimum)",
+       "symbol": "Q",
+       "value": "0.585864",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (minimum)",
+       "symbol": "Kv",
+       "value": "0.405022",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (minimum)",
+       "symbol": "Cv",
+       "value": "0.468205",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (minimum)",
+       "symbol": "FF",
+       "value": "0.939282",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (minimum)",
+       "symbol": "Re_v",
+       "value": "112461",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (minimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 2.0 bar vs FL^2 (P1 - FF Pv) = 18.521 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (minimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 1.12e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak flashing (P2 > Pv)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "P2 = 22.000 bar(a), Pv = 1.2080 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan katup terpilih",
+       "symbol": "NPS",
+       "value": "1\"",
+       "unit": "in",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim tereduksi 40%",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Cv rated (equal %)",
+       "symbol": "Cv_r",
+       "value": "4.8",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv_r = 12 x NPS^2 x faktor trim 0.4 (aturan praktis, ganti data vendor)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (minimum)",
+       "symbol": "x",
+       "value": "40.5048",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (normal)",
+       "symbol": "x",
+       "value": "58.2232",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (maksimum)",
+       "symbol": "x",
+       "value": "63.9273",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Cv_r >= 1,2 x Cv maks",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "4.8 vs 1.4 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Bukaan 20-80 % (min s.d. maks)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "41-64 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan dibanding pipa",
+       "symbol": "",
+       "value": "sama dengan pipa",
+       "unit": "",
+       "source": "line 1\"; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "KESIMPULAN",
+       "parameter": "Hasil",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, FL, Fd) pada PSTF 2",
+       "status": "ASUMSI"
+      }
+     ]
+    },
+    {
+     "tag": "PV-103",
+     "description": "Control valve PV-103 tekanan balik efluen R-101 dua fase (S-107, line 3\"-EFF-10-1007-A1A-PP)",
+     "result": "PASS",
+     "data_status": "ASUMSI",
+     "rows": [
+      {
+       "section": "INFO",
+       "parameter": "Deskripsi",
+       "symbol": "",
+       "value": "Control valve PV-103 tekanan balik efluen R-101 dua fase (S-107, line 3\"-EFF-10-1007-A1A-PP)",
+       "unit": "",
+       "source": "IEC 60534-2-1 (per fase) + metode jumlah Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Laju alir massa total normal",
+       "symbol": "q_m",
+       "value": "10553.2",
+       "unit": "kg/h",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.mass_flow",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Fraksi uap molar",
+       "symbol": "y",
+       "value": "0.0688601",
+       "unit": "-",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.vapor_fraction",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Berat molekul campuran",
+       "symbol": "M",
+       "value": "31.8957",
+       "unit": "kg/kmol",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.props.mw",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Suhu",
+       "symbol": "T1",
+       "value": "89",
+       "unit": "degC",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.T",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan hulu (keluaran E-102)",
+       "symbol": "P1",
+       "value": "14.2",
+       "unit": "bar(a)",
+       "source": "HMB S-105 14,7 bar(a) dikurangi dP sisi proses E-102 0,5 bar (ambil PV-103 ~3,8 bar, Index)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan hilir (batas Area 2)",
+       "symbol": "P2",
+       "value": "10.4",
+       "unit": "bar(a)",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.P",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Densitas cair",
+       "symbol": "rho_l",
+       "value": "702.504",
+       "unit": "kg/m3",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.props_by_phase.liquid.rho",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Viskositas cair",
+       "symbol": "mu_l",
+       "value": "0.248539",
+       "unit": "cP",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.props_by_phase.liquid.mu",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Berat molekul cair",
+       "symbol": "M_l",
+       "value": "30.974",
+       "unit": "kg/kmol",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.props_by_phase.liquid.mw",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan kritis (pendekatan metanol)",
+       "symbol": "Pc",
+       "value": "81",
+       "unit": "bar",
+       "source": "NIST (Pc metanol ~81 bar); air 220,6 bar lebih tinggi -> konservatif",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Berat molekul uap",
+       "symbol": "M_v",
+       "value": "44.3578",
+       "unit": "kg/kmol",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.props_by_phase.vapor.mw",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor kompresibilitas uap",
+       "symbol": "Z",
+       "value": "0.891824",
+       "unit": "-",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.props_by_phase.vapor.z",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rasio kalor spesifik uap",
+       "symbol": "k",
+       "value": "1.206",
+       "unit": "-",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.props_by_phase.vapor.k",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Viskositas uap",
+       "symbol": "mu_v",
+       "value": "0.0118945",
+       "unit": "cP",
+       "source": "hmb_streams.json (extracted_at 2026-11-03T13:09:55+07:00, model sha256 5a03365ee9fa) → S-107.props_by_phase.vapor.mu",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju maksimum",
+       "symbol": "",
+       "value": "1.25",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju minimum",
+       "symbol": "",
+       "value": "0.5",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "FL",
+       "symbol": "FL",
+       "value": "0.9",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Fd",
+       "symbol": "Fd",
+       "value": "0.46",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "xT",
+       "symbol": "xT",
+       "value": "0.72",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port parabolik",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Diameter dalam pipa",
+       "symbol": "D",
+       "value": "77.93",
+       "unit": "mm",
+       "source": "Line 3\"-EFF-10-1007-A1A-PP Sch 40 (P&ID Rev 0, CALC_LineSizing S-107)",
+       "status": "HMB"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran katup",
+       "symbol": "d",
+       "value": "77.93",
+       "unit": "mm",
+       "source": "Kv dihitung pada Fp = 1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Cv rated per NPS^2 (globe)",
+       "symbol": "",
+       "value": "12",
+       "unit": "Cv/in2",
+       "source": "Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rangeability",
+       "symbol": "",
+       "value": "50",
+       "unit": "-",
+       "source": "Tipikal globe",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran pipa",
+       "symbol": "",
+       "value": "3",
+       "unit": "in",
+       "source": "P&ID Rev 0 line 3\"-EFF-10-1007",
+       "status": "HMB"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Fraksi massa uap",
+       "symbol": "x",
+       "value": "0.0957649",
+       "unit": "-",
+       "source": "x = y MW_v / MW_campuran",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Kv fase cair (normal)",
+       "symbol": "Kv_l",
+       "value": "8.4698",
+       "unit": "m3/h",
+       "source": "laju cair 9543 kg/h, Pv = P1 (jenuh, flashing)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Kv fase uap (normal)",
+       "symbol": "Kv_g",
+       "value": "3.95068",
+       "unit": "m3/h",
+       "source": "laju uap 1011 kg/h, tidak tercekik",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Kv total (normal)",
+       "symbol": "Kv",
+       "value": "12.4205",
+       "unit": "m3/h",
+       "source": "Kv_l + Kv_g",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Cv total (normal)",
+       "symbol": "Cv",
+       "value": "14.3581",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Kv fase cair (maksimum)",
+       "symbol": "Kv_l",
+       "value": "10.5873",
+       "unit": "m3/h",
+       "source": "laju cair 11928 kg/h, Pv = P1 (jenuh, flashing)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Kv fase uap (maksimum)",
+       "symbol": "Kv_g",
+       "value": "4.93835",
+       "unit": "m3/h",
+       "source": "laju uap 1263 kg/h, tidak tercekik",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Kv total (maksimum)",
+       "symbol": "Kv",
+       "value": "15.5256",
+       "unit": "m3/h",
+       "source": "Kv_l + Kv_g",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Cv total (maksimum)",
+       "symbol": "Cv",
+       "value": "17.9476",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Kv fase cair (minimum)",
+       "symbol": "Kv_l",
+       "value": "4.2349",
+       "unit": "m3/h",
+       "source": "laju cair 4771 kg/h, Pv = P1 (jenuh, flashing)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Kv fase uap (minimum)",
+       "symbol": "Kv_g",
+       "value": "1.97534",
+       "unit": "m3/h",
+       "source": "laju uap 505 kg/h, tidak tercekik",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Kv total (minimum)",
+       "symbol": "Kv",
+       "value": "6.21024",
+       "unit": "m3/h",
+       "source": "Kv_l + Kv_g",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Cv total (minimum)",
+       "symbol": "Cv",
+       "value": "7.17904",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Rasio tekanan wajar (P2 < P1)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "P1 14.20, P2 10.40 bar(a) [IEC 60534-2-1 (per fase) + metode jumlah Kv]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan katup terpilih",
+       "symbol": "NPS",
+       "value": "2\"",
+       "unit": "in",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Cv rated (equal %)",
+       "symbol": "Cv_r",
+       "value": "48",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv_r = 12 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (minimum)",
+       "symbol": "x",
+       "value": "51.4309",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (normal)",
+       "symbol": "x",
+       "value": "69.1493",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (maksimum)",
+       "symbol": "x",
+       "value": "74.8533",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Cv_r >= 1,2 x Cv maks",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "48 vs 21.5 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Bukaan 20-80 % (min s.d. maks)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "51-75 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan dibanding pipa",
+       "symbol": "",
+       "value": "lebih kecil (reducer, Fp < 1)",
+       "unit": "",
+       "source": "line 3\"; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "KESIMPULAN",
+       "parameter": "Hasil",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Sizing awal dua fase (konservatif); trim anti-erosi/outlet diperbesar dikaji vendor pada PSTF 2",
+       "status": "ASUMSI"
+      }
+     ]
+    },
+    {
+     "tag": "PV-111",
+     "description": "Control valve PV-111 kukus jenuh keluaran sisi cangkang R-101 ke header kukus MP",
+     "result": "PASS",
+     "data_status": "ASUMSI",
+     "rows": [
+      {
+       "section": "INFO",
+       "parameter": "Deskripsi",
+       "symbol": "",
+       "value": "Control valve PV-111 kukus jenuh keluaran sisi cangkang R-101 ke header kukus MP",
+       "unit": "",
+       "source": "IEC 60534-2-1 / ISA-75.01.01",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Laju kukus normal",
+       "symbol": "q_m",
+       "value": "1119",
+       "unit": "kg/h",
+       "source": "= laju BFW LV-113 (neraca energi R-101 733,0 kW, HMB)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Suhu kukus jenuh",
+       "symbol": "T1",
+       "value": "214.9",
+       "unit": "degC",
+       "source": "Tabel uap IAPWS-IF97, Tsat pada 21 bar(a)",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan sisi cangkang R-101",
+       "symbol": "P1",
+       "value": "21",
+       "unit": "bar(a)",
+       "source": "Basis pembangkit kukus 21 bar(a) (Tsat 215 °C < suhu reaktor)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan header MP",
+       "symbol": "P2",
+       "value": "15",
+       "unit": "bar(a)",
+       "source": "Header kukus MP 15 bar(a)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Berat molekul air",
+       "symbol": "M",
+       "value": "18.015",
+       "unit": "kg/kmol",
+       "source": "IUPAC",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor kompresibilitas kukus jenuh 21 bar",
+       "symbol": "Z",
+       "value": "0.9",
+       "unit": "-",
+       "source": "Dari volume spesifik tabel uap (Z ~ 0,90)",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rasio kalor spesifik kukus",
+       "symbol": "k",
+       "value": "1.3",
+       "unit": "-",
+       "source": "Nilai lazim kukus jenuh (k ~ 1,3)",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Viskositas kukus jenuh",
+       "symbol": "mu",
+       "value": "0.0159",
+       "unit": "cP",
+       "source": "IAPWS, uap jenuh 215 °C",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju maksimum",
+       "symbol": "",
+       "value": "1.25",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju minimum",
+       "symbol": "",
+       "value": "0.5",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "FL",
+       "symbol": "FL",
+       "value": "0.9",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Fd",
+       "symbol": "Fd",
+       "value": "0.46",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor rasio beda tekanan",
+       "symbol": "xT",
+       "value": "0.72",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port parabolik",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Diameter dalam pipa",
+       "symbol": "D",
+       "value": "52.51",
+       "unit": "mm",
+       "source": "NPS 2 Sch 40 (kukus ~ 25 m/s); line kukus belum diberi nomor di P&ID Rev 0",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran katup",
+       "symbol": "d",
+       "value": "52.51",
+       "unit": "mm",
+       "source": "Kv dihitung pada Fp = 1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Cv rated per NPS^2 (globe)",
+       "symbol": "",
+       "value": "12",
+       "unit": "Cv/in2",
+       "source": "Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rangeability",
+       "symbol": "",
+       "value": "50",
+       "unit": "-",
+       "source": "Tipikal globe",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran pipa",
+       "symbol": "",
+       "value": "2",
+       "unit": "in",
+       "source": "Pilihan line sizing awal (LOG-144)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju massa (normal)",
+       "symbol": "W",
+       "value": "1119",
+       "unit": "kg/h",
+       "source": "q_m x faktor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan hilir (normal)",
+       "symbol": "P2",
+       "value": "15",
+       "unit": "bar(a)",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rasio beda tekanan (normal)",
+       "symbol": "x",
+       "value": "0.285714",
+       "unit": "-",
+       "source": "x = (P1 - P2)/P1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (normal)",
+       "symbol": "Kv",
+       "value": "5.23004",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (6)-(8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (normal)",
+       "symbol": "Cv",
+       "value": "6.04593",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rezim aliran (normal)",
+       "symbol": "",
+       "value": "tidak tercekik",
+       "unit": "",
+       "source": "x vs Fgamma xT = 0.669",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (normal)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "x = 0.286 vs Fgamma xT = 0.669 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju massa (maksimum)",
+       "symbol": "W",
+       "value": "1398.75",
+       "unit": "kg/h",
+       "source": "q_m x faktor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan hilir (maksimum)",
+       "symbol": "P2",
+       "value": "15",
+       "unit": "bar(a)",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rasio beda tekanan (maksimum)",
+       "symbol": "x",
+       "value": "0.285714",
+       "unit": "-",
+       "source": "x = (P1 - P2)/P1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (maksimum)",
+       "symbol": "Kv",
+       "value": "6.53756",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (6)-(8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (maksimum)",
+       "symbol": "Cv",
+       "value": "7.55741",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rezim aliran (maksimum)",
+       "symbol": "",
+       "value": "tidak tercekik",
+       "unit": "",
+       "source": "x vs Fgamma xT = 0.669",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (maksimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "x = 0.286 vs Fgamma xT = 0.669 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju massa (minimum)",
+       "symbol": "W",
+       "value": "559.5",
+       "unit": "kg/h",
+       "source": "q_m x faktor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan hilir (minimum)",
+       "symbol": "P2",
+       "value": "15",
+       "unit": "bar(a)",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rasio beda tekanan (minimum)",
+       "symbol": "x",
+       "value": "0.285714",
+       "unit": "-",
+       "source": "x = (P1 - P2)/P1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (minimum)",
+       "symbol": "Kv",
+       "value": "2.61502",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (6)-(8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (minimum)",
+       "symbol": "Cv",
+       "value": "3.02297",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rezim aliran (minimum)",
+       "symbol": "",
+       "value": "tidak tercekik",
+       "unit": "",
+       "source": "x vs Fgamma xT = 0.669",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (minimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "x = 0.286 vs Fgamma xT = 0.669 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan katup terpilih",
+       "symbol": "NPS",
+       "value": "1-1/2\"",
+       "unit": "in",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Cv rated (equal %)",
+       "symbol": "Cv_r",
+       "value": "27",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv_r = 12 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (minimum)",
+       "symbol": "x",
+       "value": "44.029",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (normal)",
+       "symbol": "x",
+       "value": "61.7474",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (maksimum)",
+       "symbol": "x",
+       "value": "67.4514",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Cv_r >= 1,2 x Cv maks",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "27 vs 9.07 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Bukaan 20-80 % (min s.d. maks)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "44-67 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan dibanding pipa",
+       "symbol": "",
+       "value": "lebih kecil (reducer, Fp < 1)",
+       "unit": "",
+       "source": "line 2\"; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "KESIMPULAN",
+       "parameter": "Hasil",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, xT, kebisingan) pada PSTF 2",
+       "status": "ASUMSI"
+      }
+     ]
+    },
+    {
+     "tag": "PV-116A",
+     "description": "Control valve PV-116A blanket N2 masuk T-101 (split range 0-50 %)",
+     "result": "PASS",
+     "data_status": "ASUMSI",
+     "rows": [
+      {
+       "section": "INFO",
+       "parameter": "Deskripsi",
+       "symbol": "",
+       "value": "Control valve PV-116A blanket N2 masuk T-101 (split range 0-50 %)",
+       "unit": "",
+       "source": "IEC 60534-2-1 / ISA-75.01.01",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Laju N2 normal (basis perpindahan)",
+       "symbol": "q_m",
+       "value": "252",
+       "unit": "kg/h",
+       "source": "S-103 10.553 kg/h / 790,7 kg/m3 = 13,35 m3/h x rho N2 (16,7 bar(a), 25 °C) 18,87 kg/m3 = 252 kg/h",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Suhu N2",
+       "symbol": "T1",
+       "value": "25",
+       "unit": "degC",
+       "source": "Utilitas N2 suhu lingkungan",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan suplai N2",
+       "symbol": "P1",
+       "value": "20",
+       "unit": "bar(a)",
+       "source": "Header N2 20 bar(a) (<= set PSV-102 + atm, tidak ada blow-by gas berlebih)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan T-101",
+       "symbol": "P2",
+       "value": "16.7",
+       "unit": "bar(a)",
+       "source": "FDS Rev 0 §1.1: SP PIC-116 16,7 bar(a)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Berat molekul N2",
+       "symbol": "M",
+       "value": "28.013",
+       "unit": "kg/kmol",
+       "source": "IUPAC",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor kompresibilitas N2",
+       "symbol": "Z",
+       "value": "1",
+       "unit": "-",
+       "source": "N2 25 °C, 20 bar: Z ~ 1,00 (NIST)",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rasio kalor spesifik N2",
+       "symbol": "k",
+       "value": "1.4",
+       "unit": "-",
+       "source": "Gas diatomik",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Viskositas N2",
+       "symbol": "mu",
+       "value": "0.0178",
+       "unit": "cP",
+       "source": "NIST, 25 °C",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju maksimum",
+       "symbol": "",
+       "value": "1.25",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju minimum",
+       "symbol": "",
+       "value": "0.5",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "FL",
+       "symbol": "FL",
+       "value": "0.9",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Fd",
+       "symbol": "Fd",
+       "value": "0.46",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "xT",
+       "symbol": "xT",
+       "value": "0.72",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port parabolik",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Diameter dalam pipa",
+       "symbol": "D",
+       "value": "26.64",
+       "unit": "mm",
+       "source": "NPS 1 Sch 40; line N2 belum diberi nomor di P&ID Rev 0",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran katup",
+       "symbol": "d",
+       "value": "26.64",
+       "unit": "mm",
+       "source": "Kv dihitung pada Fp = 1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Cv rated per NPS^2 (globe)",
+       "symbol": "",
+       "value": "12",
+       "unit": "Cv/in2",
+       "source": "Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rangeability",
+       "symbol": "",
+       "value": "50",
+       "unit": "-",
+       "source": "Tipikal globe",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran pipa",
+       "symbol": "",
+       "value": "1",
+       "unit": "in",
+       "source": "Pilihan line sizing awal (LOG-144)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju massa (normal)",
+       "symbol": "W",
+       "value": "252",
+       "unit": "kg/h",
+       "source": "q_m x faktor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan hilir (normal)",
+       "symbol": "P2",
+       "value": "16.7",
+       "unit": "bar(a)",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rasio beda tekanan (normal)",
+       "symbol": "x",
+       "value": "0.165",
+       "unit": "-",
+       "source": "x = (P1 - P2)/P1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (normal)",
+       "symbol": "Kv",
+       "value": "0.998299",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (6)-(8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (normal)",
+       "symbol": "Cv",
+       "value": "1.15403",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rezim aliran (normal)",
+       "symbol": "",
+       "value": "tidak tercekik",
+       "unit": "",
+       "source": "x vs Fgamma xT = 0.720",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (normal)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "x = 0.165 vs Fgamma xT = 0.720 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju massa (maksimum)",
+       "symbol": "W",
+       "value": "315",
+       "unit": "kg/h",
+       "source": "q_m x faktor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan hilir (maksimum)",
+       "symbol": "P2",
+       "value": "16.7",
+       "unit": "bar(a)",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rasio beda tekanan (maksimum)",
+       "symbol": "x",
+       "value": "0.165",
+       "unit": "-",
+       "source": "x = (P1 - P2)/P1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (maksimum)",
+       "symbol": "Kv",
+       "value": "1.24787",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (6)-(8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (maksimum)",
+       "symbol": "Cv",
+       "value": "1.44254",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rezim aliran (maksimum)",
+       "symbol": "",
+       "value": "tidak tercekik",
+       "unit": "",
+       "source": "x vs Fgamma xT = 0.720",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (maksimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "x = 0.165 vs Fgamma xT = 0.720 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju massa (minimum)",
+       "symbol": "W",
+       "value": "126",
+       "unit": "kg/h",
+       "source": "q_m x faktor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan hilir (minimum)",
+       "symbol": "P2",
+       "value": "16.7",
+       "unit": "bar(a)",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rasio beda tekanan (minimum)",
+       "symbol": "x",
+       "value": "0.165",
+       "unit": "-",
+       "source": "x = (P1 - P2)/P1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (minimum)",
+       "symbol": "Kv",
+       "value": "0.49915",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (6)-(8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (minimum)",
+       "symbol": "Cv",
+       "value": "0.577017",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rezim aliran (minimum)",
+       "symbol": "",
+       "value": "tidak tercekik",
+       "unit": "",
+       "source": "x vs Fgamma xT = 0.720",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (minimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "x = 0.165 vs Fgamma xT = 0.720 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan katup terpilih",
+       "symbol": "NPS",
+       "value": "1\"",
+       "unit": "in",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Cv rated (equal %)",
+       "symbol": "Cv_r",
+       "value": "12",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv_r = 12 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (minimum)",
+       "symbol": "x",
+       "value": "22.424",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (normal)",
+       "symbol": "x",
+       "value": "40.1424",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (maksimum)",
+       "symbol": "x",
+       "value": "45.8464",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Cv_r >= 1,2 x Cv maks",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "12 vs 1.73 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Bukaan 20-80 % (min s.d. maks)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "22-46 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan dibanding pipa",
+       "symbol": "",
+       "value": "sama dengan pipa",
+       "unit": "",
+       "source": "line 1\"; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "KESIMPULAN",
+       "parameter": "Hasil",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, xT, kebisingan) pada PSTF 2",
+       "status": "ASUMSI"
+      }
+     ]
+    },
+    {
+     "tag": "PV-116B",
+     "description": "Control valve PV-116B vent T-101 ke flare (split range 50-100 %)",
+     "result": "PASS",
+     "data_status": "ASUMSI",
+     "rows": [
+      {
+       "section": "INFO",
+       "parameter": "Deskripsi",
+       "symbol": "",
+       "value": "Control valve PV-116B vent T-101 ke flare (split range 50-100 %)",
+       "unit": "",
+       "source": "IEC 60534-2-1 / ISA-75.01.01",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Laju vent normal (basis perpindahan)",
+       "symbol": "q_m",
+       "value": "252",
+       "unit": "kg/h",
+       "source": "(S-102 8.321 + S-114 2.235 kg/h) / 790,7 kg/m3 = 13,35 m3/h x rho N2 18,87 kg/m3 = 252 kg/h (gas dianggap N2)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Suhu ruang uap",
+       "symbol": "T1",
+       "value": "25",
+       "unit": "degC",
+       "source": "Suhu operasi T-101 (HMB S-103 ~25 °C)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan T-101",
+       "symbol": "P1",
+       "value": "16.7",
+       "unit": "bar(a)",
+       "source": "FDS Rev 0 §1.1: SP PIC-116 16,7 bar(a)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan header flare",
+       "symbol": "P2",
+       "value": "2",
+       "unit": "bar(a)",
+       "source": "Tekanan balik header flare 2,0 bar(a)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Aliran tercekik diizinkan",
+       "symbol": "",
+       "value": "YA",
+       "unit": "-",
+       "source": "Katup vent ke flare, tercekik dapat diterima; kebisingan dicek vendor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Berat molekul (N2)",
+       "symbol": "M",
+       "value": "28.013",
+       "unit": "kg/kmol",
+       "source": "IUPAC; uap metanol diabaikan",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor kompresibilitas",
+       "symbol": "Z",
+       "value": "1",
+       "unit": "-",
+       "source": "N2 25 °C",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rasio kalor spesifik",
+       "symbol": "k",
+       "value": "1.4",
+       "unit": "-",
+       "source": "Gas diatomik",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Viskositas",
+       "symbol": "mu",
+       "value": "0.0178",
+       "unit": "cP",
+       "source": "NIST, N2 25 °C",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju maksimum",
+       "symbol": "",
+       "value": "1.25",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju minimum",
+       "symbol": "",
+       "value": "0.5",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "FL",
+       "symbol": "FL",
+       "value": "0.9",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Fd",
+       "symbol": "Fd",
+       "value": "0.46",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "xT",
+       "symbol": "xT",
+       "value": "0.72",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port parabolik",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Diameter dalam pipa",
+       "symbol": "D",
+       "value": "26.64",
+       "unit": "mm",
+       "source": "NPS 1 Sch 40; line vent belum diberi nomor di P&ID Rev 0",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran katup",
+       "symbol": "d",
+       "value": "26.64",
+       "unit": "mm",
+       "source": "Kv dihitung pada Fp = 1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Cv rated per NPS^2 (globe)",
+       "symbol": "",
+       "value": "12",
+       "unit": "Cv/in2",
+       "source": "Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rangeability",
+       "symbol": "",
+       "value": "50",
+       "unit": "-",
+       "source": "Tipikal globe",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran pipa",
+       "symbol": "",
+       "value": "1",
+       "unit": "in",
+       "source": "Pilihan line sizing awal (LOG-144)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju massa (normal)",
+       "symbol": "W",
+       "value": "252",
+       "unit": "kg/h",
+       "source": "q_m x faktor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan hilir (normal)",
+       "symbol": "P2",
+       "value": "2",
+       "unit": "bar(a)",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rasio beda tekanan (normal)",
+       "symbol": "x",
+       "value": "0.88024",
+       "unit": "-",
+       "source": "x = (P1 - P2)/P1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (normal)",
+       "symbol": "Kv",
+       "value": "0.792922",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (6)-(8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (normal)",
+       "symbol": "Cv",
+       "value": "0.916618",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rezim aliran (normal)",
+       "symbol": "",
+       "value": "tercekik",
+       "unit": "",
+       "source": "x vs Fgamma xT = 0.720",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Catatan choked (normal)",
+       "symbol": "",
+       "value": "diizinkan",
+       "unit": "",
+       "source": "katup venting ke flare; kebisingan dicek vendor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju massa (maksimum)",
+       "symbol": "W",
+       "value": "315",
+       "unit": "kg/h",
+       "source": "q_m x faktor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan hilir (maksimum)",
+       "symbol": "P2",
+       "value": "2",
+       "unit": "bar(a)",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rasio beda tekanan (maksimum)",
+       "symbol": "x",
+       "value": "0.88024",
+       "unit": "-",
+       "source": "x = (P1 - P2)/P1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (maksimum)",
+       "symbol": "Kv",
+       "value": "0.991152",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (6)-(8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (maksimum)",
+       "symbol": "Cv",
+       "value": "1.14577",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rezim aliran (maksimum)",
+       "symbol": "",
+       "value": "tercekik",
+       "unit": "",
+       "source": "x vs Fgamma xT = 0.720",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Catatan choked (maksimum)",
+       "symbol": "",
+       "value": "diizinkan",
+       "unit": "",
+       "source": "katup venting ke flare; kebisingan dicek vendor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju massa (minimum)",
+       "symbol": "W",
+       "value": "126",
+       "unit": "kg/h",
+       "source": "q_m x faktor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan hilir (minimum)",
+       "symbol": "P2",
+       "value": "2",
+       "unit": "bar(a)",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rasio beda tekanan (minimum)",
+       "symbol": "x",
+       "value": "0.88024",
+       "unit": "-",
+       "source": "x = (P1 - P2)/P1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (minimum)",
+       "symbol": "Kv",
+       "value": "0.396461",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (6)-(8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (minimum)",
+       "symbol": "Cv",
+       "value": "0.458309",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Rezim aliran (minimum)",
+       "symbol": "",
+       "value": "tercekik",
+       "unit": "",
+       "source": "x vs Fgamma xT = 0.720",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Catatan choked (minimum)",
+       "symbol": "",
+       "value": "diizinkan",
+       "unit": "",
+       "source": "katup venting ke flare; kebisingan dicek vendor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan katup terpilih",
+       "symbol": "NPS",
+       "value": "1\"",
+       "unit": "in",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim tereduksi 40%",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Cv rated (equal %)",
+       "symbol": "Cv_r",
+       "value": "4.8",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv_r = 12 x NPS^2 x faktor trim 0.4 (aturan praktis, ganti data vendor)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (minimum)",
+       "symbol": "x",
+       "value": "39.9587",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (normal)",
+       "symbol": "x",
+       "value": "57.6771",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (maksimum)",
+       "symbol": "x",
+       "value": "63.3812",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Cv_r >= 1,2 x Cv maks",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "4.8 vs 1.37 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Bukaan 20-80 % (min s.d. maks)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "40-63 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan dibanding pipa",
+       "symbol": "",
+       "value": "sama dengan pipa",
+       "unit": "",
+       "source": "line 1\"; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "KESIMPULAN",
+       "parameter": "Hasil",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, xT, kebisingan) pada PSTF 2",
+       "status": "ASUMSI"
+      }
+     ]
+    },
+    {
+     "tag": "TV-104",
+     "description": "Control valve TV-104 minyak panas aliran balik E-101 (300/200 °C), loop TIC-104",
+     "result": "PASS",
+     "data_status": "ASUMSI",
+     "rows": [
+      {
+       "section": "INFO",
+       "parameter": "Deskripsi",
+       "symbol": "",
+       "value": "Control valve TV-104 minyak panas aliran balik E-101 (300/200 °C), loop TIC-104",
+       "unit": "",
+       "source": "IEC 60534-2-1 / ISA-75.01.01",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Laju alir minyak panas normal",
+       "symbol": "q_m",
+       "value": "70890",
+       "unit": "kg/h",
+       "source": "Neraca energi: Q E-101 4.726,08 kW (HMB) / (cp 2,4 kJ/kg K x (300 - 200) K) = 70.890 kg/h",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Densitas minyak panas 200 °C",
+       "symbol": "rho",
+       "value": "850",
+       "unit": "kg/m3",
+       "source": "Tipikal minyak termal mineral/sintetis pada 200 °C (lembar data vendor generik); konfirmasi saat pemilihan fluida",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Viskositas minyak panas 200 °C",
+       "symbol": "mu",
+       "value": "0.8",
+       "unit": "cP",
+       "source": "Tipikal minyak termal pada 200 °C",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Suhu (aliran balik)",
+       "symbol": "T1",
+       "value": "200",
+       "unit": "degC",
+       "source": "P&ID Rev 0 / FDS Rev 0: minyak panas 300/200 °C",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan hulu",
+       "symbol": "P1",
+       "value": "4",
+       "unit": "bar(a)",
+       "source": "Sistem minyak panas bertekanan rendah, header balik ~4 bar(a)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Beda tekanan katup normal",
+       "symbol": "dP",
+       "value": "1",
+       "unit": "bar",
+       "source": "FDS Rev 0 §1.1: dP normal >= 0,7 bar dan >= 20 % dP sistem; 1,0 bar dipakai",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju maksimum",
+       "symbol": "",
+       "value": "1.25",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju minimum",
+       "symbol": "",
+       "value": "0.5",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan uap minyak panas 200 °C",
+       "symbol": "Pv",
+       "value": "0.1",
+       "unit": "bar(a)",
+       "source": "Tipikal minyak termal (< 0,1 bar pada 200 °C)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan kritis (pendekatan)",
+       "symbol": "Pc",
+       "value": "25",
+       "unit": "bar",
+       "source": "Tipikal hidrokarbon berat (dampak kecil pada FF)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor pemulihan tekanan cairan",
+       "symbol": "FL",
+       "value": "0.9",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port parabolik; ganti data vendor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Valve style modifier",
+       "symbol": "Fd",
+       "value": "0.46",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, globe single-port parabolik",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Diameter dalam pipa",
+       "symbol": "D",
+       "value": "102.26",
+       "unit": "mm",
+       "source": "NPS 4 Sch 40 (ASME B36.10M): 83,4 m3/h -> 2,8 m/s; line minyak panas belum diberi nomor di P&ID Rev 0",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran katup",
+       "symbol": "d",
+       "value": "102.26",
+       "unit": "mm",
+       "source": "Kv dihitung pada Fp = 1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Cv rated per NPS^2 (globe)",
+       "symbol": "",
+       "value": "12",
+       "unit": "Cv/in2",
+       "source": "Aturan praktis globe Cv ~ 12 x NPS^2 (LOG-144)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rangeability equal percentage",
+       "symbol": "",
+       "value": "50",
+       "unit": "-",
+       "source": "Tipikal globe equal percentage",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran pipa",
+       "symbol": "",
+       "value": "4",
+       "unit": "in",
+       "source": "Pilihan line sizing awal (LOG-144)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan uap pada T1",
+       "symbol": "Pv",
+       "value": "10",
+       "unit": "kPa",
+       "source": "input Pv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan katup (normal)",
+       "symbol": "dP",
+       "value": "1",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (normal)",
+       "symbol": "Q",
+       "value": "83.4",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (normal)",
+       "symbol": "Kv",
+       "value": "76.9255",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (normal)",
+       "symbol": "Cv",
+       "value": "88.9259",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (normal)",
+       "symbol": "FF",
+       "value": "0.942291",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (normal)",
+       "symbol": "Re_v",
+       "value": "348699",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (normal)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 1.0 bar vs FL^2 (P1 - FF Pv) = 3.164 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (normal)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 3.49e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan katup (maksimum)",
+       "symbol": "dP",
+       "value": "1",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (maksimum)",
+       "symbol": "Q",
+       "value": "104.25",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (maksimum)",
+       "symbol": "Kv",
+       "value": "96.1569",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (maksimum)",
+       "symbol": "Cv",
+       "value": "111.157",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (maksimum)",
+       "symbol": "FF",
+       "value": "0.942291",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (maksimum)",
+       "symbol": "Re_v",
+       "value": "391311",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (maksimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 1.0 bar vs FL^2 (P1 - FF Pv) = 3.164 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (maksimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 3.91e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan katup (minimum)",
+       "symbol": "dP",
+       "value": "1",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (minimum)",
+       "symbol": "Q",
+       "value": "41.7",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (minimum)",
+       "symbol": "Kv",
+       "value": "38.4627",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (minimum)",
+       "symbol": "Cv",
+       "value": "44.4629",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (minimum)",
+       "symbol": "FF",
+       "value": "0.942291",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (minimum)",
+       "symbol": "Re_v",
+       "value": "245325",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (minimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 1.0 bar vs FL^2 (P1 - FF Pv) = 3.164 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (minimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 2.45e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak flashing (P2 > Pv)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "P2 = 3.000 bar(a), Pv = 0.1000 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan katup terpilih",
+       "symbol": "NPS",
+       "value": "6\"",
+       "unit": "in",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Cv rated (equal %)",
+       "symbol": "Cv_r",
+       "value": "432",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv_r = 12 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (minimum)",
+       "symbol": "x",
+       "value": "41.8774",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (normal)",
+       "symbol": "x",
+       "value": "59.5958",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (maksimum)",
+       "symbol": "x",
+       "value": "65.2998",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Cv_r >= 1,2 x Cv maks",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "432 vs 133 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Bukaan 20-80 % (min s.d. maks)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "42-65 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan dibanding pipa",
+       "symbol": "",
+       "value": "lebih besar dari pipa (perlu ekspansi/perbesar line)",
+       "unit": "",
+       "source": "line 4\"; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "KESIMPULAN",
+       "parameter": "Hasil",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, FL, Fd) pada PSTF 2",
+       "status": "ASUMSI"
+      }
+     ]
+    },
+    {
+     "tag": "TV-109",
+     "description": "Control valve TV-109 air pendingin E-102 (CW return 30/40 °C), butterfly berkarakteristik",
+     "result": "PASS",
+     "data_status": "ASUMSI",
+     "rows": [
+      {
+       "section": "INFO",
+       "parameter": "Deskripsi",
+       "symbol": "",
+       "value": "Control valve TV-109 air pendingin E-102 (CW return 30/40 °C), butterfly berkarakteristik",
+       "unit": "",
+       "source": "IEC 60534-2-1 / ISA-75.01.01",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Laju air pendingin normal",
+       "symbol": "q_m",
+       "value": "279540",
+       "unit": "kg/h",
+       "source": "Neraca energi: Q E-102 3.245,64 kW (HMB) / (4,18 kJ/kg K x (40 - 30) K) = 279.540 kg/h",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Densitas air 40 °C",
+       "symbol": "rho",
+       "value": "992.2",
+       "unit": "kg/m3",
+       "source": "Tabel sifat air jenuh (Perry, 40 °C)",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Viskositas air 40 °C",
+       "symbol": "mu",
+       "value": "0.653",
+       "unit": "cP",
+       "source": "Tabel sifat air jenuh (Perry, 40 °C)",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Suhu CW kembali",
+       "symbol": "T1",
+       "value": "40",
+       "unit": "degC",
+       "source": "Basis utilitas CW 30/40 °C (FDS Rev 0)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan hulu",
+       "symbol": "P1",
+       "value": "4",
+       "unit": "bar(a)",
+       "source": "Header CW kembali ~4 bar(a) di hulu katup",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Beda tekanan katup normal",
+       "symbol": "dP",
+       "value": "0.7",
+       "unit": "bar",
+       "source": "FDS Rev 0 §1.1: dP normal minimum 0,7 bar",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju maksimum",
+       "symbol": "",
+       "value": "1.25",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor laju minimum",
+       "symbol": "",
+       "value": "0.5",
+       "unit": "-",
+       "source": "FDS Rev 0 §1.1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan uap air 40 °C",
+       "symbol": "Pv",
+       "value": "0.0738",
+       "unit": "bar(a)",
+       "source": "Tabel uap (IAPWS-IF97), 40 °C",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Tekanan kritis air",
+       "symbol": "Pc",
+       "value": "220.64",
+       "unit": "bar",
+       "source": "IAPWS",
+       "status": "LITERATUR"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Faktor pemulihan tekanan",
+       "symbol": "FL",
+       "value": "0.7",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, butterfly berkinerja tinggi (tipikal); ganti data vendor",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Valve style modifier",
+       "symbol": "Fd",
+       "value": "0.57",
+       "unit": "-",
+       "source": "IEC 60534-2-1 Lampiran A, butterfly (tipikal)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Diameter dalam pipa",
+       "symbol": "D",
+       "value": "202.72",
+       "unit": "mm",
+       "source": "NPS 8 Sch 40: 281,8 m3/h -> 2,4 m/s; line CW belum diberi nomor di P&ID Rev 0",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran katup",
+       "symbol": "d",
+       "value": "202.72",
+       "unit": "mm",
+       "source": "Kv dihitung pada Fp = 1",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Cv rated per NPS^2 (butterfly)",
+       "symbol": "",
+       "value": "25",
+       "unit": "Cv/in2",
+       "source": "Aturan praktis butterfly berkarakteristik Cv ~ 25 x NPS^2 (LOG-144)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Rangeability",
+       "symbol": "",
+       "value": "50",
+       "unit": "-",
+       "source": "Butterfly berkarakteristik equal percentage",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "INPUT",
+       "parameter": "Ukuran pipa",
+       "symbol": "",
+       "value": "8",
+       "unit": "in",
+       "source": "Pilihan line sizing awal; EST Rev 0 CV_L 8\"",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Tekanan uap pada T1",
+       "symbol": "Pv",
+       "value": "7.38",
+       "unit": "kPa",
+       "source": "input Pv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan katup (normal)",
+       "symbol": "dP",
+       "value": "0.7",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (normal)",
+       "symbol": "Q",
+       "value": "281.738",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (normal)",
+       "symbol": "Kv",
+       "value": "335.575",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (normal)",
+       "symbol": "Cv",
+       "value": "387.925",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (normal)",
+       "symbol": "FF",
+       "value": "0.954879",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (normal)",
+       "symbol": "Re_v",
+       "value": "1131295",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (normal)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 0.7 bar vs FL^2 (P1 - FF Pv) = 1.925 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (normal)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 1.13e+06 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan katup (maksimum)",
+       "symbol": "dP",
+       "value": "0.7",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (maksimum)",
+       "symbol": "Q",
+       "value": "352.172",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (maksimum)",
+       "symbol": "Kv",
+       "value": "419.469",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (maksimum)",
+       "symbol": "Cv",
+       "value": "484.906",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (maksimum)",
+       "symbol": "FF",
+       "value": "0.954879",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (maksimum)",
+       "symbol": "Re_v",
+       "value": "1268371",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (maksimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 0.7 bar vs FL^2 (P1 - FF Pv) = 1.925 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (maksimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 1.27e+06 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Beda tekanan katup (minimum)",
+       "symbol": "dP",
+       "value": "0.7",
+       "unit": "bar",
+       "source": "input",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Laju volumetrik (minimum)",
+       "symbol": "Q",
+       "value": "140.869",
+       "unit": "m3/h",
+       "source": "q_m / rho",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Kv (minimum)",
+       "symbol": "Kv",
+       "value": "167.788",
+       "unit": "m3/h",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (1)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Koefisien aliran Cv (minimum)",
+       "symbol": "Cv",
+       "value": "193.963",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv = 1,156 Kv",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Faktor rasio tekanan kritis (minimum)",
+       "symbol": "FF",
+       "value": "0.954879",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (8)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "HASIL",
+       "parameter": "Reynolds katup (minimum)",
+       "symbol": "Re_v",
+       "value": "796928",
+       "unit": "-",
+       "source": "IEC 60534-2-1 / ISA-75.01.01 pers. (23)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak choked (minimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "dP = 0.7 bar vs FL^2 (P1 - FF Pv) = 1.925 bar [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Aliran turbulen (minimum)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Re_v = 7.97e+05 [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Tidak flashing (P2 > Pv)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "P2 = 3.300 bar(a), Pv = 0.0738 bar(a) [IEC 60534-2-1 / ISA-75.01.01]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan katup terpilih",
+       "symbol": "NPS",
+       "value": "8\"",
+       "unit": "in",
+       "source": "Badan terkecil yang memenuhi aturan FDS-IC-DME-REA-001 Rev 0 §1.1; trim penuh",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Cv rated (equal %)",
+       "symbol": "Cv_r",
+       "value": "1600",
+       "unit": "US gpm/psi^0.5",
+       "source": "Cv_r = 25 x NPS^2 x faktor trim 1 (aturan praktis, ganti data vendor)",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (minimum)",
+       "symbol": "x",
+       "value": "46.0613",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (normal)",
+       "symbol": "x",
+       "value": "63.7797",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Bukaan (maksimum)",
+       "symbol": "x",
+       "value": "69.4837",
+       "unit": "%",
+       "source": "equal percentage R = 50",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Cv_r >= 1,2 x Cv maks",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "1.6e+03 vs 582 [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "CEK",
+       "parameter": "Bukaan 20-80 % (min s.d. maks)",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "46-69 % [FDS-IC-DME-REA-001 Rev 0 §1.1]",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "SELEKSI",
+       "parameter": "Ukuran badan dibanding pipa",
+       "symbol": "",
+       "value": "sama dengan pipa",
+       "unit": "",
+       "source": "line 8\"; Kv dihitung pada Fp = 1, hitung ulang Fp setelah ukuran vendor final",
+       "status": "ASUMSI"
+      },
+      {
+       "section": "KESIMPULAN",
+       "parameter": "Hasil",
+       "symbol": "",
+       "value": "PASS",
+       "unit": "",
+       "source": "Kv dan ukuran badan awal; konfirmasi data vendor (Cv rated, FL, Fd) pada PSTF 2",
        "status": "ASUMSI"
       }
      ]
@@ -2121,7 +6329,7 @@
        "symbol": "D",
        "value": "52.51",
        "unit": "mm",
-       "source": "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev D)",
+       "source": "CALC_LineSizing.csv S-102 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1002 (P&ID Rev 0)",
        "status": "ASUMSI"
       },
       {

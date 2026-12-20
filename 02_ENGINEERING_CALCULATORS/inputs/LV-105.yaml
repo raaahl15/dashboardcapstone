@@ -41,8 +41,14 @@ inputs:
         source: "IEC 60534-2-1 Lampiran A, nilai tipikal globe single-port, plug parabolik, flow-to-open; ganti dengan data vendor",
         status: ASUMSI}
   D:   {value: 52.51, unit: mm, symbol: D, label: Diameter dalam pipa,
-        source: "CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1003 (P&ID Rev D)",
+        source: "CALC_LineSizing.csv S-103 → NPS 2 in Sch 40 (ASME B36.10M); line 2\"-ME-10-1003 (P&ID Rev 0)",
         status: ASUMSI}
   d_valve: {value: 52.51, unit: mm, symbol: d, label: Ukuran katup,
         source: "Sementara sama dengan pipa (tanpa reducer, Fp = 1); setelah Kv diketahui pilih ukuran katup lalu hitung ulang",
         status: ASUMSI}
+  cv_per_in2: {value: 12, unit: "Cv/in2", label: Cv rated per NPS^2 (globe),
+        source: "Aturan praktis globe single-seat trim penuh Cv ~ 12 x NPS^2 (LOG-144); ganti data vendor PSTF 2",
+        status: ASUMSI}
+  rangeability: {value: 50, unit: "-", label: Rangeability karakteristik equal percentage,
+        source: "Equal percentage R = 50 (tipikal globe; IEC 60534-2-4); ganti data vendor", status: ASUMSI}
+  line_nps: {value: 2, unit: in, label: Ukuran pipa, source: "P&ID PID-IC-DME-REA-001 Rev 0 (line 2\")", status: HMB}

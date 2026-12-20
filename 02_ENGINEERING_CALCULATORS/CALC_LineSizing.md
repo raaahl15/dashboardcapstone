@@ -16,16 +16,18 @@ generated_by: "tools/calc/line_sizing.py (npm run calc)"
 source_data:
   - "hmb_streams.json → S-101…S-107, S-114 (laju massa, ρ, μ, fraksi uap); kriteria di inputs/LINE-*.yaml"
 author: "Jonathan Pangihutan Michael Siahaan (PIC P&ID / line list)"
-reviewer: "Ihsaan Zauhair Tsaqif Prawira"
-status: "Draft"
-review_evidence: ""
+reviewer: "Rahul Ghulam Hidayatulloh (PM)"
+status: "ACC Pembimbing"
+review_evidence: "Sizing awal disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; diperiksa PM Rahul Ghulam Hidayatulloh (LOG-144, 20 Des 2026). Nilai berstatus ASUMSI/PLACEHOLDER tetap ditandai dan dikonfirmasi pada PSTF 2."
 google_ref: ""
-last_updated: "2026-11-04"
+last_updated: "2026-12-20"
 tags: ["Piping", "Line Sizing", "Area-100", "Hydraulics"]
 ---
 
 # Panduan Penggunaan: CALC_LineSizing.csv
 
+> ✅ **LOG-144 (2026-12-20): line sizing final, disetujui Dosen Pembimbing.** Hasil tidak berubah: S-101 3", S-102/S-103 2", S-104/S-105 6", S-107 3", S-114 1-1/2" (kini bernomor 1-1/2"-ME-10-1014-A1A-NI di P&ID Rev 0). Temuan sizing katup LOG-144: LV-105 butuh badan 3" (opsi perbesar S-103 ke 3" dikaji PSTF 2); line utilitas (minyak panas 4", CW 8", BFW 1", kukus 2", N2/vent 1") baru ASUMSI di input katup.
+>
 > 🔄 **FILE HASIL GENERATE (LOG-036).** CSV ditulis ulang oleh `npm run calc` dari `inputs/LINE-*.yaml` + `hmb_streams.json`. Jangan edit CSV; ubah input YAML.
 >
 > ⚠️ **Status data: ASUMSI.** Data proses dari HMB, dimensi pipa dari ASME B36.10M, tetapi batas kecepatan isap, batas ΔP, dan pilihan Sch 40 adalah aturan praktis usulan agent. Konfirmasi JN (line list, kelas pipa A1A) sebelum dikutip.
@@ -58,7 +60,7 @@ Dua fase (S-107) memakai **model homogen**: $\rho_m$ dari HMB, kualitas massa $x
 | S-104 | P-104 | uap | **6"** | 14,6 | 0,115 | 3" | 4" ditolak (33,1 m/s > 30); 3" = 57 m/s |
 | S-105 | P-105 | uap | **6"** | 14,6 | 0,115 | 3" | sama dengan S-104 |
 | S-107 | P-107 | dua fase (x = 0,096) | **3"** | 4,63 | 0,330 | 3" | V_e = 10,6 m/s |
-| S-114 | – (belum bernomor) | cair | **1-1/2"** | 0,60 | 0,088 | – | 1" ditolak (ΔP) |
+| S-114 | 1-1/2"-ME-10-1014-A1A-NI | cair | **1-1/2"** | 0,60 | 0,088 | – | 1" ditolak (ΔP) |
 
 Ukuran ini sudah diterapkan ke nomor line Draf P&ID **PID-IC-DME-REA-001 Rev B** (P-102/P-103 → 2", P-104/P-105 → 6").
 
@@ -81,3 +83,4 @@ Ukuran ini sudah diterapkan ke nomor line Draf P&ID **PID-IC-DME-REA-001 Rev B**
 | Rev | Tanggal | Penulis | Deskripsi |
 | :--- | :--- | :--- | :--- |
 | 0.1 | 2026-11-04 | Claude Code (AI) | Kalkulator `tools/calc/line_sizing.py`, 7 line Area 1, 5 uji verifikasi; hasil diterapkan ke P&ID Rev B (LOG-036). |
+| 1.0 | 2026-12-20 | Claude Code (AI) | Final, disetujui Dosen Pembimbing (status ACC Pembimbing); S-114 diberi nomor line P&ID Rev 0; catatan temuan LV-105 3" dan line utilitas (LOG-144). |

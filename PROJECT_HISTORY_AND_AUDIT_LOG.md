@@ -293,6 +293,70 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-144] 2026-12-20 WIB — Sizing awal difinalkan (disetujui dosen): 9 katup kendali, FE-101, PSV-101/102, line, TW-104 dan bejana T-101; IDX-IC-DME-REA-001 naik Rev 1
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek dan recheck sizing awal mulai dari FE, Katup, Vessel, dan lain lain. Lakukan fiksasi dan finalisasi Sizing, sesuaikan dengan dokumen yang dibutuhkan"). Lingkup dipilih PM: "Lengkap"; sizing dinyatakan sudah disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.
+* **Cek ulang**:
+  * Sizing yang sudah ada, dijalankan ulang dengan `npm run calc` pada HMB yang sama: tidak ada selisih.
+    * FE-101: β 0,587, d 30,82 mm, 0–25 kPa = 0–11.000 kg/h.
+    * FV-101: Kv 9,36/12,57/4,30. LV-105: Kv 11,87/22,93/4,45.
+    * PSV-101: orifice K, set tetap PLACEHOLDER (TBD-01, lingkup PSTF 2 menurut FDS Rev 0).
+    * Line: S-101 3", S-102/S-103 2", S-104/S-105 6", S-107 3", S-114 1-1/2". TW-104: semua cek PASS.
+  * Semua angka sama dengan FDS Rev 0 §1.1 dan Index Rev 0.
+  * Yang tidak sinkron:
+    * Tujuh katup (TV-104, TV-109, PV-103, PV-111, LV-113, PV-116A/B) masih "Sizing TBD PSTF 2"; PSV-102 hanya punya set pressure.
+    * T-101 hanya dihitung di dalam `bab4_ekonomi.py` (tanpa companion).
+    * Input YAML masih merujuk "P&ID Rev D"; S-114 masih "belum bernomor" (Rev 0: 1-1/2"-ME-10-1014-A1A-NI).
+    * Status semua companion CALC_* masih "Draft".
+* **Rev**:
+  * Kalkulator (repo `tools/calc`):
+    * `control_valve.py`: input `Pv` langsung (utilitas) sebagai alternatif Antoine; seleksi badan katup bila ada `cv_per_in2`.
+    * Baru `valve_common.py`: seleksi badan + trim menurut FDS §1.1 (Cv rated ≥ 1,2 × Cv maks., bukaan 20–80 %; equal % R 50; Cv rated = k × NPS², globe 12, butterfly 25, ASUMSI).
+    * Baru `control_valve_gas.py` (IEC 60534-2-1 gas) dan `control_valve_2ph.py` (dua fase, jumlah Kv, cair jenuh = flashing, konservatif).
+    * Baru `psv_vessel.py`: PSV bejana cair, skenario overfill (API 520 cair) + kebakaran API 521 (Q = 43.200 F A^0,82; Tsat Lee-Kesler, kalor laten Watson).
+    * Baru `vessel.py`: ASME VIII Div. 1 UG-27/UG-32/UG-99, volume hold-up, MAWP balik, massa → CSV baru `CALC_ASME_VIII_Vessel.csv`.
+    * `run_all.py`: hasil dikelompokkan per CSV (beberapa jenis kalkulator boleh menulis CSV yang sama).
+    * `test_verification.py`: + 8 uji (IEC contoh 3 gas lewat modul, bukaan equal %, seleksi badan, Lee-Kesler/Watson metanol, PSV cair hitung tangan, kalor API 521, UG-27/UG-32/MAWP/volume hitung tangan). `npm run test:py` 52 lulus.
+  * Input baru (data utilitas = ASUMSI dengan sumber; laju utilitas dari beban termal HMB): TV-104, TV-109, LV-113, PV-111, PV-116A, PV-116B, PV-103, PSV-102, T-101. FV-101/LV-105 ditambah input seleksi; rujukan P&ID Rev D → Rev 0; S-114 diberi nomor line.
+  * Hasil (semua PASS, status data ASUMSI kecuali PSV-101 PLACEHOLDER):
+
+    | Tag | Kv normal/maks/min | Badan awal | Bukaan |
+    | :--- | :--- | :--- | :--- |
+    | FV-101 | 9,36/12,57/4,30 | 2" | 42–69 % |
+    | LV-105 | 11,87/22,93/4,45 | **3" pada line 2"** | 22–64 % |
+    | TV-104 (minyak panas 70.890 kg/h) | 76,9/96,2/38,5 | **6" pada line 4"** | 42–65 % |
+    | TV-109 (CW 279.540 kg/h, butterfly) | 335,6/419,5/167,8 | 8" (= EST CV_L 8") | 46–69 % |
+    | LV-113 (BFW 1.119 kg/h) | 0,81/1,01/0,41 | 1" trim 40 % | 41–64 % |
+    | PV-111 (kukus 21→15 bar(a)) | 5,23/6,54/2,62 | 1-1/2" | 44–67 % |
+    | PV-116A (N2 252 kg/h) | 1,00/1,25/0,50 | 1" | 22–46 % |
+    | PV-116B (vent, choked diizinkan) | 0,79/0,99/0,40 | 1" trim 40 % | 40–63 % |
+    | PV-103 (dua fase 14,2→10,4 bar(a)) | 12,42/15,53/6,21 | 2" pada line 3" | 51–75 % |
+
+    * PSV-102 (set 19 barg, flare 2 bar(a)): overfill cair 13.195 kg/h → 100,5 mm² (kredibel, shutoff P-101 ~21,4 bar(a)); kebakaran 9,80 m² basah, 280,8 kW, Tsat 173,5 °C, 1.333 kg/h → 76,6 mm². Penentu overfill → **orifice E** (126,5 mm²).
+    * T-101 (D 1,4 × L 2,8 m, 19 barg, SA-516-70, E 0,85, CA 3 mm): V 5,03 m³ ≥ 4,45 m³ (hold-up 11,3 menit); shell 14,57 mm dan head 2:1 14,47 mm ≤ pelat 16 mm; MAWP 21,3 barg; hidrotes 27,7 barg; massa kosong ~2,1 t. Sama dengan FDS §1.1.
+  * Companion: CALC_ISA75 (rev 2.0, ditulis ulang), CALC_API520 (rev 2.0, + §3a PSV-102), CALC_ISO5167 (2.0), CALC_LineSizing (1.0), CALC_ASME_Thermowell (2.0) → status `ACC Pembimbing`, review_evidence dosen; baru `CALC_ASME_VIII_Vessel.md` (1.0).
+  * Index **Rev 1** (IFU):
+    * Sheets `Instrument_Index!K` 11 tag (FE-101, FV-101, PV-103, TV-104, LV-105, PSV-102, TV-109, PV-111, LV-113, PV-116A/B) diisi Kv/ukuran badan/bukaan/orifice; `O` PSV-102, PV-116A/B PLACEHOLDER → ASUMSI. `Catatan!B5:B6` dan butir 10 diperbarui.
+    * CSV ditarik via `pull_sheets.js` (11 baris berubah); companion md: catatan Rev 1 + log revisi; `validate_tags.py` 0 ERROR / 0 WARNING.
+    * Dokumen terkendali `IDX-IC-DME-REA-001_Rev1.tex` (menggantikan `_Rev0.tex`, dihapus dari repo): baris revisi Rev 1, catatan temuan sizing; PDF 8 hlm, dicek visual. `build_all_latex.ps1` dan `lampiran.tex` A.5 (8 halaman) → Rev 1.
+* **Berkas**:
+  * Generator `CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/build_IDX-IC-DME-REA-001_Rev1_2026-12-20.py`, keluaran `_backup/idx_rev1_out`; PDF disalin ke `CAPSTONE_DME_AREA1/07_FINAL_DELIVERABLES_PDF`.
+  * Drive serahan:
+    * `02_LAMPIRAN_PDF/A5_IDX-IC-DME-REA-001_Rev1.pdf` (`1FmJXgYbmEK_AO7f4J6Ob6kKK8NiJ7pN0`, sha256 `d6899c505880f286`).
+    * `03_NATIVE/A5_Master_Instrument_Index_IO_List_Rev1.xlsx` (`1kbZ4ua8cZEtAiTyiuilvndY_l_UPukOi`, sha256 `9bcc086f8fc55de3`).
+  * Arsip: `A5_IDX-IC-DME-REA-001_Rev0_preLOG144.pdf` dan `A5_Master_Instrument_Index_IO_List_Rev0_preLOG144.xlsx` dipindah ke 99_ARSIP.
+  * Registry: 2 entri diarsipkan, 2 entri baru (`serahan_idx_rev1_pdf`, `serahan_idx_rev1_xlsx`); dokumen `instrument_index` → Rev 1.
+  * Matrix Daftar Dokumen (kolom A dibaca dulu): no. 6 (baris 12) dan no. 13 (baris 20) → Rev 1 + link baru.
+* **Terbuka**:
+  * Temuan sizing untuk PSTF 2: LV-105 badan 3" pada line 2" (perbesar line S-103 ke 3" atau naikkan ΔP); TV-104 badan 6" pada line 4" (ΔP 1,5 bar atau Cv vendor; bergantung fluida minyak panas). Cv rated, FL/Fd/xT dan data utilitas harus diganti data vendor.
+  * Item revisi dokumen (belum diubah di LOG-144):
+    * FDS Rev 0 §1.1 dan DBS Rev 0 (basis sizing) belum memuat hasil katup baru, PSV-102 orifice E dan kalkulator T-101 → revisi berikutnya (FDS Rev 1 / DBS Rev 1).
+    * EST Rev 0: ukuran CV_L (LV-105 3", TV-104 6") dan PSV-102 E perlu dicek terhadap BoM.
+    * Laporan (Bab 2/4, Lampiran A.5/C) masih memuat IDX Rev D/Rev 0; perlu dibangun ulang bersama PFD/P&ID Rev 0.
+  * Line utilitas (minyak panas, CW, BFW, kukus, N2/vent) belum bernomor di P&ID Rev 0.
+  * PSV-101 set (TBD-01) dan skenario relief lain PSV-102 (kegagalan PIC-116, blow-by) dikaji HAZOP PSTF 2.
+
+---
+
 ### [LOG-143] 2026-12-20 WIB — Master Instrument Index & IO List difinalkan: IDX-IC-DME-REA-001 Rev 0 (IFU), 59 tag dan 29 I/O fisik, selaras P&ID Rev 0, HMB, FDS Rev 0, URS Rev 1 dan Alarm DB
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("check dan recheck Instrumentasi Index dan IO List, finalisasi dan fiksasi (sudah disetujui dosen), sesuaikan dengan RFP, DWSIM, PFD, P&ID, FDS, URS, dan lain lain").
 * **Cek ulang**:

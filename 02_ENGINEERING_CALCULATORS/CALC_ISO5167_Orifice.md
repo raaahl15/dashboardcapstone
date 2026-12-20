@@ -10,16 +10,18 @@ generated_by: "tools/calc/orifice.py (npm run calc)"
 source_data:
   - "hmb_streams.json → S-102 (q_m, P, T, rho, mu fase cair); input lain di inputs/FE-101.yaml"
 author: "Altaf Ramadhan Parvez (PIC)"
-reviewer: ""
-status: "Draft"
-review_evidence: ""
+reviewer: "Rahul Ghulam Hidayatulloh (PM)"
+status: "ACC Pembimbing"
+review_evidence: "Sizing awal disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; diperiksa PM Rahul Ghulam Hidayatulloh (LOG-144, 20 Des 2026). Nilai berstatus ASUMSI/PLACEHOLDER tetap ditandai dan dikonfirmasi pada PSTF 2."
 google_ref: ""
-last_updated: "2026-12-13"
+last_updated: "2026-12-20"
 tags: ["Flow", "Orifice", "Area-100", "Instrumentation"]
 ---
 
 # Panduan Penggunaan: CALC_ISO5167_Orifice.csv
 
+> ✅ **LOG-144 (2026-12-20): sizing FE-101 final, disetujui Dosen Pembimbing.** Hasil tidak berubah dari LOG-105: β 0,587, d 30,82 mm, range 0–25 kPa = 0–11.000 kg/h, ΔP normal 14,3 kPa, rugi permanen 9,1 kPa. Status data tetap ASUMSI (ΔP desain, tapping, faktor laju). Rujukan line kini P&ID PID-IC-DME-REA-001 Rev 0.
+>
 > 🔄 **FILE HASIL GENERATE (LOG-020).** CSV ditulis ulang oleh `npm run calc` dari `inputs/FE-101.yaml` + `hmb_streams.json`. Jangan edit CSV; ubah input YAML.
 >
 > ⚠️ **Status data: ASUMSI.** Diameter pipa dari line sizing S-102 (2" Sch 40, line 2"-ME-10-1002-A1A-NI). ΔP desain, tapping, faktor laju maksimum, dan range transmitter masih ASUMSI. Hasil belum boleh dikutip ke laporan sebelum dikonfirmasi PIC.
@@ -113,3 +115,4 @@ Range ΔP FE-101/FT-101 dikalibrasi **0–25 kPa ≙ 0–11.000 kg/h** (ekstraks
 | 1.2 | 2026-12-13 | Claude Code (AI) | Basis S-102 → S-103 (10.553,2 kg/h, PFD Rev C); β 0,577, d 30,28 mm; ΔP pada laju maks dan range 0–14.000 kg/h ≙ 0–44,1 kPa (LOG-098). |
 | 1.3 | 2026-12-13 | Claude Code (AI) | Rev D opsi B (PM): basis kembali ke S-102 (8.321,3 kg/h, line 1002); β 0,518, d 27,21 mm; range 0–11.000 kg/h ≙ 0–43,8 kPa (LOG-102). |
 | 1.4 | 2026-12-13 | Claude Code (AI) | Basis sizing FDS §1.1 (PM): ΔP 25 kPa pada skala penuh 11.000 kg/h (input `dP_basis: full_scale`), faktor min. 0,5; β 0,587, d 30,82 mm, range 0–25 kPa, ΔP normal 14,3 kPa, rugi permanen 9,1 kPa (LOG-105). |
+| 2.0 | 2026-12-20 | Claude Code (AI) | Sizing awal final disetujui Dosen Pembimbing (status ACC Pembimbing); angka tidak berubah; rujukan P&ID Rev D → Rev 0 di input (LOG-144). |
