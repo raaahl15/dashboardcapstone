@@ -782,13 +782,24 @@
    },
    {
     "key": "idx_revD_pdf_log117",
-    "title": "A5_IDX-IC-DME-REA-001_RevD.pdf",
+    "title": "A5_IDX-IC-DME-REA-001_RevD_preLOG143.pdf",
     "id": "1XeMli622jDiFGzoFL5GfyKYyAPmTFnoS",
     "url": "https://drive.google.com/file/d/1XeMli622jDiFGzoFL5GfyKYyAPmTFnoS/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Lampiran Dokumen Terkendali",
+    "note": "ARSIP LOG-143 (digantikan serahan_idx_rev0_pdf): Instrument Index Rev D terkendali, kolom P&ID = PID-IC-DME-REA-001 (LOG-117)",
+    "sha256_16": "fe52095ddf50e472",
+    "archived": true
+   },
+   {
+    "key": "serahan_idx_rev0_pdf",
+    "title": "A5_IDX-IC-DME-REA-001_Rev0.pdf",
+    "id": "1T9M4DhvWi82NThb8Vggwoq0odyozQ_zg",
+    "url": "https://drive.google.com/file/d/1T9M4DhvWi82NThb8Vggwoq0odyozQ_zg/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Instrument Index Rev D terkendali, kolom P&ID = PID-IC-DME-REA-001 (LOG-117)",
-    "sha256_16": "fe52095ddf50e472"
+    "note": "Lampiran A.5 Master Instrument Index & IO List Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; 59 tag, 29 I/O fisik (AI 14, AO 9, DI 3, DO 3), selaras P&ID Rev 0, HMB, FDS Rev 0, URS Rev 1, Alarm DB Rev 0.6 (LOG-143); 7 hlm A4 landscape, bagian IO List",
+    "sha256_16": "ae2a7ea7e61aa33e"
    },
    {
     "key": "est_rev0_pdf_log111",
@@ -888,7 +899,7 @@
     "url": "https://docs.google.com/document/d/1ox7B5MsjgSEPSHq0ifB3sFRl8iKeQk6vf6ayfKW5ZOA/edit",
     "folder": "07_FINAL_DELIVERABLES_PDF/SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Versi Google Docs Index terkendali; sumber data tetap Google Sheets (LOG-109)"
+    "note": "USANG sejak LOG-143: isi masih Rev D (57 tag); dokumen terkendali Rev 0 kini dibangkitkan dari Sheets ke LaTeX (serahan_idx_rev0_pdf). Sumber data tetap Google Sheets (LOG-109)."
    },
    {
     "key": "est_ic_dme_rea_001_rev0_pdf",
@@ -2211,13 +2222,24 @@
    },
    {
     "key": "serahan_idx_xlsx_log117",
-    "title": "A5_Master_Instrument_Index_IO_List_RevD.xlsx",
+    "title": "A5_Master_Instrument_Index_IO_List_RevD_preLOG143.xlsx",
     "id": "1WMr8bOmnMl4dPInPLYWRIwv9vz-2wsx6",
     "url": "https://drive.google.com/file/d/1WMr8bOmnMl4dPInPLYWRIwv9vz-2wsx6/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-143 (digantikan serahan_idx_rev0_xlsx): Ekspor Excel Google Sheets Instrument Index setelah ganti nomor (P_AND_ID_NO = PID-IC-DME-REA-001) (LOG-117)",
+    "sha256_16": "452740e9aeb44262",
+    "archived": true
+   },
+   {
+    "key": "serahan_idx_rev0_xlsx",
+    "title": "A5_Master_Instrument_Index_IO_List_Rev0.xlsx",
+    "id": "1D7oC6UzkvAyHwBykh9iWvMgspI33S25r",
+    "url": "https://drive.google.com/file/d/1D7oC6UzkvAyHwBykh9iWvMgspI33S25r/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "Ekspor Excel Google Sheets Instrument Index setelah ganti nomor (P_AND_ID_NO = PID-IC-DME-REA-001) (LOG-117)",
-    "sha256_16": "452740e9aeb44262"
+    "note": "Native Excel (tab Info, Instrument_Index, IO_List) dibangkitkan dari snapshot Sheets; Master Instrument Index & IO List Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; 59 tag, 29 I/O fisik (AI 14, AO 9, DI 3, DO 3), selaras P&ID Rev 0, HMB, FDS Rev 0, URS Rev 1, Alarm DB Rev 0.6 (LOG-143)",
+    "sha256_16": "4b5c2328cc74c992"
    },
    {
     "key": "serahan_dwsim",
@@ -2667,9 +2689,9 @@
    ],
    "target_folder": "04_INSTRUMENT_INDEX_SHEETS",
    "pic": "Jonathan Pangihutan Michael Siahaan",
-   "status": "Draft",
-   "data_status": "REV D (ASUMSI)",
-   "note": "57 tag, 29 I/O, Rev D disamakan dari repo (LOG-103) + basis sizing FDS §1.1 (LOG-105); TAL/TAH/TAHH-101 = 240/360/400 C (LOG-099); P&ID terkini Rev E; P_AND_ID_NO = PID-IC-DME-REA-001 (LOG-117)"
+   "status": "ACC Pembimbing",
+   "data_status": "REV 0 (IFU; nilai ASUMSI/PLACEHOLDER diverifikasi PSTF 2)",
+   "note": "Rev 0 IFU (LOG-143): 59 tag, 29 I/O fisik (AI 14, AO 9, DI 3, DO 3), Soft 22, Mechanical 8; selaras P&ID Rev 0 (validator 0/0), HMB, FDS Rev 0, URS Rev 1, Alarm DB Rev 0.6; rujukan SETPOINT_ALARM ke FDS Rev 0; tab Catatan diperbarui; P_AND_ID_NO = PID-IC-DME-REA-001"
   },
   {
    "key": "fds",

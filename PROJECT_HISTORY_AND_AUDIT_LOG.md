@@ -293,6 +293,66 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-143] 2026-12-20 WIB — Master Instrument Index & IO List difinalkan: IDX-IC-DME-REA-001 Rev 0 (IFU), 59 tag dan 29 I/O fisik, selaras P&ID Rev 0, HMB, FDS Rev 0, URS Rev 1 dan Alarm DB
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("check dan recheck Instrumentasi Index dan IO List, finalisasi dan fiksasi (sudah disetujui dosen), sesuaikan dengan RFP, DWSIM, PFD, P&ID, FDS, URS, dan lain lain").
+* **Cek ulang**:
+  * Sheets `Instrument_Index` sama persis dengan snapshot CSV (59 tag × 15 kolom). Tab `IO_List` (FILTER) berisi 29 I/O: AI 14, AO 9, DI 3, DO 3. Di luar I/O ada Soft 22 dan Mechanical 8. TAL-104 dan LAH-105 bertipe Soft, jadi jumlah I/O tetap 29 seperti Rev D.
+  * P&ID Rev 0: `validate_tags.py --dxf` (Rev 0 DXF) **0 ERROR / 0 WARNING**. Nomor jalur Index (1001/1002/1003/1004/1005/1007) sama dengan gambar.
+  * HMB DWSIM (`hmb_streams.json`) sama dengan Index:
+    * SP FIC-101 = 8.321 kg/h (S-102).
+    * TIC-104 dan TIC-101 = 250 °C (S-104/S-105).
+    * PIC-103 = 14,7 bar(a).
+    * TIC-109 = 89 °C (S-107).
+  * Rentang transmitter memenuhi aturan FDS §1.1: FT-101 76 % span; PT-103 59 %; PT-106 dan PT-116 67 %; PT-111 53 %; suhu 45–63 %.
+  * FDS Rev 0 sama dengan Index:
+    * Tabel 6.1 (toleransi) dan §6.2 (TAL/TAH/TAHH-101 240/360/400, TAL/TAH-104 240/260, LAL/LAH-105 25/75 %, PT-103 H 15,5 bar(a), PAH-106 17,5 bar(a), PDAH-112 +25 kPa, LAL-113 30 %).
+    * §7.3 posisi gagal: FV/LV-105/TV-104/PV-116A/B FC; TV-109/PV-103/PV-111/LV-113 FO.
+    * §1.1: Kv FV-101/LV-105, FE-101 25 kPa, PSV-102 19 barg, SP PIC-116 16,7 bar(a).
+  * Alarm DB Rev 0.6 cocok untuk semua alarm yang tercatat.
+  * RFP: Index dan IO List dalam Excel terpenuhi.
+  * Yang tidak sinkron (diperbaiki):
+    * Kolom `SETPOINT_ALARM` masih merujuk "FDS §6.2/Tabel 6.1 Rev 0.5.1" dan PSV-102 "Rev E".
+    * Dokumen terkendali masih Rev D (57 tag, P&ID Rev E, FDS 0.5.4) dan belum punya bagian IO List.
+    * Native .xlsx serahan masih Rev D.
+    * Tab `Catatan` Sheets berstatus "Draft" dengan catatan B/36 lama.
+    * Matrix no. 13 mencatat "IO List masih Rev C".
+* **Rev 0** (PRO §5: Rev A–D = draf; status IFU; approver **Thomas Oka Pratama, S.T., M.Eng. (Dosen Pembimbing)**, diperiksa PM, disusun Jonathan Pangihutan Michael Siahaan):
+  * Sheets master:
+    * `Instrument_Index!K2:K60`: 25 sel `SETPOINT_ALARM` kini merujuk FDS Rev 0 / P&ID Rev 0.
+    * PT-103 H dan PAH-106 ditandai "belum di Alarm DB Rev 0.6, ditambahkan pada rasionalisasi alarm PSTF 2".
+    * Sizing katup TBD dan set PSV-101 (TBD-01) ditandai PSTF 2.
+    * `Catatan!B5:B6` (status Rev 0 IFU, status data) dan butir 8/9 diperbarui.
+    * Nilai teknis tidak berubah.
+  * Repo:
+    * CSV ditarik via `pull_sheets.js`: 25 baris, kolom SETPOINT_ALARM saja.
+    * Companion `.md`: status `ACC Pembimbing`, review_evidence, catatan Rev 0, log revisi 1.3/Rev 0, baris tabel yang terputus dirapikan.
+  * Dokumen terkendali `07_FINAL_DELIVERABLES/reports/dokumen_terkendali/IDX-IC-DME-REA-001_Rev0.tex` (menggantikan `_RevD.tex`, dihapus dari repo; riwayat ada di git):
+    * Dibangkitkan langsung dari CSV.
+    * Isi: info dokumen, Document Approval, Revision History, Catatan (status data, SIS PSTF 2, cek rentang, cek HMB/alarm, posisi gagal, booster S-114 belum bertag).
+    * §2 Daftar Instrumen 59 baris, §3 IO List 29 baris, §4 Ringkasan Jenis I/O (5 ke SIS; cadangan 20 % = 35 I/O, EST Rev 0).
+    * PDF 7 halaman A4 landscape, dicek visual.
+  * Native Excel `A5_Master_Instrument_Index_IO_List_Rev0.xlsx`: tab Info, Instrument_Index, IO_List dengan COUNTIF ringkasan.
+  * `build_all_latex.ps1` dan `lampiran.tex` A.5 (teks + 7 halaman `\sisiphalaman`) diarahkan ke Rev 0.
+* **Berkas**:
+  * Generator `CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/build_IDX-IC-DME-REA-001_Rev0_2026-12-20.py` (perlu openpyxl). Keluaran ada di `_backup/idx_rev0_out`. PDF disalin ke `CAPSTONE_DME_AREA1/07_FINAL_DELIVERABLES_PDF`.
+  * Drive serahan:
+    * `02_LAMPIRAN_PDF/A5_IDX-IC-DME-REA-001_Rev0.pdf` (`1T9M4DhvWi82NThb8Vggwoq0odyozQ_zg`, sha256 `ae2a7ea7e61aa33e`).
+    * `03_NATIVE/A5_Master_Instrument_Index_IO_List_Rev0.xlsx` (`1D7oC6UzkvAyHwBykh9iWvMgspI33S25r`, sha256 `4b5c2328cc74c992`).
+  * Arsip: `A5_IDX-IC-DME-REA-001_RevD_preLOG143.pdf` dan `A5_Master_Instrument_Index_IO_List_RevD_preLOG143.xlsx` dipindah ke 99_ARSIP.
+  * Registry:
+    * 2 entri diarsipkan, 2 entri baru (`serahan_idx_rev0_pdf`, `serahan_idx_rev0_xlsx`).
+    * Gdoc IDX Rev D (`1ox7B5…`) ditandai usang.
+    * Dokumen `instrument_index` berstatus ACC Pembimbing / Rev 0.
+  * Matrix Daftar Dokumen (kolom A dibaca dulu): no. 6 (baris 12) dan no. 13 (baris 20) → Rev 0 + link baru.
+* **Terbuka**:
+  * Gdoc IDX (`1ox7B5…`) tidak diperbarui (isi Rev D); sumber resmi Rev 0 = Sheets → LaTeX/xlsx.
+  * DBS Rev 0, EST Rev 0, URS Rev 1 (Tabel rujukan no. 6) dan Laporan (ringkasan, Bab 4 Tabel 4.1, Lampiran C) masih menyebut IDX Rev D / 57 tag; Laporan perlu dibangun ulang dan diunggah ulang (bersama PFD/P&ID Rev 0).
+  * Alarm H PT-103 dan PAH-106 belum masuk Alarm DB (rasionalisasi alarm PSTF 2).
+  * Tag booster S-114 (URS TBD-08) ditambahkan bersama revisi P&ID di PSTF 2.
+  * Status data tetap ASUMSI/PLACEHOLDER sampai spesifikasi ISA S20 dan sizing PSTF 2.
+
+---
+
 ### [LOG-142] 2026-12-20 WIB — P&ID Area 1 difinalkan: PID-IC-DME-REA-001 Rev 0 (IFC) di TPL Rev 2 dengan blok LIB-001/002 Rev 0 dan kode LEG Rev 2; 59 tag sesuai Master Instrument Index
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek dan recheck Draft P&ID, fiksasi dan finalisasi (sudah disetujui dosen), sesuaikan dengan RFP, DWSIM, TPL, LEG, symbol libraries, PFD, HMB, URS, FDS, dan lain lain").
 * **Cek ulang Draft Rev E** (`tools/validate_tags.py --dxf`: 5 ERROR, 2 WARNING):

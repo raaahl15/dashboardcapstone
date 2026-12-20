@@ -1,4 +1,4 @@
-﻿# =====================================================================
+# =====================================================================
 # build_all_latex.ps1 — Kompilasi seluruh 7 dokumen final PSTF 1 (LaTeX -> PDF)
 # Jalankan dari mana saja: powershell -ExecutionPolicy Bypass -File .\build_all_latex.ps1
 # Urutan: 6 dokumen terkendali dulu, lalu Laporan (Lampiran A menyisipkan PDF
@@ -29,7 +29,7 @@ $docs = @(
   "FDS-IC-DME-REA-001_Master_Rev0",
   "URS-IC-DME-REA-001_Rev1",
   "FDS-IC-DME-REA-001_Terkendali_Rev0",
-  "IDX-IC-DME-REA-001_RevD",
+  "IDX-IC-DME-REA-001_Rev0",
   "EST-IC-DME-REA-001_Rev0",
   "DBS-IC-DME-REA-001_Rev0"
 )

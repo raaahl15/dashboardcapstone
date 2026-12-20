@@ -7,17 +7,26 @@ target_files:
   - "Master_Instrument_Index_DME.csv"
 generated_by: "tools/sync/pull_sheets.js (npm run pull:sheets -- --key instrument_index --from-file <csv>)"
 source_data:
-  - "Google Sheets (registry key: instrument_index); tag diturunkan dari Draf P&ID PID-IC-DME-REA-001 Rev B (LOG-036); CSV = snapshot read-only"
+  - "Google Sheets (registry key: instrument_index); 59 tag selaras P&ID PID-IC-DME-REA-001 Rev 0 (IFC), FDS-IC-DME-REA-001 Rev 0, URS-IC-DME-REA-001 Rev 1, HMB DWSIM; CSV = snapshot read-only"
 author: "Jonathan Pangihutan Michael Siahaan (PIC)"
 reviewer: "Altaf Ramadhan Parvez"
-status: "Draft"
-review_evidence: ""
+status: "ACC Pembimbing"
+review_evidence: "Disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng.; diperiksa PM Rahul Ghulam Hidayatulloh (LOG-143, 20 Des 2026)"
 google_ref: "https://docs.google.com/spreadsheets/d/1-BvV9mhCch-APvT72VyMZlRTp4wXACQ_lQA2tuYV5kM/edit"
 last_updated: "2026-12-20"
 tags: ["Instrument Index", "IO List", "ISA-5.1"]
 ---
 
 # Panduan Penggunaan: Master_Instrument_Index_DME.csv
+
+> ✅ **2026-12-20 (LOG-143): IDX-IC-DME-REA-001 Rev 0 (IFU)**, disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. Isinya 59 tag: AI 14, AO 9, DI 3, DO 3 (29 I/O fisik), Soft 22 dan Mechanical 8. Index sudah dicek silang dengan P&ID Rev 0 (validator 0 ERROR 0 WARNING), HMB DWSIM (S-102 8.321 kg/h; S-104/S-105 250 °C dan 14,7 bar(a); S-107 89 °C), FDS Rev 0 (§1.1, Tabel 6.1, §6.2, §7.3 posisi gagal katup), URS Rev 1, dan Alarm DB Rev 0.6.
+> - Nilai teknis tidak berubah.
+> - Kolom `SETPOINT_ALARM` kini merujuk FDS Rev 0 dan P&ID Rev 0, menggantikan rujukan lama FDS Rev 0.5.1 dan Rev E.
+> - Alarm H PT-103 dan PAH-106 ditandai belum tercatat di Alarm DB Rev 0.6.
+> - Sizing katup yang masih TBD dan set PSV-101 (TBD-01) ditandai untuk PSTF 2.
+> - `DATA_STATUS` tetap ASUMSI/PLACEHOLDER karena nilainya diverifikasi lagi pada spesifikasi ISA S20 dan sizing PSTF 2.
+> - Tab `IO_List` (FILTER otomatis) dan `Catatan` di Sheets sudah diperbarui.
+> - Dokumen terkendali: `07_FINAL_DELIVERABLES/reports/dokumen_terkendali/IDX-IC-DME-REA-001_Rev0.tex` (Index + IO List). Native Excel: `A5_Master_Instrument_Index_IO_List_Rev0.xlsx` di Drive serahan.
 
 > ✅ **2026-12-20 (LOG-137):** **59 tag**. Ditambah `TAL-104` (L 240 °C) dan `LAH-105` (H 75 %), yang sebelumnya hanya disebut di FDS §6.2 (WARNING `validate_tags.py`). CSV disinkron penuh dari Sheets via `pull:sheets`, sekaligus membawa setpoint alarm FDS Rev 0.5.1 (`PT-103` H, `TAH-104`, `LAL-105`, `PAH-106`, `LAL-113`, toleransi kontroler) yang sudah ada di Sheets sejak 13 Des tetapi belum ter-pull.
 
@@ -68,7 +77,8 @@ tags: ["Instrument Index", "IO List", "ISA-5.1"]
 | 0.7 | 2026-11-12 | Claude Code (AI) | Rev C data: +16 tag (loop 101 L/H/HH, 103, 104, 111, 112, 113), LV-105 di aliran masuk T-101, SIS 102 → lingkup PSTF 2, nomor line 6 segmen; Sheets diperbarui lalu disinkron via `pull_sheets.js`; `validate_tags.py` 0 ERROR 0 WARNING (LOG-082). Gambar P&ID Rev C menyusul (WO-026, JN). |
 | 0.8 | 2026-11-26 | Claude Code (AI) | Setpoint `TAL/TAH/TAHH-101` = 250/360/400 °C (WO-031, diterima dosen Bimbingan 8) dan keterangan `TT-101`; status → `ASUMSI`; Sheets diperbarui lalu disinkron via `pull_sheets.js`; `validate_tags.py` 0 ERROR 0 WARNING (LOG-086). |
 | 0.9 | 2026-12-13 | Claude Code (AI) | `TAL-101` L 250 → 240 °C (disetujui dosen PSTF 1, 13 Des 2026; WO-031) dan keterangan `TT-101`, disalin dari Sheets ke CSV hanya untuk dua baris itu (LOG-100). Baris loop 101 lain di Sheets sudah berisi nilai LOG-098 dan belum disinkron ke CSV. |
-
 | 1.0 | 2026-12-13 | Claude Code (AI) | Rev D (repo saja, Sheets belum): 46 → 57 tag; loop 101 ke S-102 (opsi B, CALC rev 1.3), LV-105 ke S-103, PT-106/PSV-102 untuk drum bertekanan, PI-108A/B, loop 115 (HS/YL P-101A/B) dan 116 (PT/PIC/PV-116A/B blanket N2) (LOG-102). |
 | 1.1 | 2026-12-13 | Claude Code (AI) | Sheets `Instrument_Index` disamakan dengan CSV Rev D 57 tag setelah PNG Rev D disetujui PM (LOG-103). |
 | 1.2 | 2026-12-13 | Claude Code (AI) | Basis sizing FDS §1.1 (PM): FE-101 0–25 kPa, Kv FV-101/LV-105 normal/maks./min., PSV-102 set 19 barg, SP PIC-116 16,7 bar(a), PT-106 ~16,7 bar(a); Sheets ikut diperbarui (LOG-105). |
+| 1.3 | 2026-12-20 | Claude Code (AI) | 59 tag: + `TAL-104`, `LAH-105`; setpoint alarm FDS Rev 0.5.1 dari Sheets ikut tersinkron (LOG-137). |
+| Rev 0 | 2026-12-20 | Claude Code (AI) | Terbitan pertama IDX-IC-DME-REA-001 Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. Cek silang dengan P&ID Rev 0, HMB, FDS Rev 0, URS Rev 1, dan Alarm DB Rev 0.6. Kolom `SETPOINT_ALARM` (25 baris) kini merujuk FDS Rev 0 dan P&ID Rev 0. Alarm H PT-103 dan PAH-106 ditandai belum ada di Alarm DB. Item TBD ditandai PSTF 2. Tab `Catatan` Sheets diperbarui. Snapshot ditarik via `pull_sheets.js`. Nilai teknis tidak berubah (LOG-143). |
