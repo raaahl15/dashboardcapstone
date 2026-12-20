@@ -293,6 +293,27 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-140] 2026-12-20 WIB — URS-IC-DME-REA-001 difinalkan jadi Rev 1 (IFU) setelah disetujui Dosen Pembimbing: Gdoc, LaTeX/PDF dan Word diselaraskan dengan RFP, DWSIM, PFD Rev 0, Index 59 tag dan Alarm DB
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek dan recheck URS, finalisasi dan fiksasi di gdocs dan latex lalu compile PDF; sudah disetujui dosen pembimbing, tulis namanya; sesuaikan dengan RFP, DWSIM, dan lain lain").
+* **Cek ulang** (URS Rev 0 vs sumber):
+  * RFP KAK-IC-DME-2026-001: tanggal terbit, batas FEED/DED, pasal 1.2/1.3/2.1/2.3/3.1.1/3.1.2/3.3.1, Tabel 3 dan CAPEX Class 2 sesuai. Kemurnian DME > 99,99 % mol (RFP Tabel 1) belum disebut, kini dicatat di 4.2 sebagai lingkup Area 2.
+  * DWSIM/HMB: semua angka aliran S-101…S-107/S-114 dan beban E-101/R-101/E-102 sama dengan `hmb_streams.json`; ditambah neraca pabrik 0,034 % (LOG-137).
+  * Tidak sinkron (diperbaiki): rujukan PFD Rev E, Index "57 tag", ISA-5.1 tanpa tahun, §2.2d "PFD khusus I&C" (bertentangan dengan PFD tanpa I&C), URS-012 hanya TAH-104 tanpa setpoint, URS-015 tanpa setpoint dan tanpa LAH-105, URS-053 daftar alarm lama, §4.2 booster S-114 masih "diusulkan", TBD-07 "dilaporkan ke dosen", rujukan subbab Laporan tanpa kata "Laporan".
+* **Rev 1** (skema PRO §5: setelah terbit Rev 0 → angka naik; status IFU):
+  * Kop/approval: Rev 1, 20 Desember 2026, approver **Thomas Oka Pratama, S.T., M.Eng. (Dosen Pembimbing)**, tanggal persetujuan 20 Des 2026 (kolom tanda tangan dibiarkan kosong untuk paraf basah). Baris riwayat revisi Rev 1 (BY tetap IH).
+  * Rujukan 3.1: PFD Rev 0 (IFC), ANSI/ISA-5.1-2024, Index induk 59 tag; baris baru 11–15 BFD Rev 0, LEG-IC-DME-GEN-001 Rev 2, DBS Rev 0, EST Rev 0, Alarm DB Rev 0.6.
+  * URS-012 TAL/TAH-104 = 240/260 °C; URS-015 LAL-105 25 % / LAH-105 75 % (FDS §6.2); URS-053 kelas alarm dari Alarm DB Rev 0.6 (usulan, final di rasionalisasi PSTF 2). Tidak ada Req ID ditambah/dihapus.
+  * 4.2: keputusan PM 20-12-26 booster S-114 di sisi Area 1 (PSTF 2), S-107 dikonfirmasi Area 2 (LOG-136); TBD-07 ditutup "diterima Dosen Pembimbing"; **TBD-08** baru (booster S-114).
+* **Berkas**:
+  * Google Docs master `1wVMCjUf0FbZP_cxqLE5VHV7LDf1cPkXeJvry8roGBEg` diedit di tempat (link tetap), judul → "URS-IC-DME-REA-001 Rev 1 …".
+  * LaTeX `07_FINAL_DELIVERABLES/reports/dokumen_terkendali/URS-IC-DME-REA-001_Rev1.tex` (Rev0.tex dihapus dari repo; salinan di `CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\latex_2026-12-20_preLOG140`), PDF 11 hlm (sha256 `9862aca3b48a1c64`), disalin ke `CAPSTONE_DME_AREA1\07_FINAL_DELIVERABLES_PDF`. `build_all_latex.ps1` dan `lampiran.tex` (A.1) menunjuk Rev 1 (jumlah halaman tetap 11).
+  * Word: md generator `controlled_docs_2026-12-13\URS-IC-DME-REA-001.md` diperbarui (salinan lama `_Rev0_preLOG140.md`), `out\URS-IC-DME-REA-001_Rev1.docx` (sha256 `d4477b4cd3c605f7`).
+  * Drive serahan: `A1_URS-IC-DME-REA-001_Rev1.pdf` (02_LAMPIRAN_PDF, `1_JV5ncn0JJgZKsfQt4jPE022tfpALPuS`), `A1_URS-IC-DME-REA-001_Rev1.docx` (03_NATIVE, `1T1M1kti3Td13g1phQKH3p3HbAwKt42NW`); Rev 0 pdf/docx dipindah ke 01_PROJECT_WORKSPACE/99_ARSIP sebagai `_preLOG140`.
+  * Registry: 2 entri Rev 0 diarsipkan, kunci baru `serahan_urs_rev1_pdf/docx`, entri Gdoc diperbarui. Matrix Daftar Dokumen no. 2 (baris 8) dan no. 9 (baris 16) → Rev 1.
+* **Terbuka**: Laporan PDF belum dibangun ulang (subbab 1.3 di BAB1 masih isi Rev 0, Lampiran A.1 sudah menunjuk Rev1.pdf saat dibangun); FDS/DBS masih merujuk PFD Rev E; PRO §contoh nama berkas masih `A1_URS…_Rev0.pdf` (contoh saja).
+
+---
+
 ### [LOG-139] 2026-12-20 WIB — PFD Area 1 difinalkan: PFD-IC-DME-REA-001 Rev 0 (IFC) di TPL Rev 2 dengan blok LIB-001 Rev 0 dan kode LEG Rev 2; S-106 dijelaskan
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek dan recheck PFD dengan HMB-nya, stream 6 ke mana; finalisasi dan fiksasi (sudah disetujui dosen); sesuaikan dengan legend, symbol library, template, DWSIM, RFP").
 * **S-106**:

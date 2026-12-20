@@ -27,7 +27,7 @@ function Invoke-Pdflatex([string]$jobname, [string]$texfile) {
 # 1..5. FDS Master & 4 Dokumen Terkendali ISO
 $docs = @(
   "FDS-IC-DME-REA-001_Master_Rev0.5.4",
-  "URS-IC-DME-REA-001_Rev0",
+  "URS-IC-DME-REA-001_Rev1",
   "FDS-IC-DME-REA-001_Terkendali_Rev0.5.4",
   "IDX-IC-DME-REA-001_RevD",
   "EST-IC-DME-REA-001_Rev0",

@@ -643,13 +643,24 @@
       },
       {
         "key": "urs_rev0_pdf_log117",
-        "title": "A1_URS-IC-DME-REA-001_Rev0.pdf",
+        "title": "A1_URS-IC-DME-REA-001_Rev0_preLOG140.pdf",
         "id": "1RWdzedKhZGmbp5-eu-tTfiKmbLrZQ-IT",
         "url": "https://drive.google.com/file/d/1RWdzedKhZGmbp5-eu-tTfiKmbLrZQ-IT/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+        "group": "Lampiran Dokumen Terkendali",
+        "note": "ARSIP LOG-140 (digantikan serahan_urs_rev1_pdf): URS Rev 0 terkendali, rujukan nomor baru (LOG-117)",
+        "sha256_16": "75cd99b7c769ca91",
+        "archived": true
+      },
+      {
+        "key": "serahan_urs_rev1_pdf",
+        "title": "A1_URS-IC-DME-REA-001_Rev1.pdf",
+        "id": "1_JV5ncn0JJgZKsfQt4jPE022tfpALPuS",
+        "url": "https://drive.google.com/file/d/1_JV5ncn0JJgZKsfQt4jPE022tfpALPuS/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "URS Rev 0 terkendali, rujukan nomor baru (LOG-117)",
-        "sha256_16": "75cd99b7c769ca91"
+        "note": "Lampiran A.1 URS Area 1 Rev 1 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan PFD Rev 0, BFD Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6, TBD-08 booster S-114 (LOG-140)",
+        "sha256_16": "9862aca3b48a1c64"
       },
       {
         "key": "fds_rev054_terkendali_pdf_log111",
@@ -767,12 +778,12 @@
       },
       {
         "key": "urs_ic_dme_rea_001_rev0_gdoc",
-        "title": "URS-IC-DME-REA-001 Rev 0 (Google Docs)",
+        "title": "URS-IC-DME-REA-001 Rev 1 (Google Docs)",
         "id": "1wVMCjUf0FbZP_cxqLE5VHV7LDf1cPkXeJvry8roGBEg",
         "url": "https://docs.google.com/document/d/1wVMCjUf0FbZP_cxqLE5VHV7LDf1cPkXeJvry8roGBEg/edit",
         "folder": "07_FINAL_DELIVERABLES_PDF/SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "Versi Google Docs dari URS terkendali (sumber PDF) (LOG-109)"
+        "note": "Master Google Docs URS terkendali, kini Rev 1 IFU disetujui Dosen Pembimbing (LOG-140; terbit Rev 0 LOG-109). Key lama dipertahankan."
       },
       {
         "key": "fds_rev054_controlled_pdf",
@@ -2041,13 +2052,24 @@
       },
       {
         "key": "serahan_urs_docx_log117",
-        "title": "A1_URS-IC-DME-REA-001_Rev0.docx",
+        "title": "A1_URS-IC-DME-REA-001_Rev0_preLOG140.docx",
         "id": "1AkmCqAMl2gaTgh19skNzd6CnFFTtWi1H",
         "url": "https://drive.google.com/file/d/1AkmCqAMl2gaTgh19skNzd6CnFFTtWi1H/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+        "group": "Serahan PSTF 1",
+        "note": "ARSIP LOG-140 (digantikan serahan_urs_rev1_docx): Word URS Rev 0, dibangun ulang build_cdoc.py dengan rujukan nomor baru (LOG-117)",
+        "sha256_16": "c2962c597377b854",
+        "archived": true
+      },
+      {
+        "key": "serahan_urs_rev1_docx",
+        "title": "A1_URS-IC-DME-REA-001_Rev1.docx",
+        "id": "1T1M1kti3Td13g1phQKH3p3HbAwKt42NW",
+        "url": "https://drive.google.com/file/d/1T1M1kti3Td13g1phQKH3p3HbAwKt42NW/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
         "group": "Serahan PSTF 1",
-        "note": "Word URS Rev 0, dibangun ulang build_cdoc.py dengan rujukan nomor baru (LOG-117)",
-        "sha256_16": "c2962c597377b854"
+        "note": "Native Word URS Area 1 Rev 1 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan PFD Rev 0, BFD Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6, TBD-08 booster S-114 (LOG-140)",
+        "sha256_16": "d4477b4cd3c605f7"
       },
       {
         "key": "serahan_fds_docx",
