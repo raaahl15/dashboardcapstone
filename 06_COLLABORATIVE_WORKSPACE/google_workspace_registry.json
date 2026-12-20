@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T11:50+07:00",
-  "updated_by": "Claude Code (Rakai), LOG-128",
+  "updated_at": "2026-12-20T12:30+07:00",
+  "updated_by": "Claude Code (Rakai), LOG-129",
   "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
   "drive": {
     "root": {
@@ -1233,7 +1233,37 @@
         "url": "https://drive.google.com/file/d/1XkbpOB6sJcKqRYzQvh3g4ygX7Elup1pB/view",
         "folder": "03_CAD_DWG/symbol_libraries",
         "group": "Template & Library CAD",
-        "note": "Library HMI ISA-101"
+        "note": "Library HMI ISA-101, nama lama (DWG-LIB-ISA101-001); digantikan lib_ic_dme_gen_006_reva_* (LOG-129). Tidak bisa dipindah konektor, PM pindahkan manual ke 99_ARSIP"
+      },
+      {
+        "key": "lib_ic_dme_gen_006_reva_dxf",
+        "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_RevA.dxf",
+        "id": "16NztrUrRQ-aEyXM3UhteBkXTAwNeHU8i",
+        "url": "https://drive.google.com/file/d/16NztrUrRQ-aEyXM3UhteBkXTAwNeHU8i/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "4198c4060cb0c0f6",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-006 Rev A, toolkit elemen HMI digambar ulang per ANSI/ISA-101.01-2015 (55 HMI101 + 4 PRJ, 6 lembar A3, hierarki L1-L4, navigasi, display style T6, alarm 3 kelas Alarm DB, faceplate, Eng. Ref A-D, lineweight TPL Rev 2) (LOG-129)"
+      },
+      {
+        "key": "lib_ic_dme_gen_006_reva_dwg",
+        "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_RevA.dwg",
+        "id": "1xwIpEDfExD3hKwMqRllQO_vDojphwHSL",
+        "url": "https://drive.google.com/file/d/1xwIpEDfExD3hKwMqRllQO_vDojphwHSL/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "c671c6a538004d86",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-006 Rev A versi DWG (LOG-129)"
+      },
+      {
+        "key": "lib_ic_dme_gen_006_reva_pdf",
+        "title": "LIB-IC-DME-GEN-006_ISA101_HMI_Elements_RevA.pdf",
+        "id": "16hi21v5QvlUq6Se4vhupJkzZUu_lTAgH",
+        "url": "https://drive.google.com/file/d/16hi21v5QvlUq6Se4vhupJkzZUu_lTAgH/view",
+        "folder": "03_CAD_DWG/symbol_libraries",
+        "sha256_16": "feaada523f0d7b7c",
+        "group": "Template & Library CAD",
+        "note": "LIB-IC-DME-GEN-006 Rev A plot PDF AutoCAD 6 lembar A3 (LOG-129)"
       },
       {
         "key": "lib_isa62443",

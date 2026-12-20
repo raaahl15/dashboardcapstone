@@ -293,6 +293,70 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-129] 2026-12-20 WIB — LIB-IC-DME-GEN-006 ISA-101.01 Rev A diperiksa dan diunggah ke Drive
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("lanjut lib-006 cek kesesuaian dengan referensi atau standarnya lalu buat promt perbaikannya", lalu "cek"). Gambar dibuat Antigravity dari prompt Rakai; skripnya `03_CAD_DWG\_backup\build_LIB-006_RevA_2026-12-20.py`.
+* **Tinjauan berkas lama `ISA101_HMI.dxf`** (DWG-LIB-ISA101-001 Rev B, 5 lembar, 108 blok) terhadap ANSI/ISA-101.01-2015:
+  * **Format CAD:**
+    * R12 dengan font TTF dan tanpa lineweight;
+    * 39.384 LINE pecahan, 19.462 entitas ganda, 246 polyline ber-width;
+    * 46 skala insert berbeda (0,15–0,75);
+    * inisial RHL, status IFA, ejaan "DIMETHYLETHER".
+  * **Kode `ISA-101-01…108`** hanya nomor urut. Judul grup mengutip HPHMI, ISO 11064 dan HFES.
+  * **Eng. Ref memuat angka di luar ISA-101:**
+    * kontras 7:1/4.5:1 (WCAG), blink 1–2 Hz, call-up ≤ 0,5 s, "max 2 clicks", 15–25 data point;
+    * laju alarm EEMUA 191;
+    * ergonomi ISO 11064/HFES dan API RP 752.
+  * **Prioritas alarm 4 tingkat**, sedangkan Master Alarm Database proyek memakai 3 kelas.
+  * **Data proyek palsu:**
+    * R-01, C-01;
+    * "FIC-101 ratio loop";
+    * "ESD-101 SIL-3";
+    * flare L3;
+    * PAH-201 65.4 PSI;
+    * reaktor berpengaduk (R-101 fixed bed).
+* **Catatan standar:** ISA-101.01 tidak menetapkan bentuk simbol. Library Rev A dibuat sebagai toolkit HMI proyek (§4.2.3) dengan pasal dasar di tiap blok. Bentuk pilihan proyek diberi kode PRJ.
+* **Isi Rev A** (6 lembar A3, 59 blok):
+  * 55 blok `HMI101_*`:
+    * frame L1–L4 (§6.3.1–6.3.4) dan template layar (§4.2.3);
+    * 5 elemen navigasi (§7.2.2);
+    * 12 ikon display style Tabel 6;
+    * status alarm unack/shelved/OOS/bad PV, banner dan baris summary (§5.2.1.2, §5.2.1.5, §5.2.2.3);
+    * presentasi data (§5.3, §6.3.1, §7.2.1.2);
+    * simbol vessel/kolom/reaktor fixed bed/HX dan state pompa/CV/XV (§4.2.2–4.2.3);
+    * entry field, tombol proses/navigasi/nonaktif, faceplate PID/diskrit, dialog konfirmasi, interlock list/badge (§7.2.1, §6.3.3–6.3.4);
+    * node health.
+  * 4 blok `PRJ_HMI_*`: alarm kelas 1/2/3 sesuai Alarm DB, dan badge bypass.
+  * Eng. Ref A–D: prinsip warna dan palet proyek berlabel PRJ, hierarki/display style/navigasi, format angka Tabel 7 dan prinsip interaksi, contoh performa Tabel 8 / §8.3, direktori.
+  * Lembar 6: indeks.
+  * Pemetaan: `_backup\LIB-006_RevA_old_to_new_mapping.csv` (108 baris: 38 ISA-101, 4 PRJ, 66 REMOVED dengan alasan). Indeks blok di `LIB-006_RevA_index.csv`.
+  * File lama disimpan lokal di `symbol_libraries\_arsip_ISA101_preLOG129`.
+* **Pemeriksaan**:
+  * Format CAD: DXF AC1027; DWG AC1032; layer TPL `12_HMI_ISA101`; entitas blok di layer 0 ByBlock; polyline width 0; tanpa duplikat; skala insert seragam 0,85; teks 0,18/0,25 mm.
+  * Baris revisi `RH RH RH OK OK`.
+  * Pemindaian teks terlarang bersih (RHL, DIMETHYLETHER, HPHMI, ISO 11064, EEMUA, WCAG, SIL-3, tag proyek, PSI).
+  * Cek visual 6 lembar OK.
+  * Catatan minor (tidak memblok):
+    * kolom kontrol L3/L4 di Eng. Ref B ringkas sekali;
+    * state XV terbuka digambar terisi (konvensi proyek: terisi = aktif/mengalir).
+* **Unggah Drive** (`03_CAD_DWG/symbol_libraries`):
+
+  | Berkas | ID Drive | SHA-256 (16 karakter) |
+  |---|---|---|
+  | .dxf | `16NztrUrRQ-aEyXM3UhteBkXTAwNeHU8i` | 4198c4060cb0c0f6 |
+  | .dwg | `1xwIpEDfExD3hKwMqRllQO_vDojphwHSL` | c671c6a538004d86 |
+  | .pdf | `16hi21v5QvlUq6Se4vhupJkzZUu_lTAgH` | feaada523f0d7b7c |
+
+  `ISA101_HMI.dxf` lama (`1XkbpOB6sJcKqRYzQvh3g4ygX7Elup1pB`) tidak bisa dipindah konektor; PM memindahkannya manual ke 99_ARSIP dengan akhiran `_preLOG129`.
+* **Berkas repo**:
+  * `google_workspace_registry.json`: catatan `lib_isa101` diperbarui, ditambah 3 entri `lib_ic_dme_gen_006_reva_*`.
+  * `SYMBOL_LIBRARIES.md`: external_files +3, paragraf §1 diperbarui, revisi 1.4.
+  * Matrix Kelengkapan tab Template Bersama A-D baris 13 diperbarui.
+* **Terbuka**:
+  * LIB-007 (ISA/IEC 62443) belum direvisi.
+  * Baris revisi LIB-004 Rev A masih berkolom dosen kosong (keputusan PM).
+
+---
+
 ### [LOG-128] 2026-12-20 WIB — LIB-IC-DME-GEN-005 API RP 551 Rev A diperiksa dan diunggah ke Drive
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("lanjut lib-005, cek terhadap referensi atau standarnya lalu buat promt perbaiknnya", lalu "cek" dua kali). Gambar dibuat Antigravity dari prompt Rakai (Rev A + fix1); skripnya `03_CAD_DWG\_backup\build_LIB-005_RevA_2026-12-20.py`.
 * **Tinjauan berkas lama `APIRP551_Hookup.dxf`** (DWG-LIB-API551-001) terhadap API RP 551 (1993, R2007):
