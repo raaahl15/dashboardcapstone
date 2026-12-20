@@ -336,13 +336,34 @@
    },
    {
     "key": "pid_ic_dme_rea_001_revE_pdf_log120",
-    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.pdf",
+    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3_preLOG142.pdf",
     "id": "17roM-WYR8d8DjKh-yfA2_lE7NCA9jLoO",
     "url": "https://drive.google.com/file/d/17roM-WYR8d8DjKh-yfA2_lE7NCA9jLoO/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP/03_CAD_DWG_RevA-D_usang",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-142 (digantikan pid_ic_dme_rea_001_rev0_pdf): Draf P&ID Area 1 Rev E (terkini), rujukan template TPL-IC-DME-GEN-001 dan legenda LEG-IC-DME-GEN-001 (LOG-120); dipindah ke 03_CAD_DWG/pid (LOG-133)",
+    "sha256_16": "a801eabe31e2b9ff",
+    "archived": true
+   },
+   {
+    "key": "pid_ic_dme_rea_001_rev0_pdf",
+    "title": "PID-IC-DME-REA-001_PID_Area1_Rev0_A3.pdf",
+    "id": "12zaF9VgSQZf4SHSAWeBbyhy9xJIoslL0",
+    "url": "https://drive.google.com/file/d/12zaF9VgSQZf4SHSAWeBbyhy9xJIoslL0/view",
     "folder": "03_CAD_DWG/pid",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Draf P&ID Area 1 Rev E (terkini), rujukan template TPL-IC-DME-GEN-001 dan legenda LEG-IC-DME-GEN-001 (LOG-120); dipindah ke 03_CAD_DWG/pid (LOG-133)",
-    "sha256_16": "a801eabe31e2b9ff"
+    "note": "PDF P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "0d45ff9c3641d932"
+   },
+   {
+    "key": "pid_ic_dme_rea_001_rev0_dwg",
+    "title": "PID-IC-DME-REA-001_PID_Area1_Rev0_A3.dwg",
+    "id": "1BD1_jicS3o4PPNXDRIFL5sX2TX5UdJGP",
+    "url": "https://drive.google.com/file/d/1BD1_jicS3o4PPNXDRIFL5sX2TX5UdJGP/view",
+    "folder": "03_CAD_DWG/pid",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "DWG native (AutoCAD 2013/AC1027) P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "8eb10204eb0da85a"
    },
    {
     "key": "pid_dme_pid_002_revE_dxf",
@@ -379,13 +400,24 @@
    },
    {
     "key": "pid_ic_dme_rea_001_revE_dxf_log120",
-    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3.dxf",
+    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3_preLOG142.dxf",
     "id": "1pC0qaQkMVrM9cq5BOTaXuLNW2z31hu3Z",
     "url": "https://drive.google.com/file/d/1pC0qaQkMVrM9cq5BOTaXuLNW2z31hu3Z/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP/03_CAD_DWG_RevA-D_usang",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-142 (digantikan pid_ic_dme_rea_001_rev0_dxf): DXF P&ID Rev E (terkini), rujukan TPL/LEG baru, linetype diperbaiki, terbuka di AutoCAD 2027 (LOG-120); dipindah ke 03_CAD_DWG/pid (LOG-133)",
+    "sha256_16": "c40a99517a6640f4",
+    "archived": true
+   },
+   {
+    "key": "pid_ic_dme_rea_001_rev0_dxf",
+    "title": "PID-IC-DME-REA-001_PID_Area1_Rev0_A3.dxf",
+    "id": "1chQ4XFoWW2YgYx1ufnBVeqWBJIhdK9Wn",
+    "url": "https://drive.google.com/file/d/1chQ4XFoWW2YgYx1ufnBVeqWBJIhdK9Wn/view",
     "folder": "03_CAD_DWG/pid",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "DXF P&ID Rev E (terkini), rujukan TPL/LEG baru, linetype diperbaiki, terbuka di AutoCAD 2027 (LOG-120); dipindah ke 03_CAD_DWG/pid (LOG-133)",
-    "sha256_16": "c40a99517a6640f4"
+    "note": "DXF (AC1027, disimpan AutoCAD) P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "bd561a021e5a6d8a"
    },
    {
     "key": "pid_ic_dme_rea_001_revE_dxf_log118",
@@ -433,13 +465,24 @@
    },
    {
     "key": "pid_ic_dme_rea_001_revE_png_log120",
-    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3_preview.png",
+    "title": "PID-IC-DME-REA-001_Draft_PID_Area1_RevE_A3_preview_preLOG142.png",
     "id": "1S_Jzw-C09Za9zWEE_fEH46E1ZaOPVEXB",
     "url": "https://drive.google.com/file/d/1S_Jzw-C09Za9zWEE_fEH46E1ZaOPVEXB/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP/03_CAD_DWG_RevA-D_usang",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-142 (digantikan pid_ic_dme_rea_001_rev0_png): Pratinjau PNG P&ID Rev E (LOG-120: rujukan TPL-IC-DME-GEN-001); dipindah ke 03_CAD_DWG/pid (LOG-133)",
+    "sha256_16": "a10d496c1481d918",
+    "archived": true
+   },
+   {
+    "key": "pid_ic_dme_rea_001_rev0_png",
+    "title": "PID-IC-DME-REA-001_PID_Area1_Rev0_A3_preview.png",
+    "id": "1aYwGjwzlWUGtAJnhGP821ab0bN7f5rdR",
+    "url": "https://drive.google.com/file/d/1aYwGjwzlWUGtAJnhGP821ab0bN7f5rdR/view",
     "folder": "03_CAD_DWG/pid",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "Pratinjau PNG P&ID Rev E (LOG-120: rujukan TPL-IC-DME-GEN-001); dipindah ke 03_CAD_DWG/pid (LOG-133)",
-    "sha256_16": "a10d496c1481d918"
+    "note": "Pratinjau PNG 300 dpi P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "50d391bf9d51e7ad"
    },
    {
     "key": "bfd_dme_bfd_001_png",
@@ -1918,13 +1961,24 @@
    },
    {
     "key": "serahan_pid_pdf_log120",
-    "title": "A4_PID-IC-DME-REA-001_RevE_A3.pdf",
+    "title": "A4_PID-IC-DME-REA-001_RevE_A3_preLOG142.pdf",
     "id": "1XIWjMmsnzp26NE9IfSYJqsGlyY07CIH2",
     "url": "https://drive.google.com/file/d/1XIWjMmsnzp26NE9IfSYJqsGlyY07CIH2/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-142 (digantikan serahan_pid_rev0_pdf): P&ID Rev E A3 PDF (LOG-120: rujukan TPL-IC-DME-GEN-001 / LEG-IC-DME-GEN-001, editorial tanpa naik revisi)",
+    "sha256_16": "a801eabe31e2b9ff",
+    "archived": true
+   },
+   {
+    "key": "serahan_pid_rev0_pdf",
+    "title": "A4_PID-IC-DME-REA-001_Rev0_A3.pdf",
+    "id": "1tt72kfXre6Ozb3IATyZ577Bysay1avR4",
+    "url": "https://drive.google.com/file/d/1tt72kfXre6Ozb3IATyZ577Bysay1avR4/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
     "group": "Serahan PSTF 1",
-    "note": "P&ID Rev E A3 PDF (LOG-120: rujukan TPL-IC-DME-GEN-001 / LEG-IC-DME-GEN-001, editorial tanpa naik revisi)",
-    "sha256_16": "a801eabe31e2b9ff"
+    "note": "Lampiran A.4 P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "0d45ff9c3641d932"
    },
    {
     "key": "serahan_pfd_dxf",
@@ -2034,13 +2088,34 @@
    },
    {
     "key": "serahan_pid_dxf_log120",
-    "title": "A4_PID-IC-DME-REA-001_RevE_A3.dxf",
+    "title": "A4_PID-IC-DME-REA-001_RevE_A3_preLOG142.dxf",
     "id": "1k8PlXCdr4qUEPvRw8lAqZOQPCI06PzxX",
     "url": "https://drive.google.com/file/d/1k8PlXCdr4qUEPvRw8lAqZOQPCI06PzxX/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Serahan PSTF 1",
+    "note": "ARSIP LOG-142 (digantikan serahan_pid_rev0_dxf): DXF P&ID Rev E (LOG-120: rujukan TPL/LEG baru; linetype sudah diperbaiki, terbuka di AutoCAD 2027)",
+    "sha256_16": "c40a99517a6640f4",
+    "archived": true
+   },
+   {
+    "key": "serahan_pid_rev0_dxf",
+    "title": "A4_PID-IC-DME-REA-001_Rev0_A3.dxf",
+    "id": "12Sd9ykHJNicwbOh5nnR0FUXdx2opjcfG",
+    "url": "https://drive.google.com/file/d/12Sd9ykHJNicwbOh5nnR0FUXdx2opjcfG/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
     "group": "Serahan PSTF 1",
-    "note": "DXF P&ID Rev E (LOG-120: rujukan TPL/LEG baru; linetype sudah diperbaiki, terbuka di AutoCAD 2027)",
-    "sha256_16": "c40a99517a6640f4"
+    "note": "Native DXF P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "bd561a021e5a6d8a"
+   },
+   {
+    "key": "serahan_pid_rev0_dwg",
+    "title": "A4_PID-IC-DME-REA-001_Rev0_A3.dwg",
+    "id": "1zVjjvV3GEhuzwvhThS3y1TEtHVc-G0jH",
+    "url": "https://drive.google.com/file/d/1zVjjvV3GEhuzwvhThS3y1TEtHVc-G0jH/view",
+    "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
+    "group": "Serahan PSTF 1",
+    "note": "Native DWG P&ID Area 1 Rev 0 (IFC, terbit pertama setelah Draft Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001/002 Rev 0, kode LEG-IC-DME-GEN-001 Rev 2, 59 tag = Master Instrument Index, TAL-104/LAH-105 ditambahkan, catatan D/G/N alarm/S-107/S-114) (LOG-142)",
+    "sha256_16": "8eb10204eb0da85a"
    },
    {
     "key": "serahan_pid_dxf_log118",

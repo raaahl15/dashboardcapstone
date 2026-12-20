@@ -293,6 +293,37 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-142] 2026-12-20 WIB — P&ID Area 1 difinalkan: PID-IC-DME-REA-001 Rev 0 (IFC) di TPL Rev 2 dengan blok LIB-001/002 Rev 0 dan kode LEG Rev 2; 59 tag sesuai Master Instrument Index
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek dan recheck Draft P&ID, fiksasi dan finalisasi (sudah disetujui dosen), sesuaikan dengan RFP, DWSIM, TPL, LEG, symbol libraries, PFD, HMB, URS, FDS, dan lain lain").
+* **Cek ulang Draft Rev E** (`tools/validate_tags.py --dxf`: 5 ERROR, 2 WARNING):
+  * Tag Index: TAL-104 dan LAH-105 ada di Master Instrument Index (59 tag) dan Alarm DB Rev 0.6, tetapi belum digambar.
+  * Penanda DWSIM di gambar: MIX-01, S-01 (catatan B/M), V-201 (rujukan Turton), "PI-108" di judul ringkasan, dan sel "P-101A/B/T-101" yang terbaca sebagai P-101T.
+  * Rujukan lama: PFD Rev E, Index Rev C/57 tag, "LEGEND REV 1", blok pustaka lama (`ISA51_Instruments`/`ISO10628_Equipment`), kop sebelum TPL Rev 2, status IFR.
+  * Gelembung, katup, aktuator, PSV dan orifice masih primitif (bukan blok LIB); panah SOLID; satuan "C"; catatan K masih menyebut tag "PROPOSED, NOT YET IN INDEX", padahal sudah masuk Index.
+  * HMB tabel aliran (S-101/114/102/103/104/105/107) sama dengan PFD Rev 0 / DWSIM; rute proses, nomor jalur, cascade TIC-101 → FIC-101 dan PIC-116 split range tidak berubah (sudah disetujui dosen).
+* **Rev 0**:
+  * Kop TPL-IC-DME-GEN-001 Rev 2: judul "PIPING & INSTRUMENTATION DIAGRAM (P&ID) AREA 1 / REACTOR SECTION (...)", Rev 0, 1 OF 1, **IFC**; REFERENCE DWG = PFD Rev 0, IDX (59 tag), LEG Rev 2, TPL Rev 2, LIB-001 Rev 0, LIB-002 Rev 0, nomor lama DME-PID-002. Baris revisi B–E tetap, baris 0 20-12-26 JN RG RG OK OK.
+  * Simbol: alat LIB-001 (pompa ISO_8093 → ISO_2322, NRV ISO_X8077, strainer ISO_X8090); instrumen LIB-002 (lapangan ISA_T2_1D_STND, DCS ISA_T2_2A_BPCS, SIS ISA_T2_2B_SIS; globe + diafragma; HV = gate; XV-102 = ball + solenoid; PSV ISA_T13_11_PSV; FE-101 ISA_T6_8_ORF_CON) pada titik, skala dan arah yang sama dengan Rev E. 105 INSERT, semua entitas blok di layer 0.
+  * Ditambah gelembung DCS **TAL-104** dan **LAH-105**; ringkasan loop 104/105 diperbarui.
+  * Catatan gambar A–N ditulis ulang: basis PFD Rev 0/Index 59 tag/Alarm DB Rev 0.6/URS Rev 1/FDS Rev 0; D = setpoint alarm (TAL/TAH/TAHH-101 240/360/400, TAL/TAH-104 240/260 degC, LAL/LAH-105 25/75 %, LAL-113 30 %, PDAH-112 +25 kPa, PAH-106 17,5 bar(a)); G = S-106 bukan jalur + S-107 dikonfirmasi Area 2; K = HV/NRV/ST adalah item line list; N = booster S-114 keputusan PM 20-12-26 (PSTF 2, tidak digambar).
+  * Kode utilitas LEG (HOS/HOR, MPS, BFW, CWS/CWR), satuan degC, utilitas PID_UTIL 0,35, sinyal ISA_ELECTRIC, batas SIS DASHDOT2 (linetype TPL), panah HATCH.
+  * Verifikasi: 59/59 tag tergambar (tanpa kurang/lebih/ganda), 0 layer di luar TPL, 0 SOLID, inisial terlarang tidak ada, validator tag **0 ERROR / 0 WARNING** (DXF AutoCAD).
+  * Catatan temuan LIB-001 Rev 0: stub keluaran `ISO_2322` ada di y −0,126 (masuk 0,0), selisih 0,09 mm di gambar; diusulkan diperbaiki di revisi LIB berikut.
+* **Berkas**:
+  * Builder `CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/build_PID-IC-DME-REA-001_Rev0_2026-12-20.py` (isi dari builder Rev E, modul LEG Rev 2); save/plot `save_plot_PID_Rev0_2026-12-20.py` (AutoCAD AC1027, plot Model 1:1 monochrome).
+  * Lokal `03_CAD_DWG/pid`: `PID-IC-DME-REA-001_PID_Area1_Rev0_A3` .dwg/.dxf/.pdf/_preview.png (sha256 pdf `0d45ff9c3641d932`, dwg `8eb10204eb0da85a`, dxf `bd561a021e5a6d8a`); Rev E dipindah ke `pid/_arsip`.
+  * Drive `03_CAD_DWG/pid`: pdf `12zaF9VgSQZf4SHSAWeBbyhy9xJIoslL0`, dwg `1BD1_jicS3o4PPNXDRIFL5sX2TX5UdJGP`, dxf `1chQ4XFoWW2YgYx1ufnBVeqWBJIhdK9Wn`, png `1aYwGjwzlWUGtAJnhGP821ab0bN7f5rdR`.
+  * Serahan: `02_LAMPIRAN_PDF/A4_PID-IC-DME-REA-001_Rev0_A3.pdf` (`1tt72kfXre6Ozb3IATyZ577Bysay1avR4`); `03_NATIVE` .dwg (`1zVjjvV3GEhuzwvhThS3y1TEtHVc-G0jH`) dan .dxf (`12Sd9ykHJNicwbOh5nnR0FUXdx2opjcfG`). Kekurangan DWG native P&ID (Matrix no. 12) tertutup.
+  * 5 berkas Rev E (3 di pid, 2 di serahan) dipindah ke 99_ARSIP dengan akhiran `_preLOG142`.
+  * Registry: 5 entri Rev E diarsipkan, 7 entri baru `pid_ic_dme_rea_001_rev0_*` dan `serahan_pid_rev0_*`. Matrix Daftar Dokumen no. 5 (baris 11) dan no. 12 (baris 19) → Rev 0. Baris 18 (no. 11 PFD) sempat tertimpa lalu dipulihkan ke isi LOG-139 (link .dwg PFD tetap).
+* **Terbuka**:
+  * Laporan LaTeX/Gdoc masih P&ID Rev E (Lampiran A.4, Lampiran C no. 4, Bab 2/3, ringkasan), bersama PFD Rev 0 dan BFD Rev 0: perlu bangun ulang dan unggah ulang Laporan.
+  * IDX Rev D, EST Rev 0 dan DBS Rev 0 masih merujuk P&ID Rev E (diperbarui pada revisi berikut dokumen itu).
+  * PAH-106 dan PT-103 H belum ada di Alarm DB (setpoint PAH-106 dari Index); simbol solenoid XV-102 ikut berputar 90° (blok LIB).
+  * Status IFC dipilih Rakai seperti PFD Rev 0; PM dapat mengubahnya.
+
+---
+
 ### [LOG-141] 2026-12-20 WIB — FDS-IC-DME-REA-001 difinalkan jadi Rev 0 (IFU) setelah disetujui Dosen Pembimbing: Gdoc (terkendali + master), LaTeX/PDF, mirror dan Word diselaraskan dengan RFP, DWSIM, URS Rev 1, PFD Rev 0, Index 59 tag dan Alarm DB
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("sama seperti URS, cek dan recheck FDS, finalisasi dan fiksasi di gdocs dan latex lalu compile PDF; sudah disetujui dosen pembimbing, tulis namanya; sesuaikan dengan RFP, DWSIM, dan lain lain").
 * **Cek ulang** (draf 0.5.4 vs sumber):
