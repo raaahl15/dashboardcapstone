@@ -293,6 +293,27 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-135] 2026-12-20 WIB — Legenda LEG-IC-DME-GEN-001 Rev 2 (IFU): 5 lembar A3 dari 7 LIB Rev 0, selaras RFP, DWSIM dan Instrument Index
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("perbaiki legend sesuai dengan 7 symbol library yang sudah dibuat, RFP, dan DWSIM; legend ini dipakai untuk seluruh area"). Pilihan PM: digambar Rakai langsung (ezdxf), **Rev 2 langsung IFU**, multi-lembar A3 (±5 lembar).
+* **Temuan pada Rev 1** (alasan gambar ulang):
+  * Format: R12 (AC1009), satu lembar, 50 blok `LEG_*` khusus legenda (bukan blok LIB), 8 SOLID, teks 0,7–0,9 mm.
+  * Kop: inisial "RHL" dan paraf dosen fiktif, riwayat revisi A/B/0/AFC/1 tidak runtut. REFERENCE DWG masih menyebut DXF library lama.
+  * Isi tidak sesuai DWSIM/P&ID Rev E: P-101 tunggal (kini P-101A/B), T-101 "Feed Drum" (kini drum pencampur bertekanan), ada COMP-01/TK-01/02/STR-01 yang tidak ada di DWSIM, kondensor/reboiler/PUMP-02/COOL-02 tidak ada, dan contoh tag FT-103 tidak ada di Index.
+* **Rev 2** (`CAPSTONE_DME_AREA1\03_CAD_DWG\legend\LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2` .dxf/.dwg/.pdf + `_preview.png`):
+  * 5 lembar A3 di TPL-IC-DME-GEN-001 Rev 2. Kop: REV 2, IFU, baris 2 (20-12-26) RH RH RH OK OK, baris 1 (05-11-26) RH RH RH dengan kolom dosen kosong. REFERENCE DWG: TPL Rev 2, LIB-001, LIB-002, LIB-003..007, KAK-IC-DME-2026-001.
+  * Semua simbol diimpor dari LIB-IC-DME-GEN-001..007 Rev 0 (135 blok: 90 LIB-002, 21 LIB-001, 8 LIB-003, 8 LIB-006, 6 LIB-007, 2 LIB-005), tanpa blok legenda khusus.
+  * Lembar 1: anatomi nomor jalur 6 segmen, kode area/loop/seksi (10/20/30, 1xx/2xx/3xx, REA/DS1/DS2 usulan), kelas pipa dan insulasi, 7 nomor jalur P&ID Rev E, aturan penomoran, 17 kode fluida/utilitas (kode baru MW, HOS, HOR ditandai PROP.), simbol jalur proses/utilitas (linetype PID_UTIL dari P&ID)/sinyal.
+  * Lembar 2: huruf identifikasi ISA-5.1 yang dipakai proyek, format tag, loop Area 1 dari Master Instrument Index (dengan fail action), matriks lokasi × sistem bubble ISA-5.1 Tabel 2, fungsi bersama/alarm/transmitter.
+  * Lembar 3: badan katup, aktuator, fail action Tabel 14, kode LO/LC/CSO/CSC/NO/NC, daftar katup kendali/ESDV P&ID Rev E, relief/regulator/trap, item pipa ISO 10628.
+  * Lembar 4: peralatan flowsheet DWSIM Area 1–3 (simbol heater ISO_X8079 / cooler ISO_2512 sama dengan PFD), tabel DWSIM ↔ tag pabrik, elemen primer dan analyzer RFP Tabel 1 (orifice FE-101, Coriolis S-10, DP level S-09, GC S-08, konduktivitas/TOC/pH S-11), catatan pengukuran RFP.
+  * Lembar 5: fungsi kontrol Tabel 16, logika biner/SIS ISA-5.2 (2oo3 TSHH-102), filosofi kontrol RFP per area, alarm H/HH/L/LL + prioritas HMI, zone & conduit 62443, daftar LIB.
+* **Pemeriksaan**: AC1027, 0 SOLID, layer hanya dari TPL Rev 2, entitas blok di layer 0, teks isi 1,4–3,5 mm, tidak ada teks yang melebihi sel, tidak ada blok hilang, tidak ada inisial RHL/AI/paraf dosen fiktif. PDF 5 hlm A3 diplot AutoCAD dari Model space (monochrome) dan diperiksa visual per lembar.
+* **Skrip**: `CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\build_LEG-IC-DME-GEN-001_Rev2_2026-12-20.py` (ezdxf; DXF sumber `_backup\LEG-IC-DME-GEN-001_Rev2_ezdxf_source.dxf`), `save_plot_LEG_Rev2_2026-12-20.py` (AutoCAD COM: PurgeAll, SaveAs DWG + DXF AC1027, plot, pdfunite).
+* **Drive** (folder `03_CAD_DWG/legend`): dwg `1caaA9FE92P-dyLA3lKlr_LSIIm7NXDjh`, dxf `1lLR1WLSsa9uCPGgYPy4sXDvCW5aRTV-Q`, pdf `1CXGQF-00Bk5t81RruUoDvpUDs3QiypX8`, png `1pXYlPUysFIqrySprDEM9_lQ2wXm3EZM0`. Rev 1 (dxf/pdf/png) dipindah ke 99_ARSIP dengan akhiran `_preLOG135`; lokal ke `legend\_arsip`.
+* **Repo**: `google_workspace_registry.json` (+ salinan cockpit) 4 entri baru `legend_leg_ic_dme_gen_001_rev2_*`, 3 entri Rev 1 ditandai arsip; `SYMBOL_LIBRARIES.md` 1.9 (external_files, tabel §1).
+* **Matrix Kelengkapan**: Daftar Dokumen no. 33 (legenda Rev 2, bagian VI diganti judul "Library Simbol & Legenda CAD"); Template Bersama no. 7 kolom bukti/kekurangan diperbarui (progres tetap 95 %).
+* **Belum dikerjakan / catatan**: PFD/P&ID Rev E masih memakai blok lama dan REFERENCE DWG-nya menyebut LEG-IC-DME-GEN-001 tanpa revisi; tidak diubah tanpa permintaan PM. Kode MW/HOS/HOR dan seksi DS1/DS2 perlu konfirmasi PM Area 2/3. Tabel 3 PRO-IC-DME-GEN-001 tetap mencatat "Rev 1" sebagai riwayat penggantian nomor.
+
 ### [LOG-134] 2026-12-20 WIB — Matrix Kelengkapan diperbarui, 7 library simbol Rev 0 masuk Daftar Dokumen
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("update matrix kelengkapannya, termasuk update juga 7 symbol library tersebut").
 * **Tab Daftar Dokumen** (Sheets `1H4Gyll_…`):

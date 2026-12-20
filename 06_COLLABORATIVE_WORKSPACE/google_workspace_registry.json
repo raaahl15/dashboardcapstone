@@ -2177,13 +2177,14 @@
       },
       {
         "key": "legend_leg_ic_dme_gen_001_rev1_dxf_log120",
-        "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.dxf",
+        "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preLOG135.dxf",
         "id": "1Dgysrf1tQCC1v8pZPhJITgI8Xp6wwFIu",
         "url": "https://drive.google.com/file/d/1Dgysrf1tQCC1v8pZPhJITgI8Xp6wwFIu/view",
-        "folder": "03_CAD_DWG/legend",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "group": "Template & Library CAD",
-        "note": "Legenda P&ID/PFD bersama Area 1-3 Rev 1 (LEG-IC-DME-GEN-001); rujukan template jadi TPL-IC-DME-GEN-001, linetype diperbaiki (LOG-120); dipindah ke 03_CAD_DWG/legend (LOG-133)",
-        "sha256_16": "92013c7853a389f5"
+        "note": "ARSIP LOG-135 (digantikan legend_leg_ic_dme_gen_001_rev2_dxf): Legenda P&ID/PFD bersama Area 1-3 Rev 1 (LEG-IC-DME-GEN-001); rujukan template jadi TPL-IC-DME-GEN-001, linetype diperbaiki (LOG-120); dipindah ke 03_CAD_DWG/legend (LOG-133)",
+        "sha256_16": "92013c7853a389f5",
+        "archived": true
       },
       {
         "key": "legend_leg_ic_dme_gen_001_rev1_pdf",
@@ -2198,13 +2199,14 @@
       },
       {
         "key": "legend_leg_ic_dme_gen_001_rev1_pdf_log120",
-        "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1.pdf",
+        "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preLOG135.pdf",
         "id": "148kvfnKsleEQv3A_9NJrq1lem35FfuAf",
         "url": "https://drive.google.com/file/d/148kvfnKsleEQv3A_9NJrq1lem35FfuAf/view",
-        "folder": "03_CAD_DWG/legend",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
         "group": "Template & Library CAD",
-        "note": "PDF legenda Rev 1, rujukan TPL-IC-DME-GEN-001 (LOG-120); dipindah ke 03_CAD_DWG/legend (LOG-133)",
-        "sha256_16": "2f2c0c0369cd5924"
+        "note": "ARSIP LOG-135 (digantikan legend_leg_ic_dme_gen_001_rev2_pdf): PDF legenda Rev 1, rujukan TPL-IC-DME-GEN-001 (LOG-120); dipindah ke 03_CAD_DWG/legend (LOG-133)",
+        "sha256_16": "2f2c0c0369cd5924",
+        "archived": true
       },
       {
         "key": "legend_leg_ic_dme_gen_001_rev1_png",
@@ -2219,13 +2221,54 @@
       },
       {
         "key": "legend_leg_ic_dme_gen_001_rev1_png_log120",
-        "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preview.png",
+        "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev1_preview_preLOG135.png",
         "id": "1Bsc9H65cyDc2gN25L5mBCiE3JFU-ptiy",
         "url": "https://drive.google.com/file/d/1Bsc9H65cyDc2gN25L5mBCiE3JFU-ptiy/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+        "group": "Template & Library CAD",
+        "note": "ARSIP LOG-135 (digantikan legend_leg_ic_dme_gen_001_rev2_png): Pratinjau PNG legenda Rev 1 (LOG-120); dipindah ke 03_CAD_DWG/legend (LOG-133)",
+        "sha256_16": "f1b878ba66159f88",
+        "archived": true
+      },
+      {
+        "key": "legend_leg_ic_dme_gen_001_rev2_dwg",
+        "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2.dwg",
+        "id": "1caaA9FE92P-dyLA3lKlr_LSIIm7NXDjh",
+        "url": "https://drive.google.com/file/d/1caaA9FE92P-dyLA3lKlr_LSIIm7NXDjh/view",
         "folder": "03_CAD_DWG/legend",
         "group": "Template & Library CAD",
-        "note": "Pratinjau PNG legenda Rev 1 (LOG-120); dipindah ke 03_CAD_DWG/legend (LOG-133)",
-        "sha256_16": "f1b878ba66159f88"
+        "note": "Legenda P&ID/PFD bersama Area 1-3 Rev 2 (IFU, 20-12-26), 5 lembar A3 di TPL Rev 2; semua simbol diimpor dari LIB-IC-DME-GEN-001..007 Rev 0 (135 blok); isi disinkronkan dengan RFP, DWSIM tag_map, Master Instrument Index dan PID Rev E (LOG-135)",
+        "sha256_16": "4313f3c70f62f617"
+      },
+      {
+        "key": "legend_leg_ic_dme_gen_001_rev2_dxf",
+        "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2.dxf",
+        "id": "1lLR1WLSsa9uCPGgYPy4sXDvCW5aRTV-Q",
+        "url": "https://drive.google.com/file/d/1lLR1WLSsa9uCPGgYPy4sXDvCW5aRTV-Q/view",
+        "folder": "03_CAD_DWG/legend",
+        "group": "Template & Library CAD",
+        "note": "DXF AC1027 (AutoCAD SaveAs) legenda Rev 2 (LOG-135)",
+        "sha256_16": "2d8177fed9fd5f73"
+      },
+      {
+        "key": "legend_leg_ic_dme_gen_001_rev2_pdf",
+        "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2.pdf",
+        "id": "1CXGQF-00Bk5t81RruUoDvpUDs3QiypX8",
+        "url": "https://drive.google.com/file/d/1CXGQF-00Bk5t81RruUoDvpUDs3QiypX8/view",
+        "folder": "03_CAD_DWG/legend",
+        "group": "Template & Library CAD",
+        "note": "PDF legenda Rev 2, 5 hlm A3, plot AutoCAD monochrome dari Model space (LOG-135)",
+        "sha256_16": "b5bfc5c11dc49967"
+      },
+      {
+        "key": "legend_leg_ic_dme_gen_001_rev2_png",
+        "title": "LEG-IC-DME-GEN-001_PID_Master_Legend_Rev2_preview.png",
+        "id": "1pXYlPUysFIqrySprDEM9_lQ2wXm3EZM0",
+        "url": "https://drive.google.com/file/d/1pXYlPUysFIqrySprDEM9_lQ2wXm3EZM0/view",
+        "folder": "03_CAD_DWG/legend",
+        "group": "Template & Library CAD",
+        "note": "Pratinjau PNG lembar 1 legenda Rev 2, 150 dpi (LOG-135)",
+        "sha256_16": "9a2109f68c5b8cb4"
       },
       {
         "key": "std_iso_10628_1_2015",
