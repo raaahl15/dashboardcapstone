@@ -400,12 +400,66 @@
    },
    {
     "key": "bfd_dme_bfd_001_png",
-    "title": "DME-BFD-001_Area1_draft.png",
+    "title": "DME-BFD-001_Area1_draft_preLOG138.png",
     "id": "16Fn9Iko-TnwFds4yF0KFfV8OFokUAc_G",
     "url": "https://drive.google.com/file/d/16Fn9Iko-TnwFds4yF0KFfV8OFokUAc_G/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "ARSIP LOG-138: draf PNG (Gambar 3.2 Laporan) digantikan BFD-IC-DME-REA-001 Rev 0 (IFU), lihat bfd_ic_dme_rea_001_rev0_*; tetap dibagikan siapa saja dengan tautan karena masih tersisip di Laporan (LOG-107)"
+   },
+   {
+    "key": "bfd_folder",
+    "title": "bfd",
+    "id": "1McUT_d-sgnFwFpUHsuZSr6bwcaX2_YPG",
+    "url": "https://drive.google.com/drive/folders/1McUT_d-sgnFwFpUHsuZSr6bwcaX2_YPG",
     "folder": "03_CAD_DWG",
     "group": "Gambar Teknik (PFD & P&ID)",
-    "note": "BFD pabrik DME dan batas Area 1 (draf, Gambar 3.2 Laporan); dibagikan siapa saja dengan tautan (pembaca) untuk disisipkan (LOG-107)"
+    "note": "Folder BFD (LOG-138), sejajar templates/symbol_libraries/legend/pfd/pid"
+   },
+   {
+    "key": "bfd_ic_dme_rea_001_rev0_pdf",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3.pdf",
+    "id": "187MG2tFDvbcflBbSJdAX16L47eGlDgLW",
+    "url": "https://drive.google.com/file/d/187MG2tFDvbcflBbSJdAX16L47eGlDgLW/view",
+    "folder": "03_CAD_DWG/bfd",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "BFD Area 1 Rev 0 (IFU), A3 di TPL Rev 2; sha256 9e2757c8b8033bda (LOG-138)"
+   },
+   {
+    "key": "bfd_ic_dme_rea_001_rev0_dwg",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3.dwg",
+    "id": "1EqTu4Vz4BtHpnqgNE1scy_JAbqP_VDVn",
+    "url": "https://drive.google.com/file/d/1EqTu4Vz4BtHpnqgNE1scy_JAbqP_VDVn/view",
+    "folder": "03_CAD_DWG/bfd",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "DWG AC1027; sha256 d082692f80442875 (LOG-138)"
+   },
+   {
+    "key": "bfd_ic_dme_rea_001_rev0_dxf",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3.dxf",
+    "id": "1xx0ZYgiDnimZzhmIYTPKrehCWzor5Pcw",
+    "url": "https://drive.google.com/file/d/1xx0ZYgiDnimZzhmIYTPKrehCWzor5Pcw/view",
+    "folder": "03_CAD_DWG/bfd",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "DXF AC1027; sha256 7b6c3139cbc88657 (LOG-138)"
+   },
+   {
+    "key": "bfd_ic_dme_rea_001_rev0_png",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3_preview.png",
+    "id": "1ynhLFT63vPRJYBU04v7f4npOW9SjoY9I",
+    "url": "https://drive.google.com/file/d/1ynhLFT63vPRJYBU04v7f4npOW9SjoY9I/view",
+    "folder": "03_CAD_DWG/bfd",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "Pratinjau 200 dpi dari PDF; sha256 74fb9bce17923fa2 (LOG-138)"
+   },
+   {
+    "key": "bfd_ic_dme_rea_001_rev0_pdf_serahan",
+    "title": "BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3.pdf",
+    "id": "1xHYkbui-8zKsCken3h7_7wgJjVz8gzld",
+    "url": "https://drive.google.com/file/d/1xHYkbui-8zKsCken3h7_7wgJjVz8gzld/view",
+    "folder": "02_PSTF1_SERAHAN/04_PENDUKUNG",
+    "group": "Gambar Teknik (PFD & P&ID)",
+    "note": "Salinan serahan BFD Rev 0 menggantikan draf PNG BFD-IC-DME-REA-001_Area1_draft.png (diarsipkan _preLOG138) (LOG-138)"
    },
    {
     "key": "logo_ugm_laporan_png",

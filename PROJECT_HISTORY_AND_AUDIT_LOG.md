@@ -293,6 +293,31 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-138] 2026-12-20 WIB — BFD Area 1 difinalkan: BFD-IC-DME-REA-001 Rev 0 (IFU) A3, nama sesuai PRO, folder Drive 03_CAD_DWG/bfd
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek dan recheck terkait BFD, lakukan finalisasi dan fiksasi, rename sesuai aturan penamaan, serta taruh di folder yang sesuai").
+* **Temuan pada draf**: BFD hanya PNG matplotlib (`DME-BFD-001` / `BFD-IC-DME-REA-001_Area1_draft.png`), tanpa kop TPL, tanpa revisi, ada di akar 03_CAD_DWG. Isi perlu diselaraskan dengan LOG-136/137 (S-107 dikonfirmasi Area 2, S-114 + booster PSTF 2, kemurnian RFP > 99,99 % mol).
+* **Gambar ulang (ezdxf + AutoCAD)**: `BFD-IC-DME-REA-001_BFD_Area1_Rev0_A3` (.dwg/.dxf/.pdf/_preview.png). Ini 1 lembar A3 di TPL-IC-DME-GEN-001 Rev 2, NTS, Rev 0 **IFU**, RH RH RH OK OK.
+  * Isi blok: tangki MeOH OSBL → P-101A/B → T-101 → E-101 → R-101 → E-102 → Area 2 (S-107) → Area 3; recycle S-114 lewat blok putus-putus "BOOSTER PUMP (PSTF 2)".
+  * Produk: DME 5.891,5 kg/jam > 99,99 % mol (RFP 2.2), air 2.426,9 kg/jam.
+  * Neraca massa keseluruhan: 8.321,3 masuk / 8.318,5 keluar (0,03 %).
+  * Batas Area 1 digambar sebagai garis limit. Tidak ada tag instrumen, karena I&C hanya di P&ID.
+  * REFERENCE DWG berisi PFD, LEG, TPL, KAK, dan nomor lama DME-BFD-001.
+  * Builder: `CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/build_BFD-IC-DME-REA-001_Rev0_2026-12-20.py`. Save/plot: `save_plot_BFD_Rev0_2026-12-20.py`.
+* **Drive**:
+  * Folder baru `01/03_CAD_DWG/bfd` (`1McUT_d-sgnFwFpUHsuZSr6bwcaX2_YPG`) berisi pdf `187MG2tF…`, dwg `1EqTu4Vz…`, dxf `1xx0ZYgi…`, png `1ynhLFT6…`.
+  * Salinan PDF serahan di `02/04_PENDUKUNG` (`1xHYkbui…`).
+  * Dua draf PNG dipindah ke 99_ARSIP dengan akhiran `_preLOG138`, tidak dihapus.
+  * Staging lokal di `CAPSTONE_DME_AREA1/03_CAD_DWG/bfd`.
+* **Repo/Sheets**:
+  * `google_workspace_registry.json`: entri draf ditandai arsip; kunci baru `bfd_folder`, `bfd_ic_dme_rea_001_rev0_*`.
+  * Matrix Kelengkapan tab Daftar Dokumen no. 23 diganti ke PDF Rev 0. Baris no. 26 (LIB-001) sempat tertimpa dan sudah dipulihkan.
+* **Terbuka**:
+  * Gambar 3.2 Laporan (LaTeX) dan Gdoc Laporan masih memakai draf PNG; perlu bangun ulang dan unggah ulang Laporan.
+  * PRO-IC-DME-GEN-001 Tabel 3 masih menyebut BFD "Draf".
+  * Status Rev 0 IFU dipilih Rakai (seragam dengan LEG/LIB); PM dapat mengubahnya.
+
+---
+
 ### [LOG-137] 2026-12-20 WIB — Cek ulang DWSIM dan HMB final: neraca tertutup, companion DME/HMB naik ke Review Internal, kemurnian DME ikut RFP, TAL-104 dan LAH-105 masuk Index dan Alarm DB
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek dan recheck simulasi DWSIM dan HMB final, neraca tertutup dan kondisi operasi beserta rujukan dan statusnya"). Keputusan PM atas tiga temuan: (1) kerjakan pembaruan companion, (2) batas kemurnian ikut RFP, (3) TAL-104/LAH-105 ditambahkan.
 * **Cek ulang independen** (`DME.dwxmz` sha256 = `meta.source_sha256`, model tidak berubah sejak 3 Nov):
