@@ -293,6 +293,19 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-155] 2026-12-21 WIB — Pembekuan dokumen teknis Area 1 dan rencana revisi Laporan
+
+**Pembekuan.** Atas perintah PM, dokumen teknis Area 1 (selain Laporan) dibekukan pada keadaan LOG-154 (commit `5255597`). Tag git: `freeze-dokumen-teknis-2026-12-21`. Isi folder serahan di Drive menjadi acuan: 02 berisi 7 berkas, 03 berisi 9 berkas, 04 berisi 4 berkas.
+
+Sejak pembekuan, perubahan pada dokumen beku harus memakai revisi baru dan disetujui PM. Revisi CAD minor R-10..R-17 tetap menjadi sisa opsional.
+
+**Rencana revisi Laporan.** Rencana disusun di `06_COLLABORATIVE_WORKSPACE/RENCANA_REVISI_LAPORAN_LOG155.md` dan berisi 14 butir (L-01..L-14):
+- **Rujukan usang:** Ringkasan, Bab 1–4 dan Lampiran masih merujuk PFD/P&ID Rev E, FDS 0.5.4/Rev 0, URS Rev 0/1, IDX Rev 1, EST Rev 1, DBS Rev 0 dan BFD draft.
+- **Substansi:** URS 1.3 perlu diselaraskan dengan Rev 2, status TBD-01..07 perlu diperbarui, dan placeholder TBD di Bab 2 perlu diisi dari FDS Rev 1.
+- **Lampiran:** daftar halaman `\sisiphalaman` dan daftar native.
+
+Laporan belum diubah; masih menunggu perintah PM.
+
 ### [LOG-154] 2026-12-21 WIB — Audit lengkap terakhir sebelum pembekuan (kecuali Laporan; revisi CAD R-10..R-17 dilewati atas keputusan PM karena minor)
 
 - **Hasil:** tidak ada temuan baru. Pindai rujukan lama pada 19 PDF (A1–A7, FDS Master, PRO, PFD/P&ID/BFD, LEG, TPL, LIB-001..007) sama dengan audit LOG-150 (sisa hanya baris riwayat revisi). Istilah kelas alarm seragam di URS, DBS dan Alarm DB (palet LIB-006); tidak ada lagi "Master Rev 0" atau "0,33". Validator P&ID 0 error 0 peringatan, pytest 52 lolos, `npm run calc` tanpa FAIL. Drive serahan: 02 = 7 PDF A1–A7, 03 = 9 native, 04 = 4 berkas (semua id sesuai registry dan link Matrix).
