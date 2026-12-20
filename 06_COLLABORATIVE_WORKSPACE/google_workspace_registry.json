@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T15:30:00+07:00",
+  "updated_at": "2026-12-20",
   "updated_by": "Claude Code (Rakai), LOG-133",
   "owner_account": "akun Google pribadi PM (lihat Blueprint §3.3)",
   "drive": {
@@ -153,13 +153,34 @@
       },
       {
         "key": "pfd_ic_dme_rea_001_revE_pdf_log120",
-        "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3.pdf",
+        "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3_preLOG139.pdf",
         "id": "1x9d7R-Ji2cWg0DsvEBqcp3J3q65is8iU",
         "url": "https://drive.google.com/file/d/1x9d7R-Ji2cWg0DsvEBqcp3J3q65is8iU/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP/03_CAD_DWG_RevA-D_usang",
+        "group": "Gambar Teknik (PFD & P&ID)",
+        "note": "ARSIP LOG-139 (digantikan pfd_ic_dme_rea_001_rev0_pdf): PFD Area 1 Rev E (terkini), rujukan template TPL-IC-DME-GEN-001 dan legenda LEG-IC-DME-GEN-001 (LOG-120); dipindah ke 03_CAD_DWG/pfd (LOG-133)",
+        "sha256_16": "22136eea7a6a349a",
+        "archived": true
+      },
+      {
+        "key": "pfd_ic_dme_rea_001_rev0_pdf",
+        "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3.pdf",
+        "id": "1Oa7dggpfR2pu6_--D_TFlaG0uEr8pe6s",
+        "url": "https://drive.google.com/file/d/1Oa7dggpfR2pu6_--D_TFlaG0uEr8pe6s/view",
         "folder": "03_CAD_DWG/pfd",
         "group": "Gambar Teknik (PFD & P&ID)",
-        "note": "PFD Area 1 Rev E (terkini), rujukan template TPL-IC-DME-GEN-001 dan legenda LEG-IC-DME-GEN-001 (LOG-120); dipindah ke 03_CAD_DWG/pfd (LOG-133)",
-        "sha256_16": "22136eea7a6a349a"
+        "note": "PDF PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+        "sha256_16": "09ec2265f6c56bd8"
+      },
+      {
+        "key": "pfd_ic_dme_rea_001_rev0_dwg",
+        "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3.dwg",
+        "id": "1zQ0URhbbwbq9oLSVGpyKUFpsAmM4mV_o",
+        "url": "https://drive.google.com/file/d/1zQ0URhbbwbq9oLSVGpyKUFpsAmM4mV_o/view",
+        "folder": "03_CAD_DWG/pfd",
+        "group": "Gambar Teknik (PFD & P&ID)",
+        "note": "DWG native (AutoCAD 2013/AC1027) PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+        "sha256_16": "b50b91f4ce2d9262"
       },
       {
         "key": "pfd_dme_pfd_001_revE_dxf",
@@ -196,13 +217,24 @@
       },
       {
         "key": "pfd_ic_dme_rea_001_revE_dxf_log120",
-        "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3.dxf",
+        "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3_preLOG139.dxf",
         "id": "1eePhPBv1J-a4TOlYCQq7QYyjrhWkaGl0",
         "url": "https://drive.google.com/file/d/1eePhPBv1J-a4TOlYCQq7QYyjrhWkaGl0/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP/03_CAD_DWG_RevA-D_usang",
+        "group": "Gambar Teknik (PFD & P&ID)",
+        "note": "ARSIP LOG-139 (digantikan pfd_ic_dme_rea_001_rev0_dxf): DXF PFD Rev E (terkini), rujukan TPL/LEG baru, linetype diperbaiki, terbuka di AutoCAD 2027 (LOG-120); dipindah ke 03_CAD_DWG/pfd (LOG-133)",
+        "sha256_16": "e09bacd0a2b0a107",
+        "archived": true
+      },
+      {
+        "key": "pfd_ic_dme_rea_001_rev0_dxf",
+        "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3.dxf",
+        "id": "1frNQM4GmZiVZfpcwHj3kiKWvTfY-ROTT",
+        "url": "https://drive.google.com/file/d/1frNQM4GmZiVZfpcwHj3kiKWvTfY-ROTT/view",
         "folder": "03_CAD_DWG/pfd",
         "group": "Gambar Teknik (PFD & P&ID)",
-        "note": "DXF PFD Rev E (terkini), rujukan TPL/LEG baru, linetype diperbaiki, terbuka di AutoCAD 2027 (LOG-120); dipindah ke 03_CAD_DWG/pfd (LOG-133)",
-        "sha256_16": "e09bacd0a2b0a107"
+        "note": "DXF (AC1027, disimpan AutoCAD) PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+        "sha256_16": "1cbfe49754b6983c"
       },
       {
         "key": "pfd_ic_dme_rea_001_revE_dxf_log118",
@@ -250,13 +282,24 @@
       },
       {
         "key": "pfd_ic_dme_rea_001_revE_png_log120",
-        "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3_preview.png",
+        "title": "PFD-IC-DME-REA-001_PFD_Area1_RevE_A3_preview_preLOG139.png",
         "id": "1y_T49nPH35J7zQQWZ5fC7lW7X2D1nC3V",
         "url": "https://drive.google.com/file/d/1y_T49nPH35J7zQQWZ5fC7lW7X2D1nC3V/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP/03_CAD_DWG_RevA-D_usang",
+        "group": "Gambar Teknik (PFD & P&ID)",
+        "note": "ARSIP LOG-139 (digantikan pfd_ic_dme_rea_001_rev0_png): Pratinjau PNG PFD Rev E (LOG-120: rujukan TPL-IC-DME-GEN-001); dipindah ke 03_CAD_DWG/pfd (LOG-133)",
+        "sha256_16": "daae36ed31768190",
+        "archived": true
+      },
+      {
+        "key": "pfd_ic_dme_rea_001_rev0_png",
+        "title": "PFD-IC-DME-REA-001_PFD_Area1_Rev0_A3_preview.png",
+        "id": "1kbDrDXx04HU2cBG8vciCwo3SYRTxrhmE",
+        "url": "https://drive.google.com/file/d/1kbDrDXx04HU2cBG8vciCwo3SYRTxrhmE/view",
         "folder": "03_CAD_DWG/pfd",
         "group": "Gambar Teknik (PFD & P&ID)",
-        "note": "Pratinjau PNG PFD Rev E (LOG-120: rujukan TPL-IC-DME-GEN-001); dipindah ke 03_CAD_DWG/pfd (LOG-133)",
-        "sha256_16": "daae36ed31768190"
+        "note": "Pratinjau PNG 200 dpi PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+        "sha256_16": "0eed905280678ba7"
       },
       {
         "key": "pid_dme_pid_002_revE_pdf",
@@ -1789,13 +1832,24 @@
       },
       {
         "key": "serahan_pfd_pdf_log120",
-        "title": "A3_PFD-IC-DME-REA-001_RevE_A3.pdf",
+        "title": "A3_PFD-IC-DME-REA-001_RevE_A3_preLOG139.pdf",
         "id": "1bnWEV_iTCd-MXltxeXd3NaVU6rwIOQKF",
         "url": "https://drive.google.com/file/d/1bnWEV_iTCd-MXltxeXd3NaVU6rwIOQKF/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+        "group": "Serahan PSTF 1",
+        "note": "ARSIP LOG-139 (digantikan serahan_pfd_rev0_pdf): PFD Rev E A3 PDF (LOG-120: rujukan TPL-IC-DME-GEN-001 / LEG-IC-DME-GEN-001, editorial tanpa naik revisi)",
+        "sha256_16": "22136eea7a6a349a",
+        "archived": true
+      },
+      {
+        "key": "serahan_pfd_rev0_pdf",
+        "title": "A3_PFD-IC-DME-REA-001_Rev0_A3.pdf",
+        "id": "1qMj3uZ8tfM7NbKzqHrsZyy4F4M2Ks6Wh",
+        "url": "https://drive.google.com/file/d/1qMj3uZ8tfM7NbKzqHrsZyy4F4M2Ks6Wh/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
         "group": "Serahan PSTF 1",
-        "note": "PFD Rev E A3 PDF (LOG-120: rujukan TPL-IC-DME-GEN-001 / LEG-IC-DME-GEN-001, editorial tanpa naik revisi)",
-        "sha256_16": "22136eea7a6a349a"
+        "note": "Lampiran A.3 PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+        "sha256_16": "09ec2265f6c56bd8"
       },
       {
         "key": "serahan_pid_pdf",
@@ -1873,13 +1927,34 @@
       },
       {
         "key": "serahan_pfd_dxf_log120",
-        "title": "A3_PFD-IC-DME-REA-001_RevE_A3.dxf",
+        "title": "A3_PFD-IC-DME-REA-001_RevE_A3_preLOG139.dxf",
         "id": "1BUCkrP2OmsSQ0Mxc5n2B5C0ynF3nYzz0",
         "url": "https://drive.google.com/file/d/1BUCkrP2OmsSQ0Mxc5n2B5C0ynF3nYzz0/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+        "group": "Serahan PSTF 1",
+        "note": "ARSIP LOG-139 (digantikan serahan_pfd_rev0_dxf): DXF PFD Rev E (LOG-120: rujukan TPL/LEG baru; linetype sudah diperbaiki, terbuka di AutoCAD 2027)",
+        "sha256_16": "e09bacd0a2b0a107",
+        "archived": true
+      },
+      {
+        "key": "serahan_pfd_rev0_dxf",
+        "title": "A3_PFD-IC-DME-REA-001_Rev0_A3.dxf",
+        "id": "1qPEyZ9IlTVbzyiEzMkpZD781B2Yi_cA5",
+        "url": "https://drive.google.com/file/d/1qPEyZ9IlTVbzyiEzMkpZD781B2Yi_cA5/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
         "group": "Serahan PSTF 1",
-        "note": "DXF PFD Rev E (LOG-120: rujukan TPL/LEG baru; linetype sudah diperbaiki, terbuka di AutoCAD 2027)",
-        "sha256_16": "e09bacd0a2b0a107"
+        "note": "Native DXF PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+        "sha256_16": "1cbfe49754b6983c"
+      },
+      {
+        "key": "serahan_pfd_rev0_dwg",
+        "title": "A3_PFD-IC-DME-REA-001_Rev0_A3.dwg",
+        "id": "1sHpYxZiq43r5tyi_pFp4giuuS2NR02kW",
+        "url": "https://drive.google.com/file/d/1sHpYxZiq43r5tyi_pFp4giuuS2NR02kW/view",
+        "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
+        "group": "Serahan PSTF 1",
+        "note": "Native DWG PFD Area 1 Rev 0 (IFC, terbit pertama setelah Rev E disetujui dosen; kop TPL-IC-DME-GEN-001 Rev 2, blok LIB-IC-DME-GEN-001 Rev 0, kode utilitas/garis LEG-IC-DME-GEN-001 Rev 2, HMB DWSIM dicek ulang, catatan J/K antarmuka S-114/S-107) (LOG-139)",
+        "sha256_16": "b50b91f4ce2d9262"
       },
       {
         "key": "serahan_pfd_dxf_log118",

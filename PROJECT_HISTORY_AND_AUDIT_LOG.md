@@ -293,6 +293,52 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-139] 2026-12-20 WIB — PFD Area 1 difinalkan: PFD-IC-DME-REA-001 Rev 0 (IFC) di TPL Rev 2 dengan blok LIB-001 Rev 0 dan kode LEG Rev 2; S-106 dijelaskan
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek dan recheck PFD dengan HMB-nya, stream 6 ke mana; finalisasi dan fiksasi (sudah disetujui dosen); sesuaikan dengan legend, symbol library, template, DWSIM, RFP").
+* **S-106**:
+  * Di DWSIM, S-06/S-106 adalah outlet ke-2 (cair) reaktor konversi RC-01 (R-101). Laju alirnya **0 kg/jam** (reaksi fase gas, semua produk keluar lewat S-105), dan aliran ini tidak tersambung ke unit lain.
+  * Status di tag_map: FINAL, temuan 7 diterima apa adanya (LOG-016).
+  * Bukan jalur fisik, jadi tidak digambar. Catatan D PFD diperjelas.
+* **Cek ulang HMB vs DWSIM** (`hmb_streams.json`):
+  * Semua sel tabel PFD (7 aliran × T, P, laju massa/molar, fraksi, laju komponen, densitas, Cp) sama dengan DWSIM.
+  * Neraca energi per alat konsisten: P-101 +5,6 kW; E-101 +4.726,1 kW; E-102 −3.245,6 kW; R-101 −733,0 kW termasuk panas reaksi.
+  * Neraca massa 101 + 114 = 10.556,0 kg/jam vs 107 = 10.553,2 kg/jam (0,027 %, toleransi recycle).
+  * Kondisi operasi sesuai LOG-136/137.
+* **Temuan pada Rev E dan perbaikannya (Rev 0)**:
+  * **Kop**: masih kop sebelum TPL Rev 2 (lineweight teks lama, status IFR). Gambar dipindah ke TPL-IC-DME-GEN-001 Rev 2.
+  * **Simbol alat**: masih blok pustaka lama `ISO10628_Equipment` (layer SYM_*). Diganti blok LIB-IC-DME-GEN-001 Rev 0 (layer 0) pada titik, skala dan rotasi yang sama.
+    * Pompa `ISO_8093` tidak ada di LIB Rev 0, sehingga diganti `ISO_2322` (pompa sentrifugal, sesuai LEG Rev 2 lembar 4).
+    * T-101 ISO_2062, E-101 X8079, R-101 X8015 dan E-102 2512 tetap (aturan tim heater/cooler).
+  * **REFERENCE DWG**: masih menyebut `ISO10628_Equipment`, `ISA51_Instruments` dan "LEGEND REV 1". Diganti PID, BFD Rev 0, LEG Rev 2, TPL Rev 2, LIB-001 Rev 0, KAK/DWSIM dan nomor lama DME-PFD-001.
+  * **Garis utilitas dan panah**: utilitas memakai linetype `PFD_UTIL` dan panah SOLID. Diubah ke `PID_UTIL` 0,35 mm (LEG Rev 2) dan panah HATCH.
+  * **Label utilitas**: diberi kode LEG (HOS/HOR, MPS, BFW, CWS/CWR); satuan °C ditulis `degC` seperti LEG.
+  * **Catatan gambar**:
+    * Catatan 4 kop "INSTRUMENTATION PER ISA-5.1…" diganti rujukan simbol ISO 10628-2/LIB-001, karena PFD tanpa I&C (LOG-079).
+    * Catatan F/G/H diselaraskan dengan LEG/LIB.
+    * Catatan J sekarang menyatakan keputusan LOG-136 (S-114 15,5 bar(a) < T-101 16,7 bar(a), pompa booster sisi Area 1 di PSTF 2).
+    * Catatan K baru: S-107 89 °C / 10,4 bar(a) / 10.553,2 kg/jam dikonfirmasi Area 2.
+  * **Kop R-101**: "(MULTITUBULAR, FIXED BED)".
+  * **Geometri proses, nomor jalur dan tabel HMB**: tidak berubah dari Rev E yang disetujui dosen.
+* **Revisi**: Rev 0 **IFC**, 20-12-26, IH RG RG OK OK (baris B–E dipertahankan); status sesuai skema PRO §5 (terbit = angka 0).
+  * Builder: `CAPSTONE_DME_AREA1/03_CAD_DWG/_backup/build_PFD-IC-DME-REA-001_Rev0_2026-12-20.py`.
+  * Save/plot: `save_plot_PFD_Rev0_2026-12-20.py` (AutoCAD, AC1027, plot Model 1:1 monochrome).
+  * Verifikasi: 0 layer di luar TPL, 0 SOLID, 0 tag I&C, blok LIB 100 % di layer 0.
+* **Drive**:
+  * `03_CAD_DWG/pfd`: pdf `1Oa7dggp…`, dwg `1zQ0URhb…`, dxf `1frNQM4G…`, png `1kbDrDXx…`.
+  * Serahan: `02_LAMPIRAN_PDF/A3_PFD-IC-DME-REA-001_Rev0_A3.pdf` (`1qMj3uZ8…`); `03_NATIVE` .dwg (`1sHpYxZi…`) dan .dxf (`1qPEyZ9I…`). Dengan ini kekurangan DWG native PFD (Matrix no. 11) tertutup.
+  * Berkas Rev E (3 di pfd, 2 di serahan) dipindah ke 99_ARSIP dengan akhiran `_preLOG139`. Staging lokal Rev E dipindah ke `pfd/_arsip`.
+* **Repo/Sheets**:
+  * `google_workspace_registry.json`: 5 entri Rev E ditandai arsip; 7 entri baru `pfd_ic_dme_rea_001_rev0_*` dan `serahan_pfd_rev0_*`.
+  * Matrix Daftar Dokumen no. 4 dan no. 11 diperbarui. Baris no. 12 (P&ID) sempat tertimpa dan sudah dipulihkan.
+* **Terbuka**:
+  * Laporan LaTeX/Gdoc masih Rev E: Gambar 3.1, Lampiran A.3, Lampiran C, ringkasan, Bab 2/3. Bersama Gambar 3.2 BFD (LOG-138), perlu bangun ulang dan unggah ulang Laporan.
+  * Rujukan "PFD Rev E" di FDS 0.5.4, URS Rev 0, DBS Rev 0 dan PRO Tabel 3 diperbarui pada revisi berikut dokumen itu.
+  * LEG Rev 2 tabel E menulis kode DME "> 99.9 %", sedangkan RFP > 99,99 % mol. Ini koreksi untuk LEG Rev 3.
+  * P&ID Rev E belum dimigrasi ke LIB-002 dan TPL Rev 2.
+  * Status IFC dipilih Rakai (gambar proyek yang sudah disetujui); PM dapat mengubahnya.
+
+---
+
 ### [LOG-138] 2026-12-20 WIB — BFD Area 1 difinalkan: BFD-IC-DME-REA-001 Rev 0 (IFU) A3, nama sesuai PRO, folder Drive 03_CAD_DWG/bfd
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek dan recheck terkait BFD, lakukan finalisasi dan fiksasi, rename sesuai aturan penamaan, serta taruh di folder yang sesuai").
 * **Temuan pada draf**: BFD hanya PNG matplotlib (`DME-BFD-001` / `BFD-IC-DME-REA-001_Area1_draft.png`), tanpa kop TPL, tanpa revisi, ada di akar 03_CAD_DWG. Isi perlu diselaraskan dengan LOG-136/137 (S-107 dikonfirmasi Area 2, S-114 + booster PSTF 2, kemurnian RFP > 99,99 % mol).
