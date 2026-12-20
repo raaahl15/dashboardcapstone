@@ -675,13 +675,24 @@
       },
       {
         "key": "fds_rev054_terkendali_pdf_log117",
-        "title": "A2_FDS-IC-DME-REA-001_Rev0.5.4.pdf",
+        "title": "A2_FDS-IC-DME-REA-001_Rev0.5.4_preLOG141.pdf",
         "id": "1QxioAkJjKe6ByCsl9pjkYQjlzymdTaqw",
         "url": "https://drive.google.com/file/d/1QxioAkJjKe6ByCsl9pjkYQjlzymdTaqw/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+        "group": "Lampiran Dokumen Terkendali",
+        "note": "ARSIP LOG-141 (digantikan serahan_fds_rev0_pdf): FDS Rev 0.5.4 salinan terkendali, nomor baru FDS-IC-DME-REA-001 (catatan editorial di baris 0.5.4) (LOG-117)",
+        "sha256_16": "4f6d0e7459e645f1",
+        "archived": true
+      },
+      {
+        "key": "serahan_fds_rev0_pdf",
+        "title": "A2_FDS-IC-DME-REA-001_Rev0.pdf",
+        "id": "1uLUbVkfoS7BQ7XCZFnkXpLX2TKNzF4AH",
+        "url": "https://drive.google.com/file/d/1uLUbVkfoS7BQ7XCZFnkXpLX2TKNzF4AH/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/02_LAMPIRAN_PDF",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "FDS Rev 0.5.4 salinan terkendali, nomor baru FDS-IC-DME-REA-001 (catatan editorial di baris 0.5.4) (LOG-117)",
-        "sha256_16": "4f6d0e7459e645f1"
+        "note": "Lampiran A.2 FDS Area 1 Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan URS Rev 1, PFD Rev 0, BFD Rev 0, DBS Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6 (LOG-141)",
+        "sha256_16": "440624d7e6035c81"
       },
       {
         "key": "fds_rev054_master_pdf_log111",
@@ -696,13 +707,24 @@
       },
       {
         "key": "fds_rev054_master_pdf_log117",
-        "title": "FDS-IC-DME-REA-001_Master_Rev0.5.4.pdf",
+        "title": "FDS-IC-DME-REA-001_Master_Rev0.5.4_preLOG141.pdf",
         "id": "1KXDhRRmQOqDNHAd_lKaSAjiYI5ZbfyIr",
         "url": "https://drive.google.com/file/d/1KXDhRRmQOqDNHAd_lKaSAjiYI5ZbfyIr/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+        "group": "Lampiran Dokumen Terkendali",
+        "note": "ARSIP LOG-141 (digantikan serahan_fds_master_rev0_pdf): FDS Master Rev 0.5.4, nomor baru FDS-IC-DME-REA-001 (LOG-117)",
+        "sha256_16": "649832f61db1fe96",
+        "archived": true
+      },
+      {
+        "key": "serahan_fds_master_rev0_pdf",
+        "title": "FDS-IC-DME-REA-001_Master_Rev0.pdf",
+        "id": "1OoVPu38htdVHbayrt2lk-nEbDsKyvySf",
+        "url": "https://drive.google.com/file/d/1OoVPu38htdVHbayrt2lk-nEbDsKyvySf/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/04_PENDUKUNG",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "FDS Master Rev 0.5.4, nomor baru FDS-IC-DME-REA-001 (LOG-117)",
-        "sha256_16": "649832f61db1fe96"
+        "note": "PDF master FDS Area 1 Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan URS Rev 1, PFD Rev 0, BFD Rev 0, DBS Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6 (LOG-141)",
+        "sha256_16": "dd8081dbb10c9690"
       },
       {
         "key": "idx_revD_pdf_log111",
@@ -798,12 +820,12 @@
       },
       {
         "key": "fds_rev054_controlled_gdoc",
-        "title": "FDS-IC-DME-REA-001 Rev 0.5.4 salinan terkendali (Google Docs)",
+        "title": "FDS-IC-DME-REA-001 Rev 0 salinan terkendali (Google Docs)",
         "id": "11xu46-sUSRcGhJn4pdar2oPNgRn4ELebSl1nAJUJZB8",
         "url": "https://docs.google.com/document/d/11xu46-sUSRcGhJn4pdar2oPNgRn4ELebSl1nAJUJZB8/edit",
         "folder": "07_FINAL_DELIVERABLES_PDF/SUMBER_GDOCS_DOKUMEN_TERKENDALI_PSTF1",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "Versi Google Docs salinan terkendali FDS (LOG-109); nomor diganti FDS-IC-DME-REA-001 (LOG-117)"
+        "note": "Google Docs salinan terkendali FDS, kini Rev 0 IFU disetujui Dosen Pembimbing (LOG-141). Key lama dipertahankan."
       },
       {
         "key": "idx_ic_dme_rea_001_revD_pdf",
@@ -2083,13 +2105,24 @@
       },
       {
         "key": "serahan_fds_docx_log117",
-        "title": "A2_FDS-IC-DME-REA-001_Rev0.5.4.docx",
+        "title": "A2_FDS-IC-DME-REA-001_Rev0.5.4_preLOG141.docx",
         "id": "1lomLnmaFPJWWOsOtVQmaQIrpJPzavPfQ",
         "url": "https://drive.google.com/file/d/1lomLnmaFPJWWOsOtVQmaQIrpJPzavPfQ/view",
+        "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+        "group": "Serahan PSTF 1",
+        "note": "ARSIP LOG-141 (digantikan serahan_fds_rev0_docx): Word FDS Rev 0.5.4 nomor baru; penulis log revisi RG (PM) (LOG-117)",
+        "sha256_16": "a581d8a54ad8fd40",
+        "archived": true
+      },
+      {
+        "key": "serahan_fds_rev0_docx",
+        "title": "A2_FDS-IC-DME-REA-001_Rev0.docx",
+        "id": "1jlqltFbAjEr5fjyi5FFtx7F1zsc7dq4J",
+        "url": "https://drive.google.com/file/d/1jlqltFbAjEr5fjyi5FFtx7F1zsc7dq4J/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/03_NATIVE",
         "group": "Serahan PSTF 1",
-        "note": "Word FDS Rev 0.5.4 nomor baru; penulis log revisi RG (PM) (LOG-117)",
-        "sha256_16": "a581d8a54ad8fd40"
+        "note": "Native Word FDS Area 1 Rev 0 (IFU), disetujui Dosen Pembimbing Thomas Oka Pratama, S.T., M.Eng. 20 Des 2026; rujukan URS Rev 1, PFD Rev 0, BFD Rev 0, DBS Rev 0, LEG Rev 2, Index 59 tag, Alarm DB Rev 0.6 (LOG-141)",
+        "sha256_16": "b0f0a27020b3ea83"
       },
       {
         "key": "serahan_idx_xlsx",

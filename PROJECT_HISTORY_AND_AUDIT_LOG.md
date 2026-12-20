@@ -293,6 +293,26 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-141] 2026-12-20 WIB — FDS-IC-DME-REA-001 difinalkan jadi Rev 0 (IFU) setelah disetujui Dosen Pembimbing: Gdoc (terkendali + master), LaTeX/PDF, mirror dan Word diselaraskan dengan RFP, DWSIM, URS Rev 1, PFD Rev 0, Index 59 tag dan Alarm DB
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("sama seperti URS, cek dan recheck FDS, finalisasi dan fiksasi di gdocs dan latex lalu compile PDF; sudah disetujui dosen pembimbing, tulis namanya; sesuaikan dengan RFP, DWSIM, dan lain lain").
+* **Cek ulang** (draf 0.5.4 vs sumber):
+  * DWSIM/HMB: setpoint dan laju FDS (S-102 8.321 kg/jam, S-104 250 °C, E-101 4.726 kW, P-101 5,65 kW / dP 14,5 bar, S-107 89 °C / 10,4 bar(a), S-114 2.234,7 kg/jam 25,3 °C, PV-103 ≈ 3,8 bar) sama dengan `hmb_streams.json`; tidak ada nilai desain yang berubah.
+  * RFP: kemurnian DME > 99,99 % mol (Tabel 1) dipakai untuk menutup catatan Bab 8 butir 1 (LOG-137).
+  * Tidak sinkron (diperbaiki): status "Draft / DRAF UNTUK REVIEW PM"; rujukan PFD Rev E, Index 57 tag, ISA-5.1 tanpa tahun, URS belum disebut; booster S-114 masih "diusulkan" (kini keputusan PM 20-12-26, URS TBD-08); konfirmasi S-107 oleh Area 2 (LOG-136) belum dicatat; Bab 2 hanya TAH-104 (kini TAL/TAH-104); prioritas alarm Alarm DB Rev 0.6 belum dirujuk; neraca pabrik 0,034 % (LOG-137) belum dicatat.
+* **Rev 0** (skema PRO §5: 0.1–0.5.4 = draf, terbitan pertama = Rev 0; status IFU):
+  * Kop/approval: Rev 0, 20 Desember 2026, approver **Thomas Oka Pratama, S.T., M.Eng. (Dosen Pembimbing)**, diperiksa PM. Baris log revisi Rev 0 (penulis Altaf Ramadhan Parvez).
+  * Bab 1 rujukan: URS Rev 1, DBS Rev 0, BFD Rev 0, PFD Rev 0 (IFC), P&ID Rev E, LEG Rev 2, Index 59 tag / IDX Rev D, Alarm DB Rev 0.6, ANSI/ISA-5.1-2024. Bab 4 dan 6.1/6.2/8 diperbarui seperti di atas; Bab 6.2 mencatat PT-103 H dan PAH-106 belum ada di Alarm DB (ditambah di rasionalisasi alarm PSTF 2). Bab 8 butir baru "Status Rev 0".
+* **Berkas**:
+  * Google Docs salinan terkendali `11xu46-sUSRcGhJn4pdar2oPNgRn4ELebSl1nAJUJZB8` (judul → "FDS-IC-DME-REA-001 Rev 0 (salinan terkendali) …") dan master `1PFiIfHzHZzQxRegLekQ-NUGTXEvloy-lQOi0O3T34wg` diedit di tempat (link tetap), deskripsi Drive diisi.
+  * Mirror `06_COLLABORATIVE_WORKSPACE/mirrors/FDS-IC-DME-REA-001.md` disamakan (status ACC Pembimbing, last_updated 2026-12-20).
+  * LaTeX `FDS-IC-DME-REA-001_Terkendali_Rev0.tex` (PDF 11 hlm, sha256 `440624d7e6035c81`) dan `FDS-IC-DME-REA-001_Master_Rev0.tex` (PDF 10 hlm, `dd8081dbb10c9690`); tex 0.5.4 dihapus dari repo, salinan di `CAPSTONE_DME_AREA1\03_CAD_DWG\_backup\latex_2026-12-20_preLOG141`. `build_all_latex.ps1` dan `lampiran.tex` (A.2, Lampiran C no. 2) menunjuk Rev 0 (jumlah halaman tetap 11). PDF disalin ke `CAPSTONE_DME_AREA1\07_FINAL_DELIVERABLES_PDF` (0.5.4 dipindah ke folder backup).
+  * Word `controlled_docs_2026-12-13\out\FDS-IC-DME-REA-001_Rev0.docx` dari mirror (sha256 `b0f0a27020b3ea83`).
+  * Drive serahan: `A2_FDS-IC-DME-REA-001_Rev0.pdf` (02_LAMPIRAN_PDF, `1uLUbVkfoS7BQ7XCZFnkXpLX2TKNzF4AH`), `A2_FDS-IC-DME-REA-001_Rev0.docx` (03_NATIVE, `1jlqltFbAjEr5fjyi5FFtx7F1zsc7dq4J`), `FDS-IC-DME-REA-001_Master_Rev0.pdf` (04_PENDUKUNG, `1OoVPu38htdVHbayrt2lk-nEbDsKyvySf`); ketiga berkas 0.5.4 dipindah ke 01_PROJECT_WORKSPACE/99_ARSIP sebagai `_preLOG141`.
+  * Registry: 3 entri 0.5.4 diarsipkan, kunci baru `serahan_fds_rev0_pdf/docx`, `serahan_fds_master_rev0_pdf`, entri Gdoc diperbarui. Matrix Daftar Dokumen no. 3 (baris 9), no. 10 (baris 17), no. 21 (baris 30) → Rev 0.
+* **Terbuka**: Laporan PDF belum dibangun ulang (Bab 2 dan Lampiran A.2 akan ikut saat dibangun); DBS masih merujuk PFD Rev E; PT-103 H dan PAH-106 belum di Alarm DB; P&ID masih Rev E (draf).
+
+---
+
 ### [LOG-140] 2026-12-20 WIB — URS-IC-DME-REA-001 difinalkan jadi Rev 1 (IFU) setelah disetujui Dosen Pembimbing: Gdoc, LaTeX/PDF dan Word diselaraskan dengan RFP, DWSIM, PFD Rev 0, Index 59 tag dan Alarm DB
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek dan recheck URS, finalisasi dan fiksasi di gdocs dan latex lalu compile PDF; sudah disetujui dosen pembimbing, tulis namanya; sesuaikan dengan RFP, DWSIM, dan lain lain").
 * **Cek ulang** (URS Rev 0 vs sumber):
