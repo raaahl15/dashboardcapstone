@@ -11,10 +11,10 @@ source_data:
   - "../tag_map.csv (FINAL)"
 author: "Ihsaan Zauhair Tsaqif Prawira (PIC); ekstraktor oleh Claude Code (AI)"
 reviewer: "Altaf Ramadhan Parvez"
-status: "WIP"
-review_evidence: ""
+status: "Review Internal"
+review_evidence: "Cek ulang independen neraca massa, komponen, stoikiometri dan energi 2026-12-20 (LOG-137)"
 google_ref: ""
-last_updated: "2026-11-03"
+last_updated: "2026-12-20"
 tags: ["DWSIM", "HMB", "JSON", "Generated", "Area-100"]
 ---
 
@@ -22,7 +22,7 @@ tags: ["DWSIM", "HMB", "JSON", "Generated", "Area-100"]
 
 > ⚠️ **FILE HASIL GENERATE — jangan edit manual.** Buat ulang dengan `npm run sync:dwsim` setiap kali `DME.dwxmz` berubah, lalu commit keduanya dalam satu commit.
 >
-> **Status WIP:** nilai berasal dari model DWSIM (bukan placeholder). Asal-usul model **terjawab (LOG-024)**: Tabel 1 RFP KAK-IC-DME-2026-001 mengutip fraksi mol yang identik dengan model ini, jadi model adalah **referensi klien dari dokumen lelang** (menjelaskan metadata simpan 2021-05-25, DWSIM 6.5, +05:30). Sebelum angka dikutip, IH menulis sitasi RFP dan rujukan literatur kondisi operasi (Blueprint §3.1).
+> **Status Review Internal (2026-12-20, LOG-137):** nilai berasal dari model DWSIM referensi klien (Tabel 1 RFP KAK-IC-DME-2026-001 identik, LOG-024). Sitasi dan rujukan kondisi operasi sudah tertulis: model dikutip sebagai bagian RFP (Laporan Bab 3, Tabel 3.4); kondisi R-101 dan batas katalis merujuk Turton dkk. (2018), Berčič & Levec (1993), dan WVU (Laporan Bab 1); kemurnian produk mengikuti RFP §2.2 (> 99,99 % mol). Hasil cek ulang neraca ada di §3a. Model dan JSON tidak berubah (sha256 cocok).
 
 ## 1. Skema v1
 
@@ -69,13 +69,13 @@ Konversi satuan dari internal DWSIM: K → degC (−273,15), Pa → bar (÷10⁵
 Tabel di atas hanya ringkasan; angka acuan selalu `hmb_streams.json` terbaru (cek `meta.extracted_at` dan `meta.source_sha256`).
 
 ## 3. Temuan dari Ekstraksi Pertama
-1. **Konversi metanol R-101 ≈ 80 %** (fraksi mol 0,966 → 0,193), produk DME di Area 2 (S-08) 5.891,5 kg/h murni. IH perlu mencocokkan dengan target kapasitas TOR dan konversi kesetimbangan literatur.
+1. **Konversi metanol R-101 ≈ 80 %** (fraksi mol 0,966 → 0,193), produk DME di Area 2 (S-08) 5.891,5 kg/h murni. IH perlu mencocokkan dengan target kapasitas TOR dan konversi kesetimbangan literatur. **Selesai (LOG-137):** RFP tidak menetapkan kapasitas; produksi 47.132 t/tahun pada 8.000 jam (EST Rev 0, Bab 4). Konversi 80 % berada di bawah batas kesetimbangan (Keq ≈ 19,5 pada 250 °C, WVU) dan sesuai pola Turton (Laporan Bab 1, TBD-04 ditutup 13 Des 2026).
 2. **S-107 di model: 89,0 °C, 10,4 bar, fraksi uap 0,07.** Logbook/MoM cockpit menyebut efluen "terkunci pada 45 °C dan 10 bar" dengan komposisi MeOH 0,18 / DME 0,41 / H₂O 0,41. Komposisi hampir sama, **suhu berbeda 44 °C**. Perlu disepakati dengan Area 2 mana yang berlaku, lalu model atau dokumen diperbarui. **Selesai (LOG-136, 20 Des 2026):** Area 2 mengonfirmasi nilai HMB (89 °C, 10,4 bar(a), 10.553,2 kg/jam, fraksi uap 0,07); angka 45 °C di logbook/MoM cockpit tidak berlaku.
 3. **S-106 (outlet cair reaktor) laju alirnya nol**, konsisten dengan reaktor fase gas. Tag tetap dipertahankan (keputusan tag_map FINAL).
 4. **Duty R-101 negatif** artinya panas dilepas reaktor (eksotermik); sistem pendingin reaktor perlu dirancang untuk ±733 kW.
 5. Model terakhir dihitung dan disimpan **2021-05-25 (+05:30)**: model referensi klien dari RFP (terverifikasi LOG-024).
 
-## 4. SOP
+## 3a. Cek Ulang Neraca (2026-12-20, LOG-137)
 1. Jalankan DWSIM sampai konvergen, simpan `DME.dwxmz`.
 2. `npm run sync:dwsim` (Python 3.12+, hanya pustaka standar). Skrip gagal dan **tidak** menulis file bila ada tag hilang/duplikat, nilai kosong, fraksi mol tidak 1, objek belum terhitung, atau neraca massa > 0,5%.
 3. `npm run test:py` (butuh `.venv`, lihat README) untuk uji ekstraktor.

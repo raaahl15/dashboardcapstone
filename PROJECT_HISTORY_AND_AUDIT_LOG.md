@@ -293,6 +293,24 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-137] 2026-12-20 WIB — Cek ulang DWSIM dan HMB final: neraca tertutup, companion DME/HMB naik ke Review Internal, kemurnian DME ikut RFP, TAL-104 dan LAH-105 masuk Index dan Alarm DB
+* **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("cek dan recheck simulasi DWSIM dan HMB final, neraca tertutup dan kondisi operasi beserta rujukan dan statusnya"). Keputusan PM atas tiga temuan: (1) kerjakan pembaruan companion, (2) batas kemurnian ikut RFP, (3) TAL-104/LAH-105 ditambahkan.
+* **Cek ulang independen** (`DME.dwxmz` sha256 = `meta.source_sha256`, model tidak berubah sejak 3 Nov):
+  * Neraca massa per unit: galat maks. 0,027 % (M-101, toleransi recycle). Pabrik: 8.321,3 kg/jam masuk; 8.318,5 kg/jam keluar (S-08 + S-11); selisih 0,034 %.
+  * Stoikiometri R-101: MeOH 255,79 kmol/jam → DME 127,89 + H₂O 127,89 kmol/jam, konversi 80,00 % per lintasan, 99,5 % keseluruhan.
+  * Σ fraksi mol = 1, laju massa ÷ molar = BM. Energi R-101 −733 kW ≈ −20,6 kJ/mol DME (250 °C); E-101/E-102 dan utilitas Bab 4 konsisten.
+  * Kondisi operasi HMB vs desain Rev E (P-101, T-101 16,7 bar(a), ΔP E-102 + PV-103, S-114 booster) semua punya dasar tertulis (FDS §1.1, Laporan Bab 1/3) dan persetujuan PM/dosen.
+* **Kemurnian DME**: RFP §2.2 dan Tabel 1 = **> 99,99 % mol** (DWSIM 0,999983). Nilai 99,90 % (AAL-201 lama) tidak berlaku; alarm milik Area 2.
+* **Berkas diubah**:
+  * `01_PROCESS_SIMULATION_DWSIM/simulation_files/DME.md` 1.0: tanda [PERLU DIKONFIRMASI] diganti nilai + rujukan (RFP, Turton, Berčič & Levec, WVU, EST Rev 0), tabel cek ulang, status WIP → **Review Internal** (reviewer belum mengisi).
+  * `01_PROCESS_SIMULATION_DWSIM/exported_data/hmb_streams.md` 1.1: temuan no. 1 dan 2 selesai, §3a cek ulang, status → **Review Internal**.
+  * Master Instrument Index (Sheets `1-BvV9…`): + `TAL-104` (L 240 °C, baris 26) dan `LAH-105` (H 75 %, baris 33), 57 → **59 tag**. CSV repo disinkron penuh via `pull:sheets`; ikut masuk 12 baris setpoint FDS Rev 0.5.1 yang sudah ada di Sheets sejak 13 Des tetapi belum ter-pull. Companion 1.3.
+  * `Master_Alarm_Database_ISA182.csv/.md` 0.6: + `TAL-104` 240 °C (Class 3), `LAH-105` 75 % (Class 3); setpoint `TAH-104` 260 °C, `LAL-105` 25 %, `LAL-113` 30 % dari FDS §6.2 (sebelumnya TBD); catatan kemurnian → RFP.
+  * `tag_validation_report.json/.md` 0.4: `validate:tags` **0 ERROR, 0 WARNING** (sebelumnya 2 WARNING).
+* **Terbuka**: catatan AAL-201 di FDS-IC-DME-REA-001 (mirror Bab 8 + tex Rev 0.5.4) diperbarui pada revisi FDS berikutnya; PAH-106 dan alarm H PT-103 ada di Index/FDS tetapi belum di Alarm DB (rasionalisasi PSTF 2); reviewer DME.md/hmb_streams.md (IH/Altaf) mengisi lalu status naik ke Diajukan; validator dijalankan dengan DXF P&ID saat migrasi ke LIB Rev 0.
+
+---
+
 ### [LOG-136] 2026-12-20 WIB — Tinjauan kesepakatan antarmuka Area 1 dengan Area 2/3: S-107 dikonfirmasi Area 2, S-114 tetap pompa booster PSTF 2
 * **Pelaksana**: Claude Code (AI agent "Rakai"), atas permintaan PM Rahul ("tinjau kesepakatan antarmuka dengan area lain apa saja dan berapa nilainya serta statusnya").
 * **Hasil tinjauan** (sumber: FDS-IC-DME-REA-001 §4–5, HMB DWSIM, LOG):

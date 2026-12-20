@@ -13,11 +13,13 @@ reviewer: "Altaf Ramadhan Parvez"
 status: "Draft"
 review_evidence: ""
 google_ref: "https://docs.google.com/spreadsheets/d/1-BvV9mhCch-APvT72VyMZlRTp4wXACQ_lQA2tuYV5kM/edit"
-last_updated: "2026-12-13"
+last_updated: "2026-12-20"
 tags: ["Instrument Index", "IO List", "ISA-5.1"]
 ---
 
 # Panduan Penggunaan: Master_Instrument_Index_DME.csv
+
+> ✅ **2026-12-20 (LOG-137):** **59 tag**. Ditambah `TAL-104` (L 240 °C) dan `LAH-105` (H 75 %), yang sebelumnya hanya disebut di FDS §6.2 (WARNING `validate_tags.py`). CSV disinkron penuh dari Sheets via `pull:sheets`, sekaligus membawa setpoint alarm FDS Rev 0.5.1 (`PT-103` H, `TAH-104`, `LAL-105`, `PAH-106`, `LAL-113`, toleransi kontroler) yang sudah ada di Sheets sejak 13 Des tetapi belum ter-pull.
 
 > ✅ **Rev D (2026-12-13, LOG-102/LOG-103).** CSV ini berisi **57 tag** sesuai P&ID PID-IC-DME-REA-001 Rev D (disetujui PM 13 Des 2026). Tab `Instrument_Index` di Google Sheets sudah disamakan dengan CSV ini (A1:O58, LOG-103), jadi `pull:sheets` kembali aman.
 > - Topologi: P-101A/B → T-101 drum bertekanan.

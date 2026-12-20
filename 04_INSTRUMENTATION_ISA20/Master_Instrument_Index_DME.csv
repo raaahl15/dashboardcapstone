@@ -16,23 +16,25 @@ TSHH-102,PID-IC-DME-REA-001,"Trip suhu tinggi-tinggi R-101 (voting 2oo3 di logic
 XA-102,PID-IC-DME-REA-001,"Alarm trip SIS R-101 di HMI [lingkup PSTF 2, arahan Bimbingan 6]",DCS (CCR),R-101,Soft (SIS ke HMI),Soft,0,1,State,Aktif saat TSHH-102 trip,-,SIS / ESD,"YES (SIL TBD, HAZOP/LOPA)",ASUMSI
 XV-102,PID-IC-DME-REA-001,"Katup shut-off darurat umpan masuk R-101 (ESDV) [lingkup PSTF 2, arahan Bimbingan 6]",Inlet R-101,"6""-ME-10-1004-A3A-IH",Limit switch 24VDC (posisi buka/tutup),DI,0,1,State,Tutup saat TSHH-102 trip,FC,SIS / ESD,"YES (SIL TBD, HAZOP/LOPA)",ASUMSI
 XY-102,PID-IC-DME-REA-001,"Solenoid aktuator XV-102 [lingkup PSTF 2, arahan Bimbingan 6]",Inlet R-101,"6""-ME-10-1004-A3A-IH",24VDC Solenoid,DO,0,1,State,De-energize to trip,FC,SIS / ESD,"YES (SIL TBD, HAZOP/LOPA)",ASUMSI
-PT-103,PID-IC-DME-REA-001,Transmitter tekanan efluen R-101,Outlet R-101,"6""-EFF-10-1005-S3A-IH",HART (4-20mA),AI,0,25,bar(a),-,-,DCS,NO,ASUMSI
+PT-103,PID-IC-DME-REA-001,Transmitter tekanan efluen R-101,Outlet R-101,"6""-EFF-10-1005-S3A-IH",HART (4-20mA),AI,0,25,bar(a),"H: 15,5 bar(a) (alarm H di DCS, SP 14,7 + 0,8 bar; sah bila set PSV-101 >= ~16,1 barg, TBD-01; FDS §6.2 Rev 0.5.1)",-,DCS,NO,ASUMSI
 PIC-103,PID-IC-DME-REA-001,"Kontrol tekanan R-101 / efluen (tekanan balik, keputusan WO-025)",DCS (CCR),"6""-EFF-10-1005-S3A-IH",Soft (DCS),Soft,0,25,bar(a),"SP 14,7 bar(a) (HMB S-105)",-,DCS,NO,ASUMSI
 PV-103,PID-IC-DME-REA-001,"Katup tekanan balik efluen di S-107 sebelum batas Area 2 (ambil ±3,8 bar)",S-107 sebelum batas Area 2,"3""-EFF-10-1007-A1A-PP",HART (4-20mA) + I/P,AO,0,100,%,Sizing TBD (CALC_ISA75),FO,DCS,NO,ASUMSI
 PSV-101,PID-IC-DME-REA-001,Katup pengaman tekanan lebih R-101,R-101 top,R-101,Mechanical,Mechanical,0,16,bar(g),Set: TBD < tekanan desain R-101 (CALC_API520),-,Autonomous,YES (Safety),PLACEHOLDER
-TT-104,PID-IC-DME-REA-001,Transmitter suhu keluaran E-101 (umpan reaktor),Outlet E-101,"6""-ME-10-1004-A3A-IH",HART (4-20mA),AI,0,400,degC,-,-,DCS,NO,ASUMSI
-TIC-104,PID-IC-DME-REA-001,Kontrol suhu keluaran E-101 (umpan reaktor) lewat minyak panas,DCS (CCR),"6""-ME-10-1004-A3A-IH",Soft (DCS),Soft,0,400,degC,SP 250 degC (HMB S-104),-,DCS,NO,ASUMSI
+TT-104,PID-IC-DME-REA-001,Transmitter suhu keluaran E-101 (umpan reaktor),Outlet E-101,"6""-ME-10-1004-A3A-IH",HART (4-20mA),AI,0,400,degC,"Penanda L/H: TAL-104/TAH-104 = 240/260 degC (SP ±10 degC, aturan TT-101; FDS §6.2 Rev 0.5.1)",-,DCS,NO,ASUMSI
+TIC-104,PID-IC-DME-REA-001,Kontrol suhu keluaran E-101 (umpan reaktor) lewat minyak panas,DCS (CCR),"6""-ME-10-1004-A3A-IH",Soft (DCS),Soft,0,400,degC,"SP 250 degC (HMB S-104); toleransi ±2,0 degC (FDS Tabel 6.1 Rev 0.5.1)",-,DCS,NO,ASUMSI
 TV-104,PID-IC-DME-REA-001,"Katup kendali minyak panas E-101 (aliran balik, 300/200 degC)",Hot oil return E-101,E-101,HART (4-20mA) + I/P,AO,0,100,%,Sizing TBD (CALC_ISA75),FC,DCS,NO,ASUMSI
-TAH-104,PID-IC-DME-REA-001,Alarm suhu tinggi keluaran E-101,DCS (CCR),"6""-ME-10-1004-A3A-IH",Soft (DCS),Soft,0,400,degC,H: TBD (rasionalisasi alarm ISA-18.2),-,DCS,NO,PLACEHOLDER
-LT-105,PID-IC-DME-REA-001,Transmitter level T-101,T-101,T-101,"HART (4-20mA), DP",AI,0,100,%,-,-,DCS,NO,ASUMSI
-LIC-105,PID-IC-DME-REA-001,Kontrol level T-101 (memanipulasi keluaran T-101 = umpan reaktor S-103),DCS (CCR),T-101,Soft (DCS),Soft,0,100,%,SP 50 %,-,DCS,NO,ASUMSI
+TAL-104,PID-IC-DME-REA-001,Alarm suhu rendah keluaran E-101,DCS (CCR),"6""-ME-10-1004-A3A-IH",Soft (DCS),Soft,0,400,degC,"L: 240 degC (SP -10 degC; FDS §6.2 Rev 0.5.1, keputusan PM 13 Des 2026)",-,DCS,NO,ASUMSI
+TAH-104,PID-IC-DME-REA-001,Alarm suhu tinggi keluaran E-101,DCS (CCR),"6""-ME-10-1004-A3A-IH",Soft (DCS),Soft,0,400,degC,"H: 260 degC (SP +10 degC; FDS §6.2 Rev 0.5.1, keputusan PM 13 Des 2026)",-,DCS,NO,ASUMSI
+LT-105,PID-IC-DME-REA-001,Transmitter level T-101,T-101,T-101,"HART (4-20mA), DP",AI,0,100,%,Penanda L/H: LAL-105/LAH-105 = 25/75 % (sekitar 5 menit ke kosong/penuh pada laju normal; FDS §6.2 Rev 0.5.1),-,DCS,NO,ASUMSI
+LIC-105,PID-IC-DME-REA-001,Kontrol level T-101 (memanipulasi keluaran T-101 = umpan reaktor S-103),DCS (CCR),T-101,Soft (DCS),Soft,0,100,%,SP 50 %; toleransi ±10 % (kendali level rata-rata; FDS Tabel 6.1 Rev 0.5.1),-,DCS,NO,ASUMSI
 LV-105,PID-IC-DME-REA-001,Katup kendali level T-101 (keluaran T-101 ke E-101),"Outlet T-101 (S-103, ke E-101)","2""-ME-10-1003-A1A-NI",HART (4-20mA) + I/P,AO,0,100,%,"Kv 11,87 / 22,93 / 4,45 normal/maks/min; dP 1,0/0,42/1,78 bar, P1 16,73 bar(a) (CALC_ISA75 rev 1.4, FDS §1.1)",FC,DCS,NO,ASUMSI
 LG-105,PID-IC-DME-REA-001,Gelas penduga level T-101 (lokal),T-101,T-101,Mechanical,Mechanical,0,100,%,-,-,Lokal,NO,ASUMSI
-LAL-105,PID-IC-DME-REA-001,Alarm level rendah T-101,DCS (CCR),T-101,Soft (DCS),Soft,0,100,%,L: TBD (rasionalisasi alarm ISA-18.2),-,DCS,NO,PLACEHOLDER
+LAL-105,PID-IC-DME-REA-001,Alarm level rendah T-101,DCS (CCR),T-101,Soft (DCS),Soft,0,100,%,"L: 25 % (sekitar 5 menit sebelum T-101 kosong pada laju normal; FDS §6.2 Rev 0.5.1, keputusan PM 13 Des 2026)",-,DCS,NO,ASUMSI
+LAH-105,PID-IC-DME-REA-001,Alarm level tinggi T-101,DCS (CCR),T-101,Soft (DCS),Soft,0,100,%,"H: 75 % (sekitar 5 menit sebelum T-101 penuh pada laju normal; FDS §6.2 Rev 0.5.1, keputusan PM 13 Des 2026)",-,DCS,NO,ASUMSI
 PT-106,PID-IC-DME-REA-001,"Transmitter tekanan T-101 (drum bertekanan ~16,7 bar(a); indikasi & alarm, terpisah dari PT-116)",T-101 top,T-101,HART (4-20mA),AI,0,25,bar(a),-,-,DCS,NO,ASUMSI
 PSV-102,PID-IC-DME-REA-001,Katup pengaman tekanan lebih T-101 (buang ke flare),T-101 top,T-101,Mechanical,Mechanical,0,25,bar(g),"Set: 19 barg = tekanan desain T-101 (FDS §1.1, Rev E, API 520/526)",-,Autonomous,YES (Safety),PLACEHOLDER
 PI-106,PID-IC-DME-REA-001,Indikator tekanan T-101 di DCS (dari PT-106),DCS (CCR),T-101,Soft (DCS),Soft,0,25,bar(a),-,-,DCS,NO,ASUMSI
-PAH-106,PID-IC-DME-REA-001,Alarm tekanan tinggi T-101 (dari PT-106),DCS (CCR),T-101,Soft (DCS),Soft,0,25,bar(a),"H: TBD, di bawah set PSV-102 (rasionalisasi alarm ISA-18.2)",-,DCS,NO,PLACEHOLDER
+PAH-106,PID-IC-DME-REA-001,Alarm tekanan tinggi T-101 (dari PT-106),DCS (CCR),T-101,Soft (DCS),Soft,0,25,bar(a),"H: 17,5 bar(a) = 16,5 barg (sekitar 87 % set PSV-102 19 barg; FDS §6.2 Rev 0.5.1, keputusan PM 13 Des 2026)",-,DCS,NO,ASUMSI
 PI-107,PID-IC-DME-REA-001,Indikator tekanan isap P-101A/B (lokal),Suction header P-101A/B,"3""-ME-10-1001-A1A-NI",Pressure gauge (bourdon),Mechanical,-1,3,bar(g),-,-,Lokal,NO,ASUMSI
 PI-108A,PID-IC-DME-REA-001,Indikator tekanan discharge P-101A (lokal),Discharge P-101A,"2""-ME-10-1002-A1A-NI",Pressure gauge (bourdon),Mechanical,0,25,bar(g),-,-,Lokal,NO,ASUMSI
 PI-108B,PID-IC-DME-REA-001,Indikator tekanan discharge P-101B (lokal),Discharge P-101B,"2""-ME-10-1002-A1A-NI",Pressure gauge (bourdon),Mechanical,0,25,bar(g),-,-,Lokal,NO,ASUMSI
@@ -40,19 +42,19 @@ TT-109,PID-IC-DME-REA-001,Transmitter suhu keluaran E-102 (efluen ke Area 2),Out
 TIC-109,PID-IC-DME-REA-001,Kontrol suhu keluaran E-102,DCS (CCR),"3""-EFF-10-1007-A1A-PP",Soft (DCS),Soft,0,200,degC,SP 89 degC (HMB S-107),-,DCS,NO,ASUMSI
 TV-109,PID-IC-DME-REA-001,Katup kendali air pendingin E-102 (CW return),CW return E-102,E-102,HART (4-20mA) + I/P,AO,0,100,%,-,FO,DCS,NO,ASUMSI
 PT-111,PID-IC-DME-REA-001,Transmitter tekanan kukus sisi cangkang R-101,Steam drum / sisi cangkang R-101,R-101,HART (4-20mA),AI,0,40,bar(a),-,-,DCS,NO,ASUMSI
-PIC-111,PID-IC-DME-REA-001,"Kontrol tekanan kukus sisi cangkang R-101 (menetapkan suhu pendingin 214,9 degC)",DCS (CCR),R-101,Soft (DCS),Soft,0,40,bar(a),SP 21 bar(a),-,DCS,NO,ASUMSI
+PIC-111,PID-IC-DME-REA-001,"Kontrol tekanan kukus sisi cangkang R-101 (menetapkan suhu pendingin 214,9 degC)",DCS (CCR),R-101,Soft (DCS),Soft,0,40,bar(a),"SP 21 bar(a); toleransi ±0,3 bar (suhu didih ±0,7 degC; FDS Tabel 6.1 Rev 0.5.1)",-,DCS,NO,ASUMSI
 PV-111,PID-IC-DME-REA-001,Katup kendali kukus MP keluaran sisi cangkang R-101,Steam outlet R-101,R-101,HART (4-20mA) + I/P,AO,0,100,%,Sizing TBD (CALC_ISA75),FO,DCS,NO,ASUMSI
 PDT-112,PID-IC-DME-REA-001,Transmitter beda tekanan unggun katalis R-101,R-101 inlet-outlet,R-101,"HART (4-20mA), DP",AI,0,100,kPa,-,-,DCS,NO,ASUMSI
 PDAH-112,PID-IC-DME-REA-001,Alarm beda tekanan unggun R-101 tinggi (fouling),DCS (CCR),R-101,Soft (DCS),Soft,0,100,kPa,H: +25 kPa di atas unggun bersih (kriteria fouling Bab 1),-,DCS,NO,ASUMSI
 LT-113,PID-IC-DME-REA-001,Transmitter level air ketel sisi cangkang R-101 (steam drum),Steam drum R-101,R-101,"HART (4-20mA), DP",AI,0,100,%,-,-,DCS,NO,ASUMSI
-LIC-113,PID-IC-DME-REA-001,Kontrol level air ketel sisi cangkang R-101,DCS (CCR),R-101,Soft (DCS),Soft,0,100,%,SP 50 %,-,DCS,NO,ASUMSI
+LIC-113,PID-IC-DME-REA-001,Kontrol level air ketel sisi cangkang R-101,DCS (CCR),R-101,Soft (DCS),Soft,0,100,%,SP 50 %; toleransi ±5 % (FDS Tabel 6.1 Rev 0.5.1),-,DCS,NO,ASUMSI
 LV-113,PID-IC-DME-REA-001,Katup kendali air umpan ketel (BFW 105 degC) ke sisi cangkang R-101,BFW inlet R-101,R-101,HART (4-20mA) + I/P,AO,0,100,%,-,FO,DCS,NO,ASUMSI
-LAL-113,PID-IC-DME-REA-001,Alarm level rendah air ketel R-101 (kehilangan pendinginan),DCS (CCR),R-101,Soft (DCS),Soft,0,100,%,L: TBD (rasionalisasi alarm ISA-18.2),-,DCS,NO,PLACEHOLDER
+LAL-113,PID-IC-DME-REA-001,Alarm level rendah air ketel R-101 (kehilangan pendinginan),DCS (CCR),R-101,Soft (DCS),Soft,0,100,%,"L: 30 % (lebih awal dari LAL-105 karena kehilangan pendinginan R-101; FDS §6.2 Rev 0.5.1, keputusan PM 13 Des 2026)",-,DCS,NO,ASUMSI
 HS-115A,PID-IC-DME-REA-001,Start/stop motor P-101A dari DCS,DCS (CCR),P-101A,Soft (DCS) ke MCC,DO,0,1,State,-,-,DCS,NO,ASUMSI
 HS-115B,PID-IC-DME-REA-001,Start/stop motor P-101B (siaga) dari DCS,DCS (CCR),P-101B,Soft (DCS) ke MCC,DO,0,1,State,-,-,DCS,NO,ASUMSI
 YL-115A,PID-IC-DME-REA-001,Status run motor P-101A,DCS (CCR),P-101A,Kontak bantu MCC 24VDC,DI,0,1,State,-,-,DCS,NO,ASUMSI
 YL-115B,PID-IC-DME-REA-001,Status run motor P-101B (siaga),DCS (CCR),P-101B,Kontak bantu MCC 24VDC,DI,0,1,State,-,-,DCS,NO,ASUMSI
 PT-116,PID-IC-DME-REA-001,Transmitter tekanan T-101 untuk kendali blanket N2,T-101 top,T-101,HART (4-20mA),AI,0,25,bar(a),-,-,DCS,NO,ASUMSI
-PIC-116,PID-IC-DME-REA-001,"Kontrol tekanan T-101 (split range: PV-116A N2 masuk, PV-116B vent)",DCS (CCR),T-101,Soft (DCS),Soft,0,25,bar(a),"SP 16,7 bar(a) (FDS §1.1, hidraulik LV-105/E-101/S-103; HMB 15,5 bar(a))",-,DCS,NO,ASUMSI
+PIC-116,PID-IC-DME-REA-001,"Kontrol tekanan T-101 (split range: PV-116A N2 masuk, PV-116B vent)",DCS (CCR),T-101,Soft (DCS),Soft,0,25,bar(a),"SP 16,7 bar(a) (FDS §1.1, hidraulik LV-105/E-101/S-103; HMB 15,5 bar(a)); toleransi ±0,5 bar (FDS Tabel 6.1 Rev 0.5.1)",-,DCS,NO,ASUMSI
 PV-116A,PID-IC-DME-REA-001,Katup kendali blanket N2 masuk T-101 (split range 0-50 %),N2 inlet T-101,T-101,HART (4-20mA) + I/P,AO,0,100,%,Sizing TBD (CALC_ISA75),FC,DCS,NO,PLACEHOLDER
 PV-116B,PID-IC-DME-REA-001,Katup kendali vent T-101 ke flare (split range 50-100 %),Vent T-101,T-101,HART (4-20mA) + I/P,AO,0,100,%,Sizing TBD (CALC_ISA75),FC,DCS,NO,PLACEHOLDER

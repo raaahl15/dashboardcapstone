@@ -14,7 +14,7 @@ reviewer: "Ihsaan Zauhair Tsaqif Prawira"
 status: "WIP"
 review_evidence: ""
 google_ref: ""
-last_updated: "2026-11-04"
+last_updated: "2026-12-20"
 tags: ["Validation", "Tag", "ISA-5.1", "Generated"]
 ---
 
@@ -85,13 +85,17 @@ Pembanding: Rev A diperiksa ulang dengan index dan validator baru → 8 ERROR (`
 
 **DoD Fase 5 butir 1** ("0 phantom tag pada P&ID berstatus `Diajukan`"): gambar Rev B 0 ERROR; **PM menyatakan P&ID sudah direview dan selesai (LOG-039) → butir dicentang.** Catatan awal (sebelum review): Langkah menuju status itu: JN memeriksa Rev B di AutoCAD (tata letak teks, FE-101), IH dan JN mengonfirmasi T-101, lalu PM menetapkan status.
 
-## 5. Sisa Pekerjaan
+## 5. Hasil Keempat (2026-12-20, LOG-137): dokumen Rev E, tanpa DXF — 0 ERROR, 0 WARNING
+Sumber: Master Instrument Index (59 tag), C&E, Alarm DB, mirror FDS-IC-DME-REA-001 Rev 0.5.4. Sebelumnya (13 Des 2026) ada 2 WARNING `LOOP_FUNCTION_NOT_LISTED`: `TAL-104` dan `LAH-105` hanya disebut di FDS §6.2. Keputusan PM 20 Des 2026: keduanya didaftarkan di index (Sheets, lalu `pull:sheets`) dan alarm database (L 240 °C, H 75 %). Cek gambar dilewati karena DXF P&ID Rev E belum dimasukkan ke perintah validator; jalankan ulang dengan `-- --dxf` saat migrasi P&ID ke LIB Rev 0.
+
+## 6. Sisa Pekerjaan
 - JN: buka Rev B di AutoCAD dan periksa tata letak teks yang diganti; tambahkan simbol FE-101; simpan sebagai DWG master dan jalankan ulang `npm run validate:tags -- --dxf <file>`.
 - IH + JN: konfirmasi `T-101` (tag_map baris USULAN) dan klarifikasi catatan 6 gambar (tekanan T-101, FEHE di tabel PFD).
 - Antigravity/PM: unggah `DME-PID-002_Draft_PID_Area1_RevB.dxf` dari staging ke Drive `03_CAD_DWG/` (Rev A tetap di folder "aa" sebagai arsip).
-## 6. Log Revisi
+## 7. Log Revisi
 | Rev | Tanggal | Penulis | Deskripsi |
 | :--- | :--- | :--- | :--- |
 | 0.1 | 2026-11-03 | Claude Code (AI) | Validator + laporan pertama lintas dokumen (LOG-021). |
 | 0.2 | 2026-11-04 | Claude Code (AI) | Dijalankan pada Draf P&ID asli `PID-IC-DME-REA-001` (56 ERROR, 40 WARNING); laporan mencatat nama file + sha256, bukan path absolut (LOG-034). |
 | 0.3 | 2026-11-04 | Claude Code (AI) | Draf P&ID Rev B + index dari gambar → 0 ERROR, 1 WARNING; validator: gelembung dua teks, singkatan A/B/C, item perpipaan (LOG-036). |
+| 0.4 | 2026-12-20 | Claude Code (AI) | Hasil keempat: 0 ERROR, 0 WARNING setelah `TAL-104` dan `LAH-105` masuk index dan alarm database (LOG-137). |
