@@ -2,7 +2,7 @@
 
 \section{Latar Belakang dan Evaluasi Dokumen Lelang (RFP/\allowbreak{}TOR)}
 \subsection{Profil Proyek Pembangunan Pabrik DME Dehidrasi Metanol DTNTF}
-Proyek perancangan ini berpijak pada dokumen lelang Kerangka Acuan Kerja (KAK) nomor \textbf{KAK-IC-DME-2026-001} yang diterbitkan Departemen Teknik Nuklir dan Teknik Fisika (DTNTF), Fakultas Teknik, Universitas Gadjah Mada, pada 25 Agustus 2026. Paket pekerjaan berupa layanan konsultansi \textit{Front-End Engineering Design} (FEED) dan \textit{Detail Engineering Design} (DED) khusus sistem Instrumentasi dan Kontrol (I\&C), dengan batas penawaran FEED 15 Desember 2026 dan DED 30 Juni 2027 menurut RFP; batas pengumpulan PSTF 1 (G2) kemudian ditetapkan Dosen Koordinator pada 25 Desember 2026.
+Proyek perancangan ini berpijak pada dokumen lelang Kerangka Acuan Kerja (KAK) nomor \textbf{KAK-IC-DME-2026-001} yang diterbitkan Departemen Teknik Nuklir dan Teknik Fisika (DTNTF), Fakultas Teknik, Universitas Gadjah Mada, pada 25 Agustus 2026. Paket pekerjaan berupa layanan konsultansi \textit{Front-End Engineering Design} (FEED) dan \textit{Detail Engineering Design} (DED) khusus sistem Instrumentasi dan Kontrol (I\&C). Menurut RFP, batas penawaran FEED adalah 15 Desember 2026 dan DED 30 Juni 2027. Batas pengumpulan PSTF 1 (G2) kemudian ditetapkan Dosen Koordinator pada 25 Desember 2026.
 
 Pabrik DME dibagi menjadi tiga area yang masing-masing dikerjakan satu firma konsultan: \textbf{Area 1 (seksi reaktor, firma ini)}, Area 2 (kolom distilasi 1, pemurnian DME), dan Area 3 (kolom distilasi 2, pemulihan metanol beserta loop daur ulang). Seksi reaktor merupakan inti konversi pabrik dalam memproduksi \textit{Dimethyl Ether} (DME), yaitu bahan bakar bersih pengganti LPG sekaligus bahan baku kimia.
 
@@ -12,7 +12,7 @@ Dasar data proses adalah model DWSIM DME.dwxmz, yaitu model referensi yang datan
 \nopagebreak[4]{
 \setstretch{1.08}\small
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=0.454\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.399\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.694\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.453\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.460\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.520\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.567\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.453\hsize\RaggedRight\arraybackslash}X|}
 \caption{Peralatan seksi reaktor (Area 1) dan kondisi operasi tunak (HMB DWSIM)}\label{tab:1-1} \\
 \hline
 \textbf{Tag pabrik} & \textbf{Objek DWSIM} & \textbf{Fungsi} & \textbf{Kondisi operasi tunak} \\ \hline\hline
@@ -31,7 +31,7 @@ E-102 & COOL-01 & Pendingin efluen (kondensasi parsial) & 250 $\rightarrow$ 89 $
 \end{xltabular}
 }
 
-\noindent{\small Catatan T-101: HMB/\allowbreak{}DWSIM 15,5 bar(a); operasi sekitar 16,7 bar(a) dengan blanket N2 (PIC-116), tekanan desain 19 barg, PSV-102 set 19 barg (FDS \S1.1). T-101 adalah bentuk fisik MIX-01 DWSIM (keputusan PM 13 Des 2026; kini pada PFD dan P\&ID Rev 1, IFC). PSV-102 berorifice API 526 E (DBS Rev 2 Tabel 7.2).}
+\noindent{\small Catatan T-101: HMB/\allowbreak{}DWSIM 15,5 bar(a); operasi sekitar 16,7 bar(a) dengan blanket N2 (PIC-116), tekanan desain 19 barg, PSV-102 set 19 barg (FDS \S1.1). T-101 adalah bentuk fisik MIX-01 DWSIM (ditetapkan 13 Des 2026; kini pada PFD dan P\&ID Rev 1, IFC). PSV-102 berorifice API 526 E (DBS Rev 2 Tabel 7.2).}
 
 
 \nopagebreak[4]{
@@ -58,6 +58,8 @@ S-107 & Efluen setelah E-102 (keluar batas ke Area 2) & 89,0 & 10,4 & 10.553,2 &
 \end{xltabular}
 }
 
+\noindent{\small Catatan: S-106 (keluaran cair RC-01 pada DWSIM) bernilai 0 kg/\allowbreak{}jam karena seluruh efluen R-101 berfasa uap, sehingga tidak dicantumkan pada tabel dan tidak digambar pada PFD.}
+
 \subsection{Urgensi dan Peran Spesialisasi Sistem Instrumentasi \& Kontrol (I\&C)}
 Sistem I\&C berfungsi sebagai sistem saraf kendali sekaligus lapisan keselamatan utama seksi reaktor. Reaksi dehidrasi metanol bersifat eksotermik dan reversibel:
 
@@ -75,40 +77,39 @@ sehingga suhu keluar reaktor dapat mencapai sekitar \textbf{371 $^\circ$C}. Lonj
 
 RFP Pasal 2.1 dan 2.3 menetapkan persyaratan I\&C yang mengikat seksi reaktor:
 
-1. pemantauan suhu multi-titik pada reaktor;
-
-2. kontrol kaskade antara \textit{Temperature Controller} (TC) dan \textit{Flow Controller} (FC) pada pompa umpan;
-
-3. interlock SIS/\allowbreak{}ESD trip suhu tinggi-tinggi yang menutup ESDV pada saluran masuk umpan dalam hitungan detik;
-
-4. transmitter pintar HART atau Foundation Fieldbus yang terhubung ke \textit{Asset Management System} (AMS).
+\begin{enumerate}[label=\alph*.]
+\item pemantauan suhu multi-titik pada reaktor;
+\item kontrol kaskade antara \textit{Temperature Controller} (TC) dan \textit{Flow Controller} (FC) pada pompa umpan;
+\item interlock SIS/\allowbreak{}ESD trip suhu tinggi-tinggi yang menutup ESDV pada saluran masuk umpan dalam hitungan detik;
+\item transmitter pintar HART atau Foundation Fieldbus yang terhubung ke \textit{Asset Management System} (AMS).
+\end{enumerate}
 
 Karena itu perancangan I\&C tahap FEED mencakup arsitektur \textit{Distributed Control System} (DCS) untuk kendali regulatori, \textit{Safety Instrumented System} (SIS) independen untuk fungsi trip darurat, dan \textit{Fire and Gas System} (FGS) untuk deteksi gas mudah terbakar di sekitar peralatan reaktor.
 
 \subsection{Batasan Ruang Lingkup yang Dilingkupi (Inclusion Scope)}
 Mengacu pada Pasal 1.2, 3.1, dan 3.3.1 serta Tabel 3 RFP, ruang lingkup FEED I\&C seksi reaktor meliputi:
 
-a. \textbf{Fondasi desain FEED:} \textit{I\&C Design Basis}, filosofi pengoperasian, arsitektur DCS/\allowbreak{}SIS/\allowbreak{}FGS terintegrasi, serta antarmuka PLC paket peralatan (Pasal 1.2, 3.1.1).
-
-b. \textbf{Perancangan konseptual keselamatan:} identifikasi Fungsi Keselamatan Berinstrumen (SIF), logika matriks sebab-akibat (\textit{Cause \& Effect Matrix}) awal untuk proteksi R-101, dan dukungan HAZOP. Target SIL ditetapkan melalui HAZOP dan LOPA (Pasal 3.1.2); penetapan definitif dilakukan pada PSTF 2.
-
-c. \textbf{Spesifikasi kebutuhan instrumen:} kebutuhan katup kontrol, katup pengaman (PSV), dan transmitter suhu multi-titik, tekanan, aliran, serta level sebagai dasar sizing dan lembar data pada tahap DED (Pasal 1.2, 3.2.1).
-
-d. \textbf{Diagram FEED:} PFD khusus I\&C dengan pemetaan simpul kontrol utama dan Draf P\&ID seksi reaktor sesuai ANSI/\allowbreak{}ISA-5.1 (Pasal 3.1.2; Tabel 3 No. 2).
-
-e. \textbf{Estimasi biaya I\&C:} CAPEX \textbf{Class 2} (Tabel 3 RFP; Pasal 3.3.1 menyebut Class 2/\allowbreak{}3) dan OPEX khusus disiplin I\&C. CAPEX mencakup \textit{hardware/\allowbreak{}software} sistem kontrol, katup, kabel, dan panel. OPEX mencakup kalibrasi berkala, pemeliharaan AMS, dan lisensi perangkat lunak.
+\begin{enumerate}[label=\alph*.]
+\item \textbf{Fondasi desain FEED:} \textit{I\&C Design Basis}, filosofi pengoperasian, arsitektur DCS/\allowbreak{}SIS/\allowbreak{}FGS terintegrasi, serta antarmuka PLC paket peralatan (Pasal 1.2, 3.1.1).
+\item \textbf{Perancangan konseptual keselamatan:} identifikasi Fungsi Keselamatan Berinstrumen (SIF), logika matriks sebab-akibat (\textit{Cause \& Effect Matrix}) awal untuk proteksi R-101, dan dukungan HAZOP. Target SIL ditetapkan melalui HAZOP dan LOPA (Pasal 3.1.2); penetapan definitif dilakukan pada PSTF 2.
+\item \textbf{Spesifikasi kebutuhan instrumen:} kebutuhan katup kontrol, katup pengaman (PSV), dan transmitter suhu multi-titik, tekanan, aliran, serta level sebagai dasar sizing dan lembar data pada tahap DED (Pasal 1.2, 3.2.1).
+\item \textbf{Diagram FEED:} PFD khusus I\&C dengan pemetaan simpul kontrol utama dan Draf P\&ID seksi reaktor sesuai ANSI/\allowbreak{}ISA-5.1 (Pasal 3.1.2; Tabel 3 No. 2).
+\item \textbf{Estimasi biaya I\&C:} CAPEX \textbf{Class 2} (Tabel 3 RFP; Pasal 3.3.1 menyebut Class 2/\allowbreak{}3) dan OPEX khusus disiplin I\&C. CAPEX mencakup \textit{hardware/\allowbreak{}software} sistem kontrol, katup, kabel, dan panel. OPEX mencakup kalibrasi berkala, pemeliharaan AMS, dan lisensi perangkat lunak.
+\end{enumerate}
 
 Serahan FEED menurut Tabel 3 RFP adalah URS I\&C, PFD/\allowbreak{}P\&ID I\&C \textit{overlay}, \textit{I\&C Design Basis} dan \textit{Control Narrative}, serta estimasi CAPEX/\allowbreak{}OPEX I\&C. Gambar loop, \textit{hook-up}, \textit{cable schedule}, \textit{Material Requisition}, dan TBE merupakan serahan DED (PSTF 2).
 
 \subsection{Batasan Ruang Lingkup yang Tidak Dilingkupi (Exclusion Scope)}
 Berdasarkan Pasal 1.3 RFP, pekerjaan konsultan \textbf{tidak} mencakup:
 
-a. disiplin non-I\&C, yaitu sipil umum, struktur, kalkulasi mekanikal bejana tekan (termasuk R-101 dan T-101), serta perpipaan proses non-instrumen;
-
-b. pengadaan fisik instrumen, pabrikasi panel, instalasi kabel/\textit{tubing}, konstruksi, dan komisioning lapangan.
+\begin{enumerate}[label=\alph*.]
+\item disiplin non-I\&C, yaitu sipil umum, struktur, kalkulasi mekanikal bejana tekan (termasuk R-101 dan T-101), serta perpipaan proses non-instrumen;
+\item pengadaan fisik instrumen, pabrikasi panel, instalasi kabel/\textit{tubing}, konstruksi, dan komisioning lapangan.
+\end{enumerate}
 
 Selain itu, berdasarkan \textbf{pembagian area pabrik} (bukan ketentuan RFP), kolom distilasi 1 (Area 2) serta kolom distilasi 2 dan loop daur ulang (Area 3) dikerjakan firma lain. Antarmuka Area 1 dengan area lain adalah aliran keluar \textbf{S-107} ke Area 2 dan aliran daur ulang masuk \textbf{S-114} dari Area 3.
 
+\needspace{0.42\textheight}
 \subsection{Matriks Kepatuhan Kode dan Standar Internasional}
 
 \nopagebreak[4]{
@@ -136,6 +137,12 @@ Selain itu, berdasarkan \textbf{pembagian area pabrik} (bukan ketentuan RFP), ko
 9 & ANSI/\allowbreak{}ISA-18.2 / EEMUA 191 & Manajemen alarm dan pencegahan \textit{alarm flood} \\ \hline
 10 & IEC 60079 / NFPA 70 (NEC) & Instrumen di area atmosfer mudah meledak (uap metanol, gas DME) \\ \hline
 11 & AACE International RP 18R-97 & Klasifikasi estimasi biaya (CAPEX Class 2) untuk Bab 4 \\ \hline
+12 & ANSI/\allowbreak{}ISA-5.2 / ISA-5.4 & Diagram logika biner interlock dan diagram loop instrumen (library LIB-IC-DME-GEN-003/\allowbreak{}004) \\ \hline
+13 & API RP 551 & Instalasi dan \textit{hook-up} instrumen proses (LIB-IC-DME-GEN-005; URS-043) \\ \hline
+14 & ISA/\allowbreak{}IEC 62443 & Keamanan siber sistem otomasi industri, zona dan \textit{conduit} (LIB-IC-DME-GEN-007) \\ \hline
+15 & IEC 60529 & Tingkat proteksi selungkup (IP) instrumen lapangan (URS-041) \\ \hline
+16 & ASME PTC 19.3 TW & Verifikasi getaran dan kekuatan thermowell (subbab 1.2.5) \\ \hline
+17 & ISPE GAMP 5 & Kategori perangkat lunak DCS/\allowbreak{}SIS (Tabel 1.4) \\ \hline
 \end{xltabular}
 }
 
@@ -161,20 +168,21 @@ r = \frac{k_s K_M^2 \left(C_M^2 - \dfrac{C_W C_D}{K_{\mathrm{eq}}}\right)}{\left
 k_s(T) = k_0 \exp\!\left(-\frac{E_a}{RT}\right)
 \label{eq:1-5}
 \end{equation}
-Untuk pelet $\gamma$-Al$_{2}$O$_{3}$, parameter intrinsik Persamaan (1.4)--(1.5) dengan konsentrasi dalam kmol/\allowbreak{}m$^{3}$ adalah ks = 5,35 $\times$ 10$^{13}$ exp($-$17.280/\allowbreak{}T) kmol/\allowbreak{}(kg katalis$\cdot$jam), setara dengan Ea = 143,7 kJ/\allowbreak{}mol; KM = 5,39 $\times$ 10$^{-4}$ exp(8.487/\allowbreak{}T) m$^{3}$/kmol; dan KW = 8,47 $\times$ 10$^{-2}$ exp(5.070/\allowbreak{}T) m$^{3}$/kmol (Ber\v{c}i\v{c} \& Levec, 1993). Konstanta kesetimbangan diambil ln Keq = $-$2,205 + 2.708,6/\allowbreak{}T, sehingga Keq $\approx$ 19,5 pada 250 $^\circ$C (WVU, t.t.). Model DWSIM tidak memuat kinetika, sehingga parameter ini tidak mengubah HMB. Bila diekstrapolasi ke 250 $^\circ$C dan 14,7 bar, suku adsorpsi air pada Persamaan (1.4) sangat besar sehingga konversi 80 \% memerlukan massa katalis yang tidak realistis (lebih dari 1.000 t). Karena itu, perkiraan ukuran unggun dan $\tau$th pada subbab 1.2.5 memakai bentuk orde satu dari soal desain DME Turton, $-$rM = k0 exp($-$Ea/\allowbreak{}RT) pM dengan k0 = 1,21 $\times$ 10$^{6}$ kmol/\allowbreak{}(m$^{3}$ unggun$\cdot$jam$\cdot$kPa) dan Ea = 80,48 kJ/\allowbreak{}mol (Bondiera \& Naccache, 1991; Turton, t.t.). Parameter akhir mengikuti data vendor katalis pada PSTF 2. Untuk keperluan linearisasi, Persamaan (1.4) dapat didekati dengan bentuk aksi massa r $\approx$ k(T)(C\textsubscript{M}\textsuperscript{2} $-$ C\textsubscript{W} C\textsubscript{D}/K\textsubscript{eq}).
+Untuk pelet $\gamma$-Al$_{2}$O$_{3}$, parameter intrinsik Persamaan (1.4)--(1.5) dengan konsentrasi dalam kmol/\allowbreak{}m$^{3}$ adalah $k_s = 5{,}35 \times 10^{13} \exp(-17.280/T)$ kmol/\allowbreak{}(kg katalis$\cdot$jam), setara dengan $E_a$ = 143,7 kJ/\allowbreak{}mol; $K_M = 5{,}39 \times 10^{-4} \exp(8.487/T)$ m$^{3}$/kmol; dan $K_W = 8{,}47 \times 10^{-2} \exp(5.070/T)$ m$^{3}$/kmol (Ber\v{c}i\v{c} \& Levec, 1993). Konstanta kesetimbangan diambil $\ln K_{\mathrm{eq}} = -2{,}205 + 2.708{,}6/T$, sehingga $K_{\mathrm{eq}} \approx 19{,}5$ pada 250 $^\circ$C (WVU, t.t.). Model DWSIM tidak memuat kinetika, sehingga parameter ini tidak mengubah HMB.
+
+Bila diekstrapolasi ke 250 $^\circ$C dan 14,7 bar, suku adsorpsi air pada Persamaan (1.4) sangat besar sehingga konversi 80 \% memerlukan massa katalis yang tidak realistis (lebih dari 1.000 t). Karena itu, perkiraan ukuran unggun dan $\tau_{\mathrm{th}}$ pada subbab 1.2.5 memakai bentuk orde satu dari soal desain DME Turton, $-r_M = k_0 \exp(-E_a/RT)\,p_M$ dengan $k_0 = 1{,}21 \times 10^{6}$ kmol/\allowbreak{}(m$^{3}$ unggun$\cdot$jam$\cdot$kPa) dan $E_a$ = 80,48 kJ/\allowbreak{}mol (Bondiera \& Naccache, 1991; Turton, t.t.). Parameter akhir mengikuti data vendor katalis pada PSTF 2. Untuk keperluan linearisasi, Persamaan (1.4) dapat didekati dengan bentuk aksi massa $r \approx k(T)\,(C_M^2 - C_W C_D/K_{\mathrm{eq}})$.
 
 Ketergantungan eksponensial laju reaksi terhadap suhu memicu ketidakstabilan termal. Kenaikan suhu mempercepat reaksi dan melepaskan panas lebih banyak. Bila laju pembangkitan panas melampaui kemampuan pembuangan panas oleh aliran gas dan sistem pendingin reaktor, kalor terakumulasi di unggun katalis. Persamaan (1.2) menunjukkan batas atas kenaikan suhu tersebut. Batas atas suhu unggun R-101 ditetapkan 400 $^\circ$C karena katalis dehidrasi metanol mengalami deaktivasi signifikan di atas suhu tersebut, sehingga reaktor dirancang agar suhu ini tidak terlampaui di titik mana pun (Turton dkk., 2018). Katalis $\gamma$-Al$_{2}$O$_{3}$ sendiri masih selektif terhadap DME hingga sekitar 400 $^\circ$C (Catizzone dkk., 2018).
 
 \subsection{Model Dinamik Reaktor R-101}
 Model diturunkan dari hukum kekekalan massa dan energi pada volume atur reaktor, dengan asumsi:
 
-a. \textbf{Parameter tergumpal (}\textbf{\textit{lumped}}\textbf{):} unggun dianggap tercampur merata (\textit{pseudo-homogeneous}). Ini penyederhanaan untuk analisis kendali; distribusi suhu aksial unggun tetap dipantau dengan elemen multi-titik TE-101.
-
-b. Densitas gas $\rho$ dan kapasitas panas c\textsubscript{p} konstan di sekitar titik operasi. Jumlah mol gas tidak berubah oleh reaksi (2 mol $\rightarrow$ 2 mol), sehingga laju volumetrik Q\textsubscript{v} = F/$\rho$ konstan.
-
-c. Kapasitas panas efektif (Mc\textsubscript{p})\textsubscript{eff} = M\textsubscript{g} c\textsubscript{p} + M\textsubscript{cat} c\textsubscript{cat} mencakup gas dan katalis. Massa katalis mendominasi inersia termal unggun.
-
-d. \textbf{Basis kondisi tunak mengikuti DWSIM:} reaktor beroperasi isotermal 250 $^\circ$C dengan pembuangan panas $\dot{Q}$\textsubscript{rem} = 733 kW. Pembuangan panas dimodelkan sebagai UA (T $-$ T\textsubscript{c}). Secara fisik, R-101 dirancang multitubular: panas diserap air umpan ketel yang mendidih di sisi cangkang menjadi kukus 21 bar(a) (T\textsubscript{c} $\approx$ 214,9 $^\circ$C), sesuai keputusan pada subbab 3.1.1. Skenario hilangnya pembuangan panas (adiabatik) dipakai sebagai kasus bahaya pada subbab 1.2.1.
+\begin{enumerate}[label=\alph*.]
+\item \textbf{Parameter tergumpal (}\textbf{\textit{lumped}}\textbf{):} unggun dianggap tercampur merata (\textit{pseudo-homogeneous}). Ini penyederhanaan untuk analisis kendali; distribusi suhu aksial unggun tetap dipantau dengan elemen multi-titik TE-101.
+\item Densitas gas $\rho$ dan kapasitas panas c\textsubscript{p} konstan di sekitar titik operasi. Jumlah mol gas tidak berubah oleh reaksi (2 mol $\rightarrow$ 2 mol), sehingga laju volumetrik Q\textsubscript{v} = F/$\rho$ konstan.
+\item Kapasitas panas efektif (Mc\textsubscript{p})\textsubscript{eff} = M\textsubscript{g} c\textsubscript{p} + M\textsubscript{cat} c\textsubscript{cat} mencakup gas dan katalis. Massa katalis mendominasi inersia termal unggun.
+\item \textbf{Basis kondisi tunak mengikuti DWSIM:} reaktor beroperasi isotermal 250 $^\circ$C dengan pembuangan panas $\dot{Q}$\textsubscript{rem} = 733 kW. Pembuangan panas dimodelkan sebagai UA (T $-$ T\textsubscript{c}). Secara fisik, R-101 dirancang multitubular: panas diserap air umpan ketel yang mendidih di sisi cangkang menjadi kukus 21 bar(a) (T\textsubscript{c} $\approx$ 214,9 $^\circ$C), sesuai keputusan pada subbab 3.1.1. Skenario hilangnya pembuangan panas (adiabatik) dipakai sebagai kasus bahaya pada subbab 1.2.1.
+\end{enumerate}
 
 Umpan S-104 masuk dengan laju massa F dan suhu T\textsubscript{in}; efluen S-105 keluar pada suhu T. Neraca massa total dan neraca komponen metanol:
 
@@ -192,7 +200,7 @@ Neraca energi:
 (Mc_p)_{\mathrm{eff}}\frac{dT}{dt} = F c_p \left(T_{\mathrm{in}} - T\right) + (-\Delta H_R)\,r(C_M, T)\,V_R - UA\left(T - T_c\right)
 \label{eq:1-8}
 \end{equation}
-Persamaan (1.7)--(1.8) nonlinear karena laju reaksi bergantung secara eksponensial pada suhu dan kuadratik pada konsentrasi metanol.
+Pada Persamaan (1.7)--(1.8), $r$ adalah laju reaksi per volume unggun, yaitu $r = \rho_b\, r'$ dengan $r'$ laju per massa katalis dari Persamaan (1.4) dan $\rho_b$ densitas curah unggun. Persamaan (1.7)--(1.8) nonlinear karena laju reaksi bergantung secara eksponensial pada suhu dan kuadratik pada konsentrasi metanol.
 
 \subsection{Linearisasi di Sekitar Titik Operasi Tunak}
 Variabel deviasi didefinisikan terhadap titik tunak (C\textsubscript{M,s}, T\textsubscript{s}, F\textsubscript{s}, T\textsubscript{in,s}):
@@ -231,10 +239,10 @@ G_{T,F}(s) &= \frac{T'(s)}{F'(s)} = \frac{b_{21}(s - a_{11}) + a_{21}b_{11}}{D(s
 \label{eq:1-12}
 \end{equation}
 Dua hal penting untuk strategi kendali:
-
-1. \textbf{Kestabilan lingkar terbuka} menuntut a\textsubscript{11}+a\textsubscript{22} < 0 dan a\textsubscript{11}a\textsubscript{22} $-$ a\textsubscript{12}a\textsubscript{21} > 0. Secara fisik, pembuangan panas oleh aliran gas dan pendingin (F\textsubscript{s} c\textsubscript{p} + UA) harus melampaui sensitivitas pembangkitan panas terhadap suhu, ($-$$\Delta$H\textsubscript{R})V\textsubscript{R} r\textsubscript{T}. Bila syarat ini dilanggar, kutub berpindah ke bidang-s kanan, dan reaktor hanya dapat dioperasikan dengan kendali aktif dan lapisan SIS.
-
-2. \textbf{Laju umpan sebagai variabel manipulasi.} Pada basis DWSIM, T\textsubscript{in,s} = T\textsubscript{s} = 250 $^\circ$C sehingga b\textsubscript{21} $\approx$ 0, dan G\textsubscript{T,F}(s) $\approx$ a\textsubscript{21}b\textsubscript{11}/D(s). Artinya laju umpan memengaruhi suhu reaktor terutama melalui ketersediaan metanol: lebih banyak umpan berarti lebih banyak panas reaksi. Karena itu RFP Pasal 2.1 mensyaratkan kaskade: pengendali suhu reaktor \textbf{TIC-101} (\textit{master}, elemen multi-titik TE-101/\allowbreak{}TT-101) memberikan setpoint ke pengendali laju umpan \textbf{FIC-101} (\textit{slave}, FT-101 pada orifice FE-101) yang menggerakkan katup \textbf{FV-101} pada \textit{discharge} P-101A/\allowbreak{}B.
+\begin{enumerate}[label=\alph*.]
+\item \textbf{Kestabilan lingkar terbuka} menuntut a\textsubscript{11}+a\textsubscript{22} < 0 dan a\textsubscript{11}a\textsubscript{22} $-$ a\textsubscript{12}a\textsubscript{21} > 0. Secara fisik, pembuangan panas oleh aliran gas dan pendingin (F\textsubscript{s} c\textsubscript{p} + UA) harus melampaui sensitivitas pembangkitan panas terhadap suhu, ($-$$\Delta$H\textsubscript{R})V\textsubscript{R} r\textsubscript{T}. Bila syarat ini dilanggar, kutub berpindah ke bidang-s kanan, dan reaktor hanya dapat dioperasikan dengan kendali aktif dan lapisan SIS.
+\item \textbf{Laju umpan sebagai variabel manipulasi.} Pada basis DWSIM, T\textsubscript{in,s} = T\textsubscript{s} = 250 $^\circ$C sehingga b\textsubscript{21} $\approx$ 0, dan G\textsubscript{T,F}(s) $\approx$ a\textsubscript{21}b\textsubscript{11}/D(s). Artinya laju umpan memengaruhi suhu reaktor terutama melalui ketersediaan metanol: lebih banyak umpan berarti lebih banyak panas reaksi. Karena itu RFP Pasal 2.1 mensyaratkan kaskade: pengendali suhu reaktor \textbf{TIC-101} (\textit{master}, elemen multi-titik TE-101/\allowbreak{}TT-101) memberikan setpoint ke pengendali laju umpan \textbf{FIC-101} (\textit{slave}, FT-101 pada orifice FE-101) yang menggerakkan katup \textbf{FV-101} pada \textit{discharge} P-101A/\allowbreak{}B.
+\end{enumerate}
 
 Untuk penalaan (\textit{tuning}) PID, model orde dua di atas dapat didekati dengan model \textit{First-Order Plus Dead-Time} (FOPDT):
 
@@ -248,7 +256,10 @@ G(s) \approx \frac{K_p\,e^{-\theta s}}{\tau s + 1}
 \textbf{Waktu mati transportasi} antara E-101 dan R-101 dihitung dari kecepatan gas pada line 6"-P-104. Ukuran pipa ini hasil \textit{line sizing}: NPS 6 Sch 40, diameter dalam 154,1 mm.
 
 \begin{equation}
-v = \frac{F}{\rho A_p} = \frac{2{,}931\ \mathrm{kg/s}}{10{,}78\ \mathrm{kg/m^3} \times 0{,}01864\ \mathrm{m^2}} = 14{,}6\ \mathrm{m/s}, \qquad \theta_{\mathrm{pipa}} = \frac{L_p}{v} \approx 0{,}069\ \mathrm{s/m}
+\begin{gathered}
+v = \frac{F}{\rho A_p} = \frac{2{,}931\ \mathrm{kg/s}}{10{,}78\ \mathrm{kg/m^3} \times 0{,}01864\ \mathrm{m^2}} = 14{,}6\ \mathrm{m/s} \\
+\theta_{\mathrm{pipa}} = \frac{L_p}{v} \approx 0{,}069\ \mathrm{s/m} \times L_p
+\end{gathered}
 \label{eq:1-14}
 \end{equation}
 Untuk panjang pipa transfer 10--30 m (tata letak belum ditetapkan), $\theta$\textsubscript{pipa} hanya 0,7--2 detik. Waktu mati efektif loop suhu karena itu didominasi oleh \textbf{kelambatan sensor} (termokopel di dalam thermowell, orde puluhan detik menurut data vendor) dan \textbf{inersia termal unggun katalis}, bukan oleh transportasi gas.
@@ -259,15 +270,20 @@ Untuk panjang pipa transfer 10--30 m (tata letak belum ditetapkan), $\theta$\tex
 \tau_{\mathrm{th}} \approx \frac{(Mc_p)_{\mathrm{eff}}}{F_s c_p + UA - (-\Delta H_R) V_R r_T}, \qquad F_s c_p = 2{,}931 \times 2{,}063 \approx 6{,}05\ \mathrm{kW/K}
 \label{eq:1-15}
 \end{equation}
-Pembilangnya didominasi massa katalis, sehingga $\tau$\textsubscript{th} diperkirakan dalam orde menit. Perkiraan awal berikut adalah asumsi (TBD-05) yang dikonfirmasi vendor katalis pada PSTF 2. Dengan kinetika orde satu Turton pada 250 $^\circ$C isotermal dan aliran sumbat, konversi 80 \% memerlukan volume unggun VR = Ft ln[1/\allowbreak{}(1 $-$ X)] / (k P) $\approx$ 32,5 m$^{3}$ (34,3 m$^{3}$ bila kesetimbangan diperhitungkan). Dengan densitas curah 880 kg/\allowbreak{}m$^{3}$ dan ccat $\approx$ 1,08 kJ/\allowbreak{}(kg$\cdot$K), massa katalis sekitar 28,6 t dan (Mcp)eff $\approx$ 31.200 kJ/\allowbreak{}K. Penyebut Persamaan (1.15) terdiri atas Fs cp = 6,05 kW/\allowbreak{}K, UA = 20,9 kW/\allowbreak{}K (U = 100 W/\allowbreak{}m$^{2}$$\cdot$K dan A = 209 m$^{2}$, Tabel 4.2), dan kepekaan panas reaksi kuasi-tunak ($-$$\Delta$HR)VR rT $\approx$ (733 kW/\allowbreak{}X)(1 $-$ X) ln[1/\allowbreak{}(1 $-$ X)] Ea/\allowbreak{}(RT$^{2}$) $\approx$ 10,4 kW/\allowbreak{}K. Hasilnya $\tau$th $\approx$ 31.200 / 16,5 $\approx$ 1.890 s $\approx$ 31 menit, atau 19 menit tanpa suku reaksi dan 25--35 menit untuk densitas curah 700--1.000 kg/\allowbreak{}m$^{3}$. Massa logam tabung belum dihitung dan akan memperpanjang $\tau$th. Waktu tinggal gas di unggun adalah $\tau$res = $\varepsilon$VR / Qv $\approx$ 0,4 $\times$ 32,5 / 0,272 $\approx$ 48 s dengan Qv = 0,272 m$^{3}$/s, jauh lebih pendek daripada $\tau$th, sehingga komposisi dapat dianggap kuasi-tunak terhadap suhu unggun. Durasi stabilisasi start-up (Bab 2, langkah 7: 3 $\times$ $\tau$th) karena itu sekitar 95 menit.
+Pembilangnya didominasi massa katalis, sehingga $\tau_{\mathrm{th}}$ diperkirakan dalam orde menit. Perkiraan awal berikut adalah asumsi (TBD-05) yang dikonfirmasi vendor katalis pada PSTF 2.
+
+\textbf{Ukuran unggun.} Dengan kinetika orde satu Turton pada 250 $^\circ$C isotermal dan aliran sumbat, konversi 80 \% memerlukan volume unggun $V_R = F_t \ln[1/(1-X)]/(kP) \approx 32{,}5$ m$^{3}$ (34,3 m$^{3}$ bila kesetimbangan diperhitungkan). Dengan densitas curah 880 kg/\allowbreak{}m$^{3}$ dan $c_{\mathrm{cat}} \approx 1{,}08$ kJ/\allowbreak{}(kg$\cdot$K), massa katalis sekitar 28,6 t. Kapasitas panas efektif menjadi $(Mc_p)_{\mathrm{eff}} \approx 30.900$ kJ/\allowbreak{}K (katalis) + 290 kJ/\allowbreak{}K (gas di rongga unggun) $\approx 31.200$ kJ/\allowbreak{}K.
+
+\textbf{Penyebut Persamaan (1.15)} terdiri atas $F_s c_p$ = 6,05 kW/\allowbreak{}K, $UA$ = 20,9 kW/\allowbreak{}K ($U$ = 100 W/\allowbreak{}m$^{2}$$\cdot$K dan $A$ = 209 m$^{2}$, Tabel 4.2), dan kepekaan panas reaksi kuasi-tunak $(-\Delta H_R)V_R r_T \approx (733\ \mathrm{kW}/X)(1-X)\ln[1/(1-X)]\,E_a/(RT^{2}) \approx 10{,}4$ kW/\allowbreak{}K.
+
+\textbf{Hasil.} $\tau_{\mathrm{th}} \approx 31.200/16{,}5 \approx 1.890$ s $\approx$ 31 menit, atau 19 menit tanpa suku reaksi dan 25--35 menit untuk densitas curah 700--1.000 kg/\allowbreak{}m$^{3}$. Massa logam tabung belum dihitung dan akan memperpanjang $\tau_{\mathrm{th}}$. Waktu tinggal gas di unggun adalah $\tau_{\mathrm{res}} = \varepsilon V_R/Q_v \approx 0{,}4 \times 32{,}5/0{,}272 \approx 48$ s dengan $Q_v$ = 0,272 m$^{3}$/s. Nilai ini jauh lebih pendek daripada $\tau_{\mathrm{th}}$, sehingga komposisi dapat dianggap kuasi-tunak terhadap suhu unggun. Durasi stabilisasi start-up (Bab 2, langkah 7: $3\tau_{\mathrm{th}}$) karena itu sekitar 95 menit.
 
 Implikasi bagi perancangan instrumen:
-
-a. Rasio $\theta$/$\tau$ yang kecil (waktu mati detik terhadap konstanta waktu menit) memungkinkan kendali PID kaskade yang responsif, asalkan sensor suhu cepat dan ditempatkan di titik panas unggun.
-
-b. Kelambatan sensor adalah komponen waktu mati terbesar. Pemilihan elemen suhu (diameter thermowell, kontak termal) pada tahap DED harus memperhitungkannya. Thermowell yang lebih ramping mempercepat respons, tetapi wajib lolos verifikasi getaran ASME PTC 19.3 TW.
-
-c. Parameter K\textsubscript{p}, $\tau$, dan $\theta$ akhir diidentifikasi pada simulasi dinamik dan diverifikasi pada \textit{Virtual FAT} (PSTF 2).
+\begin{enumerate}[label=\alph*.]
+\item Rasio $\theta$/$\tau$ yang kecil (waktu mati detik terhadap konstanta waktu menit) memungkinkan kendali PID kaskade yang responsif, asalkan sensor suhu cepat dan ditempatkan di titik panas unggun.
+\item Kelambatan sensor adalah komponen waktu mati terbesar. Pemilihan elemen suhu (diameter thermowell, kontak termal) pada tahap DED harus memperhitungkannya. Thermowell yang lebih ramping mempercepat respons, tetapi wajib lolos verifikasi getaran ASME PTC 19.3 TW.
+\item Parameter K\textsubscript{p}, $\tau$, dan $\theta$ akhir diidentifikasi pada simulasi dinamik dan diverifikasi pada \textit{Virtual FAT} (PSTF 2).
+\end{enumerate}
 
 \section{Spesifikasi Kebutuhan Pengguna (User Requirement Specification, URS)}
 URS ini disusun mengacu pada ANSI/\allowbreak{}ISA-5.06.01-2007 dan memenuhi RFP Pasal 3.1.1. Pasal tersebut mewajibkan URS memuat kualifikasi fungsional, standar industri, kriteria keandalan, redundansi \textit{hardware}, dan persyaratan performa HMI. Setiap persyaratan dapat diukur, diverifikasi, dan ditelusuri ke tag instrumen pada Master Instrument Index dan P\&ID PID-IC-DME-REA-001. Persyaratan ini juga diterbitkan sebagai dokumen terkendali URS-IC-DME-REA-001 Rev 2 (Lampiran A.1).
@@ -291,7 +307,7 @@ Nomor dokumen URS & URS-IC-DME-REA-001 \\ \hline
 Nama paket pekerjaan & Sistem Instrumentasi dan Kontrol Seksi Reaktor Dehidrasi Metanol (Area 1) \\ \hline
 Peralatan terkait & P-101A/\allowbreak{}B, T-101 (M-101), E-101, R-101, E-102 \\ \hline
 Batas aliran proses & S-101 sampai S-107, termasuk daur ulang masuk S-114 \\ \hline
-Dokumen acuan & KAK-IC-DME-2026-001; HMB DWSIM DME.dwxmz; P\&ID PID-IC-DME-REA-001 Rev 1 \\ \hline
+Dokumen acuan & KAK-IC-DME-2026-001; HMB DWSIM DME.dwxmz; P\&ID PID-IC-DME-REA-001 Rev 1; FDS-IC-DME-REA-001 Rev 1; IDX-IC-DME-REA-001 Rev 2 \\ \hline
 Kategori perangkat lunak & GAMP Category 4 (DCS/\allowbreak{}SIS berbasis modul fungsi terkonfigurasi) \\ \hline
 Tahap siklus desain & FEED (NAMUR Phase 1--2) \\ \hline
 \end{xltabular}
@@ -299,20 +315,21 @@ Tahap siklus desain & FEED (NAMUR Phase 1--2) \\ \hline
 
 Setiap butir diberi nomor (\textit{Req ID}) dan tingkat kekritisan:
 
-\textbullet{} \textbf{CRITICAL (C):} berdampak langsung pada integritas bejana, pencegahan \textit{thermal runaway}, keselamatan personel, dan trip darurat (SIS/\allowbreak{}ESD).
-
-\textbullet{} \textbf{HIGH (H):} berdampak pada konversi, kestabilan umpan, dan ketersediaan sistem kendali.
-
-\textbullet{} \textbf{MEDIUM (M):} ergonomi ruang kendali (CCR), navigasi HMI, dan pemeliharaan.
+\begin{itemize}
+\item \textbf{CRITICAL (C):} berdampak langsung pada integritas bejana, pencegahan \textit{thermal runaway}, keselamatan personel, dan trip darurat (SIS/\allowbreak{}ESD).
+\item \textbf{HIGH (H):} berdampak pada konversi, kestabilan umpan, dan ketersediaan sistem kendali.
+\item \textbf{MEDIUM (M):} ergonomi ruang kendali (CCR), navigasi HMI, dan pemeliharaan.
+\end{itemize}
 
 Pada tahap FEED, seluruh butir diverifikasi melalui \textit{Design Qualification} (DQ): tinjauan desain terhadap P\&ID, FDS, dan C\&E. Butir C dan H juga diuji pada simulasi dinamik dan \textit{Virtual FAT} di tahap DED (PSTF 2).
 
+\needspace{0.25\textheight}
 \subsection{Titik Nominal Operasi dan Toleransi Proses (Berbasis HMB DWSIM)}
 
 \nopagebreak[4]{
 \setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=0.443\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.475\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.644\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.258\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.738\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.443\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.550\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.250\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.000\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.150\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.650\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.400\hsize\RaggedRight\arraybackslash}X|}
 \caption{Persyaratan titik nominal operasi dan toleransi proses}\label{tab:1-5} \\
 \hline
 \textbf{Req ID} & \textbf{Persyaratan} & \textbf{Batas kuantitatif / kriteria penerimaan} & \textbf{Instrumen (P\&ID)} & \textbf{Dasar} & \textbf{Crit.} \\ \hline\hline
@@ -324,13 +341,14 @@ Pada tahap FEED, seluruh butir diverifikasi melalui \textit{Design Qualification
 \endfoot
 \endlastfoot
 URS-011 & Regulasi laju umpan metanol segar S-102 (\textit{discharge} P-101A/\allowbreak{}B) sebagai \textit{slave} kaskade & Nominal 8.321,3 kg/\allowbreak{}jam (261,65 kmol/\allowbreak{}jam); deviasi $\le$ $\pm$2,0 \% dari setpoint. Umpan total reaktor S-103 = 10.553,2 kg/\allowbreak{}jam (segar + daur ulang S-114 2.234,7 kg/\allowbreak{}jam) & FE-101, FT-101, FIC-101, FV-101 (FC) & HMB DWSIM; RFP 2.1 & H \\ \hline
-URS-012 & Pengendalian suhu unggun R-101 (\textit{master} kaskade) dan pemantauan suhu umpan S-104 & Suhu umpan nominal 250 $^\circ$C (beban E-101 4.726 kW), alarm suhu rendah/\allowbreak{}tinggi TAL/\allowbreak{}TAH-104 = 240/\allowbreak{}260 $^\circ$C. Suhu unggun dikendalikan dengan akurasi $\le$ $\pm$1,5 $^\circ$C. Penanda suhu unggun L/\allowbreak{}H/\allowbreak{}HH = 240/\allowbreak{}360/\allowbreak{}400 $^\circ$C (batas katalis 400 $^\circ$C, WO-031; L 240 $^\circ$C disetujui dosen 13 Des 2026) & TE-101, TT-101, TIC-101, TAL/\allowbreak{}TAH/\allowbreak{}TAHH-101; TT-104, TAL/\allowbreak{}TAH-104 & HMB DWSIM; RFP 2.1 & C \\ \hline
+URS-012 & Pengendalian suhu unggun R-101 (\textit{master} kaskade) dan pemantauan suhu umpan S-104 & Suhu umpan nominal 250 $^\circ$C (beban E-101 4.726 kW); TAL/\allowbreak{}TAH-104 = 240/\allowbreak{}260 $^\circ$C. Suhu unggun dikendalikan dengan akurasi $\le$ $\pm$1,5 $^\circ$C; penanda L/\allowbreak{}H/\allowbreak{}HH = 240/\allowbreak{}360/\allowbreak{}400 $^\circ$C (batas katalis 400 $^\circ$C, Turton dkk., 2018; L 240 $^\circ$C disetujui Dosen Pembimbing 13 Des 2026) & TE-101, TT-101, TIC-101, TAL/\allowbreak{}TAH/\allowbreak{}TAHH-101; TT-104, TAL/\allowbreak{}TAH-104 & HMB DWSIM; RFP 2.1 & C \\ \hline
 URS-013 & Pemantauan tekanan R-101 dan $\Delta$P unggun katalis & Tekanan nominal 14,7 bar(a) (1.470 kPa) $\pm$0,5 bar, alarm tekanan tinggi. Kenaikan $\Delta$P unggun $\le$ 25 kPa di atas kondisi unggun bersih (indikasi \textit{fouling}) & PT-103 dan PIC-103; PDT-112 untuk $\Delta$P unggun & HMB DWSIM; integritas reaktor & H \\ \hline
 URS-014 & Pengendalian suhu efluen S-107 keluaran E-102 & Nominal 89 $^\circ$C $\pm$2,0 $^\circ$C (beban E-102 3.246 kW); katup air pendingin \textit{fail-open} & TT-109, TIC-109, TV-109 (FO) & HMB DWSIM; antarmuka Area 2 & H \\ \hline
-URS-015 & Pengendalian level drum pencampur T-101 & Setpoint 50 \%; LIC-105 mengatur keluaran T-101 (S-103) melalui LV-105. Alarm level rendah LAL-105 (25 \%) agar drum tidak kosong dan N2 blanket tidak terbawa ke E-101, alarm level tinggi LAH-105 (75 \%); gelas penduga lokal. Tekanan drum sekitar 16,7 bar(a) dijaga PIC-116 & LT-105, LIC-105, LV-105 (FC) di keluaran T-101 (S-103), LAL-105, LAH-105, LG-105; PT-116, PIC-116, PV-116A/\allowbreak{}B & P\&ID Rev 1; FDS Bagian 6.2; kontinuitas umpan & H \\ \hline
+URS-015 & Pengendalian level drum pencampur T-101 & Setpoint 50 \%; LIC-105 mengatur keluaran T-101 (S-103) melalui LV-105. LAL-105 (25 \%) mencegah drum kosong dan N2 blanket terbawa ke E-101; LAH-105 (75 \%); gelas penduga lokal. Tekanan drum sekitar 16,7 bar(a) dijaga PIC-116 & LT/\allowbreak{}LIC/\allowbreak{}LV-105 (FC), LAL/\allowbreak{}LAH-105, LG-105; PT/\allowbreak{}PIC-116, PV-116A/\allowbreak{}B & P\&ID Rev 1; FDS Bagian 6.2 & H \\ \hline
 \end{xltabular}
 }
 
+\needspace{0.25\textheight}
 \subsection{Ambang Batas Pengaman Kritis dan Persyaratan Interlock ESD}
 Seksi reaktor dilengkapi lapisan SIS yang independen dari DCS. Fungsi trip tidak dapat dibatalkan (\textit{non-overridable}) oleh operator selama operasi normal. \textit{Bypass} hanya diizinkan melalui prosedur \textit{maintenance override} yang terotorisasi.
 
@@ -338,7 +356,7 @@ Seksi reaktor dilengkapi lapisan SIS yang independen dari DCS. Fungsi trip tidak
 \nopagebreak[4]{
 \setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=0.453\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.432\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.096\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.866\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.700\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.453\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.550\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.250\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.200\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.950\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.650\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.400\hsize\RaggedRight\arraybackslash}X|}
 \caption{Persyaratan pengaman kritis dan interlock ESD}\label{tab:1-6} \\
 \hline
 \textbf{Req ID} & \textbf{Persyaratan} & \textbf{Batas kuantitatif / kriteria penerimaan} & \textbf{Instrumen (P\&ID)} & \textbf{Dasar} & \textbf{Crit.} \\ \hline\hline
@@ -351,9 +369,9 @@ Seksi reaktor dilengkapi lapisan SIS yang independen dari DCS. Fungsi trip tidak
 \endlastfoot
 URS-021 & Trip suhu tinggi-tinggi R-101 dengan sensor terpisah dari loop kendali & Tiga elemen suhu dengan voting 2oo3 pada \textit{logic solver} SIS. Setpoint di bawah batas suhu katalis dan jauh di bawah suhu adiabatik $\approx$ 371 $^\circ$C; nilai dan target SIL dari HAZOP/\allowbreak{}LOPA (TBD-03) & TE-102A/\allowbreak{}B/\allowbreak{}C, TSHH-102 & RFP 2.1; IEC 61511 & C \\ \hline
 URS-022 & Penutupan katup darurat saluran masuk umpan reaktor & Waktu tutup penuh < 2 detik; \textit{fail-close}, \textit{de-energize-to-trip}; alarm trip di HMI & XV-102, XY-102, XA-102 & RFP 2.1 ("dalam hitungan detik") & C \\ \hline
-URS-023 & Penghentian pompa umpan saat trip suhu & P-101A/\allowbreak{}B berhenti < 1 detik setelah TSHH-102 aktif (C\&E). TV-104 pada aliran balik minyak panas E-101 sudah tersedia (TBD-06 ditutup, Tabel 3.3); perlu tidaknya TV-104 ikut ditutup oleh trip ditetapkan pada HAZOP/\allowbreak{}LOPA (TBD-03, PSTF 2) & P-101A/\allowbreak{}B (C\&E) & Matriks C\&E & C \\ \hline
-URS-024 & Proteksi tekanan lebih R-101 & PSV-101 berpegas, set $\le$ tekanan desain R-101 (TBD-01), buangan tertutup ke flare. Alarm tekanan tinggi dari PT-103 di DCS (15,5 bar(a), Class 2; berlaku dengan set PSV-101 asumsi 16,1 barg, FDS Bagian 6.2). Trip tekanan tinggi-tinggi berinstrumen hanya ditambahkan bila HAZOP/\allowbreak{}LOPA mensyaratkan (dengan transmitter 2oo3 terpisah) & PSV-101, PT-103 & API 520/\allowbreak{}521/\allowbreak{}526 & C \\ \hline
-URS-025 & Proteksi tekanan lebih drum T-101 & PSV-102 berpegas, set 19 barg = tekanan desain T-101 (drum pencampur bertekanan, operasi sekitar 16,7 bar(a)), orifice API 526 E (sizing awal, DBS Rev 2), buangan ke flare. PT-106 rentang 0--25 bar(a) dengan PI-106 dan alarm PAH-106 di DCS (17,5 bar(a), Class 2; di bawah set PSV-102) & PSV-102, PT-106, PI-106, PAH-106 & API 520/\allowbreak{}521 & H \\ \hline
+URS-023 & Penghentian pompa umpan saat trip suhu & P-101A/\allowbreak{}B berhenti < 1 detik setelah TSHH-102 aktif (C\&E). Perlu tidaknya TV-104 (aliran balik minyak panas E-101, TBD-06 ditutup) ikut ditutup oleh trip ditetapkan pada HAZOP/\allowbreak{}LOPA (TBD-03, PSTF 2) & P-101A/\allowbreak{}B (C\&E) & Matriks C\&E & C \\ \hline
+URS-024 & Proteksi tekanan lebih R-101 & PSV-101 berpegas, set $\le$ tekanan desain R-101 (TBD-01; asumsi 16,1 barg, FDS Bagian 6.2), buangan tertutup ke flare. Alarm H PT-103 di DCS 15,5 bar(a) (Class 2). Trip tekanan HH berinstrumen (transmitter 2oo3 terpisah) hanya ditambahkan bila HAZOP/\allowbreak{}LOPA mensyaratkan & PSV-101, PT-103 & API 520/\allowbreak{}521/\allowbreak{}526 & C \\ \hline
+URS-025 & Proteksi tekanan lebih drum T-101 & PSV-102 berpegas, set 19 barg = tekanan desain T-101 (operasi sekitar 16,7 bar(a)), orifice API 526 E (sizing awal, DBS Rev 2), buangan ke flare. PT-106 rentang 0--25 bar(a) dengan PI-106 dan PAH-106 17,5 bar(a) (Class 2) di DCS & PSV-102, PT-106, PI-106, PAH-106 & API 520/\allowbreak{}521 & H \\ \hline
 \end{xltabular}
 }
 
@@ -362,9 +380,9 @@ Seksi reaktor beroperasi kontinu tanpa bejana cadangan, sehingga keandalan siste
 
 
 \nopagebreak[4]{
-\setstretch{1.08}\small
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=0.473\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.222\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.978\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.854\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.473\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.550\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.100\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.200\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.750\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.400\hsize\RaggedRight\arraybackslash}X|}
 \caption{Persyaratan keandalan dan redundansi}\label{tab:1-7} \\
 \hline
 \textbf{Req ID} & \textbf{Persyaratan} & \textbf{Batas kuantitatif / kriteria penerimaan} & \textbf{Dasar} & \textbf{Crit.} \\ \hline\hline
@@ -383,12 +401,13 @@ URS-035 & Transmitter pintar dan manajemen aset & Seluruh transmitter berprotoko
 \end{xltabular}
 }
 
+\needspace{0.25\textheight}
 \subsection{Proteksi Lingkungan Fisik, Area Berbahaya, dan Deteksi Gas}
 
 \nopagebreak[4]{
-\setstretch{1.08}\small
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=0.472\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.404\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.928\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.725\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.472\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.550\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.200\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.100\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.750\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.400\hsize\RaggedRight\arraybackslash}X|}
 \caption{Persyaratan proteksi lingkungan, area berbahaya, dan FGS}\label{tab:1-8} \\
 \hline
 \textbf{Req ID} & \textbf{Persyaratan} & \textbf{Batas kuantitatif / kriteria penerimaan} & \textbf{Dasar} & \textbf{Crit.} \\ \hline\hline
@@ -400,18 +419,19 @@ URS-035 & Transmitter pintar dan manajemen aset & Seluruh transmitter berprotoko
 \endfoot
 \endlastfoot
 URS-041 & Proteksi selungkup transmitter, \textit{junction box}, dan aktuator & Minimum IP-65 / NEMA 4X & IEC 60529 & M \\ \hline
-URS-042 & Sertifikasi instrumen di atmosfer gas mudah terbakar & Klasifikasi Zone 1 / Zone 2; Gas Group \textbf{IIB} (DME; metanol IIA tercakup); Temperature Class T3 ($\le$ 200 $^\circ$C) atau lebih ketat & IEC 60079; RFP 3.3.1 (instrumen area berbahaya) & C \\ \hline
+URS-042 & Sertifikasi instrumen di atmosfer gas mudah terbakar & Klasifikasi Zone 1 / Zone 2; Gas Group \textbf{IIB} (DME; metanol IIA tercakup); Temperature Class T3 ($\le$ 200 $^\circ$C) atau lebih ketat; kelas suhu membatasi suhu permukaan instrumen (bukan suhu proses) dan dipilih karena suhu nyala sendiri DME sekitar 235 $^\circ$C & IEC 60079; RFP 3.3.1 (instrumen area berbahaya) & C \\ \hline
 URS-043 & Metode proteksi rangkaian di zona eksplosif & \textit{Explosion-proof} (Ex d) atau \textit{intrinsically safe} (Ex i) sesuai klasifikasi zona & IEC 60079; API RP 551 & C \\ \hline
 URS-044 & Deteksi gas mudah terbakar di sekitar peralatan reaktor & Detektor gas (metanol/\allowbreak{}DME) di sekitar P-101, E-101, R-101, dan sambungan flens utama, terhubung ke FGS. Jumlah, lokasi, dan ambang alarm ditetapkan dalam FGS \textit{philosophy} (PSTF 2) & RFP 1.2 (FGS) & H \\ \hline
 \end{xltabular}
 }
 
+\needspace{0.25\textheight}
 \subsection{Antarmuka Operator (ISA-101) dan Manajemen Alarm (ISA-18.2)}
 
 \nopagebreak[4]{
-\setstretch{1.08}\small
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=0.481\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.987\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.258\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.793\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.481\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.550\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.000\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.300\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.750\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.400\hsize\RaggedRight\arraybackslash}X|}
 \caption{Persyaratan antarmuka operator dan manajemen alarm}\label{tab:1-9} \\
 \hline
 \textbf{Req ID} & \textbf{Persyaratan} & \textbf{Batas kuantitatif / kriteria penerimaan} & \textbf{Dasar} & \textbf{Crit.} \\ \hline\hline
@@ -424,7 +444,7 @@ URS-044 & Deteksi gas mudah terbakar di sekitar peralatan reaktor & Detektor gas
 \endlastfoot
 URS-051 & Desain tampilan stasiun kerja operator CCR & Latar abu-abu netral; warna kontras hanya untuk kondisi abnormal/\allowbreak{}alarm & ANSI/\allowbreak{}ISA-101.01 & M \\ \hline
 URS-052 & Laju pembaruan data HMI & Variabel proses $\le$ 500 ms; status biner katup/\allowbreak{}pompa $\le$ 250 ms & Kriteria respons HMI & M \\ \hline
-URS-053 & Hierarki prioritas alarm & Tiga kelas ANSI/ISA-18.2 dengan palet warna LIB-IC-DME-GEN-006: Class 1 Emergency/\allowbreak{}Critical (merah), Class 2 High/\allowbreak{}Medium (amber), Class 3 Low (kuning); pesan diagnostik sistem (abu-abu) bukan alarm. Alarm Area 1 menurut Alarm DB Rev 0: Class 1 (Emergency/\allowbreak{}Critical) TAHH-101, XA-102; Class 2 (High/\allowbreak{}Medium) TAH-101, TAH-104, LAL-105, LAL-113, alarm H PT-103, PAH-106; Class 3 (Low) TAL-101, TAL-104, LAH-105, PDAH-112. Prioritas final ditetapkan pada rasionalisasi alarm PSTF 2 & ANSI/\allowbreak{}ISA-18.2 & H \\ \hline
+URS-053 & Hierarki prioritas alarm & Tiga kelas ANSI/\allowbreak{}ISA-18.2 (palet LIB-IC-DME-GEN-006): Class 1 Emergency/\allowbreak{}Critical (merah), Class 2 High/\allowbreak{}Medium (amber), Class 3 Low (kuning); pesan diagnostik sistem (abu-abu) bukan alarm. Menurut Alarm DB Rev 0: Class 1 TAHH-101, XA-102; Class 2 TAH-101, TAH-104, LAL-105, LAL-113, PT-103 H, PAH-106; Class 3 TAL-101, TAL-104, LAH-105, PDAH-112. Prioritas final pada rasionalisasi alarm PSTF 2 & ANSI/\allowbreak{}ISA-18.2 & H \\ \hline
 URS-054 & Pencegahan \textit{alarm flood} & Target operasi normal $\le$ 1--2 alarm per 10 menit per operator; > 10 alarm per 10 menit dianggap \textit{flood} dan diredam dengan \textit{dynamic suppression} saat start-up, shutdown, atau trip & ANSI/\allowbreak{}ISA-18.2; EEMUA 191 & H \\ \hline
 \end{xltabular}
 }
@@ -432,19 +452,18 @@ URS-054 & Pencegahan \textit{alarm flood} & Target operasi normal $\le$ 1--2 ala
 \subsection{Kriteria Penerimaan Desain dan Butir Terbuka}
 Paket desain kendali dan keselamatan seksi reaktor dinyatakan memenuhi tahap FEED dan layak dilanjutkan ke DED (PSTF 2) bila:
 
-a. seluruh butir CRITICAL dan HIGH lolos \textit{Design Qualification}, yaitu tertuang konsisten pada FDS (Bab 2), P\&ID PID-IC-DME-REA-001, Master Instrument Index, dan matriks C\&E;
+\begin{enumerate}[label=\alph*.]
+\item seluruh butir CRITICAL dan HIGH lolos \textit{Design Qualification}, yaitu tertuang konsisten pada FDS (Bab 2), P\&ID PID-IC-DME-REA-001, Master Instrument Index, dan matriks C\&E;
+\item seluruh nilai proses pada URS konsisten dengan HMB DWSIM (neraca massa tertutup $\le$ 0,5 \%);
+\item matriks ketertelusuran RFP $\rightarrow$ model $\rightarrow$ URS $\rightarrow$ instrumen (subbab 1.3.7) lengkap tanpa celah;
+\item butir terbuka berikut tercatat dan memiliki rencana penutupan.
+\end{enumerate}
 
-b. seluruh nilai proses pada URS konsisten dengan HMB DWSIM (neraca massa tertutup $\le$ 0,5 \%);
 
-c. matriks ketertelusuran RFP $\rightarrow$ model $\rightarrow$ URS $\rightarrow$ instrumen (subbab 1.3.7) lengkap tanpa celah;
-
-d. butir terbuka berikut tercatat dan memiliki rencana penutupan.
-
-
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=0.293\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.354\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.354\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.300\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.150\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.550\hsize\RaggedRight\arraybackslash}X|}
 \caption{Butir terbuka (\textit{open items})}\label{tab:1-10} \\
 \hline
 \textbf{Kode} & \textbf{Butir terbuka} & \textbf{Penutupan} \\ \hline\hline
@@ -455,23 +474,24 @@ d. butir terbuka berikut tercatat dan memiliki rencana penutupan.
 \multicolumn{3}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
 \endfoot
 \endlastfoot
-TBD-01 & Tekanan desain R-101 dan sizing PSV-101 (API 520/\allowbreak{}521: \textit{fire case} dan \textit{blocked outlet}) & Bab 2 PSTF 2. Sizing awal (LOG-144/\allowbreak{}LOG-148, DBS Rev 2): orifice K dengan set 16,1 barg dan tekanan balik flare 2 bar(a) sebagai asumsi; dikonfirmasi setelah tekanan desain R-101 ditetapkan \\ \hline
-TBD-02 & Sizing katup kontrol FV-101, LV-105, dan TV-109 (ISA-75.01 / IEC 60534). Basis (FDS Bagian 1.1): faktor laju maks./min. 1,25/\allowbreak{}0,5; dP katup normal $\ge$ 0,7 bar dan $\ge$ 20 \% dP sistem; bukaan 20--80 \%. FV-101 (line 2"): Kv 9,4 normal / 11,7 maks. $\rightarrow$ 9,36 / 12,57 (min. 4,30). LV-105: Kv 11,9 / 14,8 $\rightarrow$ 11,87 / 22,93 (min. 4,45), dengan T-101 sekitar 16,7 bar(a). Sizing awal TV-109 dan katup lain selesai pada LOG-144 & Ditutup untuk tahap FEED: sizing awal seluruh katup kendali selesai (FDS Rev 1 Bagian 1.1, IDX Rev 2, DBS Rev 2 Tabel 7.2, CALC\_ISA75 2.0). Ukuran final dengan data vendor dan perhitungan manual di Bab 2 PSTF 2; badan LV-105 3" dan TV-104 6" yang lebih besar dari line diputuskan di PSTF 2 \\ \hline
+TBD-01 & Tekanan desain R-101 dan sizing PSV-101 (API 520/\allowbreak{}521: \textit{fire case} dan \textit{blocked outlet}) & Bab 2 PSTF 2. Sizing awal (DBS Rev 2 Tabel 7.2): orifice K dengan set 16,1 barg dan tekanan balik flare 2 bar(a) sebagai asumsi; dikonfirmasi setelah tekanan desain R-101 ditetapkan \\ \hline
+TBD-02 & Sizing katup kontrol FV-101, LV-105, TV-104, dan TV-109 (ISA-75.01 / IEC 60534) & Ditutup untuk tahap FEED: sizing awal seluruh katup kendali (FDS Rev 1 Bagian 1.1; IDX Rev 2; DBS Rev 2 Tabel 7.2) dengan faktor laju maks./\allowbreak{}min. 1,25/\allowbreak{}0,5 dan bukaan 20--80 \%. Contoh: FV-101 Kv 9,36/\allowbreak{}12,57 (min. 4,30); LV-105 Kv 11,87/\allowbreak{}22,93 (min. 4,45). Ukuran final dengan data vendor, termasuk badan LV-105 3" dan TV-104 6" yang lebih besar dari line, diputuskan di PSTF 2 \\ \hline
 TBD-03 & Setpoint TSHH-102 dan target SIL seluruh SIF & HAZOP + LOPA, PSTF 2 \\ \hline
-TBD-04 & Parameter kinetika (k0, Ea, KM, KW, Keq) dan suhu maksimum katalis & Suhu maksimum ditutup lewat WO-031 (diterima dosen, Bimbingan 8): batas katalis 400 $^\circ$C (Turton dkk., 2018); penanda TAL/\allowbreak{}TAH/\allowbreak{}TAHH-101 = 240/\allowbreak{}360/\allowbreak{}400 $^\circ$C (L diturunkan dari 250 $^\circ$C, disetujui dosen 13 Des 2026). Parameter kinetika ditutup 13 Des 2026 (subbab 1.2.1): Ber\v{c}i\v{c} \& Levec (1993) untuk $\gamma$-Al$_{2}$O$_{3}$; Keq dan bentuk orde satu Turton (Bondiera \& Naccache, 1991) untuk perkiraan ukuran unggun. Nilai akhir dari data vendor katalis (PSTF 2) \\ \hline
-TBD-05 & Mekanisme pembuangan panas R-101, volume reaktor, dan massa katalis (untuk $\tau$th) & Mekanisme ditutup di subbab 3.1.1 (R-101 multitubular, kukus 21 bar(a)); perkiraan awal 13 Des 2026 (subbab 1.2.5, asumsi): VR $\approx$ 32,5 m$^{3}$, massa katalis $\approx$ 28,6 t, $\tau$th $\approx$ 31 menit, durasi stabilisasi start-up $\approx$ 95 menit; dikonfirmasi vendor katalis (PSTF 2) \\ \hline
-TBD-06 & Transmitter $\Delta$P unggun katalis dan kendali/\allowbreak{}isolasi media pemanas E-101 pada P\&ID & Ditutup di subbab 3.1.1: TIC-104/\allowbreak{}TV-104 minyak panas dan PDT-112, digambar sejak P\&ID Rev C dan kini pada P\&ID PID-IC-DME-REA-001 Rev 1 (IFC) \\ \hline
-TBD-07 & Status T-101 (drum umpan) terhadap M-101 DWSIM dan tekanan desain T-101 & Ditutup dengan keputusan Rev D (PM, 13 Des 2026; PFD dan P\&ID Rev D disetujui): T-101 menjadi drum pencampur bertekanan setelah P-101A/\allowbreak{}B (= MIX-01 DWSIM), operasi sekitar 16,7 bar(a), desain 19 barg (semula 15,5 bar(a) dan 17 barg; ditetapkan ulang 13 Des 2026, lihat TBD-02). Menggantikan keputusan Bimbingan 6 (drum atmosferik sebelum P-101); perubahan diterima Dosen Pembimbing (PFD Rev 0 dan URS Rev 1 disetujui) \\ \hline
-TBD-08 & Pompa booster daur ulang S-114 (S-114 tiba 15,5 bar(a), kebutuhan masuk T-101 sekitar 16,9 bar(a)) & Keputusan PM 20 Desember 2026: pompa di sisi Area 1; sizing, tag, dan revisi P\&ID pada PSTF 2 \\ \hline
+TBD-04 & Parameter kinetika ($k_0$, $E_a$, $K_M$, $K_W$, $K_{\mathrm{eq}}$) dan suhu maksimum katalis & Suhu maksimum ditutup: batas katalis 400 $^\circ$C (Turton dkk., 2018) dan penanda TAL/\allowbreak{}TAH/\allowbreak{}TAHH-101 = 240/\allowbreak{}360/\allowbreak{}400 $^\circ$C (diterima Dosen Pembimbing, Bimbingan 8 dan 13 Des 2026). Kinetika ditutup di subbab 1.2.1: Ber\v{c}i\v{c} \& Levec (1993); bentuk orde satu Turton (Bondiera \& Naccache, 1991) untuk ukuran unggun. Nilai akhir dari data vendor katalis (PSTF 2) \\ \hline
+TBD-05 & Mekanisme pembuangan panas R-101, volume reaktor, dan massa katalis (untuk $\tau_{\mathrm{th}}$) & Mekanisme ditutup di subbab 3.1.1 (R-101 multitubular, kukus 21 bar(a)). Perkiraan awal (subbab 1.2.5, asumsi): $V_R \approx 32{,}5$ m$^{3}$, katalis $\approx$ 28,6 t, $\tau_{\mathrm{th}} \approx 31$ menit, stabilisasi start-up $\approx$ 95 menit; dikonfirmasi vendor katalis (PSTF 2) \\ \hline
+TBD-06 & Transmitter $\Delta$P unggun katalis dan kendali/\allowbreak{}isolasi media pemanas E-101 pada P\&ID & Ditutup di subbab 3.1.1: TIC-104/\allowbreak{}TV-104 minyak panas dan PDT-112 tercantum pada P\&ID PID-IC-DME-REA-001 Rev 1 (IFC) \\ \hline
+TBD-07 & Status T-101 (drum umpan) terhadap M-101 DWSIM dan tekanan desain T-101 & Ditutup 13 Des 2026: T-101 menjadi drum pencampur bertekanan setelah P-101A/\allowbreak{}B (= MIX-01 DWSIM), operasi sekitar 16,7 bar(a), desain 19 barg (semula 15,5 bar(a) dan 17 barg). Keputusan ini menggantikan konsep drum atmosferik sebelum P-101 (Bimbingan 6), diterima Dosen Pembimbing, dan kini tercantum pada PFD dan P\&ID Rev 1 (IFC) \\ \hline
+TBD-08 & Pompa booster daur ulang S-114 (S-114 tiba 15,5 bar(a), kebutuhan masuk T-101 sekitar 16,9 bar(a)) & Ditetapkan 20 Des 2026: pompa di sisi Area 1; sizing, tag, dan revisi P\&ID pada PSTF 2 \\ \hline
 \end{xltabular}
 }
 
+\needspace{0.25\textheight}
 \subsection{Matriks Ketertelusuran (Traceability Matrix)}
 
 \nopagebreak[4]{
-\setstretch{1.08}\small
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=1.255\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.901\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.679\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.166\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=1.250\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.850\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.700\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.200\hsize\RaggedRight\arraybackslash}X|}
 \caption{Ketertelusuran persyaratan RFP $\rightarrow$ model $\rightarrow$ URS $\rightarrow$ instrumen}\label{tab:1-11} \\
 \hline
 \textbf{Persyaratan RFP} & \textbf{Model / analisis (1.2)} & \textbf{Butir URS} & \textbf{Instrumen / dokumen} \\ \hline\hline
@@ -482,15 +502,18 @@ TBD-08 & Pompa booster daur ulang S-114 (S-114 tiba 15,5 bar(a), kebutuhan masuk
 \multicolumn{4}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
 \endfoot
 \endlastfoot
-2.1 Pemantauan suhu multi-titik reaktor & Persamaan (1.8), distribusi suhu unggun & URS-012 & TE-101, TT-101 \\ \hline
-2.1 Kaskade TC $\leftrightarrow$ FC pompa umpan & G\textsubscript{T,F}(s) Persamaan (1.12) & URS-011, URS-012 & TIC-101 $\rightarrow$ FIC-101 $\rightarrow$ FV-101; Bab 2 (FDS) \\ \hline
-2.1 Trip suhu HH menutup ESDV dalam hitungan detik & $\Delta$T\textsubscript{ad} Persamaan (1.2) & URS-021, 022, 023 & TE-102A/\allowbreak{}B/\allowbreak{}C, TSHH-102, XV-102, XY-102, XA-102; C\&E \\ \hline
+2.1 Pemantauan suhu multi-titik reaktor & Pers. (1.8), suhu unggun & URS-012 & TE-101, TT-101 \\ \hline
+2.1 Kaskade TC $\leftrightarrow$ FC pompa umpan & G\textsubscript{T,F}(s), Pers. (1.12) & URS-011, URS-012 & TIC-101 $\rightarrow$ FIC-101 $\rightarrow$ FV-101; Bab 2 (FDS) \\ \hline
+2.1 Trip suhu HH menutup ESDV dalam hitungan detik & $\Delta$T\textsubscript{ad}, Pers. (1.2) & URS-021, 022, 023 & TE-102A/\allowbreak{}B/\allowbreak{}C, TSHH-102, XV-102, XY-102, XA-102; C\&E \\ \hline
 2.1 Pengawasan tekanan umpan/\allowbreak{}reaktor & Kondisi tunak 14,7 bar(a) & URS-013, URS-024 & PT-103, PSV-101 \\ \hline
+3.2.1 Katup pengaman tekanan (PSV) & Desain T-101 19 barg; R-101 TBD-01 & URS-024, URS-025 & PSV-101, PSV-102, PT-106, PAH-106; DBS Rev 2 \\ \hline
+Antarmuka Area 2: suhu efluen S-107 & HMB: E-102 250 $\rightarrow$ 89 $^\circ$C & URS-014 & TT-109, TIC-109, TV-109 \\ \hline
+Kontinuitas umpan reaktor (T-101) & HMB: MIX-01, Tabel 1.1 & URS-015 & LT/\allowbreak{}LIC/\allowbreak{}LV-105, PT/\allowbreak{}PIC-116; FDS Bagian 6.2 \\ \hline
 2.3 Transmitter HART/\allowbreak{}FF + AMS & -- & URS-035 & Kolom SIGNAL\_TYPE Instrument Index \\ \hline
-3.1.1 Keandalan \& redundansi hardware & -- & URS-031 s.d. 034 & Arsitektur DCS/\allowbreak{}SIS (PSTF 2) \\ \hline
-3.1.1 Performa HMI \& manajemen alarm & -- & URS-051 s.d. 054 & Alarm database \\ \hline
+3.1.1 Keandalan \& redundansi hardware & -- & URS-031--034 & Arsitektur DCS/\allowbreak{}SIS (PSTF 2) \\ \hline
+3.1.1 Performa HMI \& manajemen alarm & -- & URS-051--054 & Alarm database \\ \hline
 1.2 FGS & -- & URS-044 & FGS \textit{philosophy} (PSTF 2) \\ \hline
-3.3.1 Instrumen area berbahaya & -- & URS-041 s.d. 043 & Lembar data instrumen (PSTF 2) \\ \hline
+3.3.1 Instrumen area berbahaya & -- & URS-041--043 & Lembar data instrumen (PSTF 2) \\ \hline
 Tabel 3 No. 4 CAPEX/\allowbreak{}OPEX I\&C Class 2 & -- & -- & Bab 4 \\ \hline
 \end{xltabular}
 }

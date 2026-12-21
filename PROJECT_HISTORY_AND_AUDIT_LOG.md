@@ -293,6 +293,41 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-162] 2026-12-21 WIB — Revisi Bab 1 Laporan sesuai tinjauan LOG-161 (B1-01..B1-17)
+
+**Isi**
+- **B1-01:** Tabel 1.11 ditambah 3 baris (URS-014, URS-015, URS-024/025), sehingga semua URS tertelusur.
+- **B1-02:** satuan r pada Pers. (1.7)–(1.8) dijelaskan (r = ρb·r′).
+- **B1-03:** kode internal WO/LOG dan "keputusan PM" di URS-012 dan TBD-01/04/07/08 diganti rujukan dokumen atau tanggal.
+- **B1-04:** TBD-02 diringkas ke nilai final. Contoh: FV-101 Kv 9,36/12,57, LV-105 Kv 11,87/22,93.
+- **B1-05:** Tabel 1.3 ditambah 6 standar (ISA-5.2/5.4, API RP 551, ISA/IEC 62443, IEC 60529, ASME PTC 19.3 TW, GAMP 5); semuanya juga ditambahkan ke Daftar Pustaka.
+- **B1-06:** catatan S-106 ditambahkan.
+- **B1-07:** (Mcp)eff dirinci: 30.900 (katalis) + 290 (gas) ≈ 31.200 kJ/K.
+- **B1-15:** alasan kelas suhu T3 ditambahkan.
+- **B1-16:** kalimat 1.1.1 dipecah.
+- **B1-17:** dokumen acuan Tabel 1.4 ditambah FDS Rev 1 dan IDX Rev 2.
+
+**Kerapihan**
+- **B1-10:** notasi inline memakai mode matematika.
+- **B1-11:** paragraf τth dipecah menjadi 3.
+- **B1-12:** semua daftar diubah ke enumerate/itemize huruf.
+- **B1-13:** Pers. (1.14) dibuat 2 baris.
+- **B1-14:** pemenggalan Field-bus diperbaiki.
+- **B1-08/B1-09:**
+  - lebar kolom Tabel 1.1 dan 1.5–1.11 diatur ulang;
+  - sel panjang diringkas (URS-012, 015, 023, 024, 025, 053; TBD-04/05) tanpa mengubah nilai;
+  - Tabel 1.7–1.11 memakai footnotesize;
+  - macro `\needspace` (didefinisikan sendiri karena paket tidak terpasang) menjaga judul subbab tetap bersama tabelnya;
+  - Tabel 1.3 kini utuh.
+
+**Build dan sinkronisasi**
+- **Build:** Bab 1 menjadi 17 hlm (dari 19) dan Laporan 114 hlm. 0 galat; overfull Bab 1 hilang. Sisa overfull hanya pengesahan, Pembuangan dan Ditinggalkan di bab lain (≤ 6,4 pt).
+- **Drive:**
+  - Laporan baru `19LnLym6rw15jXGK1D_fmU4OJdHW3M-3C`; `18kK…` diarsipkan sebagai `_superseded_LOG162`.
+  - Zip `Sumber_LaTeX_PSTF1_LOG162.zip` (`1oraQcPk1VzENggCoUpZRzpzMG-oG2NBd`); zip LOG160 diarsipkan.
+- **Matrix, daftar isi, registry:** Matrix baris 6 dan 33, Gdoc daftar isi serahan (116→114 hlm, zip, LOG), dan registry diperbarui. Daftar isi serahan terlewat diperbarui di LOG-160 dan kini sudah sinkron.
+
+---
 ### [LOG-161] 2026-12-21 WIB — Tinjauan Bab 1 Laporan (isi dan kerapihan, belum ada revisi)
 
 Objek tinjauan: Bab 1, hlm 1–19 dari PDF LOG-160.

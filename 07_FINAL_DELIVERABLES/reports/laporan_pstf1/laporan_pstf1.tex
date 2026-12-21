@@ -14,6 +14,7 @@
 \usepackage{array,tabularx,longtable,xltabular,multirow}
 \usepackage{ragged2e}
 \usepackage{indentfirst}
+\makeatletter\newcommand{\needspace}[1]{\par\penalty\z@\begingroup\dimen@\pagegoal\advance\dimen@-\pagetotal\ifdim #1>\dimen@\newpage\fi\endgroup}\makeatother
 \usepackage{graphicx}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath,amssymb}
@@ -44,6 +45,7 @@
 \widowpenalty=10000
 \clubpenalty=10000
 \setlist{nosep, leftmargin=1.8em, itemsep=3pt, topsep=4pt}
+\hyphenation{Field-bus Foun-da-tion}
 \renewcommand{\arraystretch}{1.18}
 \setlength{\LTpre}{8pt}
 \setlength{\LTpost}{8pt}
