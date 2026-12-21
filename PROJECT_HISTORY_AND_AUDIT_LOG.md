@@ -293,6 +293,30 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-158] 2026-12-21 WIB — Perbaikan Laporan dari temuan audit LOG-157
+
+**Butir yang diperbaiki**
+- **A1** (Bab 3.3): PSV-101 kini ditulis set 16,1 barg dengan orifice K sebagai asumsi (DBS Rev 2 Tabel 7.2, TBD-01). SIL TSHH-102 dirujuk ke TBD-03.
+- **A2**: keterangan Gambar 3.2 menjadi BFD-IC-DME-REA-001 Rev 1.
+- **A3**: Daftar Pustaka ditulis ulang dalam dua bagian, "Literatur dan sumber data" (18 entri alfabetis, termasuk sumber Bab 4) dan "Standar dan kode" (9 penerbit). Paragraf sumber di Bab 4 kini merujuk ke Daftar Pustaka.
+- **A4**: Tabel 1.3 diganti ke ANSI/ISA-5.1-2024 (LIB-002).
+- **A5**: Bab 2 pembuka dan 2.7 tidak lagi menyebut label [TBD sebelum G2].
+- **A6**: nama di pengesahan menjadi "Dr. Thomas Oka Pratama, S.T., M.Eng." (keputusan PM). Dokumen terkendali beku tidak diubah.
+- **A7**: rujukan "catatan Draf P&ID 250→364 °C" dihapus.
+- **O1**: istilah "Draf P&ID" pada isi diganti "P&ID" (1.3, Tabel 1.4, DQ, S-106). Kutipan RFP/Panduan, judul subbab Panduan dan riwayat Tabel 3.3 dipertahankan.
+- **O2**: hlm 1 ditambah catatan batas G2 25 Des 2026.
+
+**Hasil:** 116 hlm, 0 error, 0 overfull.
+
+**Drive**
+- Laporan baru: `1fJ5ZUsjBPY1sblbN14IAOEsR9kY_E3YB`; `1C11_…` diarsipkan sebagai `_superseded_LOG158`.
+- **O4**: zip LaTeX `Sumber_LaTeX_PSTF1_LOG158.zip` (`1fFS7aTcbZGWFawF5YOv7m9WkmbjbFOAh`, 04_PENDUKUNG) hanya berisi berkas revisi beku dan teruji dikompilasi mandiri (116 hlm). Zip LOG-120 diarsipkan.
+- Matrix baris 6 dan 33 (no. 24), daftar isi serahan, dan registry sudah diperbarui.
+
+**Sisa:**
+- **O3**: halaman berjeda karena baris tabel panjang dibiarkan.
+- **A8–A9**: logbook berparaf serta tanda tangan dan e-meterai adalah tugas PM.
+
 ### [LOG-157] 2026-12-21 WIB — Audit cek dan cek ulang Laporan PSTF 1 sebelum finalisasi (belum ada revisi)
 
 Laporan diperiksa dari PDF (113 hlm) dan sumber `.tex`.

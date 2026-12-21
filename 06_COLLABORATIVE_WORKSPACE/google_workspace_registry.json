@@ -766,11 +766,11 @@
       {
         "key": "laporan_pstf1_pdf_log120",
         "title": "Laporan_PSTF1_FEED_DME_Area1.pdf",
-        "id": "1C11_zku-1CWQagU4XQYMRNn2niDF45P2",
-        "url": "https://drive.google.com/file/d/1C11_zku-1CWQagU4XQYMRNn2niDF45P2/view",
+        "id": "1fJ5ZUsjBPY1sblbN14IAOEsR9kY_E3YB",
+        "url": "https://drive.google.com/file/d/1fJ5ZUsjBPY1sblbN14IAOEsR9kY_E3YB/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/01_LAPORAN",
         "group": "Lampiran Dokumen Terkendali",
-        "note": "Laporan PSTF 1, 113 hlm (LOG-156): sinkron dengan dokumen teknis beku LOG-155, pengesahan dosen koordinator dan pembimbing, lampiran A.1-A.7 revisi beku",
+        "note": "Laporan PSTF 1, 116 hlm (LOG-158, perbaikan audit LOG-157; sebelumnya LOG-156): sinkron dengan dokumen teknis beku LOG-155, pengesahan dosen koordinator dan pembimbing, lampiran A.1-A.7 revisi beku",
         "sha256_16": "be6d2f4f7d183fcf"
       },
       {
@@ -2910,9 +2910,9 @@
       },
       {
         "key": "serahan_latex_zip_log120",
-        "title": "Sumber_LaTeX_PSTF1_LOG-120.zip",
-        "id": "1xQ7qNzqBqKoX5AVEqE50ZYyzEyfPys6m",
-        "url": "https://drive.google.com/file/d/1xQ7qNzqBqKoX5AVEqE50ZYyzEyfPys6m/view",
+        "title": "Sumber_LaTeX_PSTF1_LOG158.zip",
+        "id": "1fFS7aTcbZGWFawF5YOv7m9WkmbjbFOAh",
+        "url": "https://drive.google.com/file/d/1fFS7aTcbZGWFawF5YOv7m9WkmbjbFOAh/view",
         "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/04_PENDUKUNG",
         "group": "Serahan PSTF 1",
         "note": "Sumber LaTeX laporan + 7 dokumen terkendali versi LOG-120 (figur PFD/P&ID rujukan TPL-IC-DME-GEN-001), termasuk PDF masukan kompilasi",

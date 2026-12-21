@@ -2,7 +2,7 @@
 
 \section{Latar Belakang dan Evaluasi Dokumen Lelang (RFP/\allowbreak{}TOR)}
 \subsection{Profil Proyek Pembangunan Pabrik DME Dehidrasi Metanol DTNTF}
-Proyek perancangan ini berpijak pada dokumen lelang Kerangka Acuan Kerja (KAK) nomor \textbf{KAK-IC-DME-2026-001} yang diterbitkan Departemen Teknik Nuklir dan Teknik Fisika (DTNTF), Fakultas Teknik, Universitas Gadjah Mada, pada 25 Agustus 2026. Paket pekerjaan berupa layanan konsultansi \textit{Front-End Engineering Design} (FEED) dan \textit{Detail Engineering Design} (DED) khusus sistem Instrumentasi dan Kontrol (I\&C), dengan batas penawaran FEED 15 Desember 2026 dan DED 30 Juni 2027.
+Proyek perancangan ini berpijak pada dokumen lelang Kerangka Acuan Kerja (KAK) nomor \textbf{KAK-IC-DME-2026-001} yang diterbitkan Departemen Teknik Nuklir dan Teknik Fisika (DTNTF), Fakultas Teknik, Universitas Gadjah Mada, pada 25 Agustus 2026. Paket pekerjaan berupa layanan konsultansi \textit{Front-End Engineering Design} (FEED) dan \textit{Detail Engineering Design} (DED) khusus sistem Instrumentasi dan Kontrol (I\&C), dengan batas penawaran FEED 15 Desember 2026 dan DED 30 Juni 2027 menurut RFP; batas pengumpulan PSTF 1 (G2) kemudian ditetapkan Dosen Koordinator pada 25 Desember 2026.
 
 Pabrik DME dibagi menjadi tiga area yang masing-masing dikerjakan satu firma konsultan: \textbf{Area 1 (seksi reaktor, firma ini)}, Area 2 (kolom distilasi 1, pemurnian DME), dan Area 3 (kolom distilasi 2, pemulihan metanol beserta loop daur ulang). Seksi reaktor merupakan inti konversi pabrik dalam memproduksi \textit{Dimethyl Ether} (DME), yaitu bahan bakar bersih pengganti LPG sekaligus bahan baku kimia.
 
@@ -71,7 +71,7 @@ Karakteristik ini menyimpan risiko pelepasan panas berlebih (\textit{thermal run
 \Delta T_{\mathrm{ad}} = \frac{\dot{Q}_R}{\dot{m}\,\bar{c}_p} = \frac{733\ \mathrm{kW}}{2{,}931\ \mathrm{kg/s} \times 2{,}063\ \mathrm{kJ/(kg\cdot K)}} \approx 121\ \mathrm{K}
 \label{eq:1-2}
 \end{equation}
-sehingga suhu keluar reaktor dapat mencapai sekitar \textbf{371 $^\circ$C}. Nilai ini sejalan dengan catatan pada Draf P\&ID (250 $\rightarrow$ 364 $^\circ$C). Lonjakan suhu sebesar ini berisiko merusak katalis secara permanen (\textit{sintering}), menaikkan tekanan, dan mengancam integritas bejana.
+sehingga suhu keluar reaktor dapat mencapai sekitar \textbf{371 $^\circ$C}. Lonjakan suhu sebesar ini berisiko merusak katalis secara permanen (\textit{sintering}), menaikkan tekanan, dan mengancam integritas bejana.
 
 RFP Pasal 2.1 dan 2.3 menetapkan persyaratan I\&C yang mengikat seksi reaktor:
 
@@ -126,7 +126,7 @@ Selain itu, berdasarkan \textbf{pembagian area pabrik} (bukan ketentuan RFP), ko
 \endfoot
 \endlastfoot
 1 & NAMUR NA 35 & Tata kelola fase konseptual dan rekayasa dasar (FEED) sistem kontrol proses \\ \hline
-2 & ANSI/\allowbreak{}ISA-5.1-2009 & Simbol instrumen, identifikasi loop, penamaan tag, dan garis sinyal pada Draf P\&ID \\ \hline
+2 & ANSI/\allowbreak{}ISA-5.1-2024 & Simbol instrumen, identifikasi loop, penamaan tag, dan garis sinyal pada P\&ID (library LIB-IC-DME-GEN-002) \\ \hline
 3 & ISO 10628 & Diagram alir proses (PFD) dan simbol peralatan \\ \hline
 4 & ANSI/\allowbreak{}ISA-5.06.01-2007 & URS, narasi kendali (\textit{Control Narrative}), interlock, dan sekuens operasi \\ \hline
 5 & IEC 61508 / IEC 61511 (ANSI/\allowbreak{}ISA-84.00.01) & Keselamatan fungsional SIS, SIF, target dan verifikasi SIL (RFP Pasal 5.2) \\ \hline
@@ -270,7 +270,7 @@ b. Kelambatan sensor adalah komponen waktu mati terbesar. Pemilihan elemen suhu 
 c. Parameter K\textsubscript{p}, $\tau$, dan $\theta$ akhir diidentifikasi pada simulasi dinamik dan diverifikasi pada \textit{Virtual FAT} (PSTF 2).
 
 \section{Spesifikasi Kebutuhan Pengguna (User Requirement Specification, URS)}
-URS ini disusun mengacu pada ANSI/\allowbreak{}ISA-5.06.01-2007 dan memenuhi RFP Pasal 3.1.1. Pasal tersebut mewajibkan URS memuat kualifikasi fungsional, standar industri, kriteria keandalan, redundansi \textit{hardware}, dan persyaratan performa HMI. Setiap persyaratan dapat diukur, diverifikasi, dan ditelusuri ke tag instrumen pada Master Instrument Index dan Draf P\&ID PID-IC-DME-REA-001. Persyaratan ini juga diterbitkan sebagai dokumen terkendali URS-IC-DME-REA-001 Rev 2 (Lampiran A.1).
+URS ini disusun mengacu pada ANSI/\allowbreak{}ISA-5.06.01-2007 dan memenuhi RFP Pasal 3.1.1. Pasal tersebut mewajibkan URS memuat kualifikasi fungsional, standar industri, kriteria keandalan, redundansi \textit{hardware}, dan persyaratan performa HMI. Setiap persyaratan dapat diukur, diverifikasi, dan ditelusuri ke tag instrumen pada Master Instrument Index dan P\&ID PID-IC-DME-REA-001. Persyaratan ini juga diterbitkan sebagai dokumen terkendali URS-IC-DME-REA-001 Rev 2 (Lampiran A.1).
 
 
 \nopagebreak[4]{
@@ -291,7 +291,7 @@ Nomor dokumen URS & URS-IC-DME-REA-001 \\ \hline
 Nama paket pekerjaan & Sistem Instrumentasi dan Kontrol Seksi Reaktor Dehidrasi Metanol (Area 1) \\ \hline
 Peralatan terkait & P-101A/\allowbreak{}B, T-101 (M-101), E-101, R-101, E-102 \\ \hline
 Batas aliran proses & S-101 sampai S-107, termasuk daur ulang masuk S-114 \\ \hline
-Dokumen acuan & KAK-IC-DME-2026-001; HMB DWSIM DME.dwxmz; Draf P\&ID PID-IC-DME-REA-001 \\ \hline
+Dokumen acuan & KAK-IC-DME-2026-001; HMB DWSIM DME.dwxmz; P\&ID PID-IC-DME-REA-001 Rev 1 \\ \hline
 Kategori perangkat lunak & GAMP Category 4 (DCS/\allowbreak{}SIS berbasis modul fungsi terkonfigurasi) \\ \hline
 Tahap siklus desain & FEED (NAMUR Phase 1--2) \\ \hline
 \end{xltabular}
@@ -432,7 +432,7 @@ URS-054 & Pencegahan \textit{alarm flood} & Target operasi normal $\le$ 1--2 ala
 \subsection{Kriteria Penerimaan Desain dan Butir Terbuka}
 Paket desain kendali dan keselamatan seksi reaktor dinyatakan memenuhi tahap FEED dan layak dilanjutkan ke DED (PSTF 2) bila:
 
-a. seluruh butir CRITICAL dan HIGH lolos \textit{Design Qualification}, yaitu tertuang konsisten pada FDS (Bab 2), Draf P\&ID, Master Instrument Index, dan matriks C\&E;
+a. seluruh butir CRITICAL dan HIGH lolos \textit{Design Qualification}, yaitu tertuang konsisten pada FDS (Bab 2), P\&ID PID-IC-DME-REA-001, Master Instrument Index, dan matriks C\&E;
 
 b. seluruh nilai proses pada URS konsisten dengan HMB DWSIM (neraca massa tertutup $\le$ 0,5 \%);
 
