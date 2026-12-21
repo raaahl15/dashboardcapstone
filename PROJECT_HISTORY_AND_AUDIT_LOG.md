@@ -293,6 +293,14 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-163] 2026-12-21 WIB — Tinjauan Bab 2 Laporan (isi dan kerapihan, belum ada revisi)
+
+Objek: Bab 2, hlm 18–27 (10 hlm) dari PDF LOG-162. Temuan dilaporkan ke PM sebagai B2-01..B2-18; belum ada berkas yang diubah.
+- **Isi:** rujukan FDS Rev 0.5.1 yang usang; status pompa booster S-114 masih "diusulkan" padahal TBD-08 sudah ditetapkan 20 Des; PAH-106 mencampur bar(a) dan barg; tanda ± dipakai untuk arti "sekitar"; sumber TIC-104 belum ada; singkatan BFW/MP/OSBL/MII belum didefinisikan; urutan start-up langkah 3–4 mengalirkan metanol dingin sebelum E-101 dipanaskan.
+- **Kerapihan:** notasi §/Pasal/Bagian campur; "bed" dan "unggun" campur; istilah asing tidak dimiringkan; paragraf panjang; ukuran huruf tabel campur; Tabel 2.2, 2.3 dan 2.5 sempit; Tabel 2.3 menyisakan 1 baris di halaman berikutnya; header "Lanjutan Tabel" ada di Bab 2–4 tetapi tidak di Bab 1.
+
+---
+
 ### [LOG-162] 2026-12-21 WIB — Revisi Bab 1 Laporan sesuai tinjauan LOG-161 (B1-01..B1-17)
 
 **Isi**
