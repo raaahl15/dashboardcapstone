@@ -293,6 +293,30 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-159] 2026-12-21 WIB — Audit ulang Laporan setelah LOG-158 (belum ada revisi)
+
+Objek audit: PDF Laporan 116 hlm, sha `1fb034…`, sama dengan berkas Drive `1fJ5ZU…`.
+
+**Lolos pemeriksaan**
+- **Lampiran:** 49 halaman sisipan cocok dengan PDF beku (URS 12, FDS 12, PFD/P&ID 2 A3 potret, IDX 8, EST 7, DBS 8).
+- **Halaman awal:** pengesahan memuat Dr. Thomas, Awang, NIP, dan tanggal 21 Des 2026.
+- **Revisi LOG-158:** A1–A7, O1, O2 dan O4 tidak menyisakan temuan.
+- **Rujukan revisi lama:** sisa "Rev A–E" dan "Draf P&ID" semuanya riwayat atau kutipan RFP/Panduan yang memang disengaja.
+
+**Temuan baru (minor)**
+- **N1:** Seborg dkk. (2016) tercantum di Daftar Pustaka tetapi tidak dirujuk di isi.
+- **N2:** sumber indeks CEPCI (Bab 4, 797,9 / 532,9) tidak ada di Daftar Pustaka.
+
+**Belum selesai (tugas PM)**
+- **A8:** Lampiran B logbook berparaf.
+- **A9:** tanda tangan dan e-meterai.
+
+**Penilaian kesiapan**
+- Isi Laporan sekitar 97 %.
+- Kesiapan pengumpulan sekitar 90 %.
+- Layak diajukan untuk pengesahan sekarang.
+- Layak dikumpulkan setelah logbook dan tanda tangan dimasukkan, lalu Laporan dibangun ulang dan diunggah.
+
 ### [LOG-158] 2026-12-21 WIB — Perbaikan Laporan dari temuan audit LOG-157
 
 **Butir yang diperbaiki**
