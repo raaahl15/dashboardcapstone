@@ -1,9 +1,19 @@
 \chapter{BASIC ENGINEERING}
 
-\section{Process Flow Diagram (PFD, ISO 10628)}
-PFD Area 1 menggambarkan seksi reaktor dari batas umpan metanol segar sampai efluen yang dikirim ke Area 2. Konfigurasi peralatan dan nilai aliran mengikuti model DWSIM DME.dwxmz (paket properti NRTL) dengan tag pabrik dari peta tag proyek. Gambar PFD adalah PFD-IC-DME-REA-001 Rev 1 (IFC, disetujui Dosen Pembimbing; Gambar 3.1), digambar pada template gambar proyek dengan simbol ISO 10628 dan dilengkapi tabel neraca massa dan energi untuk setiap aliran. Tabel 3.1 merangkum setiap aliran beserta asal dan tujuannya. Instrumentasi tidak digambar pada PFD; simpul kontrol utama dirangkum pada Tabel 3.2 dan digambar pada P\&ID PID-IC-DME-REA-001 Rev 1.
+\section{Diagram Alir Blok (BFD)}
+Gambar 3.1 menyajikan diagram alir blok (BFD) pabrik DME yang dibagi menjadi tiga area. Area 1 (seksi reaktor, lingkup firma) terdiri atas pemompaan umpan P-101A/\allowbreak{}B, pencampuran umpan segar dengan metanol daur ulang di T-101, penguapan dan pemanasan umpan di E-101, reaksi dehidrasi metanol di R-101, serta pendinginan efluen di E-102. Area 2 (kolom distilasi 1) memurnikan DME, sedangkan Area 3 (kolom distilasi 2) memulihkan metanol yang tidak bereaksi dan mengembalikannya ke T-101 sebagai S-114. Nilai aliran pada gambar mengikuti HMB DWSIM pada Tabel 3.4 dan PFD PFD-IC-DME-REA-001 Rev 1. BFD diterbitkan sebagai BFD-IC-DME-REA-001 Rev 1 (A3, IFU; dokumen pendukung).
 
-Metanol segar S-101 (25 $^\circ$C, 1,0 bar(a), 8.321,3 kg/\allowbreak{}jam) dari tangki di luar batas dipompa P-101A/\allowbreak{}B (satu operasi, satu siaga) hingga 15,5 bar(a) menjadi S-102. Laju S-102 diatur FIC-101 melalui FV-101 di keluaran pompa. S-102 masuk ke drum pencampur bertekanan T-101 bersama metanol daur ulang S-114 dari Area 3 (2.234,7 kg/\allowbreak{}jam), sehingga terbentuk umpan gabungan S-103 sebesar 10.553,2 kg/\allowbreak{}jam yang keluar melalui LV-105 menuju E-101. T-101 adalah bentuk fisik blok pencampur MIX-01 (M-101) pada DWSIM. Pada HMB tekanannya 15,5 bar(a); untuk memberi beda tekanan pada LV-105, T-101 dioperasikan sekitar 16,7 bar(a) dengan blanket N2 (PIC-116) dan didesain 19 barg dengan PSV-102 (FDS \S1.1).
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/BFD-IC-DME-REA-001_Rev1.png}
+\caption{Diagram alir blok pabrik DME dan batas Area 1 (BFD-IC-DME-REA-001 Rev 1; lembar A3 utuh pada dokumen pendukung)}\label{fig:3-2}
+\end{figure}
+Batas Area 1 dimulai dari metanol segar S-101 (8.321,3 kg/\allowbreak{}jam, 25 $^\circ$C, 1,0 bar(a)) yang diambil dari tangki di luar batas (OSBL) dan berakhir pada efluen dua fase S-107 (89 $^\circ$C, 10,4 bar(a)) yang dikirim ke Area 2. Aliran masuk lainnya adalah metanol daur ulang S-114 (2.234,7 kg/\allowbreak{}jam) dari Area 3. Utilitas yang melintasi batas Area 1 adalah minyak panas 300/\allowbreak{}200 $^\circ$C untuk E-101, air pendingin 30/\allowbreak{}40 $^\circ$C untuk E-102, serta BFW 105 $^\circ$C yang keluar dari R-101 sebagai kukus MP 21 bar(a). Firma Area 3 mengonfirmasi S-114 dikirim pada 15,5 bar(a) dan 25,3 $^\circ$C (13 Des 2026); karena T-101 membutuhkan sekitar 16,9 bar(a), pada 20 Des 2026 ditetapkan pompa booster daur ulang pada S-114 di sisi Area 1 (TBD-08); sizing, tag, dan revisi P\&ID diselesaikan pada PSTF 2.
+
+\section{Process Flow Diagram (PFD, ISO 10628)}
+PFD Area 1 menggambarkan seksi reaktor dari batas umpan metanol segar sampai efluen yang dikirim ke Area 2. Konfigurasi peralatan dan nilai aliran mengikuti model DWSIM DME.dwxmz (paket properti NRTL) dengan tag pabrik dari peta tag proyek. Gambar PFD adalah PFD-IC-DME-REA-001 Rev 1 (IFC, disetujui Dosen Pembimbing; Gambar 3.2), digambar pada template gambar proyek dengan simbol ISO 10628 dan dilengkapi tabel neraca massa dan energi untuk setiap aliran. Tabel 3.1 merangkum setiap aliran beserta asal dan tujuannya. Instrumentasi tidak digambar pada PFD; simpul kontrol utama dirangkum pada Tabel 3.2 dan digambar pada P\&ID PID-IC-DME-REA-001 Rev 1.
+
+Metanol segar S-101 (25 $^\circ$C, 1,0 bar(a), 8.321,3 kg/\allowbreak{}jam) dari tangki di luar batas dipompa P-101A/\allowbreak{}B (satu operasi, satu siaga) hingga 15,5 bar(a) menjadi S-102. Laju S-102 diatur FIC-101 melalui FV-101 di keluaran pompa. S-102 masuk ke drum pencampur bertekanan T-101 bersama metanol daur ulang S-114 dari Area 3 (2.234,7 kg/\allowbreak{}jam), sehingga terbentuk umpan gabungan S-103 sebesar 10.553,2 kg/\allowbreak{}jam yang keluar melalui LV-105 menuju E-101. T-101 adalah bentuk fisik blok pencampur MIX-01 (M-101) pada DWSIM. Pada HMB tekanannya 15,5 bar(a); untuk memberi beda tekanan pada LV-105, T-101 dioperasikan sekitar 16,7 bar(a) dengan blanket N2 (PIC-116) dan didesain 19 barg dengan PSV-102 (FDS Bagian 1.1).
 
 S-103 dipanaskan dan diuapkan dengan minyak panas di E-101 sampai 250 $^\circ$C (beban 4.726 kW) menjadi umpan reaktor S-104 pada 14,7 bar(a). Di R-101, 80,0 \% metanol terkonversi menjadi DME dan air. Model memperlakukan R-101 sebagai reaktor konversi isotermal 250 $^\circ$C, sehingga panas reaksi sebesar 733 kW dibuang dari reaktor. R-101 dirancang multitubular: katalis berada di dalam tabung, sedangkan panas diserap air umpan ketel yang mendidih di sisi cangkang menjadi kukus 21 bar(a) (214,9 $^\circ$C, sekitar 1,1 t/\allowbreak{}jam). Suhu didih yang tetap menjaga reaktor mendekati isotermal. Efluen uap S-105 didinginkan dengan air pendingin di E-102 (beban 3.246 kW) sampai 89 $^\circ$C dan terkondensasi sebagian (fraksi uap 0,069), lalu keluar batas Area 1 sebagai S-107 menuju kolom distilasi 1 di Area 2.
 
@@ -12,10 +22,10 @@ Aliran S-106 adalah keluaran kedua blok reaktor konversi pada DWSIM dengan laju 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{figures/PFD-IC-DME-REA-001_Rev1_A3.pdf}
-\caption{PFD Area 1 PFD-IC-DME-REA-001 Rev 1 (ISO 10628) dengan tabel neraca massa dan energi}\label{fig:3-1}
+\caption{PFD Area 1 PFD-IC-DME-REA-001 Rev 1 (ISO 10628) dengan tabel neraca massa dan energi (lembar A3 utuh pada Lampiran A.3)}\label{fig:3-1}
 \end{figure}
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\textwidth}{|>{\hsize=0.724\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.724\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.970\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.541\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.040\hsize\RaggedRight\arraybackslash}X|}
 \caption{Aliran proses Area 1 beserta asal dan tujuannya}\label{tab:3-1} \\
@@ -40,8 +50,8 @@ S-107 & E-102 & Area 2 (kolom distilasi 1) & Dua fase & Efluen ke Area 2 (keluar
 \end{xltabular}
 }
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\textwidth}{|>{\hsize=0.606\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.068\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.863\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.463\hsize\RaggedRight\arraybackslash}X|}
 \caption{Simpul kontrol utama Area 1 (digambar pada P\&ID PID-IC-DME-REA-001 Rev 1)}\label{tab:3-2} \\
@@ -57,23 +67,24 @@ S-107 & E-102 & Area 2 (kolom distilasi 1) & Dua fase & Efluen ke Area 2 (keluar
 \endlastfoot
 FIC-101 (slave kaskade) & Laju umpan segar S-102 & FT-101 pada orifice FE-101 & FV-101 di S-102, keluaran P-101A/\allowbreak{}B (FC) \\ \hline
 TIC-101 (master kaskade) & Suhu unggun R-101 & TE-101 / TT-101 multi-titik & Setpoint FIC-101 \\ \hline
-LIC-105 & Level drum pencampur T-101 & LT-105 & LV-105 di keluaran T-101, S-103 ke E-101 (FC) \\ \hline
+LIC-105 & Level drum pencampur T-101 & LT-105, alarm LAL/\allowbreak{}LAH-105 & LV-105 di keluaran T-101, S-103 ke E-101 (FC) \\ \hline
 PIC-116 & Tekanan blanket N2 drum T-101 & PT-116 & PV-116A (N2 masuk, FC) / PV-116B (vent ke flare, FC), split range \\ \hline
-PIC-111 & Tekanan kukus sisi cangkang R-101 (menetapkan suhu pendingin) & PT-111 & PV-111 di keluaran kukus MP \\ \hline
+PIC-111 & Tekanan kukus sisi cangkang R-101 (menetapkan suhu pendingin) & PT-111 & PV-111 di keluaran kukus MP (FO) \\ \hline
+LIC-113 & Level air umpan ketel sisi cangkang R-101 & LT-113, alarm LAL-113 & LV-113 pada suplai air umpan ketel (FO) \\ \hline
 TIC-109 & Suhu efluen S-107 & TT-109 & TV-109 air pendingin E-102 (FO) \\ \hline
-TIC-104 & Suhu umpan reaktor S-104 & TT-104, alarm TAH-104 & TV-104 di aliran balik minyak panas E-101 \\ \hline
-PIC-103 & Tekanan efluen R-101 (S-105) & PT-103 & PV-103 di S-107 sebelum batas Area 2; tekanan lebih oleh PSV-101 \\ \hline
+TIC-104 & Suhu umpan reaktor S-104 & TT-104, alarm TAL/\allowbreak{}TAH-104 & TV-104 di aliran balik minyak panas E-101 (FC) \\ \hline
+PIC-103 & Tekanan efluen R-101 (S-105) & PT-103 & PV-103 (FO) di S-107 sebelum batas Area 2; tekanan lebih oleh PSV-101 \\ \hline
 TSHH-102 (SIS) & Suhu unggun R-101 & TE-102A/\allowbreak{}B/\allowbreak{}C, voting 2oo3 & XV-102 menutup S-104, P-101A/\allowbreak{}B berhenti \\ \hline
 \end{xltabular}
 }
 
 \subsection{Kesesuaian PFD, HMB, dan Draf P\&ID}
-Pemeriksaan silang dilakukan terhadap HMB (Tabel 3.4), gambar PFD DME-PFD-004 (23 Okt 2026), Draf P\&ID PID-IC-DME-REA-001 Rev B, dan Master Instrument Index. Hasilnya dirangkum pada Tabel 3.3. Untuk setiap butir yang belum sesuai, firma menetapkan keputusan desain pada kolom Status. Keputusan ini menutup TBD-06 dan TBD-07 serta mekanisme pembuangan panas pada TBD-05 (Tabel 1.10). Perubahan gambar diterapkan pada PFD PFD-IC-DME-REA-001 Rev A dan diteruskan ke Draf P\&ID Rev C (WO-026). Keputusan titik campur umpan kemudian direvisi pada PFD dan P\&ID Rev D, lalu tekanan desain T-101 ditetapkan pada Rev E (13 Des 2026). Seluruh keputusan pada tabel ini dipertahankan pada gambar yang berlaku, yaitu PFD dan P\&ID Rev 1 (IFC, disetujui Dosen Pembimbing); kolom ketiga tetap menunjukkan kondisi saat pemeriksaan sebagai catatan riwayat.
+Pemeriksaan silang dilakukan terhadap HMB (Tabel 3.4), gambar PFD awal (23 Okt 2026), Draf P\&ID PID-IC-DME-REA-001 Rev B, dan Master Instrument Index. Hasilnya dirangkum pada Tabel 3.3. Untuk setiap butir yang belum sesuai, firma menetapkan keputusan desain pada kolom Status. Keputusan ini menutup TBD-06 dan TBD-07 serta mekanisme pembuangan panas pada TBD-05 (Tabel 1.10). Perubahan gambar diterapkan pada PFD PFD-IC-DME-REA-001 Rev A dan diteruskan ke Draf P\&ID Rev C. Keputusan titik campur umpan kemudian direvisi pada PFD dan P\&ID Rev D, lalu tekanan desain T-101 ditetapkan pada Rev E (13 Des 2026). Seluruh keputusan pada tabel ini dipertahankan pada gambar yang berlaku, yaitu PFD dan P\&ID Rev 1 (IFC, disetujui Dosen Pembimbing); kolom ketiga tetap menunjukkan kondisi saat pemeriksaan sebagai catatan riwayat.
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=0.556\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.911\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.267\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.267\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.600\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.911\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.245\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.245\hsize\RaggedRight\arraybackslash}X|}
 \caption{Kesesuaian PFD, HMB, dan Draf P\&ID (diperiksa pada Rev B, status akhir pada Rev 1)}\label{tab:3-3} \\
 \hline
 \textbf{Butir} & \textbf{HMB / basis desain} & \textbf{Gambar PFD (23 Okt) atau Draf P\&ID Rev B} & \textbf{Status dan keputusan} \\ \hline\hline
@@ -86,33 +97,33 @@ Pemeriksaan silang dilakukan terhadap HMB (Tabel 3.4), gambar PFD DME-PFD-004 (2
 \endfoot
 \endlastfoot
 Topologi pemanasan dan pendinginan & E-101 pemanas, R-101 isotermal 250 $^\circ$C dengan pembuangan panas 733 kW, E-102 pendingin & PFD: E-101 pemanas awal (keluar 154,2 $^\circ$C), E-102 FEHE, E-103 pendingin efluen, keluaran reaktor 364,12 $^\circ$C. P\&ID: E-101 dan E-102 pendingin air (TV-109), tanpa E-103 & Diputuskan mengikuti HMB/\allowbreak{}DWSIM, tanpa FEHE dan E-103. PFD Rev A digambar ulang; P\&ID Rev C menyesuaikan \\ \hline
-Titik campur umpan & M-101 pada 15,5 bar(a) & PFD: drum T-101 pada 101,3 kPa sebelum P-101. P\&ID: T-101 dengan PT-106 rentang 0--4 bar(a) dan PSV-102 0--4 bar(g), sedangkan P-101 berada sebelum T-101 & Diputuskan (TBD-07 ditutup, PM 13 Des 2026; PFD dan P\&ID Rev D/\allowbreak{}E): T-101 menjadi drum pencampur bertekanan setelah P-101A/\allowbreak{}B, sebagai bentuk fisik MIX-01 (M-101) DWSIM. S-102 dan S-114 masuk T-101; LV-105 di keluaran S-103. Operasi sekitar 16,7 bar(a) dengan blanket N2 (PIC-116), desain dan set PSV-102 19 barg, PT-106 0--25 bar(a). Menggantikan keputusan Bimbingan 6 (drum atmosferik sebelum P-101) \\ \hline
+Titik campur umpan & M-101 pada 15,5 bar(a) & PFD: drum T-101 pada 101,3 kPa sebelum P-101. P\&ID: T-101 dengan PT-106 rentang 0--4 bar(a) dan PSV-102 0--4 bar(g), sedangkan P-101 berada sebelum T-101 & Diputuskan (TBD-07 ditutup 13 Des 2026; PFD dan P\&ID Rev D/\allowbreak{}E): T-101 menjadi drum pencampur bertekanan setelah P-101A/\allowbreak{}B, sebagai bentuk fisik MIX-01 (M-101) DWSIM. S-102 dan S-114 masuk T-101; LV-105 di keluaran S-103. Operasi sekitar 16,7 bar(a) dengan blanket N2 (PIC-116), desain dan set PSV-102 19 barg, PT-106 0--25 bar(a). Menggantikan keputusan Bimbingan 6 (drum atmosferik sebelum P-101) \\ \hline
 Pembuangan panas R-101 & 733 kW dibuang dari reaktor & Tidak ada media pendingin reaktor pada P\&ID & Diputuskan (TBD-05, mekanisme): R-101 multitubular, air umpan ketel mendidih di sisi cangkang menjadi kukus 21 bar(a), $\pm$1,1 t/\allowbreak{}jam; suhu pendingin diatur PIC-111 \\ \hline
 Kendali media pemanas E-101 & Beban 4.726 kW & Tidak ada elemen kendali media pemanas; diatur manual (FDS Bab 5) & Diputuskan (TBD-06 ditutup): minyak panas 300/\allowbreak{}200 $^\circ$C, $\pm$74 t/\allowbreak{}jam. TT-104 menjadi loop TIC-104 $\rightarrow$ TV-104 di aliran balik minyak panas; PDT-112 untuk $\Delta$P unggun \\ \hline
-Elemen ukur laju FE-101 & Orifice di keluaran P-101 (S-102) & Digambar pada P\&ID Rev C; pada Rev D di S-102 (discharge P-101A/\allowbreak{}B) & Selesai: digambar pada Rev C (WO-026), di S-102 pada Rev D. Sizing 13 Des 2026 (subbab 2.2): 25 kPa pada skala penuh 11.000 kg/\allowbreak{}jam; $\beta$ 0,518 $\rightarrow$ 0,587; d 27,21 $\rightarrow$ 30,82 mm; rentang 0--43,8 $\rightarrow$ 0--25 kPa \\ \hline
-Basis sizing instrumen dan tekanan T-101 & Tekanan HMB ideal (tanpa rugi katup dan line); E-101 0,8 bar; R-101 14,7 bar(a) & Asumsi LOG-098/\allowbreak{}LOG-102: dP katup 1,0 bar tetap pada semua laju; T-101 15,5 bar(a) sehingga masukan E-101 hanya 14,5 bar(a) & Diputuskan (PM, 13 Des 2026; TBD-02, FDS \S1.1): faktor laju 1,25/\allowbreak{}0,5; dP katup normal $\ge$ 0,7 bar dan $\ge$ 20 \% dP sistem. Kv maks. FV-101 11,7 $\rightarrow$ 12,57 dan LV-105 14,8 $\rightarrow$ 22,93. T-101 operasi 15,5 $\rightarrow$ sekitar 16,7 bar(a); desain dan set PSV-102 17 $\rightarrow$ 19 barg; pelat 14 $\rightarrow$ 16 mm \\ \hline
+Elemen ukur laju FE-101 & Orifice di keluaran P-101 (S-102) & Digambar pada P\&ID Rev C; pada Rev D di S-102 (discharge P-101A/\allowbreak{}B) & Selesai: digambar pada Rev C, di S-102 pada Rev D. Sizing 13 Des 2026 (subbab 2.2): 25 kPa pada skala penuh 11.000 kg/\allowbreak{}jam; $\beta$ 0,518 $\rightarrow$ 0,587; d 27,21 $\rightarrow$ 30,82 mm; rentang 0--43,8 $\rightarrow$ 0--25 kPa \\ \hline
+Basis sizing instrumen dan tekanan T-101 & Tekanan HMB ideal (tanpa rugi katup dan line); E-101 0,8 bar; R-101 14,7 bar(a) & Asumsi perhitungan awal (Rev C--D): dP katup 1,0 bar tetap pada semua laju; T-101 15,5 bar(a) sehingga masukan E-101 hanya 14,5 bar(a) & Diputuskan (13 Des 2026; TBD-02, FDS Bagian 1.1): faktor laju 1,25/\allowbreak{}0,5; dP katup normal $\ge$ 0,7 bar dan $\ge$ 20 \% dP sistem. Kv maks. FV-101 11,7 $\rightarrow$ 12,57 dan LV-105 14,8 $\rightarrow$ 22,93. T-101 operasi 15,5 $\rightarrow$ sekitar 16,7 bar(a); desain dan set PSV-102 17 $\rightarrow$ 19 barg; pelat 14 $\rightarrow$ 16 mm \\ \hline
 Penurunan tekanan & E-101 0,8 bar; E-102 4,3 bar (14,7 $\rightarrow$ 10,4 bar(a)) & Tidak ada elemen penurun tekanan antara R-101 dan batas Area 2 & Diputuskan: $\Delta$P E-102 dibatasi $\pm$0,5 bar; sisa $\pm$3,8 bar diambil katup tekanan balik PV-103 (loop PIC-103) di S-107. Kondisi batas S-107 tetap 10,4 bar(a) \\ \hline
 Ukuran pipa per aliran & Line sizing: S-101 3", S-102 2", S-103 2", S-104 6", S-105 6", S-107 3", S-114 1-1/\allowbreak{}2" & Instrument Index: 3"-P-101, 2"-P-102, 2"-P-103, 6"-P-104, 6"-P-105, 3"-P-107; line S-114 belum tercantum & Sesuai. S-114 bernomor 1-1/\allowbreak{}2"-ME-10-1014-A1A-NI pada PFD Rev A; format 6 segmen diterapkan di Rev C \\ \hline
 Suhu adiabatik R-101 & $\Delta$Tad 121 K, keluaran $\approx$ 371 $^\circ$C menurut Persamaan (1.2) & Catatan PFD dan P\&ID: 250 $\rightarrow$ 364 $^\circ$C & Diputuskan memakai 371 $^\circ$C sesuai Persamaan (1.2); catatan P\&ID dikoreksi pada Rev C \\ \hline
-Tabel aliran pada gambar PFD & Tabel 3.4 & Suhu aliran 2 dan 3 tertulis 253,345 $^\circ$C dan 253,064 $^\circ$C (seharusnya 25,33 $^\circ$C dan 25,31 $^\circ$C); entalpi aliran 1--3 bernilai nol & Selesai. PFD Rev A memuat tabel neraca massa dan energi dari Tabel 3.4 (Gambar 3.1) \\ \hline
+Tabel aliran pada gambar PFD & Tabel 3.4 & Suhu aliran 2 dan 3 tertulis 253,345 $^\circ$C dan 253,064 $^\circ$C (seharusnya 25,33 $^\circ$C dan 25,31 $^\circ$C); entalpi aliran 1--3 bernilai nol & Selesai. PFD Rev A memuat tabel neraca massa dan energi dari Tabel 3.4 (Gambar 3.2) \\ \hline
 Aliran S-106 & Laju nol (artefak model) & Tidak digambar & Sesuai \\ \hline
 \end{xltabular}
 }
 
 \section{Neraca Massa dan Neraca Termal}
-Neraca massa dan termal Area 1 diambil dari model DWSIM DME.dwxmz (DWSIM 6.5.0, paket properti NRTL, seluruh objek terhitung) yang diekstrak pada 3 November 2026. Model ini adalah model referensi yang datanya dikutip pada Tabel 1 RFP. Tabel 3.4 hanya memuat aliran di dalam batas Area 1 dan aliran antarmukanya (S-107 keluar ke Area 2, S-114 masuk dari Area 3); aliran Area 2 dan Area 3 dilaporkan oleh firma masing-masing.
+Neraca massa dan termal Area 1 diambil dari model DWSIM DME.dwxmz (DWSIM 6.5.0, paket properti NRTL, seluruh objek terhitung) yang diekstrak pada 3 November 2026. Model ini adalah model referensi yang datanya dikutip pada Tabel 1 RFP. Tabel 3.4 hanya memuat aliran di dalam batas Area 1 dan aliran antarmukanya (S-107 keluar ke Area 2, S-114 masuk dari Area 3); aliran Area 2 dan Area 3 dilaporkan oleh firma masing-masing. Pada Tabel 3.4, $\dot{m}$ adalah laju massa, $\dot{n}$ laju molar, dan $x$ fraksi mol komponen.
 
-\nopagebreak[4]{
-\setstretch{1.08}\fontsize{6.2}{7.6}\selectfont
-\setlength{\tabcolsep}{1.8pt}
+{
+\setstretch{1.08}\footnotesize
+\setlength{\tabcolsep}{3pt}
 \begin{xltabular}{\textwidth}{|>{\hsize=0.889\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.755\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.094\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.218\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.117\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.889\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.059\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.989\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.989\hsize\RaggedRight\arraybackslash}X|}
 \caption{Neraca massa dan termal per aliran Area 1 (HMB DWSIM, ekstraksi 3 Nov 2026)}\label{tab:3-4} \\
 \hline
-\textbf{Aliran} & \textbf{T ($^\circ$C)} & \textbf{P (bar(a))} & \textbf{Laju massa (kg/\allowbreak{}jam)} & \textbf{Laju molar (kmol/\allowbreak{}jam)} & \textbf{Fraksi uap} & \textbf{Fraksi mol metanol} & \textbf{Fraksi mol air} & \textbf{Fraksi mol DME} \\ \hline\hline
+\textbf{Aliran} & \textbf{T ($^\circ$C)} & \textbf{P (bar(a))} & \textbf{$\dot{m}$ (kg/\allowbreak{}jam)} & \textbf{$\dot{n}$ (kmol/\allowbreak{}jam)} & \textbf{Fraksi uap} & \textbf{$x_{\mathrm{MeOH}}$} & \textbf{$x_{\mathrm{H_2O}}$} & \textbf{$x_{\mathrm{DME}}$} \\ \hline\hline
 \endfirsthead
 \multicolumn{9}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
-\textbf{Aliran} & \textbf{T ($^\circ$C)} & \textbf{P (bar(a))} & \textbf{Laju massa (kg/\allowbreak{}jam)} & \textbf{Laju molar (kmol/\allowbreak{}jam)} & \textbf{Fraksi uap} & \textbf{Fraksi mol metanol} & \textbf{Fraksi mol air} & \textbf{Fraksi mol DME} \\ \hline\hline
+\textbf{Aliran} & \textbf{T ($^\circ$C)} & \textbf{P (bar(a))} & \textbf{$\dot{m}$ (kg/\allowbreak{}jam)} & \textbf{$\dot{n}$ (kmol/\allowbreak{}jam)} & \textbf{Fraksi uap} & \textbf{$x_{\mathrm{MeOH}}$} & \textbf{$x_{\mathrm{H_2O}}$} & \textbf{$x_{\mathrm{DME}}$} \\ \hline\hline
 \endhead
 \multicolumn{9}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
 \endfoot
@@ -128,15 +139,15 @@ S-107 & 89,0 & 10,4 & 10.553,2 & 330,87 & 0,069 & 0,1933 & 0,4086 & 0,3982 \\ \h
 \end{xltabular}
 }
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\textwidth}{|>{\hsize=1.111\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.242\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.801\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.801\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.044\hsize\RaggedRight\arraybackslash}X|}
 \caption{Laju alir molar komponen (kmol/\allowbreak{}jam)}\label{tab:3-5} \\
 \hline
 \textbf{Aliran} & \textbf{Metanol} & \textbf{Air} & \textbf{DME} & \textbf{Total} \\ \hline\hline
 \endfirsthead
-\multicolumn{5}{l}{\textit{\small Lanjutan Laju alir molar komponen (kmol/\allowbreak{}jam)}} \\
+\multicolumn{5}{l}{\textit{\small Lanjutan Tabel \thetable}} \\
 \hline
 \textbf{Aliran} & \textbf{Metanol} & \textbf{Air} & \textbf{DME} & \textbf{Total} \\ \hline\hline
 \endhead
@@ -155,10 +166,10 @@ S-107 & 63,95 & 135,18 & 131,74 & 330,87 \\ \hline
 
 Tabel 3.6 merangkum neraca massa dan beban termal setiap unit. Galat neraca massa terbesar 0,027 \% terjadi di T-101 (blok M-101 DWSIM): jumlah S-102 dan S-114 (10.556,0 kg/\allowbreak{}jam) sedikit lebih besar daripada S-103 (10.553,2 kg/\allowbreak{}jam). Selisih 2,8 kg/\allowbreak{}jam ini berasal dari toleransi konvergensi blok daur ulang DWSIM dan masih di bawah batas 0,5 \%.
 
-\nopagebreak[4]{
+{
 \setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=0.617\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.275\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.926\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.941\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.667\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.574\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.700\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.400\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.800\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.800\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.600\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.700\hsize\RaggedRight\arraybackslash}X|}
 \caption{Neraca massa dan beban termal per unit Area 1}\label{tab:3-6} \\
 \hline
 \textbf{Unit} & \textbf{Model DWSIM} & \textbf{Masuk (kg/\allowbreak{}jam)} & \textbf{Keluar (kg/\allowbreak{}jam)} & \textbf{Galat (\%)} & \textbf{Beban termal (kW)} \\ \hline\hline
@@ -181,34 +192,19 @@ E-102 & Pendingin & 10.553,2 & 10.553,2 & 0,000 & 3.245,6 (panas dibuang) \\ \hl
 \subsection{Verifikasi Manual Neraca Massa}
 Neraca R-101 diverifikasi pada basis umpan reaktor S-104, yaitu umpan segar ditambah daur ulang, dengan konversi metanol 80,0 \% dan stoikiometri Persamaan (1.1). Massa molar yang dipakai adalah metanol 32,042, air 18,015, dan DME 46,069 kg/\allowbreak{}kmol.
 
-\begin{equation}
-F_{\mathrm{MeOH,in}} = 0{,}9664 \times 330{,}87 = 319{,}73\ \mathrm{kmol/jam}
-\label{eq:3-1}
-\end{equation}
-\begin{equation}
-\Delta F_{\mathrm{MeOH}} = X \cdot F_{\mathrm{MeOH,in}} = 0{,}800 \times 319{,}73 = 255{,}79\ \mathrm{kmol/jam}
-\label{eq:3-2}
-\end{equation}
-\begin{equation}
-F_{\mathrm{MeOH,out}} = 319{,}73 - 255{,}79 = 63{,}95\ \mathrm{kmol/jam}
-\label{eq:3-3}
-\end{equation}
-\begin{equation}
-F_{\mathrm{DME,out}} = F_{\mathrm{DME,in}} + \tfrac{1}{2}\Delta F_{\mathrm{MeOH}} = 3{,}84 + 127{,}89 = 131{,}74\ \mathrm{kmol/jam}
-\label{eq:3-4}
-\end{equation}
-\begin{equation}
-F_{\mathrm{H_2O,out}} = F_{\mathrm{H_2O,in}} + \tfrac{1}{2}\Delta F_{\mathrm{MeOH}} = 7{,}29 + 127{,}89 = 135{,}18\ \mathrm{kmol/jam}
-\label{eq:3-5}
-\end{equation}
-\begin{equation}
-\dot{m}_{\mathrm{out}} = 63{,}95(32{,}042) + 135{,}18(18{,}015) + 131{,}74(46{,}069) = 10.553{,}2\ \mathrm{kg/jam}
-\label{eq:3-6}
-\end{equation}
+\begin{align}
+F_{\mathrm{MeOH,in}} &= 0{,}9664 \times 330{,}87 = 319{,}73\ \mathrm{kmol/jam} \label{eq:3-1} \\
+\Delta F_{\mathrm{MeOH}} &= X \cdot F_{\mathrm{MeOH,in}} = 0{,}800 \times 319{,}73 = 255{,}79\ \mathrm{kmol/jam} \label{eq:3-2} \\
+F_{\mathrm{MeOH,out}} &= 319{,}73 - 255{,}79 = 63{,}95\ \mathrm{kmol/jam} \label{eq:3-3} \\
+F_{\mathrm{DME,out}} &= F_{\mathrm{DME,in}} + \tfrac{1}{2}\Delta F_{\mathrm{MeOH}} = 3{,}84 + 127{,}89 = 131{,}74\ \mathrm{kmol/jam} \label{eq:3-4} \\
+F_{\mathrm{H_2O,out}} &= F_{\mathrm{H_2O,in}} + \tfrac{1}{2}\Delta F_{\mathrm{MeOH}} = 7{,}29 + 127{,}89 = 135{,}18\ \mathrm{kmol/jam} \label{eq:3-5} \\
+\dot{m}_{\mathrm{out}} &= 63{,}95(32{,}042) + 135{,}18(18{,}015) + 131{,}74(46{,}069) \notag \\
+&= 10.553{,}2\ \mathrm{kg/jam} \label{eq:3-6}
+\end{align}
 Reaksi tidak mengubah jumlah mol (2 mol menjadi 2 mol), sehingga laju molar total S-105 sama dengan S-104, yaitu 330,87 kmol/\allowbreak{}jam. Tabel 3.7 membandingkan hasil hitung manual dengan keluaran DWSIM untuk S-105.
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\textwidth}{|>{\hsize=1.479\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.934\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.749\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.837\hsize\RaggedRight\arraybackslash}X|}
 \caption{Perbandingan hitung manual dan DWSIM untuk efluen R-101 (S-105)}\label{tab:3-7} \\
@@ -245,17 +241,17 @@ Daya hidrolik P-101 dihitung dari laju volumetrik metanol segar ($\rho$ = 791,6 
 W_{\mathrm{hid}} = \dot{V} \cdot \Delta P = 2{,}920 \times 10^{-3}\ \mathrm{m^3/s} \times 14{,}5 \times 10^5\ \mathrm{Pa} = 4{,}23\ \mathrm{kW}
 \label{eq:3-8}
 \end{equation}
-Dibandingkan daya poros DWSIM sebesar 5,65 kW, efisiensi pompa yang tersirat adalah $\eta$ = 4,23 / 5,65 = 75,0 \%. Angka ini adalah daya pada kondisi HMB (15,5 bar(a)). Sejak Rev E (dipertahankan pada Rev 1), T-101 dioperasikan sekitar 16,7 bar(a) sehingga beda tekanan P-101A/\allowbreak{}B naik menjadi sekitar 17,0 bar, dan perhitungan OPEX di Bab 4 memakai beban motor 6,6 kW (FDS \S1.1).
+Dibandingkan daya poros DWSIM sebesar 5,65 kW, efisiensi pompa yang tersirat adalah $\eta$ = 4,23 / 5,65 = 74,9 \%. Angka ini adalah daya pada kondisi HMB (15,5 bar(a)). Sejak Rev E (dipertahankan pada Rev 1), T-101 dioperasikan sekitar 16,7 bar(a) sehingga beda tekanan P-101A/\allowbreak{}B naik menjadi sekitar 17,0 bar, dan perhitungan OPEX di Bab 4 memakai beban motor 6,6 kW (FDS Bagian 1.1).
 
 Pada R-101, pembentukan DME sebesar 127,89 kmol/\allowbreak{}jam dengan panas yang dibuang 733,0 kW memberikan entalpi reaksi efektif $-$20,6 kJ/\allowbreak{}mol DME, sama dengan Persamaan (1.3).
 
 Secara keseluruhan, energi yang masuk ke Area 1 berupa daya P-101 dan beban E-101, sedangkan energi yang keluar berupa panas yang dibuang R-101 dan E-102:
 
 \begin{equation}
-Q_{\mathrm{masuk}} - Q_{\mathrm{keluar}} = (5{,}6 + 4.726{,}1) - (733{,}0 + 3.245{,}6) = 753{,}1\ \mathrm{kW}
+Q_{\mathrm{masuk}} - Q_{\mathrm{keluar}} = (5{,}65 + 4.726{,}1) - (733{,}0 + 3.245{,}6) = 753{,}2\ \mathrm{kW}
 \label{eq:3-9}
 \end{equation}
-Selisih 753,1 kW ini tersimpan sebagai kenaikan entalpi aliran dari umpan cair S-101 dan S-114 (25 $^\circ$C) menjadi efluen S-107 (89 $^\circ$C, dua fase) yang komposisinya sudah berubah oleh reaksi.
+Selisih 753,2 kW ini tersimpan sebagai kenaikan entalpi aliran dari umpan cair S-101 dan S-114 (25 $^\circ$C) menjadi efluen S-107 (89 $^\circ$C, dua fase) yang komposisinya sudah berubah oleh reaksi.
 
 Beban E-101 dan E-102 diverifikasi dengan sifat komponen murni dari korelasi DIPPR (Perry's Chemical Engineers' Handbook, edisi ke-8): kapasitas panas gas ideal, kapasitas panas cairan, entalpi penguapan, dan tekanan uap. Fasa uap dianggap gas ideal dan campuran cair dianggap larutan ideal. Agar sebanding dengan DWSIM, lintasan entalpi E-101 mengikuti basis model: setiap komponen diuapkan pada suhu masuk 25,3 $^\circ$C, lalu dipanaskan sebagai gas ideal sampai 250 $^\circ$C.
 
@@ -276,10 +272,10 @@ Q_{\mathrm{E\text{-}102}} = \sum n_i \int c_{p,i}^{\mathrm{ig}}\,dT + \sum L_i \
 \end{equation}
 Entalpi penguapan pada 89 $^\circ$C adalah metanol 33,35, air 41,30, dan DME 12,70 kJ/\allowbreak{}mol (DME dengan korelasi Watson dari titik didih normal). Hasilnya 3,7 \% di atas DWSIM (3.245,6 kW). Kedua beban penukar panas terverifikasi dalam $\pm$4 \% terhadap DWSIM, sehingga nilai DWSIM dipakai sebagai basis desain E-101 dan E-102.
 
-Dari beban tersebut, kebutuhan utilitas Area 1 ditetapkan pada Tabel 3.8. Laju minyak panas memakai c\textsubscript{p} 2,3 kJ/\allowbreak{}(kg$\cdot$K), sedangkan laju kukus dihitung dari entalpi air umpan ketel 105 $^\circ$C (440,3 kJ/\allowbreak{}kg) dan kukus jenuh 21 bar(a) (2.798,3 kJ/\allowbreak{}kg).
+Dari beban tersebut, kebutuhan utilitas Area 1 ditetapkan pada Tabel 3.8. Laju minyak panas memakai c\textsubscript{p} 2,3 kJ/\allowbreak{}(kg$\cdot$K) dan laju air pendingin memakai c\textsubscript{p} 4,18 kJ/\allowbreak{}(kg$\cdot$K), sedangkan laju kukus dihitung dari entalpi air umpan ketel 105 $^\circ$C (440,3 kJ/\allowbreak{}kg) dan kukus jenuh 21 bar(a) (2.798,3 kJ/\allowbreak{}kg).
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\textwidth}{|>{\hsize=0.979\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.809\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.523\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.674\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.014\hsize\RaggedRight\arraybackslash}X|}
 \caption{Kebutuhan utilitas Area 1 (laju indikatif)}\label{tab:3-8} \\
@@ -301,37 +297,27 @@ Listrik & P-101 & Motor pompa & 5,65 & -- \\ \hline
 }
 
 \section{Penjelasan Alur Draf P\&ID (ISA-5.1)}
-P\&ID Area 1 (PID-IC-DME-REA-001 Rev 1, format A3, status IFC, disetujui Dosen Pembimbing) dilampirkan pada Lampiran A.4 sebagai pemenuhan Draf P\&ID yang diwajibkan Panduan. Simbol dan penandaan instrumen mengikuti ISA-5.1 sampai ISA-5.5, sedangkan tag peralatan dan nomor aliran mengikuti PFD PFD-IC-DME-REA-001 Rev 1. Gambar memuat 59 tag instrumen yang sama dengan Master Instrument Index; 29 di antaranya merupakan titik I/\allowbreak{}O ke DCS/\allowbreak{}SIS (14 AI, 9 AO, 3 DI, dan 3 DO) dan 8 merupakan item mekanis tanpa I/\allowbreak{}O (IDX-IC-DME-REA-001 Rev 2). Simbol diambil dari library LIB-IC-DME-GEN-002 Rev 1 dan legenda LEG-IC-DME-GEN-001 Rev 3. Penomoran loop 1xx menandai Area 1. Nomor jalur memuat ukuran, kode fluida, area, nomor urut, kelas pipa, dan kode insulasi, misalnya 3"-ME-10-1001-A1A-NI untuk S-101; kelas pipa dan insulasi masih bersifat awal. Simpul kontrol utama dirangkum pada Tabel 3.2, dan uraian berikut mengikuti urutan aliran proses.
+P\&ID Area 1 (PID-IC-DME-REA-001 Rev 1, format A3, status IFC, disetujui Dosen Pembimbing) dilampirkan pada Lampiran A.4 sebagai pemenuhan Draf P\&ID yang diwajibkan Panduan. Simbol dan penandaan instrumen mengikuti ANSI/\allowbreak{}ISA-5.1, ISA-5.2, dan ISA-5.4, sedangkan tag peralatan dan nomor aliran mengikuti PFD PFD-IC-DME-REA-001 Rev 1. Gambar memuat 59 tag instrumen yang sama dengan Master Instrument Index; 29 di antaranya merupakan titik I/\allowbreak{}O ke DCS/\allowbreak{}SIS (14 AI, 9 AO, 3 DI, dan 3 DO) dan 8 merupakan item mekanis tanpa I/\allowbreak{}O (IDX-IC-DME-REA-001 Rev 2). Simbol diambil dari library LIB-IC-DME-GEN-002 Rev 1 dan legenda LEG-IC-DME-GEN-001 Rev 3. Penomoran loop 1xx menandai Area 1. Nomor jalur memuat ukuran, kode fluida, area, nomor urut, kelas pipa, dan kode insulasi, misalnya 3"-ME-10-1001-A1A-NI untuk S-101; kelas pipa dan insulasi masih bersifat awal. Simpul kontrol utama dirangkum pada Tabel 3.2, dan uraian berikut mengikuti urutan aliran proses.
 
 Metanol segar S-101 dari tangki OSBL masuk ke pompa P-101A/\allowbreak{}B (satu beroperasi, satu siaga) melalui katup isolasi HV-103A/\allowbreak{}B dan saringan ST-101A/\allowbreak{}B. Tekanan hisap dibaca PI-107 dan tekanan buang dibaca PI-108A/\allowbreak{}B. Pada sisi buang terpasang katup searah NRV-101A/\allowbreak{}B dan katup isolasi HV-104A/\allowbreak{}B. Pompa dijalankan dan dihentikan dari DCS melalui HS-115A/\allowbreak{}B, dan status jalannya ditampilkan oleh YL-115A/\allowbreak{}B.
 
-Laju umpan segar pada S-102 diukur oleh FE/\allowbreak{}FT-101 dan dikendalikan FIC-101 melalui FV-101 (gagal tertutup, FC) yang diapit katup isolasi HV-105/\allowbreak{}HV-106. Penempatan pada S-102 mengikuti RFP Pasal 2.1, yang meminta kendali aliran pada pompa umpan, dan spesifikasi DWSIM S-01 sebesar 261,65 kmol/\allowbreak{}jam atau 8.321,3 kg/\allowbreak{}jam. FIC-101 bekerja sebagai pengendali slave dalam kaskade suhu reaktor: TE/\allowbreak{}TT-101 mengukur suhu unggun R-101, lalu TIC-101 sebagai master memberikan setpoint ke FIC-101. Karena umpan reaktor S-103 mengikuti level T-101, respons kaskade ini lebih lambat daripada pengendalian langsung pada S-103.
+Laju umpan segar pada S-102 diukur oleh FE/\allowbreak{}FT-101 dan dikendalikan FIC-101 melalui FV-101 (gagal tertutup, FC) yang diapit katup isolasi HV-105/\allowbreak{}HV-106. Penempatan pada S-102 mengikuti RFP Pasal 2.1, yang meminta kendali aliran pada pompa umpan, dan spesifikasi aliran DWSIM S-01 (S-101 pada tag pabrik) sebesar 261,65 kmol/\allowbreak{}jam atau 8.321,3 kg/\allowbreak{}jam. FIC-101 bekerja sebagai pengendali slave dalam kaskade suhu reaktor: TE/\allowbreak{}TT-101 mengukur suhu unggun R-101, lalu TIC-101 sebagai master memberikan setpoint ke FIC-101. Karena umpan reaktor S-103 mengikuti level T-101, respons kaskade ini lebih lambat daripada pengendalian langsung pada S-103.
 
-S-102 bercampur dengan metanol daur ulang S-114 dari Area 3 di drum pencampur bertekanan T-101; S-114 masuk melalui katup searah NRV-102. Level T-101 diukur LT-105 dan gelas penduga LG-105, lalu dikendalikan LIC-105 melalui LV-105 (FC) pada S-103 dengan katup isolasi HV-101/\allowbreak{}HV-102, dilengkapi alarm level rendah LAL-105. Katup level dipasang pada keluaran T-101, bukan pada hisap pompa, agar NPSH P-101A/\allowbreak{}B tidak terganggu. Tekanan T-101 dijaga sekitar 16,7 bar(a) dengan selimut nitrogen melalui kendali split range PIC-116: PV-116A memasukkan N2 dan PV-116B membuang gas ke flare. Tekanan drum juga dipantau PT-106 dengan PI-106 dan alarm PAH-106, sedangkan PSV-102 dengan setelan 19 barg, sama dengan tekanan desain T-101, menjadi pengaman tekanan lebih. Opsi drum penuh cairan ditolak karena loop level 105 membutuhkan ruang uap.
+S-102 bercampur dengan metanol daur ulang S-114 dari Area 3 di drum pencampur bertekanan T-101; S-114 masuk melalui katup searah NRV-102. Level T-101 diukur LT-105 dan gelas penduga LG-105, lalu dikendalikan LIC-105 melalui LV-105 (FC) pada S-103 dengan katup isolasi HV-101/\allowbreak{}HV-102, dilengkapi alarm level rendah LAL-105 dan level tinggi LAH-105. Katup level dipasang pada keluaran T-101, bukan pada hisap pompa, agar NPSH P-101A/\allowbreak{}B tidak terganggu. Tekanan T-101 dijaga sekitar 16,7 bar(a) dengan selimut nitrogen melalui kendali split range PIC-116: PV-116A memasukkan N2 dan PV-116B membuang gas ke flare. Tekanan drum juga dipantau PT-106 dengan PI-106 dan alarm PAH-106, sedangkan PSV-102 dengan setelan 19 barg, sama dengan tekanan desain T-101, menjadi pengaman tekanan lebih. Opsi drum penuh cairan ditolak karena loop level 105 membutuhkan ruang uap.
 
-Umpan S-103 diuapkan dan dipanaskan di E-101 dengan minyak panas 300/\allowbreak{}200 $^\circ$C. Suhu keluaran S-104 diukur TT-104 dan dikendalikan TIC-104 melalui TV-104 (FC) pada jalur balik minyak panas dengan katup isolasi HV-107/\allowbreak{}HV-108, dilengkapi alarm suhu tinggi TAH-104.
+Umpan S-103 diuapkan dan dipanaskan di E-101 dengan minyak panas 300/\allowbreak{}200 $^\circ$C. Suhu keluaran S-104 diukur TT-104 dan dikendalikan TIC-104 melalui TV-104 (FC) pada jalur balik minyak panas dengan katup isolasi HV-107/\allowbreak{}HV-108, dilengkapi alarm suhu rendah TAL-104 dan suhu tinggi TAH-104.
 
-Suhu unggun R-101 dipantau TE/\allowbreak{}TT-101 multititik dengan alarm TAL/\allowbreak{}TAH/\allowbreak{}TAHH-101 pada 240/\allowbreak{}360/\allowbreak{}400 $^\circ$C. Batas rendah 240 $^\circ$C disetujui dosen pembimbing pada 13 Desember 2026, dan TAHH-101 adalah alarm DCS, bukan trip SIS. Beda tekanan unggun dipantau PDT-112 dengan alarm PDAH-112 sebagai indikasi pengotoran katalis. Pada sisi selongsong, BFW 105 $^\circ$C mendidih menjadi kukus MP 21 bar(a); tekanan kukus dikendalikan PIC-111 melalui PV-111 (gagal terbuka, FO) dengan katup isolasi HV-111/\allowbreak{}HV-112, sedangkan level air dikendalikan LIC-113 melalui LV-113 (FO) dengan katup isolasi HV-109/\allowbreak{}HV-110 dan alarm LAL-113. Instrumen SIS tag 102 (TE-102A/\allowbreak{}B/\allowbreak{}C 2oo3, TSHH-102, XA-102, XV-102 FC pada S-104, dan XY-102) digambar sebagai lingkup PSTF 2; jalur sinyal trip belum ditampilkan, dan setpoint serta SIL-nya ditetapkan melalui HAZOP/\allowbreak{}LOPA pada PSTF 2 (TBD-03). Tekanan lebih R-101 dilindungi PSV-101 dengan set 16,1 barg dan orifice API 526 K sebagai asumsi sizing awal (DBS-IC-DME-REA-001 Rev 2 Tabel 7.2), yang dikonfirmasi setelah tekanan desain R-101 ditetapkan (TBD-01).
+Suhu unggun R-101 dipantau TE/\allowbreak{}TT-101 multi-titik dengan alarm TAL/\allowbreak{}TAH/\allowbreak{}TAHH-101 pada 240/\allowbreak{}360/\allowbreak{}400 $^\circ$C. Batas rendah 240 $^\circ$C disetujui Dosen Pembimbing pada 13 Desember 2026, dan TAHH-101 adalah alarm DCS, bukan trip SIS. Beda tekanan unggun dipantau PDT-112 dengan alarm PDAH-112 sebagai indikasi pengotoran katalis. Pada sisi cangkang, BFW 105 $^\circ$C mendidih menjadi kukus MP 21 bar(a); tekanan kukus dikendalikan PIC-111 melalui PV-111 (gagal terbuka, FO) dengan katup isolasi HV-111/\allowbreak{}HV-112, sedangkan level air dikendalikan LIC-113 melalui LV-113 (FO) dengan katup isolasi HV-109/\allowbreak{}HV-110 dan alarm LAL-113. Instrumen SIS tag 102 (TE-102A/\allowbreak{}B/\allowbreak{}C 2oo3, TSHH-102, XA-102, XV-102 FC pada S-104, dan XY-102) digambar sebagai lingkup PSTF 2; jalur sinyal trip belum ditampilkan, dan setpoint serta SIL-nya ditetapkan melalui HAZOP/\allowbreak{}LOPA pada PSTF 2 (TBD-03). Tekanan lebih R-101 dilindungi PSV-101 dengan set 16,1 barg dan orifice API 526 K sebagai asumsi sizing awal (DBS-IC-DME-REA-001 Rev 2 Tabel 7.2), yang dikonfirmasi setelah tekanan desain R-101 ditetapkan (TBD-01).
 
-Efluen reaktor didinginkan di E-102 dengan air pendingin 30/\allowbreak{}40 $^\circ$C. Suhu keluaran E-102 dikendalikan TIC-109 melalui TV-109 (FO) pada jalur balik air pendingin dengan katup isolasi HV-115/\allowbreak{}HV-116. Tekanan balik reaktor dijaga PIC-103 melalui PV-103 (FO) pada S-107 dengan katup isolasi HV-113/\allowbreak{}HV-114, sehingga sebagian besar penurunan tekanan efluen terjadi di katup ini, bukan di E-102. Efluen dua fase S-107 kemudian dikirim ke Area 2. Aliran S-106 (keluaran cair R-101, 0 kg/\allowbreak{}jam) tidak digambar.
+Efluen reaktor didinginkan di E-102 dengan air pendingin 30/\allowbreak{}40 $^\circ$C. Suhu keluaran E-102 dikendalikan TIC-109 melalui TV-109 (FO) pada jalur balik air pendingin dengan katup isolasi HV-115/\allowbreak{}HV-116. Tekanan balik reaktor dijaga PIC-103 melalui PV-103 (FO) pada S-107 dengan katup isolasi HV-113/\allowbreak{}HV-114, sehingga sebagian besar penurunan tekanan efluen terjadi di katup ini, bukan di E-102. Efluen dua fase S-107 kemudian dikirim ke Area 2.
 
-Pada tahap FEED, P\&ID Rev 1 belum menampilkan venting, drain, dan bypass katup kendali. Sizing awal seluruh katup kendali, PSV-101, dan PSV-102 sudah dihitung dan disetujui Dosen Pembimbing (DBS-IC-DME-REA-001 Rev 2 Tabel 7.2); badan LV-105 3" dan TV-104 6" yang lebih besar dari line diputuskan pada PSTF 2. Pompa booster daur ulang pada S-114 (tekanan kirim Area 3 15,5 bar(a), kurang sekitar 1,4 bar dari kebutuhan T-101; TBD-08) belum digambar. Ukuran final katup, pompa booster S-114, serta venting, drain, dan bypass diselesaikan pada PSTF 2.
-
-\section{Diagram Alir Blok (BFD)}
-Gambar 3.2 menyajikan diagram alir blok (BFD) pabrik DME yang dibagi menjadi tiga area. Area 1 (seksi reaktor, lingkup firma) terdiri atas pemompaan umpan P-101A/\allowbreak{}B, pencampuran umpan segar dengan metanol daur ulang di T-101, penguapan dan pemanasan umpan di E-101, reaksi dehidrasi metanol di R-101, serta pendinginan efluen di E-102. Area 2 (kolom distilasi 1) memurnikan DME, sedangkan Area 3 (kolom distilasi 2) memulihkan metanol yang tidak bereaksi dan mengembalikannya ke T-101 sebagai S-114. Nilai aliran pada gambar mengikuti HMB DWSIM pada Tabel 3.4 dan PFD PFD-IC-DME-REA-001 Rev 1. BFD diterbitkan sebagai BFD-IC-DME-REA-001 Rev 1 (A3, IFU; dokumen pendukung).
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\textwidth]{figures/BFD-IC-DME-REA-001_Rev1.png}
-\caption{Diagram alir blok pabrik DME dan batas Area 1 (BFD-IC-DME-REA-001 Rev 1)}\label{fig:3-2}
-\end{figure}
-Batas Area 1 dimulai dari metanol segar S-101 (8.321,3 kg/\allowbreak{}jam, 25 $^\circ$C, 1,0 bar(a)) yang diambil dari tangki di luar batas (OSBL) dan berakhir pada efluen dua fase S-107 (89 $^\circ$C, 10,4 bar(a)) yang dikirim ke Area 2. Aliran masuk lainnya adalah metanol daur ulang S-114 (2.234,7 kg/\allowbreak{}jam) dari Area 3. Utilitas yang melintasi batas Area 1 adalah minyak panas 300/\allowbreak{}200 $^\circ$C untuk E-101, air pendingin 30/\allowbreak{}40 $^\circ$C untuk E-102, serta BFW 105 $^\circ$C yang keluar dari R-101 sebagai kukus MP 21 bar(a). Firma Area 3 mengonfirmasi S-114 dikirim pada 15,5 bar(a) dan 25,3 $^\circ$C (13 Des 2026); karena T-101 membutuhkan sekitar 16,9 bar(a), pompa booster daur ulang pada S-114 diusulkan untuk PSTF 2.
+Pada tahap FEED, P\&ID Rev 1 belum menampilkan venting, drain, dan bypass katup kendali. Sizing awal seluruh katup kendali, PSV-101, dan PSV-102 sudah dihitung dan disetujui Dosen Pembimbing (DBS-IC-DME-REA-001 Rev 2 Tabel 7.2); badan LV-105 3" dan TV-104 6" yang lebih besar dari line diputuskan pada PSTF 2. Pompa booster daur ulang pada S-114 sudah ditetapkan di sisi Area 1 pada 20 Des 2026 (tekanan kirim Area 3 15,5 bar(a), kurang sekitar 1,4 bar dari kebutuhan T-101; TBD-08), tetapi belum digambar. Ukuran final katup, pompa booster S-114, serta venting, drain, dan bypass diselesaikan pada PSTF 2.
 
 \section{Matriks Pembobot Opsi Desain Awal}
-Panduan PSTF 1 meminta matriks analitis pembobot opsi alternatif desain awal. Subbab ini merangkum lima keputusan desain Area 1 yang diambil selama penyusunan PFD dan P\&ID, beserta opsi yang dipertimbangkan untuk tiap keputusan. Kriteria penilaian ditunjukkan pada Tabel 3.9. Bobot kriteria pada Tabel 3.9 dan skor tiap opsi pada Tabel 3.10 disusun penyusun dan dipakai untuk menelusuri alasan keputusan yang sudah diambil. Skor memakai skala 1 sampai 5 untuk tiap kriteria (1 sangat kurang, 5 sangat baik). Penilaian kualitatif dan skor diambil dari keputusan yang sudah terdokumentasi, yaitu Tabel 3.3, catatan pada P\&ID, dan keputusan PM.
+Panduan PSTF 1 meminta matriks analitis pembobot opsi alternatif desain awal. Subbab ini merangkum lima keputusan desain Area 1 yang diambil selama penyusunan PFD dan P\&ID, beserta opsi yang dipertimbangkan untuk tiap keputusan. Kriteria penilaian ditunjukkan pada Tabel 3.9. Bobot kriteria pada Tabel 3.9 dan skor tiap opsi pada Tabel 3.10 ditetapkan tim firma dan dipakai untuk menelusuri alasan keputusan yang sudah diambil. Skor memakai skala 1 sampai 5 untuk tiap kriteria (1 sangat kurang, 5 sangat baik). Penilaian kualitatif dan skor diambil dari keputusan yang sudah terdokumentasi, yaitu Tabel 3.3, catatan pada P\&ID, dan status TBD pada Tabel 1.10.
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\textwidth}{|>{\hsize=0.420\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.808\hsize\RaggedRight\arraybackslash}X|>{\hsize=2.376\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.397\hsize\RaggedRight\arraybackslash}X|}
 \caption{Kriteria dan bobot penilaian opsi desain awal}\label{tab:3-9} \\
@@ -349,13 +335,13 @@ K1 & Kesesuaian dengan HMB DWSIM & Model DWSIM DME.dwxmz dari RFP tidak diubah, 
 K2 & Keselamatan proses & Inventori bahan mudah terbakar, kebutuhan pengaman tekanan (PSV), dan pengaruh terhadap batas alarm & 25 \% \\ \hline
 K3 & Pengendalian dan operasi & Kesesuaian dengan RFP Pasal 2.1 (kendali aliran pada pompa umpan), kemudahan kendali, dan respons loop & 20 \% \\ \hline
 K4 & Biaya modal & Pengaruh terhadap CAPEX pada Bab 4 & 15 \% \\ \hline
-K5 & Rujukan dan arahan & Kesesuaian dengan pola rujukan (Turton) dan arahan dosen pembimbing & 10 \% \\ \hline
+K5 & Rujukan dan arahan & Kesesuaian dengan pola rujukan (Turton) dan arahan Dosen Pembimbing & 10 \% \\ \hline
 \textbf{Jumlah} &  &  & \textbf{100 \%} \\ \hline
 \end{xltabular}
 }
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\textwidth}{|>{\hsize=0.732\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.224\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.660\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.631\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.753\hsize\RaggedRight\arraybackslash}X|}
 \caption{Matriks penilaian opsi desain awal Area 1}\label{tab:3-10} \\
@@ -369,13 +355,13 @@ K5 & Rujukan dan arahan & Kesesuaian dengan pola rujukan (Turton) dan arahan dos
 \multicolumn{5}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
 \endfoot
 \endlastfoot
-D1. Titik campur daur ulang S-114 & A. Tee pada jalur 103 & Sesuai DWSIM (MIX-01 tanpa volume) dan paling murah, tetapi tanpa penyangga sehingga fluktuasi S-114 langsung masuk ke umpan reaktor & 3,60 \newline 5-3-2-5-2 & Tidak dipilih \\ \hline
- & B. Drum bertekanan T-101 setelah P-101A/\allowbreak{}B & Sesuai urutan DWSIM dan pola Turton serta meredam fluktuasi daur ulang; menambah drum bertekanan, PSV-102, kendali tekanan, dan CAPEX & 3,80 \newline 4-3-5-3-4 & Dipilih (PM, 13 Des 2026, Rev D) \\ \hline
- & C. Drum atmosferik sebelum P-101 & Konfigurasi Rev C dan Bimbingan 6; tidak sesuai DWSIM yang mencampur setelah pompa & 2,30 \newline 1-2-3-4-3 & Ditinggalkan \\ \hline
+D1. Titik campur daur ulang S-114 & A. Tee pada jalur S-103 & Sesuai DWSIM (MIX-01 tanpa volume) dan paling murah, tetapi tanpa penyangga sehingga fluktuasi S-114 langsung masuk ke umpan reaktor & 3,60 \newline 5-3-2-5-2 & Tidak dipilih \\ \hline
+ & B. Drum bertekanan T-101 setelah P-101A/\allowbreak{}B & Sesuai urutan DWSIM dan pola Turton, meredam fluktuasi daur ulang; menambah drum, PSV-102, kendali tekanan, dan CAPEX & 3,80 \newline 4-3-5-3-4 & Dipilih (13 Des 2026, Rev D) \\ \hline
+ & C. Drum atmosferik sebelum P-101 & Konfigurasi Rev C (Bimbingan 6); DWSIM mencampur setelah pompa & 2,30 \newline 1-2-3-4-3 & Tidak dipilih (konfigurasi Rev C) \\ \hline
 D2. Kendali tekanan T-101 & A. Selimut N2, split range PIC-116 (PV-116A/\allowbreak{}B) & Menyediakan ruang uap yang dibutuhkan loop level 105 & 4,05 \newline 4-4-5-3-4 & Dipilih \\ \hline
- & B. Drum penuh cairan & Loop level 105 tidak dapat bekerja tanpa ruang uap & 2,70 \newline 4-2-1-4-2 & Ditolak \\ \hline
-D3. Letak FIC-101 & A. Pada S-102 (keluaran P-101A/\allowbreak{}B) & Sesuai RFP Pasal 2.1 dan DWSIM S-01 (8.321,3 kg/\allowbreak{}jam); respons kaskade TIC-101 lebih lambat karena S-103 mengikuti level T-101 & 4,30 \newline 5-4-4-4-4 & Dipilih (PM, 13 Des 2026) \\ \hline
- & B. Pada S-103 (umpan reaktor) & Mengendalikan langsung umpan reaktor (10.553,2 kg/\allowbreak{}jam), tetapi tidak sesuai letak kendali aliran pada pompa umpan menurut RFP & 3,40 \newline 3-4-3-4-3 & Tidak dipilih \\ \hline
+ & B. Drum penuh cairan & Loop level 105 tidak dapat bekerja tanpa ruang uap & 2,70 \newline 4-2-1-4-2 & Tidak dipilih \\ \hline
+D3. Letak FIC-101 & A. Pada S-102 (keluaran P-101A/\allowbreak{}B) & Sesuai RFP Pasal 2.1 dan DWSIM S-01/\allowbreak{}S-101 (8.321,3 kg/\allowbreak{}jam); respons kaskade lebih lambat & 4,30 \newline 5-4-4-4-4 & Dipilih (13 Des 2026) \\ \hline
+ & B. Pada S-103 (umpan reaktor) & Mengendalikan langsung umpan reaktor (10.553,2 kg/\allowbreak{}jam), tetapi tidak sesuai RFP Pasal 2.1 & 3,40 \newline 3-4-3-4-3 & Tidak dipilih \\ \hline
 D4. Pembuangan panas reaktor & A. Reaktor adiabatik dengan FEHE E-102 dan pendingin E-103 & Alternatif PFD awal; keluaran sekitar 364 $^\circ$C, tidak sesuai HMB isotermal & 2,15 \newline 1-2-3-3-3 & Tidak dipilih \\ \hline
  & B. Reaktor multitubular isotermal, BFW mendidih menjadi kukus MP 21 bar(a) (PIC-111) & Sesuai HMB DWSIM (R-101 pada 250 $^\circ$C) dan memanfaatkan panas reaksi menjadi kukus & 4,15 \newline 5-4-4-3-4 & Dipilih \\ \hline
 D5. Penurunan tekanan efluen & A. Seluruh 4,3 bar pada E-102 sesuai HMB & Tidak ada titik kendali tekanan balik reaktor & 3,55 \newline 5-3-2-4-3 & Tidak dipilih \\ \hline

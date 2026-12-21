@@ -293,6 +293,42 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-166] 2026-12-21 WIB — Revisi Bab 3 Laporan sesuai tinjauan LOG-165 (B3-01..B3-20)
+
+**Isi**
+- Booster S-114 ditulis ditetapkan 20 Des 2026 (TBD-08).
+- Tabel 3.2 ditambah LIC-113, aksi gagal TV-104 (FC), PV-111 dan PV-103 (FO), serta alarm TAL-104 dan LAL/LAH-105.
+- Narasi P&ID menyebut TAL-104 dan LAH-105.
+- Efisiensi pompa 74,9 %; Pers. 3.9 memakai 5,65 kW sehingga selisihnya 753,2 kW.
+- cp air pendingin 4,18 ditulis.
+- Kode internal dihapus: DME-PFD-004, WO-026, LOG-098/102, "PM".
+- Perry's Handbook ditambahkan ke pustaka.
+- Rujukan ISA diubah menjadi 5.1/5.2/5.4.
+- DWSIM S-01 dijelaskan sebagai S-101.
+- Penjelasan S-106 di subbab P&ID dihapus karena sudah ada di subbab PFD dan Tabel 3.1.
+
+**Kerapihan**
+- Semua tabel memakai footnotesize. Tabel 3.4 memakai judul kolom simbol ($\dot m$, $\dot n$, $x$), dan simbolnya dijelaskan di teks.
+- Lanjutan Tabel 3.5 diseragamkan.
+- Notasi FDS § diganti "Bagian".
+- Istilah sisi cangkang, multi-titik, dan Dosen Pembimbing diseragamkan.
+- Pers. 3.1–3.6 digabung dalam satu blok `align`.
+- BFD dipindah menjadi subbab 3.1 (Gambar 3.1 = BFD, 3.2 = PFD); rujukan "subbab 3.1.1" di Bab 1 menjadi 3.2.1.
+- Status Tabel 3.10 diseragamkan dan selnya diringkas sehingga tabel utuh dalam 1 halaman.
+- Keterangan gambar menunjuk lembar A3 utuh.
+- Lebar kolom Tabel 3.3 dan 3.6 diatur ulang.
+
+**Hasil build**
+- Laporan 113 hlm, 0 error, Bab 3 = 15 hlm.
+- Satu-satunya overfull yang tersisa ada di halaman pengesahan dan sudah ada sejak sebelumnya.
+
+**Drive dan dokumen pendamping**
+- PDF baru `1gwSkJ-S9sT1jpOi8Ti0Zqvc7By3R54qW`, zip `Sumber_LaTeX_PSTF1_LOG166.zip` `1EzEfvvJ9vVi3hv_F6zLaRY-ReLLCiOtH`.
+- Berkas lama (`1QSFW…`, `1tptY…`) dipindah ke 99_ARSIP sebagai `_superseded_LOG166`.
+- Diperbarui: Matrix C6/G6/B33/G33, daftar isi serahan, dan registry.
+
+---
+
 ### [LOG-165] 2026-12-21 WIB — Tinjauan Bab 3 Laporan (isi dan kerapihan, belum ada revisi)
 
 Objek: Bab 3, hlm 27–41 (15 hlm) dari PDF LOG-164. Temuan dilaporkan ke PM sebagai B3-01..B3-20; belum ada berkas yang diubah.
