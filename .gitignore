@@ -64,3 +64,5 @@ tools/out/
 
 # Peluncur Claude Code pribadi (path lokal + link Remote Control), jangan di-commit
 tools/launch_claude_rc.bat
+# Tanda tangan anggota (data pribadi, tidak di-commit; ada di zip sumber LaTeX Drive)
+07_FINAL_DELIVERABLES/reports/laporan_pstf1/figures/ttd/

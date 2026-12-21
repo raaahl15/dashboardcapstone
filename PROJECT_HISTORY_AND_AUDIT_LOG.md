@@ -293,6 +293,27 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-160] 2026-12-21 WIB — Perbaikan N1, N2 dan tanda tangan anggota di Pakta Integritas
+
+**Perubahan Laporan**
+- **N1 (Bab 1, fungsi alih):** sitasi "(Seborg dkk., 2016)" ditambahkan sehingga Seborg kini dirujuk di isi.
+- **N2 (Bab 4, eskalasi CEPCI):** sumber indeks disebut "(Chemical Engineering, 2024)", yaitu rata-rata tahunan 2023 = 797,9 terhadap basis Januari 2010 = 532,9. Entri pustaka baru "Chemical Engineering (2024)" ditempatkan urut abjad.
+- **Pakta Integritas:** tanda tangan 5 anggota (Rahul, Heidi, Jonathan, Ihsaan, Altaf) dari foto PM diolah menjadi PNG transparan. Berkas ada di `figures/ttd/ttd_*.png`, dipasang tinggi 1,25 cm di atas nama. Halaman tetap 1 halaman.
+
+**Build:** pdflatex 3×, 0 galat, total 116 hlm.
+- Overfull kecil (≤ 6,4 pt) adalah sisa lama: pengesahan, DWSIM, "Pembuangan", "Ditinggalkan".
+
+**Unggahan dan sinkronisasi**
+- **Drive:** Laporan baru `18kK_0xrHDJYtjVqfwTTYZOtjebb3869-` diunggah ke root serahan. Berkas lama `1fJ5ZU…` diarsipkan dengan nama `_superseded_LOG160`.
+- **Zip:** `Sumber_LaTeX_PSTF1_LOG160.zip` (`1xJyfAlF5DnX8scmOtz_EXRMaX7MuxFY_`) diunggah ke 04_PENDUKUNG. Zip LOG158 diarsipkan.
+- **Matrix:** baris 6 (C6, G6) dan baris 33 (B33, G33) diperbarui. Registry juga diperbarui.
+
+**Privasi:** folder `figures/ttd/` ditambahkan ke `.gitignore` sehingga tanda tangan tidak di-commit. Tanda tangan hanya ada di PDF dan zip Drive.
+
+**Sisa pekerjaan PM:** logbook berparaf (Lampiran B), tanda tangan dosen dan e-meterai, slide, dan Google Form (tenggat 25 Des 2026).
+
+---
+
 ### [LOG-159] 2026-12-21 WIB — Audit ulang Laporan setelah LOG-158 (belum ada revisi)
 
 Objek audit: PDF Laporan 116 hlm, sha `1fb034…`, sama dengan berkas Drive `1fJ5ZU…`.
