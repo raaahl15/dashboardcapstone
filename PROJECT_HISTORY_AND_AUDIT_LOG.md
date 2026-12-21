@@ -293,6 +293,15 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-161] 2026-12-21 WIB — Tinjauan Bab 1 Laporan (isi dan kerapihan, belum ada revisi)
+
+Objek tinjauan: Bab 1, hlm 1–19 dari PDF LOG-160.
+- **Hasil:** temuan dilaporkan ke PM sebagai daftar B1-01..B1-17. Tidak ada berkas yang diubah.
+- **Isi:** celah ketertelusuran untuk URS-014/015/025, satuan r pada Pers. (1.7), kode internal LOG/WO di tabel, notasi variabel inline tanpa subskrip, Tabel 1.3 belum memuat semua standar yang dirujuk, dan S-106 tanpa catatan.
+- **Tata letak:** ruang kosong besar karena baris tabel panjang tidak bisa dipotong (hlm 11–19), tabel terpotong di akhir halaman (Tabel 1.1, 1.3, 1.11), list manual tidak menggantung, dan nomor Pers. (1.14) turun baris.
+
+---
+
 ### [LOG-160] 2026-12-21 WIB — Perbaikan N1, N2 dan tanda tangan anggota di Pakta Integritas
 
 **Perubahan Laporan**
