@@ -293,6 +293,35 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-164] 2026-12-21 WIB — Revisi Bab 2 Laporan sesuai tinjauan LOG-163 (B2-01..B2-18)
+
+**Isi**
+- Rujukan FDS diganti ke revisi beku (Rev 1).
+- Booster S-114 ditulis sebagai sudah ditetapkan (TBD-08, 20 Des 2026).
+- Satuan PAH-106 diseragamkan.
+- Tanda ± yang berarti "sekitar" diganti.
+- Sumber TIC-104 ditambahkan.
+- Singkatan BFW/MP/OSBL/MII didefinisikan.
+- Ditambahkan catatan asumsi aliran E-101 untuk start-up langkah 3–4.
+
+**Kerapihan**
+- Notasi Pasal/Bagian dan istilah "unggun" diseragamkan; istilah asing dimiringkan; paragraf panjang dipecah.
+- Semua tabel memakai footnotesize; lebar kolom Tabel 2.2, 2.3 dan 2.5 diatur ulang.
+- §2.7 kini berupa daftar huruf.
+- Semua tabel Bab 1 mendapat baris "Lanjutan Tabel"; sel TBD-07 dan sel terakhir Tabel 1.11 diringkas agar tabel tidak menyisakan 1 baris.
+
+**Hasil build**
+- Laporan 113 hlm, 0 error. Overfull yang tersisa sudah ada sejak sebelumnya dan berada di luar Bab 1–2.
+- Bab 1 = 17 hlm, Bab 2 = 9 hlm.
+- Langkah 8 Tabel 2.3 tetap berada di halaman berikutnya dengan judul lanjutan, dan ini masih wajar.
+
+**Drive dan dokumen pendamping**
+- PDF baru `1QSFWMXNatYh-jAJV8hH01KB-m9HGWVK8`, zip `Sumber_LaTeX_PSTF1_LOG164.zip` `1tptYdyNZ0DQ9_Dgzu9WqRGuY0BXOyykX`.
+- Berkas lama (`19LnLym…`, `1oraQ…`) dipindah ke 99_ARSIP sebagai `_superseded_LOG164`.
+- Diperbarui: Matrix C6/G6/B33/C33/G33, daftar isi serahan, dan registry.
+
+---
+
 ### [LOG-163] 2026-12-21 WIB — Tinjauan Bab 2 Laporan (isi dan kerapihan, belum ada revisi)
 
 Objek: Bab 2, hlm 18–27 (10 hlm) dari PDF LOG-162. Temuan dilaporkan ke PM sebagai B2-01..B2-18; belum ada berkas yang diubah.

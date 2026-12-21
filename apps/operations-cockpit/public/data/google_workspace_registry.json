@@ -766,12 +766,12 @@
    {
     "key": "laporan_pstf1_pdf_log120",
     "title": "Laporan_PSTF1_FEED_DME_Area1.pdf",
-    "id": "19LnLym6rw15jXGK1D_fmU4OJdHW3M-3C",
-    "url": "https://drive.google.com/file/d/19LnLym6rw15jXGK1D_fmU4OJdHW3M-3C/view",
+    "id": "1QSFWMXNatYh-jAJV8hH01KB-m9HGWVK8",
+    "url": "https://drive.google.com/file/d/1QSFWMXNatYh-jAJV8hH01KB-m9HGWVK8/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/01_LAPORAN",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Laporan PSTF 1, 114 hlm (LOG-162: revisi isi dan kerapihan Bab 1; LOG-160: sitasi Seborg dan CEPCI, tanda tangan anggota): sinkron dengan dokumen teknis beku LOG-155, pengesahan dosen koordinator dan pembimbing, lampiran A.1-A.7 revisi beku",
-    "sha256_16": "be6d2f4f7d183fcf"
+    "note": "Laporan PSTF 1, 113 hlm (LOG-164: revisi isi dan kerapihan Bab 2 B2-01..B2-18; LOG-162: revisi isi dan kerapihan Bab 1; LOG-160: sitasi Seborg dan CEPCI, tanda tangan anggota): sinkron dengan dokumen teknis beku LOG-155, pengesahan dosen koordinator dan pembimbing, lampiran A.1-A.7 revisi beku",
+    "sha256_16": "15b7b507a2c4c907"
    },
    {
     "key": "dbs_rev0_pdf_log115",
@@ -2910,13 +2910,13 @@
    },
    {
     "key": "serahan_latex_zip_log120",
-    "title": "Sumber_LaTeX_PSTF1_LOG162.zip",
-    "id": "1oraQcPk1VzENggCoUpZRzpzMG-oG2NBd",
-    "url": "https://drive.google.com/file/d/1oraQcPk1VzENggCoUpZRzpzMG-oG2NBd/view",
+    "title": "Sumber_LaTeX_PSTF1_LOG164.zip",
+    "id": "1tptYdyNZ0DQ9_Dgzu9WqRGuY0BXOyykX",
+    "url": "https://drive.google.com/file/d/1tptYdyNZ0DQ9_Dgzu9WqRGuY0BXOyykX/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/04_PENDUKUNG",
     "group": "Serahan PSTF 1",
     "note": "Sumber LaTeX laporan + 7 dokumen terkendali versi LOG-120 (figur PFD/P&ID rujukan TPL-IC-DME-GEN-001), termasuk PDF masukan kompilasi",
-    "sha256_16": "48e84381e6245ab4"
+    "sha256_16": "0720cc8bea9ce24d"
    },
    {
     "key": "serahan_dbs_docx",
