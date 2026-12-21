@@ -1,14 +1,14 @@
 \chapter{KAJIAN TEKNO-EKONOMI}
 
 \section{Capital Expenditure (CAPEX)}
-Estimasi biaya disusun dalam dua lapis. Lapis pertama adalah CAPEX dan OPEX sistem I\&C sesuai lingkup RFP \S3.3.1, yaitu perangkat keras dan lunak sistem kontrol, instrumen, katup, kabel, dan panel. Lapis kedua adalah CAPEX seluruh Area 1 (peralatan proses ditambah I\&C) yang dipakai untuk analisis kelayakan berbasis penjualan produk sesuai arahan Bimbingan 6. Seluruh perhitungan dijalankan oleh skrip tools/\allowbreak{}calc/\allowbreak{}bab4\_ekonomi.py dengan hasil di CALC\_Bab4\_Ekonomi\_Area1.csv (lampiran perhitungan: \href{https://drive.google.com/file/d/1RVEAa3UQooU-OKOO-sct36fQrZOIgaow/view}{A6\_CALC\_Bab4\_Ekonomi\_Area1\_Rev2.xlsx}; dokumen terkendali EST-IC-DME-REA-001 Rev 2, Lampiran A.6), dan setiap masukan dicatat bersama sumber serta statusnya (SUMBER atau ASUMSI). Kurs yang dipakai Rp 18.058/\allowbreak{}USD (JISDOR, 31 Juli 2026).
+Estimasi biaya disusun dalam dua lapis. Lapis pertama adalah CAPEX dan OPEX sistem I\&C sesuai lingkup RFP Pasal 3.3.1, yaitu perangkat keras dan lunak sistem kontrol, instrumen, katup, kabel, dan panel. Lapis kedua adalah CAPEX seluruh Area 1 (peralatan proses ditambah I\&C) yang dipakai untuk analisis kelayakan berbasis penjualan produk sesuai arahan Bimbingan 6. Seluruh perhitungan didokumentasikan pada dokumen terkendali EST-IC-DME-REA-001 Rev 2 (Lampiran A.6) dengan lembar hitung \href{https://drive.google.com/file/d/1RVEAa3UQooU-OKOO-sct36fQrZOIgaow/view}{A6\_CALC\_Bab4\_Ekonomi\_Area1\_Rev2.xlsx} (Lampiran C), dan setiap masukan dicatat bersama sumber serta statusnya (SUMBER atau ASUMSI). Kurs yang dipakai Rp 18.058/\allowbreak{}USD (JISDOR, 31 Juli 2026).
 
-CAPEX I\&C dihitung bottom-up dari Master Instrument Index IDX-IC-DME-REA-001 Rev 2 yang selaras dengan P\&ID PID-IC-DME-REA-001 Rev 1 (59 tag, 29 titik I/\allowbreak{}O fisik: 14 AI, 9 AO, 3 DI, 3 DO). Harga satuan perangkat lapangan diambil dari daftar harga referensi Dosen Koordinator (Lampiran A.6 EST-IC-DME-REA-001 Rev 2, Tabel 2.1; satuan harga dianggap USD). Daftar tersebut memberi satu harga untuk katup kendali, sehingga kesembilan katup (badan 1--8" hasil sizing CALC\_ISA75 rev 2.0) dihargai sama; TT-104/\allowbreak{}TT-109 dan TE-102A/\allowbreak{}B/\allowbreak{}C dihargai transmitter suhu ditambah termokopel, sedangkan elemen enam titik TE-101 dihargai enam termokopel. Daftar referensi tidak memuat DCS, logic solver SIS, kabel, dan jasa, sehingga item tersebut tetap memakai basis EST Rev 0 (status ASUMSI): biaya DCS terdiri atas biaya dasar sistem kecil ditambah biaya per titik I/\allowbreak{}O terpasang (USD 500 per titik pada 2001 atau USD 714 pada 2017 menurut Chemical Processing 2018, dieskalasi $\pm$30 \% ke 2026) dengan cadangan I/\allowbreak{}O 20 \%. Pemasangan dan komisioning instrumen diambil 40 \% dari harga perangkat lapangan (Peters dkk.: 25--60 \%), jasa rekayasa 15 \%, dan kontingensi 15 \%.
+CAPEX I\&C dihitung bottom-up dari Master Instrument Index IDX-IC-DME-REA-001 Rev 2 yang selaras dengan P\&ID PID-IC-DME-REA-001 Rev 1 (59 tag, 29 titik I/\allowbreak{}O fisik: 14 AI, 9 AO, 3 DI, 3 DO). Harga satuan perangkat lapangan diambil dari daftar harga referensi Dosen Koordinator (Lampiran A.6 EST-IC-DME-REA-001 Rev 2, Tabel 2.1; satuan harga dianggap USD). Daftar tersebut memberi satu harga untuk katup kendali, sehingga kesembilan katup (badan 1--8" hasil sizing pada DBS-IC-DME-REA-001 Rev 2 Tabel 7.2) dihargai sama; TT-104/\allowbreak{}TT-109 dan TE-102A/\allowbreak{}B/\allowbreak{}C dihargai transmitter suhu ditambah termokopel, sedangkan elemen enam titik TE-101 dihargai enam termokopel. Daftar referensi tidak memuat DCS, logic solver SIS, kabel, dan jasa, sehingga item tersebut tetap memakai basis EST Rev 0 (status ASUMSI): biaya DCS terdiri atas biaya dasar sistem kecil USD 150.000 ditambah USD 930 per titik I/\allowbreak{}O terpasang dengan cadangan I/\allowbreak{}O 20 \%. Biaya per titik berasal dari USD 500 per titik pada 2001 atau USD 714 pada 2017 (Chemical Processing, 2018), dieskalasi sekitar 30 \% ke 2026. Pemasangan dan komisioning instrumen diambil 40 \% dari harga perangkat lapangan (Peters dkk., 2003: 25--60 \%), jasa rekayasa 15 \%, dan kontingensi 15 \%.
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=1.716\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.422\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.539\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.637\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.686\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=1.550\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.750\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.450\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.620\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.630\hsize\RaggedRight\arraybackslash}X|}
 \caption{CAPEX I\&C Area 1 (bottom-up dari Index Rev 2, harga referensi Dosen Koordinator)}\label{tab:4-1} \\
 \hline
 \textbf{Item} & \textbf{Tag} & \textbf{Jumlah} & \textbf{Harga satuan (USD)} & \textbf{Total (USD)} \\ \hline\hline
@@ -22,8 +22,8 @@ CAPEX I\&C dihitung bottom-up dari Master Instrument Index IDX-IC-DME-REA-001 Re
 \endlastfoot
 Transmitter tekanan HART (ref. no. 38) & PT-103, PT-106, PT-111, PT-116 & 4 & 3.450 & 13.800 \\ \hline
 Transmitter tekanan diferensial HART (ref. no. 39) & FT-101, LT-105, PDT-112, LT-113 & 4 & 3.450 & 13.800 \\ \hline
-Transmitter suhu bed R-101 (ref. no. 41) & TT-101 & 1 & 4.140 & 4.140 \\ \hline
-Termokopel multi-titik bed R-101, 6 titik (6 $\times$ ref. no. 42) & TE-101 & 1 & 5.760 & 5.760 \\ \hline
+Transmitter suhu unggun R-101 (ref. no. 41) & TT-101 & 1 & 4.140 & 4.140 \\ \hline
+Termokopel multi-titik unggun R-101, 6 titik (6 $\times$ ref. no. 42) & TE-101 & 1 & 5.760 & 5.760 \\ \hline
 Transmitter suhu + termokopel (ref. no. 41 + 42) & TT-104, TT-109 & 2 & 5.100 & 10.200 \\ \hline
 Transmitter suhu + termokopel SIS (ref. no. 41 + 42) & TE-102A, TE-102B, TE-102C & 3 & 5.100 & 15.300 \\ \hline
 Orifice plate (ref. no. 15) & FE-101 & 1 & 460 & 460 \\ \hline
@@ -34,9 +34,9 @@ Katup pengaman (ref. no. 44) & PSV-101, PSV-102 & 2 & 7.590 & 15.180 \\ \hline
 Pressure gauge lokal (ref. no. 11) & PI-107, PI-108A, PI-108B & 3 & 172,50 & 517,5 \\ \hline
 Gelas penduga level (ref. no. 9) & LG-105 & 1 & 690 & 690 \\ \hline
 Subtotal perangkat lapangan &  &  &  & 146.577,5 \\ \hline
-DCS (kontroler redundan, 2 operator station, 1 engineering station, lisensi) & 35 I/\allowbreak{}O (29 + 20 \% cadangan) & 1 & -- & 182.550 \\ \hline
+DCS (kontroler redundan, 2 operator station, 1 engineering station, lisensi) & 35 I/\allowbreak{}O (29 + 20 \% cadangan) & 1 & 150.000 + 35 $\times$ 930 & 182.550 \\ \hline
 Logic solver SIS (PSTF 2) & -- & 1 & -- & 60.000 \\ \hline
-Kabel, junction box, marshalling & 24 perangkat tersambung & -- & 2.000 & 48.000 \\ \hline
+Kabel, junction box, marshalling & 24 perangkat tersambung & 24 & 2.000 & 48.000 \\ \hline
 Pemasangan \& komisioning instrumen (40 \% perangkat lapangan) & -- & -- & -- & 58.631 \\ \hline
 Subtotal langsung &  &  &  & 495.758 \\ \hline
 Jasa rekayasa I\&C (15 \%) &  &  &  & 74.364 \\ \hline
@@ -45,23 +45,23 @@ Kontingensi (15 \%) &  &  &  & 85.518 \\ \hline
 \end{xltabular}
 }
 
-Total CAPEX I\&C adalah USD 655.641 (Rp 11,84 miliar), naik 2,0 \% dari EST Rev 0 (USD 643.092). Perangkat lapangan naik dari USD 139.800 menjadi USD 146.578 karena harga referensi transmitter dan PSV lebih tinggi, sedangkan katup kendali besar dan ESDV lebih rendah daripada asumsi EST Rev 0. Komponen terbesar tetap DCS (USD 182.550, 28 \%), diikuti katup kendali, logic solver SIS, dan pemasangan. Ketelitian estimasi setara AACE Class 3--4; RFP menargetkan Class 2, yang dapat dicapai pada tahap DED setelah penawaran vendor untuk DCS, SIS, kabel, dan katup besar (TV-104 6", TV-109 8") diperoleh.
+Total CAPEX I\&C adalah USD 655.641 (Rp 11,84 miliar), 2,0 \% di atas estimasi awal (EST Rev 0, USD 643.092) karena harga referensi transmitter dan PSV lebih tinggi. Komponen terbesar tetap DCS (USD 182.550, 28 \%), diikuti katup kendali, logic solver SIS, dan pemasangan. Ketelitian estimasi setara AACE Class 3--4; RFP menargetkan Class 2, yang dapat dicapai pada tahap DED setelah penawaran vendor untuk DCS, SIS, kabel, dan katup besar (TV-104 6", TV-109 8") diperoleh.
 
-Untuk analisis kelayakan, CAPEX Area 1 dihitung secara faktorial. Harga beli peralatan utama (PCE) dihitung dengan korelasi Towler dan Sinnott (basis Januari 2010), lalu dieskalasi dengan indeks CEPCI (Chemical Engineering, 2024), yaitu rata-rata tahunan 2023 sebesar 797,9 terhadap basis Januari 2010 sebesar 532,9:
+Untuk analisis kelayakan, CAPEX Area 1 dihitung secara faktorial. Harga beli peralatan utama (PCE) dihitung dengan korelasi Towler dan Sinnott (2013; basis Januari 2010), lalu dieskalasi dengan indeks CEPCI (Chemical Engineering, 2024), yaitu rata-rata tahunan 2023 sebesar 797,9 terhadap basis Januari 2010 sebesar 532,9. Nilai 2023 adalah rata-rata tahunan terbaru yang tersedia, sehingga eskalasi 2024--2026 diabaikan (asumsi):
 
 \begin{equation}
 C_e = a + b S^n; \quad C_{2023} = C_{2010} \times \frac{\mathrm{CEPCI}_{2023}}{\mathrm{CEPCI}_{2010}} = C_{2010} \times \frac{797{,}9}{532{,}9}
 \label{eq:4-1}
 \end{equation}
-Ukuran peralatan diturunkan dari HMB dan sizing awal. Luas E-101, E-102, dan permukaan pendingin R-101 dihitung dari bebannya dengan koefisien perpindahan panas asumsi; tebal pelat T-101 diverifikasi dengan ASME VIII Div. 1 UG-27/\allowbreak{}UG-32 (CALC\_ASME\_VIII\_Vessel). Biaya tetap proses diperoleh dari faktor Lang pabrik fluida 4,74, dikurangi porsi instrumentasi 0,36 karena I\&C sudah dihitung bottom-up:
+Ukuran peralatan diturunkan dari HMB dan sizing awal. Luas E-101, E-102, dan permukaan pendingin R-101 dihitung dari bebannya dengan koefisien perpindahan panas asumsi; tebal pelat T-101 diverifikasi dengan ASME VIII Div. 1 UG-27/\allowbreak{}UG-32 (DBS-IC-DME-REA-001 Rev 2). Biaya tetap proses diperoleh dari faktor Lang pabrik fluida 4,74 (Peters dkk., 2003), dikurangi porsi instrumentasi dan kontrol 0,36 (36 \% dari harga peralatan) karena I\&C sudah dihitung bottom-up. Faktor Lang berbasis harga peralatan terkirim, sedangkan PCE di sini adalah harga beli; ongkos kirim (umumnya sekitar 10 \%) tidak ditambahkan dan dianggap tercakup dalam ketelitian AACE Class 4. Persamaannya:
 
 \begin{equation}
-\mathrm{CAPEX}_{\mathrm{Area\,1}} = \mathrm{PCE}\,(f_L - f_{\mathrm{I\&C}}) + \mathrm{CAPEX}_{\mathrm{I\&C}} = \mathrm{PCE}\,(4{,}74 - 0{,}36) + \mathrm{CAPEX}_{\mathrm{I\&C}}
+\mathrm{CAPEX}_{\mathrm{Area\,1}} = \mathrm{PCE}\,(f_L - f_{\mathrm{I\&C}}) + \mathrm{CAPEX}_{\mathrm{I\&C}}, \qquad f_L = 4{,}74;\ f_{\mathrm{I\&C}} = 0{,}36
 \label{eq:4-2}
 \end{equation}
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\textwidth}{|>{\hsize=0.900\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.520\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.580\hsize\RaggedRight\arraybackslash}X|}
 \caption{CAPEX Area 1 (estimasi faktorial)}\label{tab:4-2} \\
@@ -76,8 +76,8 @@ Ukuran peralatan diturunkan dari HMB dan sizing awal. Luas E-101, E-102, dan per
 \endfoot
 \endlastfoot
 P-101A/\allowbreak{}B pompa sentrifugal (2 unit) & 2 $\times$ S = 2,92 L/\allowbreak{}s (1 operasi + 1 siaga) & 17.259 (2010) \\ \hline
-P-101A/\allowbreak{}B motor (2 unit) & 2 $\times$ S = 6,6 kW (dP pompa $\pm$17,0 bar, FDS \S1.1) & 10.831 (2010) \\ \hline
-T-101 drum pencampur bertekanan (= M-101) & bejana tekan CS SA-516-70, P desain 19 barg; D 1,4 m $\times$ L 2,8 m T/\allowbreak{}T, pelat 16 mm (UG-27 perlu 14,6 mm, MAWP 21,3 barg; CALC\_ASME\_VIII\_Vessel); massa $\pm$2.300 kg termasuk nozzle & 36.088 (2010) \\ \hline
+P-101A/\allowbreak{}B motor (2 unit) & 2 $\times$ S = 6,6 kW (dP pompa sekitar 17,0 bar, FDS Bagian 1.1) & 10.831 (2010) \\ \hline
+T-101 drum pencampur bertekanan (= M-101) & bejana tekan CS SA-516-70, P desain 19 barg; D 1,4 m $\times$ L 2,8 m T/\allowbreak{}T, pelat 16 mm (UG-27 perlu 14,6 mm, MAWP 21,3 barg); massa sekitar 2.300 kg termasuk nozzle & 36.088 (2010) \\ \hline
 E-101 U-tube & A = 158 m$^{2}$ (U 300 W/\allowbreak{}m$^{2}$K, LMTD minyak panas 300/\allowbreak{}200 $^\circ$C) & 44.015 (2010) \\ \hline
 E-102 U-tube & A = 55 m$^{2}$ (U 500 W/\allowbreak{}m$^{2}$K, CW 30/\allowbreak{}40 $^\circ$C) & 29.587 (2010) \\ \hline
 R-101 multitubular & A = 209 m$^{2}$ (U 100 W/\allowbreak{}m$^{2}$K, $\Delta$T 35,1 K) $\times$ 1,5 konstruksi reaktor & 77.938 (2010) \\ \hline
@@ -88,15 +88,16 @@ CAPEX I\&C & Tabel 4.1 & 655.641 \\ \hline
 \end{xltabular}
 }
 
-CAPEX Area 1 adalah USD 2.070.338 (Rp 37,39 miliar). I\&C mencakup 32 \% dari total, jauh di atas porsi instrumentasi dalam faktor Lang (sekitar 8 \%), karena peralatan proses Area 1 berukuran kecil sedangkan sistem kontrol memiliki biaya dasar yang hampir tetap. CAPEX ini belum memuat pompa booster daur ulang S-114 yang diusulkan pada Bab 2 dan FDS; biayanya dihitung bersama sizing pompa pada PSTF 2.
+CAPEX Area 1 adalah USD 2.070.338 (Rp 37,39 miliar). I\&C mencakup 32 \% dari total, jauh di atas porsi instrumentasi dalam faktor Lang (sekitar 8 \%), karena peralatan proses Area 1 berukuran kecil sedangkan sistem kontrol memiliki biaya dasar yang hampir tetap. CAPEX ini belum memuat pompa booster daur ulang S-114 yang ditetapkan pada 20 Des 2026 (TBD-08); biayanya dihitung bersama sizing pompa pada PSTF 2.
 
 \section{Operational Expenditure (OPEX)}
-OPEX I\&C mengikuti RFP \S3.3.1, yaitu kalibrasi berkala, lisensi Asset Management System, dukungan perangkat lunak DCS/\allowbreak{}SIS, suku cadang, dan listrik sistem kontrol (Tabel 4.3). Suku cadang dianggarkan 3 \% per tahun dari harga perangkat lapangan sesuai arahan Dosen Koordinator agar OPEX memperhitungkan spare part. Udara instrumen tidak dihitung terpisah karena dipasok dari utilitas pabrik.
+OPEX I\&C mengikuti RFP Pasal 3.3.1, yaitu kalibrasi berkala, lisensi Asset Management System, dukungan perangkat lunak DCS/\allowbreak{}SIS, suku cadang, dan listrik sistem kontrol (Tabel 4.3). Suku cadang dianggarkan 3 \% per tahun dari harga perangkat lapangan sesuai arahan Dosen Koordinator agar OPEX memperhitungkan spare part. Udara instrumen tidak dihitung terpisah karena dipasok dari utilitas pabrik.
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+\needspace{0.2\textheight}
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=1.100\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.410\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.490\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=1.200\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.450\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.350\hsize\RaggedRight\arraybackslash}X|}
 \caption{OPEX I\&C Area 1}\label{tab:4-3} \\
 \hline
 \textbf{Komponen} & \textbf{Basis} & \textbf{USD/\allowbreak{}tahun} \\ \hline\hline
@@ -108,7 +109,7 @@ OPEX I\&C mengikuti RFP \S3.3.1, yaitu kalibrasi berkala, lisensi Asset Manageme
 \multicolumn{3}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
 \endfoot
 \endlastfoot
-Kalibrasi berkala & 29 instrumen $\times$ 250 USD/\allowbreak{}tahun (1$\times$/tahun, jasa + sertifikat) & 7.250 \\ \hline
+Kalibrasi berkala & 29 instrumen $\times$ 250 USD/\allowbreak{}tahun (jasa + sertifikat) & 7.250 \\ \hline
 Lisensi \& dukungan AMS (HART) & Asset Management System, lisensi tahunan & 10.000 \\ \hline
 Dukungan perangkat lunak DCS/\allowbreak{}SIS & 10 \%/tahun $\times$ (DCS + SIS) & 24.255 \\ \hline
 Suku cadang instrumen & 3 \%/tahun $\times$ perangkat lapangan & 4.397 \\ \hline
@@ -117,12 +118,12 @@ Listrik DCS \& instrumen & 5 kW $\times$ jam operasi $\times$ tarif listrik & 2.
 \end{xltabular}
 }
 
-OPEX I\&C adalah USD 48.702 per tahun (Rp 879 juta). OPEX Area 1 secara keseluruhan dihitung dari kebutuhan utilitas, tenaga kerja, dan pemeliharaan (Tabel 4.4). Bahan bakar pemanas minyak panas E-101 mendominasi (93 \% dari total), sedangkan kukus MP dari R-101 dihitung sebagai kredit.
+OPEX I\&C adalah USD 48.702 per tahun (Rp 879 juta). OPEX Area 1 secara keseluruhan dihitung dari kebutuhan utilitas, tenaga kerja, dan pemeliharaan (Tabel 4.4) dengan harga satuan dan statusnya pada Tabel 4.5. Bahan bakar pemanas minyak panas E-101 mendominasi (93 \% dari total), sedangkan kukus MP dari R-101 dihitung sebagai kredit.
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=1.030\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.320\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.650\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=1.050\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.500\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.450\hsize\RaggedRight\arraybackslash}X|}
 \caption{OPEX Area 1}\label{tab:4-4} \\
 \hline
 \textbf{Komponen} & \textbf{Basis} & \textbf{USD/\allowbreak{}tahun} \\ \hline\hline
@@ -146,22 +147,21 @@ OPEX I\&C & Tabel 4.3 & 48.702 \\ \hline
 }
 
 \section{Analisis Kelayakan Finansial}
-Sesuai arahan Bimbingan 6, kelayakan dihitung dari penjualan produk. Margin pabrik adalah penjualan DME (S-08, 47.132 t/\allowbreak{}tahun) dikurangi biaya metanol segar (S-101, 66.570 t/\allowbreak{}tahun) pada 8.000 jam operasi. Area 1 tidak menjual produk sendiri, sehingga margin pabrik dialokasikan ke Area 1 dengan porsi $\alpha$. Sampai CAPEX Area 2 dan 3 tersedia, $\alpha$ ditetapkan sementara 1/\allowbreak{}3 (tiga area setara) dan akan diselaraskan bersama kelompok Area 2 dan 3. Arus kas tahunan Area 1 adalah:
+Sesuai arahan Bimbingan 6, kelayakan dihitung dari penjualan produk. Margin pabrik adalah penjualan DME (aliran produk S-08 di Area 2 pada model DWSIM, 47.132 t/\allowbreak{}tahun) dikurangi biaya metanol segar (S-101, 66.570 t/\allowbreak{}tahun) pada 8.000 jam operasi. Area 1 tidak menjual produk sendiri, sehingga margin pabrik dialokasikan ke Area 1 dengan porsi $\alpha$. Sampai CAPEX Area 2 dan 3 tersedia, $\alpha$ ditetapkan sementara 1/\allowbreak{}3 (tiga area setara) dan akan diselaraskan bersama kelompok Area 2 dan 3. Arus kas tahunan Area 1 adalah:
 
-\begin{equation}
-\mathrm{CF} = \alpha\left(\dot{m}_{\mathrm{DME}} P_{\mathrm{DME}} - \dot{m}_{\mathrm{MeOH}} P_{\mathrm{MeOH}}\right) - \mathrm{OPEX}_{\mathrm{Area\,1}}
-\label{eq:4-3}
-\end{equation}
-\begin{equation}
-\mathrm{NPV} = -\mathrm{CAPEX}_{\mathrm{Area\,1}} + \sum_{t=1}^{n} \frac{\mathrm{CF}}{(1 + i)^t}; \quad \mathrm{NPV}(\mathrm{IRR}) = 0; \quad \mathrm{PBP} = \frac{\mathrm{CAPEX}_{\mathrm{Area\,1}}}{\mathrm{CF}}
-\label{eq:4-4}
-\end{equation}
-Model memakai arus kas konstan sebelum pajak tanpa eskalasi, sama dengan kalkulator NPV-001 proyek (npv.py), yang memberi hasil identik (selisih pembulatan di bawah USD 1). Harga dasar diambil dari periode harga normal sebelum guncangan pasokan Selat Hormuz pada Maret 2026, sedangkan harga Q3 2026 dianalisis sebagai skenario (Tabel 4.5).
+\begingroup\allowdisplaybreaks
+\begin{align}
+\mathrm{CF} &= \alpha\left(\dot{m}_{\mathrm{DME}} P_{\mathrm{DME}} - \dot{m}_{\mathrm{MeOH}} P_{\mathrm{MeOH}}\right) - \mathrm{OPEX}_{\mathrm{Area\,1}} \label{eq:4-3} \\
+\mathrm{NPV} &= -\mathrm{CAPEX}_{\mathrm{Area\,1}} + \sum_{t=1}^{n} \frac{\mathrm{CF}}{(1 + i)^t}; \qquad \mathrm{NPV}(\mathrm{IRR}) = 0 \label{eq:4-4} \\
+\mathrm{PBP} &= \frac{\mathrm{CAPEX}_{\mathrm{Area\,1}}}{\mathrm{CF}} \label{eq:4-5}
+\end{align}
+\endgroup
+Model memakai arus kas konstan sebelum pajak tanpa eskalasi dan diverifikasi silang dengan kalkulator NPV terpisah (selisih pembulatan di bawah USD 1). Harga dasar diambil dari periode harga normal sebelum guncangan pasokan Selat Hormuz pada Maret 2026, sedangkan harga Q3 2026 dianalisis sebagai skenario (Tabel 4.5).
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=0.830\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.590\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.580\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=0.750\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.750\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.500\hsize\RaggedRight\arraybackslash}X|}
 \caption{Basis ekonomi}\label{tab:4-5} \\
 \hline
 \textbf{Parameter} & \textbf{Nilai} & \textbf{Sumber / status} \\ \hline\hline
@@ -176,19 +176,26 @@ Model memakai arus kas konstan sebelum pajak tanpa eskalasi, sama dengan kalkula
 Produksi DME (S-08) & 47.132 t/\allowbreak{}tahun & HMB DWSIM $\times$ 8.000 jam/\allowbreak{}tahun \\ \hline
 Konsumsi metanol segar (S-101) & 66.570 t/\allowbreak{}tahun & HMB DWSIM $\times$ 8.000 jam/\allowbreak{}tahun \\ \hline
 Harga DME (dasar) & 560 USD/\allowbreak{}t & DME Tiongkok Q1 2026: 560 USD/\allowbreak{}t (IMARC, DME Price Index) \\ \hline
-Harga metanol (dasar) & 320 USD/\allowbreak{}t & Metanol CFR Asia Tenggara Agu 2025-Feb 2026: 315-325 USD/\allowbreak{}t (S\&P Global Platts, 20 Mar 2026) \\ \hline
+Harga metanol (dasar) & 320 USD/\allowbreak{}t & Metanol CFR Asia Tenggara Agu 2025--Feb 2026: 315--325 USD/\allowbreak{}t (S\&P Global Commodity Insights, 20 Mar 2026) \\ \hline
 Harga skenario Q3 2026 & DME 570; metanol 480 USD/\allowbreak{}t & IMARC Q3 2026; Nexizo 13 Agu 2026 \\ \hline
 Porsi Area 1 ($\alpha$) & 1/\allowbreak{}3 & Asumsi sementara, diselaraskan dengan Area 2 dan 3 \\ \hline
-Suku bunga diskonto (i) & 10 \% & BI-Rate 5,75 \% + premi risiko 4,25 \% (asumsi) \\ \hline
-Suku bunga acuan & 5,75 \% & Bank Indonesia, RDG 20-21 Okt 2026 (BI-Rate tetap 5,75 \%) \\ \hline
+Tingkat diskonto (i) & 10 \% & BI-Rate 5,75 \% + premi risiko 4,25 \% (asumsi) \\ \hline
+Suku bunga acuan & 5,75 \% & Bank Indonesia, RDG 20--21 Okt 2026 (BI-Rate tetap 5,75 \%) \\ \hline
 Umur ekonomi (n) & 20 tahun & Asumsi (Towler \& Sinnott) \\ \hline
 Kurs & Rp 18.058/\allowbreak{}USD & JISDOR Bank Indonesia 31 Jul 2026 \\ \hline
+Harga bahan bakar gas & 8 USD/\allowbreak{}MMBtu & Gas alam industri non-HGBT; HGBT sekitar 6,5 USD/\allowbreak{}MMBtu (asumsi) \\ \hline
+Efisiensi pemanas minyak panas & 0,85 & Pemanas berbahan bakar gas (asumsi) \\ \hline
+Kredit kukus MP & 15 USD/\allowbreak{}t & Setara biaya bahan bakar ketel (asumsi) \\ \hline
+Air pendingin & 0,03 USD/\allowbreak{}t & Towler dan Sinnott (2013): 0,02--0,05 USD/\allowbreak{}t (asumsi) \\ \hline
+Tarif listrik & 0,07 USD/\allowbreak{}kWh & Tarif industri, sekitar Rp 1.250/\allowbreak{}kWh (asumsi) \\ \hline
+Gaji operator & 9.000 USD/\allowbreak{}orang/\allowbreak{}tahun & Sekitar Rp 12 juta/\allowbreak{}bulan $\times$ 13,5 ditambah tunjangan (asumsi) \\ \hline
+Pemeliharaan & 3 \%/\allowbreak{}tahun $\times$ CAPEX & Towler dan Sinnott (2013): 3--5 \% (asumsi) \\ \hline
 Harga perangkat lapangan & Lampiran A.6, Tabel 2.1 & Daftar harga referensi Dosen Koordinator (Desember 2026) \\ \hline
 \end{xltabular}
 }
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\textwidth}{|>{\hsize=1.120\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.920\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.960\hsize\RaggedRight\arraybackslash}X|}
 \caption{Hasil kelayakan Area 1 (kasus dasar)}\label{tab:4-6} \\
@@ -214,12 +221,12 @@ Payback sederhana & 5,3 tahun & Dilaporkan sebagai informasi (RFP dan Panduan ti
 \end{xltabular}
 }
 
-Pada kasus dasar, Area 1 layak: NPV USD 1,26 juta pada i = 10 \% dan IRR 18,2 \% (di atas BI-Rate 5,75 \% dan suku bunga diskonto 10 \%). Payback sederhana 5,3 tahun dilaporkan sebagai informasi karena RFP dan Panduan Pelaksanaan PSTF tidak menetapkan batas payback. Dibanding EST Rev 0 (NPV USD 1,27 juta, IRR 18,4 \%), perubahan harga referensi menaikkan CAPEX Area 1 sebesar USD 12.549 sehingga NPV turun USD 17.485. Tabel 4.7 menunjukkan sensitivitas terhadap suku bunga, harga produk, harga bahan baku, dan porsi alokasi.
+Pada kasus dasar, Area 1 layak: NPV USD 1,26 juta pada i = 10 \% dan IRR 18,2 \% (di atas BI-Rate 5,75 \% dan tingkat diskonto 10 \%). Payback sederhana 5,3 tahun dilaporkan sebagai informasi karena RFP dan Panduan Pelaksanaan PSTF tidak menetapkan batas payback. Tabel 4.7 menunjukkan sensitivitas terhadap tingkat diskonto, harga produk, harga bahan baku, dan porsi alokasi.
 
-\nopagebreak[4]{
-\setstretch{1.08}\small
+{
+\setstretch{1.08}\footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\textwidth}{|>{\hsize=1.300\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.720\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.940\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.040\hsize\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\hsize=1.000\hsize\RaggedRight\arraybackslash}X|>{\hsize=1.250\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.800\hsize\RaggedRight\arraybackslash}X|>{\hsize=0.950\hsize\RaggedRight\arraybackslash}X|}
 \caption{Analisis sensitivitas NPV dan IRR Area 1}\label{tab:4-7} \\
 \hline
 \textbf{Parameter yang diubah} & \textbf{Nilai} & \textbf{NPV (USD)} & \textbf{IRR (\%)} \\ \hline\hline
@@ -231,29 +238,30 @@ Pada kasus dasar, Area 1 layak: NPV USD 1,26 juta pada i = 10 \% dan IRR 18,2 \%
 \multicolumn{4}{r}{\textit{\scriptsize Bersambung ke halaman berikutnya\ldots}} \\
 \endfoot
 \endlastfoot
-Suku bunga diskonto & 5,75 \% & 2.503.274 & 18,2 \\ \hline
-Suku bunga diskonto & 8,0 \% & 1.765.552 & 18,2 \\ \hline
-Suku bunga diskonto & 10,0 \% & 1.255.859 & 18,2 \\ \hline
-Suku bunga diskonto & 12,0 \% & 847.928 & 18,2 \\ \hline
-Suku bunga diskonto & 15,0 \% & 375.145 & 18,2 \\ \hline
-Harga DME & 500 USD/\allowbreak{}t & $-$6.769.401 & tidak ada (CF < 0) \\ \hline
-Harga DME & 560 USD/\allowbreak{}t & 1.255.859 & 18,2 \\ \hline
-Harga DME & 650 USD/\allowbreak{}t & 13.293.751 & 87,2 \\ \hline
-Harga DME & 750 USD/\allowbreak{}t & 26.669.186 & 163,1 \\ \hline
-Harga metanol & 280 USD/\allowbreak{}t & 8.812.518 & 61,7 \\ \hline
-Harga metanol & 320 USD/\allowbreak{}t & 1.255.859 & 18,2 \\ \hline
-Harga metanol & 400 USD/\allowbreak{}t & $-$13.857.457 & tidak ada (CF < 0) \\ \hline
-Harga metanol & 480 USD/\allowbreak{}t & $-$28.970.774 & tidak ada (CF < 0) \\ \hline
-Porsi Area 1 ($\alpha$) & 0,25 & $-$2.356.433 & tidak ada (CF < 0) \\ \hline
-Porsi Area 1 ($\alpha$) & 0,33 & 1.255.859 & 18,2 \\ \hline
-Porsi Area 1 ($\alpha$) & 0,40 & 4.145.693 & 35,2 \\ \hline
-Porsi Area 1 ($\alpha$) & 0,50 & 8.480.444 & 59,9 \\ \hline
+\textbf{Kasus dasar} & \textbf{i 10 \%; DME 560; metanol 320 USD/\allowbreak{}t; $\alpha$ 1/\allowbreak{}3} & \textbf{1.255.859} & \textbf{18,2} \\ \hline
+Tingkat diskonto & 5,75 \% & 2.503.274 & 18,2 \\ \cline{2-4}
+ & 8,0 \% & 1.765.552 & 18,2 \\ \cline{2-4}
+ & 12,0 \% & 847.928 & 18,2 \\ \cline{2-4}
+ & 15,0 \% & 375.145 & 18,2 \\ \hline
+Harga DME & 500 USD/\allowbreak{}t & $-$6.769.401 & tidak ada (CF < 0) \\ \cline{2-4}
+ & 650 USD/\allowbreak{}t & 13.293.751 & 87,2 \\ \cline{2-4}
+ & 750 USD/\allowbreak{}t & 26.669.186 & 163,1 \\ \hline
+Harga metanol & 280 USD/\allowbreak{}t & 8.812.518 & 61,7 \\ \cline{2-4}
+ & 400 USD/\allowbreak{}t & $-$13.857.457 & tidak ada (CF < 0) \\ \cline{2-4}
+ & 480 USD/\allowbreak{}t & $-$28.970.774 & tidak ada (CF < 0) \\ \hline
+Porsi Area 1 ($\alpha$) & 0,25 & $-$2.356.433 & tidak ada (CF < 0) \\ \cline{2-4}
+ & 0,40 & 4.145.693 & 35,2 \\ \cline{2-4}
+ & 0,50 & 8.480.444 & 59,9 \\ \hline
 Skenario harga Q3 2026 & DME 570; metanol 480 USD/\allowbreak{}t & $-$27.633.230 & tidak ada (CF < 0) \\ \hline
 \end{xltabular}
 }
 
-Kelayakan Area 1 jauh lebih sensitif terhadap selisih harga DME dan metanol daripada terhadap suku bunga. Terhadap suku bunga, NPV tetap positif dari 5,75 \% sampai 15 \%. Secara stoikiometri, 1,41 t metanol menghasilkan 1 t DME, sehingga harga DME harus melebihi 1,41 kali harga metanol (452 USD/\allowbreak{}t pada metanol 320 USD/\allowbreak{}t) hanya untuk menutup bahan baku; arus kas Area 1 menjadi nol pada harga DME 535,1 USD/\allowbreak{}t. NPV menjadi nol pada harga DME 550,6 USD/\allowbreak{}t, hanya 1,7 \% di bawah harga dasar. Pada harga Q3 2026 (metanol 480 USD/\allowbreak{}t, DME 570 USD/\allowbreak{}t), margin kotor pabrik negatif dan NPV Area 1 menjadi $-$USD 27,6 juta.
+Kelayakan Area 1 jauh lebih sensitif terhadap selisih harga DME dan metanol daripada terhadap tingkat diskonto. Terhadap tingkat diskonto, NPV tetap positif dari 5,75 \% sampai 15 \% dan baru menjadi nol pada 18,2 \% (IRR). Berdasarkan HMB, 1,41 t metanol segar menghasilkan 1 t DME (stoikiometri 1,39 t/\allowbreak{}t), sehingga harga DME harus melebihi 1,41 kali harga metanol (452 USD/\allowbreak{}t pada metanol 320 USD/\allowbreak{}t) hanya untuk menutup bahan baku; arus kas Area 1 menjadi nol pada harga DME 535,1 USD/\allowbreak{}t. NPV menjadi nol pada harga DME 550,6 USD/\allowbreak{}t, hanya 1,7 \% di bawah harga dasar. Pada harga Q3 2026 (metanol 480 USD/\allowbreak{}t, DME 570 USD/\allowbreak{}t), margin kotor pabrik negatif dan NPV Area 1 menjadi $-$USD 27,6 juta.
 
-Kesimpulan: Area 1 layak bersyarat. Investasi I\&C sebesar USD 0,66 juta kecil dibanding margin produk, sehingga risiko utama proyek adalah harga pasar, bukan biaya sistem kontrol. Syarat kelayakan yang direkomendasikan adalah (1) kontrak pasokan metanol jangka panjang atau harga jual DME yang diindeks ke harga metanol, agar rasio harga DME terhadap metanol tetap di atas $\pm$1,72; (2) nilai $\alpha$ disepakati bersama Area 2 dan 3 berdasarkan CAPEX masing-masing; dan (3) estimasi I\&C dinaikkan ke AACE Class 2 dengan penawaran vendor pada tahap DED, dengan BoM PSTF 2 tidak melebihi CAPEX I\&C USD 655.641.
+Kesimpulan: Area 1 layak bersyarat. Investasi I\&C sebesar USD 0,66 juta kecil dibanding margin produk, sehingga risiko utama proyek adalah harga pasar, bukan biaya sistem kontrol. Syarat kelayakan yang direkomendasikan adalah sebagai berikut.
+\begin{enumerate}[label=\alph*.]
+\item Kontrak pasokan metanol jangka panjang atau harga jual DME yang diindeks ke harga metanol, agar rasio harga DME terhadap metanol tetap di atas sekitar 1,72.
+\item Nilai $\alpha$ disepakati bersama Area 2 dan 3 berdasarkan CAPEX masing-masing.
+\item Estimasi I\&C dinaikkan ke AACE Class 2 dengan penawaran vendor pada tahap DED, dengan BoM PSTF 2 tidak melebihi CAPEX I\&C USD 655.641.
+\end{enumerate}
 
-Sumber harga dan parameter (daftar harga referensi Dosen Koordinator, Bank Indonesia, S\&P Global Commodity Insights, IMARC Group, Nexizo, Chemical Processing, Towler dan Sinnott, Peters dkk., dan ASME BPVC Section VIII Div. 1) dirinci pada Daftar Pustaka.

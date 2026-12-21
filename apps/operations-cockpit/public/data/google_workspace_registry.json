@@ -766,12 +766,12 @@
    {
     "key": "laporan_pstf1_pdf_log120",
     "title": "Laporan_PSTF1_FEED_DME_Area1.pdf",
-    "id": "1gwSkJ-S9sT1jpOi8Ti0Zqvc7By3R54qW",
-    "url": "https://drive.google.com/file/d/1gwSkJ-S9sT1jpOi8Ti0Zqvc7By3R54qW/view",
+    "id": "1WLfDfZMJc53VgS1vTYUiJVzYJSWElu-P",
+    "url": "https://drive.google.com/file/d/1WLfDfZMJc53VgS1vTYUiJVzYJSWElu-P/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/01_LAPORAN",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Laporan PSTF 1, 113 hlm (LOG-166: revisi isi dan kerapihan Bab 3 B3-01..B3-20; LOG-164: revisi isi dan kerapihan Bab 2 B2-01..B2-18; LOG-162: revisi isi dan kerapihan Bab 1; LOG-160: sitasi Seborg dan CEPCI, tanda tangan anggota): sinkron dengan dokumen teknis beku LOG-155, pengesahan dosen koordinator dan pembimbing, lampiran A.1-A.7 revisi beku",
-    "sha256_16": "c6e1f164d62b537e"
+    "note": "Laporan PSTF 1, 113 hlm (LOG-168: revisi isi dan kerapihan Bab 4 B4-01..B4-20; LOG-166: revisi isi dan kerapihan Bab 3 B3-01..B3-20; LOG-164: revisi isi dan kerapihan Bab 2 B2-01..B2-18; LOG-162: revisi isi dan kerapihan Bab 1; LOG-160: sitasi Seborg dan CEPCI, tanda tangan anggota): sinkron dengan dokumen teknis beku LOG-155, pengesahan dosen koordinator dan pembimbing, lampiran A.1-A.7 revisi beku",
+    "sha256_16": "137237117df57566"
    },
    {
     "key": "dbs_rev0_pdf_log115",
@@ -2910,13 +2910,13 @@
    },
    {
     "key": "serahan_latex_zip_log120",
-    "title": "Sumber_LaTeX_PSTF1_LOG166.zip",
-    "id": "1EzEfvvJ9vVi3hv_F6zLaRY-ReLLCiOtH",
-    "url": "https://drive.google.com/file/d/1EzEfvvJ9vVi3hv_F6zLaRY-ReLLCiOtH/view",
+    "title": "Sumber_LaTeX_PSTF1_LOG168.zip",
+    "id": "1ghtJtT8HbG_DJuzWUlCE9VeS9HvtglFb",
+    "url": "https://drive.google.com/file/d/1ghtJtT8HbG_DJuzWUlCE9VeS9HvtglFb/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/04_PENDUKUNG",
     "group": "Serahan PSTF 1",
     "note": "Sumber LaTeX laporan + 7 dokumen terkendali versi LOG-120 (figur PFD/P&ID rujukan TPL-IC-DME-GEN-001), termasuk PDF masukan kompilasi",
-    "sha256_16": "a162db2e961083f9"
+    "sha256_16": "2ac91f473c61d64c"
    },
    {
     "key": "serahan_dbs_docx",

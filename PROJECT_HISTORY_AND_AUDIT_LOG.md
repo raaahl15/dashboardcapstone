@@ -293,6 +293,40 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-168] 2026-12-21 WIB — Revisi Bab 4 Laporan sesuai tinjauan LOG-167 (B4-01..B4-20)
+
+**Isi**
+- Rasio metanol/DME ditulis 1,41 berdasarkan HMB (stoikiometri 1,39).
+- Booster S-114 ditulis ditetapkan (TBD-08).
+- Tabel 4.5 ditambah 7 baris harga utilitas, gaji, dan pemeliharaan beserta sumber dan status ASUMSI, sesuai masukan `bab4_ekonomi.py`.
+- Sumber faktor Lang 4,74/0,36 (Peters dkk., 2003) dicantumkan. Ditambah catatan basis harga terkirim; ongkos kirim tidak ditambahkan, sesuai keputusan PM, sehingga angka EST Rev 2 tidak berubah.
+- Ditambah catatan bahwa CEPCI 2023 dipakai tanpa eskalasi 2024–2026.
+- Biaya DCS dirinci: 150.000 + 35 × 930.
+- Jumlah kabel diisi 24.
+- Tabel 4.7 diberi baris kasus dasar dan dikelompokkan per parameter; baris α 0,33 dihapus.
+- S-08 dijelaskan.
+- Rujukan berkas internal (skrip, CSV, CALC, `npv.py`) diganti dengan rujukan EST/DBS Rev 2 dan Lampiran C.
+- Perbandingan dengan EST Rev 0 diringkas menjadi satu kalimat.
+- Istilah "suku bunga diskonto" diganti "tingkat diskonto".
+
+**Kerapihan**
+- Notasi Pasal/Bagian diseragamkan; tanda ± diganti "sekitar"; "bed" diganti "unggun".
+- Semua tabel memakai footnotesize.
+- Pers. 4.2 dipersingkat; Pers. 4.3–4.5 digabung dalam satu blok `align` (PBP menjadi Pers. 4.5).
+- Syarat kelayakan dibuat daftar a–c; rentang memakai en-dash; sitasi dirapikan.
+- Paragraf daftar sumber yang berulang dihapus.
+- Lebar kolom Tabel 4.1, 4.3, 4.4, 4.5 dan 4.7 diatur ulang; tidak ada lagi tabel yang menyisakan 1–2 baris di halaman berikutnya.
+
+**Hasil build**
+- Laporan 113 hlm, 0 error, Bab 4 = 8 hlm.
+
+**Drive dan dokumen pendamping**
+- PDF baru `1WLfDfZMJc53VgS1vTYUiJVzYJSWElu-P`, zip `Sumber_LaTeX_PSTF1_LOG168.zip` `1ghtJtT8HbG_DJuzWUlCE9VeS9HvtglFb`.
+- Berkas lama (`1gwSk…`, `1EzEf…`) dipindah ke 99_ARSIP sebagai `_superseded_LOG168`.
+- Diperbarui: Matrix C6/G6/B33/G33, daftar isi serahan, dan registry.
+
+---
+
 ### [LOG-167] 2026-12-21 WIB — Tinjauan Bab 4 Laporan (isi dan kerapihan, belum ada revisi)
 
 Objek: Bab 4, hlm 42–49 (8 hlm) dari PDF LOG-166. Temuan dilaporkan ke PM sebagai B4-01..B4-20; belum ada berkas yang diubah. Hasil hitung ulang Tabel 4.1–4.7 serta angka NPV, IRR, titik impas, dan kurs semuanya cocok.
