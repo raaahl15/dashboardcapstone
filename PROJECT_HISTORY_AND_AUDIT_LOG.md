@@ -293,6 +293,33 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-157] 2026-12-21 WIB — Audit cek dan cek ulang Laporan PSTF 1 sebelum finalisasi (belum ada revisi)
+
+Laporan diperiksa dari PDF (113 hlm) dan sumber `.tex`.
+
+**Lolos pemeriksaan**
+- Angka kunci konsisten dengan dokumen beku: CAPEX 655.641, OPEX 48.702, Area 1 2.070.338, NPV 1,26 juta, IRR 18,2 %, 59 tag/29 I/O, 16,1/19 barg, 16,7 bar(a).
+- Ke-39 rujukan Tabel/Gambar ada targetnya. Daftar isi dan urutan lampiran benar. Rotasi lampiran benar. Kompilasi tanpa error dan tanpa overfull.
+
+**Temuan wajib**
+- **A1** (hlm 40, `bab3.tex:314`): ditulis "PSV-101 masih [TBD]", bertentangan dengan asumsi 16,1 barg / orifice K.
+- **A2**: Gambar 3.2 BFD masih berketerangan "(draf)" (juga di Daftar Gambar).
+- **A3**: Daftar Pustaka hanya berisi 11 sumber Bab 1. Sumber Bab 4 (BI, S&P, IMARC, Nexizo, Chemical Processing, Towler & Sinnott, Peters dkk., ASME VIII) hanya ada sebagai paragraf, dan standar yang dipakai Bab 2/3 belum lengkap.
+- **A4**: Edisi ISA-5.1 tidak sama: 2009 di Tabel 1.3 dan pustaka, 2024 di LIB-002.
+- **A5** (hlm 19 dan 28): penjelasan label [TBD sebelum G2] sudah usang.
+- **A6**: nama Dosen Pembimbing di pengesahan memakai "Dr. Ir.", sedangkan blok approval A.1–A.7 (beku) tidak. Perlu keputusan PM.
+- **A7** (hlm 3, `bab1.tex:74`): rujukan "catatan Draf P&ID 250→364 °C" tidak terverifikasi di P&ID Rev 1.
+- **A8**: Lampiran B masih placeholder.
+- **A9**: tanda tangan dan e-meterai pada pengesahan dan pakta belum ada. Tanggal pakta 21 Des 2026 perlu dikonfirmasi.
+
+**Temuan opsional**
+- **O1**: istilah "Draf P&ID" di isi (hlm 10, 15, 29).
+- **O2**: hlm 1 batas FEED 15 Des (RFP) dan G2 25 Des.
+- **O3**: dua halaman berjeda karena baris tabel panjang.
+- **O4**: zip LaTeX belum diperbarui.
+
+Belum ada yang direvisi; menunggu PM.
+
 ### [LOG-156] 2026-12-21 WIB — Revisi Laporan PSTF 1 sesuai dokumen teknis beku dan arahan PM
 
 Rencana LOG-155 (L-01..L-14) sudah dikerjakan, ditambah arahan PM berikut.
