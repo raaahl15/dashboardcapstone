@@ -293,6 +293,32 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-165] 2026-12-21 WIB — Tinjauan Bab 3 Laporan (isi dan kerapihan, belum ada revisi)
+
+Objek: Bab 3, hlm 27–41 (15 hlm) dari PDF LOG-164. Temuan dilaporkan ke PM sebagai B3-01..B3-20; belum ada berkas yang diubah.
+
+**Isi**
+- Status booster S-114 masih "diusulkan" di §3.4, padahal TBD-08 sudah ditetapkan.
+- Tabel 3.2 tidak memuat LIC-113, dan aksi gagal TV-104 dan PV-111 tidak dicantumkan.
+- TAL-104 dan LAH-105 tidak disebut di narasi P&ID.
+- Kode internal (LOG/WO/PM) dan nomor lama DME-PFD-004 masih dipakai.
+- Efisiensi pompa tertulis 75,0 %; hasil hitung ulang 74,9 %.
+- Nilai cp air pendingin tidak dicantumkan.
+- Perry/DIPPR serta ISA-5.3/5.5 tidak ada di pustaka.
+- Nama aliran DWSIM S-01 belum dijelaskan.
+
+**Kerapihan**
+- Huruf Tabel 3.4 6,2 pt.
+- Ukuran huruf tabel tidak seragam.
+- Notasi § dipakai.
+- Istilah selongsong/cangkang dan multititik/multi-titik bercampur.
+- Teks lanjutan Tabel 3.5 tidak seragam.
+- Ruang kosong vertikal di sekitar persamaan pada hlm 34–35.
+- Urutan subbab: BFD diletakkan setelah P&ID.
+- Status Tabel 3.10 memakai tiga istilah berbeda.
+
+---
+
 ### [LOG-164] 2026-12-21 WIB — Revisi Bab 2 Laporan sesuai tinjauan LOG-163 (B2-01..B2-18)
 
 **Isi**
