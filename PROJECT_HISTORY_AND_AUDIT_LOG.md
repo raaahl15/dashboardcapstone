@@ -293,6 +293,33 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-167] 2026-12-21 WIB — Tinjauan Bab 4 Laporan (isi dan kerapihan, belum ada revisi)
+
+Objek: Bab 4, hlm 42–49 (8 hlm) dari PDF LOG-166. Temuan dilaporkan ke PM sebagai B4-01..B4-20; belum ada berkas yang diubah. Hasil hitung ulang Tabel 4.1–4.7 serta angka NPV, IRR, titik impas, dan kurs semuanya cocok.
+
+**Isi**
+- Rasio 1,41 t metanol per t DME disebut "stoikiometri", padahal stoikiometrinya 1,39; angka 1,41 berasal dari HMB.
+- Booster S-114 masih "diusulkan".
+- Harga utilitas, gaji, dan efisiensi tungku tidak bersumber.
+- Faktor Lang 4,74/0,36 tidak bersumber, dan basisnya (harga terkirim) belum dijelaskan.
+- CEPCI 2023 dipakai untuk 2026 tanpa catatan.
+- Rincian DCS tidak ditampilkan; kolom Jumlah pada baris kabel kosong.
+- Baris α = 0,33 seharusnya 1/3.
+- S-08 belum dijelaskan.
+- Masih ada rujukan berkas internal (skrip/CSV/CALC).
+- Perbandingan dengan EST Rev 0 hanya bersifat riwayat.
+- Istilah "suku bunga diskonto" sebaiknya "tingkat diskonto".
+
+**Kerapihan**
+- Notasi § dipakai; tanda ± dipakai untuk arti "sekitar"; istilah "bed" dipakai.
+- Huruf tabel masih small.
+- Pers. 4.2 terpisah dari kalimat pengantarnya, dan Pers. 4.4 terlalu lebar.
+- Tabel 4.7 belum dikelompokkan.
+- Syarat kelayakan belum berbentuk daftar; rentang belum memakai en-dash.
+- Format sitasi dan paragraf daftar sumber perlu dirapikan.
+
+---
+
 ### [LOG-166] 2026-12-21 WIB — Revisi Bab 3 Laporan sesuai tinjauan LOG-165 (B3-01..B3-20)
 
 **Isi**
