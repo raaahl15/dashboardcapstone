@@ -293,6 +293,19 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-169] 2026-12-21 WIB — Pembersihan simbol § di Laporan
+
+- Seluruh sumber `.tex` Laporan dan teks PDF (113 hlm, termasuk lampiran dokumen terkendali) diperiksa; hanya tersisa 1 simbol §, yaitu "(FDS §1.1)" di Bab 1 hlm 11.
+- Simbol itu diganti "(FDS Bagian 1.1)". Pemeriksaan ulang teks PDF: 0 simbol §.
+- Laporan 113 hlm, 0 error.
+
+**Drive dan dokumen pendamping**
+- PDF baru `1_pikGGUFsHb7qD-bAq34FI5FYEVDQ3n8`, zip `Sumber_LaTeX_PSTF1_LOG169.zip` `1dvcnbmt7Wh-Qlnme_r_kNPUEWb9IMJP2`.
+- Berkas lama (`1WLfD…`, `1ghtJ…`) dipindah ke 99_ARSIP sebagai `_superseded_LOG169`.
+- Diperbarui: Matrix C6/G6/B33/G33, daftar isi serahan, dan registry.
+
+---
+
 ### [LOG-168] 2026-12-21 WIB — Revisi Bab 4 Laporan sesuai tinjauan LOG-167 (B4-01..B4-20)
 
 **Isi**
