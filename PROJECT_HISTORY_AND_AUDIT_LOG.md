@@ -293,6 +293,15 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-173] 2026-12-23 WIB — Akses folder serahan dibuka; tanggal logbook Heidi dikonfirmasi
+
+- Tanggal logbook Heidi yang berbeda dari anggota lain (catatan LOG-170) dikonfirmasi PM sudah benar. Tidak ada yang diubah.
+- Atas perintah PM ("semuanya bisa akses dan edit"), folder `02_PSTF1_SERAHAN_KELOMPOK1_AREA1` (`1Gj_akVxYnhTwDK7HrIoYwjw0r648JffN`) dibagikan ke siapa saja yang memiliki link dengan peran editor. Izin 5 anggota tidak berubah.
+- Risiko: siapa pun yang memegang link bisa mengubah atau menghapus berkas serahan. Akses ini bisa diturunkan ke pembaca jika diperlukan.
+- Matrix no. 19 (baris 27) diisi "Ya / Lengkap (LOG-173)".
+
+---
+
 ### [LOG-172] 2026-12-23 WIB — Slide Evaluasi PSTF 1 dibangun ulang di FigCraft (template UGM OneRoof)
 
 - PM meminta slide dibuat ulang sesuai template OneRoof (`D:\rahul\Design Deck PPT UGM\UGM OneRoof - Design Guideline PPT (2026-12-09).figcraft`). Template asli tidak diubah. Pengerjaan dilakukan di salinan `07_FINAL_DELIVERABLES/presentasi_pstf1/Evaluasi_PSTF1_Kelompok1_Area1_DME.figcraft` lewat MCP FigCraft (aplikasi sudah tersambung).
