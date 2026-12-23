@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:25:24.450Z",
+ "generated_at": "2026-12-23T09:34:27.718Z",
  "hmb": {
   "extracted_at": "2026-11-03T13:09:55+07:00",
   "solver_status": "AllObjectsCalculated",
@@ -23,8 +23,8 @@
  },
  "companions": {
   "covered": 40,
-  "total": 40,
-  "pass": true,
+  "total": 41,
+  "pass": false,
   "status_distribution": {
    "Diajukan": 1,
    "WIP": 7,

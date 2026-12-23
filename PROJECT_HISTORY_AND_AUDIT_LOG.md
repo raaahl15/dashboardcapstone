@@ -293,6 +293,17 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-171] 2026-12-23 WIB — Slide presentasi Evaluasi PSTF 1 (format FigCraft, template skripsi)
+
+- PM meminta slide memakai template FigCraft yang sama dengan project skripsi (`D:\rahul\Project Skripsi\skripsi-ml\docs\bimbingan\B9_2026-12-04\slides\project`: biru UGM, emas, krem, Poppins, 1920×1080).
+- Server MCP FigCraft tidak tersambung di sesi ini (Connection closed). Project dibuat langsung dalam format file FigCraft yang sama: `07_FINAL_DELIVERABLES/presentasi_pstf1/slides/project/` (`deck.json`, `deck.css`, `slides/*.html`, `assets/` berisi BFD, PFD, dan P&ID Rev 1). Generator: `presentasi_pstf1/build_deck.py`.
+- 15 slide: sampul, ringkasan, lingkup dan tantangan, BFD, PFD, strategi kendali, Draf P&ID, keselamatan, dokumen terkendali, CAPEX I&C, kelayakan, sensitivitas, kesimpulan, butir PSTF 2, penutup. Isi sesuai cakupan Panduan (PFD, Draf P&ID, kesimpulan tekno-ekonomi). Semua angka diambil dari Laporan final LOG-170 (Ringkasan Eksekutif, Tabel 1.1, 3.2, 4.1, 4.6, 4.7).
+- Catatan pembicara di `<aside>` tiap slide menyarankan pembagian bicara per penyusun dokumen (usulan, belum diputuskan PM).
+- Ekspor statis `Evaluasi_PSTF1_Kelompok1_Area1_DME.html` dan `.pdf` (Chrome headless, 15 hlm 1920×1080); semua slide diperiksa visual.
+- Belum diunggah ke Drive 05_PRESENTASI (menunggu tinjauan PM).
+
+---
+
 ### [LOG-170] 2026-12-23 WIB — Logbook bimbingan dimuat di Lampiran B Laporan
 
 - PM mengirim 5 foto logbook (format Lampiran 2 Panduan), satu per anggota.
