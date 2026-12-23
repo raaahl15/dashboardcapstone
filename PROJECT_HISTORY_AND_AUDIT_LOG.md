@@ -302,7 +302,8 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 - Ekspor statis `Evaluasi_PSTF1_Kelompok1_Area1_DME.html` dan `.pdf` (Chrome headless, 15 hlm 1920×1080); semua slide diperiksa visual.
 - PDF ekspor hanya ada lokal karena `*.pdf` gitignored.
 - Catatan proses: commit `b531e3c` terdorong saat check masih FAIL (`deck.json` belum punya companion). Langsung diperbaiki dengan companion `presentasi_pstf1.md` (status Draft), check PASS, commit `be7dedf`.
-- Belum diunggah ke Drive 05_PRESENTASI (menunggu tinjauan PM).
+- Diunggah atas perintah PM ke Drive 05_PRESENTASI (`1vOFrQO8PnfzWqrtAjkf190HVFn3IBJaW`): `Evaluasi_PSTF1_Kelompok1_Area1_DME.pdf` `1W1kr5MaTtPy1P6MsxmMSf4ayExeDB6VQ`. Daftar isi serahan dan registry diperbarui; Matrix no. 16 diisi "Ya / Lengkap" dengan link berkas.
+- **Koreksi Matrix:** baris yang ditulis di LOG-170 salah tempat. Status logbook dan pengesahan tertulis di baris 17–18 (no. 10 FDS .docx dan no. 11 PFD .dwg), padahal mestinya baris 25–26. Status no. 10–11 dikembalikan ke "Lengkap", status no. 17–18 diisi di baris yang benar (no. 16–20 = baris 24–28). Untuk pengisian slide sempat tertulis di baris 27 (no. 19), juga sudah dibetulkan. Kolom A sudah dibaca ulang dan hasilnya sesuai.
 
 ---
 
