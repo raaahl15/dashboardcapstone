@@ -306,6 +306,8 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 - PDF baru `1n_PUNMV-j2JOq4JPDYfGGFD-rvk5-r1x`, zip `Sumber_LaTeX_PSTF1_LOG170.zip` `1QE58FHRRoosWk_VfJnc4qTYDolw7bzNL`.
 - Berkas lama (`1_pikG…`, `1dvcn…`) dipindah ke 99_ARSIP sebagai `_superseded_LOG170`.
 - Diperbarui: Matrix C6/G6/B33/G33, daftar isi serahan, dan registry.
+- Status Matrix disinkronkan: no. 1 "Lengkap (tinggal e-meterai Pakta)", no. 17 logbook "Lengkap", no. 18 "Sebagian" (tanda tangan lengkap, e-meterai Pakta belum).
+- Sisa sebelum pengumpulan (tugas PM): e-meterai di Pakta Integritas, slide presentasi (05_PRESENTASI masih kosong), akses pembaca folder serahan, dan Google Form (batas 25 Des 2026 pukul 23.59 WIB).
 
 ---
 
