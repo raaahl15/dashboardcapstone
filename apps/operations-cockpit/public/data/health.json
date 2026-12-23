@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:34:27.718Z",
+ "generated_at": "2026-12-23T09:35:01.050Z",
  "hmb": {
   "extracted_at": "2026-11-03T13:09:55+07:00",
   "solver_status": "AllObjectsCalculated",
@@ -22,13 +22,13 @@
   "pid_checked": 1
  },
  "companions": {
-  "covered": 40,
+  "covered": 41,
   "total": 41,
-  "pass": false,
+  "pass": true,
   "status_distribution": {
    "Diajukan": 1,
    "WIP": 7,
-   "Draft": 7,
+   "Draft": 8,
    "ACC Pembimbing": 18,
    "Revisi": 1
   }
@@ -77,6 +77,7 @@
   "06_COLLABORATIVE_WORKSPACE/google_workspace_registry.json": "65a01428e70de787fd1a509c03641f9f2ecee34eccf40317e3eb7875258a9e09",
   "06_COLLABORATIVE_WORKSPACE/google_workspace_registry.md": "0a3e175a5e4a77f626602443a05835950ae2ecabd554050b59eb82b9853d5b67",
   "06_COLLABORATIVE_WORKSPACE/mirrors/FDS-IC-DME-REA-001.md": "5de9078fd1016290e2335769c4d4e221ea0b749fe56ec9991c7601b39dedef41",
+  "07_FINAL_DELIVERABLES/presentasi_pstf1/presentasi_pstf1.md": "ea0133d4edee733f18aa8d287576b7aede3be96c52c0dec019c0c8c0f9aeacc9",
   "07_FINAL_DELIVERABLES/reports/laporan_pstf1.md": "7d6488626372bf19e587c6a0c82eb50b9ec53a334b45b3daa698ccfc89b5d9b2",
   "07_FINAL_DELIVERABLES/reports/laporan_pstf1/BAB1_Konseptualisasi_Sistem.md": "ab7552ad5cbe6d171e8e84f9db1d051acf8f3fe9c915d1c7e3607703260ef55b",
   "07_FINAL_DELIVERABLES/reports/laporan_pstf1/WO031_Langkah1_Sumber_Batas_Suhu_Katalis.md": "59fe449ff53d6f6051e02a04016e97e8a4d74e8184a2c620bea3a012e2c43b22"
