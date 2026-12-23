@@ -300,6 +300,8 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 - 15 slide: sampul, ringkasan, lingkup dan tantangan, BFD, PFD, strategi kendali, Draf P&ID, keselamatan, dokumen terkendali, CAPEX I&C, kelayakan, sensitivitas, kesimpulan, butir PSTF 2, penutup. Isi sesuai cakupan Panduan (PFD, Draf P&ID, kesimpulan tekno-ekonomi). Semua angka diambil dari Laporan final LOG-170 (Ringkasan Eksekutif, Tabel 1.1, 3.2, 4.1, 4.6, 4.7).
 - Catatan pembicara di `<aside>` tiap slide menyarankan pembagian bicara per penyusun dokumen (usulan, belum diputuskan PM).
 - Ekspor statis `Evaluasi_PSTF1_Kelompok1_Area1_DME.html` dan `.pdf` (Chrome headless, 15 hlm 1920×1080); semua slide diperiksa visual.
+- PDF ekspor hanya ada lokal karena `*.pdf` gitignored.
+- Catatan proses: commit `b531e3c` terdorong saat check masih FAIL (`deck.json` belum punya companion). Langsung diperbaiki dengan companion `presentasi_pstf1.md` (status Draft), check PASS, commit `be7dedf`.
 - Belum diunggah ke Drive 05_PRESENTASI (menunggu tinjauan PM).
 
 ---
