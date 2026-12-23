@@ -766,12 +766,12 @@
    {
     "key": "laporan_pstf1_pdf_log120",
     "title": "Laporan_PSTF1_FEED_DME_Area1.pdf",
-    "id": "1_pikGGUFsHb7qD-bAq34FI5FYEVDQ3n8",
-    "url": "https://drive.google.com/file/d/1_pikGGUFsHb7qD-bAq34FI5FYEVDQ3n8/view",
+    "id": "1n_PUNMV-j2JOq4JPDYfGGFD-rvk5-r1x",
+    "url": "https://drive.google.com/file/d/1n_PUNMV-j2JOq4JPDYfGGFD-rvk5-r1x/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/01_LAPORAN",
     "group": "Lampiran Dokumen Terkendali",
-    "note": "Laporan PSTF 1, 113 hlm (LOG-169: tanpa simbol §; LOG-168: revisi isi dan kerapihan Bab 4 B4-01..B4-20; LOG-166: revisi isi dan kerapihan Bab 3 B3-01..B3-20; LOG-164: revisi isi dan kerapihan Bab 2 B2-01..B2-18; LOG-162: revisi isi dan kerapihan Bab 1; LOG-160: sitasi Seborg dan CEPCI, tanda tangan anggota): sinkron dengan dokumen teknis beku LOG-155, pengesahan dosen koordinator dan pembimbing, lampiran A.1-A.7 revisi beku",
-    "sha256_16": "e68ea2ab614af1b1"
+    "note": "Laporan PSTF 1, 118 hlm (LOG-170: Lampiran B logbook bimbingan 5 anggota; LOG-169: tanpa simbol §; LOG-168: revisi isi dan kerapihan Bab 4 B4-01..B4-20; LOG-166: revisi isi dan kerapihan Bab 3 B3-01..B3-20; LOG-164: revisi isi dan kerapihan Bab 2 B2-01..B2-18; LOG-162: revisi isi dan kerapihan Bab 1; LOG-160: sitasi Seborg dan CEPCI, tanda tangan anggota): sinkron dengan dokumen teknis beku LOG-155, pengesahan dosen koordinator dan pembimbing, lampiran A.1-A.7 revisi beku",
+    "sha256_16": "dc0f9a896edea534"
    },
    {
     "key": "dbs_rev0_pdf_log115",
@@ -2910,13 +2910,13 @@
    },
    {
     "key": "serahan_latex_zip_log120",
-    "title": "Sumber_LaTeX_PSTF1_LOG169.zip",
-    "id": "1dvcnbmt7Wh-Qlnme_r_kNPUEWb9IMJP2",
-    "url": "https://drive.google.com/file/d/1dvcnbmt7Wh-Qlnme_r_kNPUEWb9IMJP2/view",
+    "title": "Sumber_LaTeX_PSTF1_LOG170.zip",
+    "id": "1QE58FHRRoosWk_VfJnc4qTYDolw7bzNL",
+    "url": "https://drive.google.com/file/d/1QE58FHRRoosWk_VfJnc4qTYDolw7bzNL/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/04_PENDUKUNG",
     "group": "Serahan PSTF 1",
     "note": "Sumber LaTeX laporan + 7 dokumen terkendali versi LOG-120 (figur PFD/P&ID rujukan TPL-IC-DME-GEN-001), termasuk PDF masukan kompilasi",
-    "sha256_16": "2704b0d80ef202fe"
+    "sha256_16": "74fce49fc4c10c42"
    },
    {
     "key": "serahan_dbs_docx",

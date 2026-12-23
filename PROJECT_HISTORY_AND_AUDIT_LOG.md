@@ -293,6 +293,22 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-170] 2026-12-23 WIB — Logbook bimbingan dimuat di Lampiran B Laporan
+
+- PM mengirim 5 foto logbook (format Lampiran 2 Panduan), satu per anggota.
+- Foto diputar, dikoreksi perspektifnya ke A4, dan diratakan pencahayaannya. Hasilnya disimpan di `laporan_pstf1/figures/ttd/logbook_{A_rahul,B_heidi,C_jonathan,D_ihsaan,E_altaf}.jpg`. Folder ini gitignored karena memuat paraf dosen; berkasnya hanya ikut di PDF dan zip Drive.
+- Placeholder Lampiran B di `sections/lampiran.tex` diganti dengan paragraf pengantar dan 5 halaman logbook (Gambar B.1–B.5, urut sesuai daftar anggota).
+- Pengantar menjelaskan bahwa baris 1–10 diparaf Dosen Pembimbing. Baris 11 (pembahasan semua dokumen) dan baris 12 (paraf logbook dan persiapan pengesahan) tidak diparaf karena bimbingan laporan selesai di Bimbingan 10, dan kedua baris itu hanya proses pengesahan. Hal ini sudah dikonfirmasi Dosen Pembimbing (keterangan PM).
+- Catatan: tanggal bimbingan 1–4 dan 8 di logbook Heidi (11/21/28 Sep, 19 Okt, 18 Nov) berbeda dari 4 anggota lain (17/24 Sep, 1/22 Okt, 19 Nov). Isi logbook tidak diubah.
+- Laporan 118 hlm, 0 error.
+
+**Drive dan dokumen pendamping**
+- PDF baru `1n_PUNMV-j2JOq4JPDYfGGFD-rvk5-r1x`, zip `Sumber_LaTeX_PSTF1_LOG170.zip` `1QE58FHRRoosWk_VfJnc4qTYDolw7bzNL`.
+- Berkas lama (`1_pikG…`, `1dvcn…`) dipindah ke 99_ARSIP sebagai `_superseded_LOG170`.
+- Diperbarui: Matrix C6/G6/B33/G33, daftar isi serahan, dan registry.
+
+---
+
 ### [LOG-169] 2026-12-21 WIB — Pembersihan simbol § di Laporan
 
 - Seluruh sumber `.tex` Laporan dan teks PDF (113 hlm, termasuk lampiran dokumen terkendali) diperiksa; hanya tersisa 1 simbol §, yaitu "(FDS §1.1)" di Bab 1 hlm 11.
