@@ -308,6 +308,7 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 - Diperbarui: Matrix C6/G6/B33/G33, daftar isi serahan, dan registry.
 - Status Matrix disinkronkan: no. 1 "Lengkap (tinggal e-meterai Pakta)", no. 17 logbook "Lengkap", no. 18 "Sebagian" (tanda tangan lengkap, e-meterai Pakta belum).
 - Nama berkas Laporan diganti (disetujui PM, 23 Des 2026) dari `Laporan_PSTF1_FEED_DME_Area1.pdf` menjadi `Laporan_PSTF1_Kelompok1_Area1_DME.pdf` supaya memuat nomor kelompok. Tidak ada aturan nama resmi di Panduan, RFP, maupun arahan koordinator. Diganti di Drive (id dan link tetap), Matrix B6, daftar isi serahan, registry (entri aktif saja; entri arsip tetap), dan `build_all_latex.ps1`.
+- Kotak contoh "Meterai ASLI (e-Meterai) Rp. 10.000" di Pakta Integritas (hlm iii) dihapus atas permintaan PM; ruang di kanan Anggota 5 dibiarkan kosong untuk stempel e-meterai. PDF hasil build (118 hlm) diberikan ke PM untuk dibubuhi e-meterai; PDF bermeterai akan diunggah menggantikan `1n_PUNMV…`.
 - Sisa sebelum pengumpulan (tugas PM): e-meterai di Pakta Integritas, slide presentasi (05_PRESENTASI masih kosong), akses pembaca folder serahan, dan Google Form (batas 25 Des 2026 pukul 23.59 WIB).
 
 ---
