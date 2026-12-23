@@ -307,6 +307,7 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 - Berkas lama (`1_pikG…`, `1dvcn…`) dipindah ke 99_ARSIP sebagai `_superseded_LOG170`.
 - Diperbarui: Matrix C6/G6/B33/G33, daftar isi serahan, dan registry.
 - Status Matrix disinkronkan: no. 1 "Lengkap (tinggal e-meterai Pakta)", no. 17 logbook "Lengkap", no. 18 "Sebagian" (tanda tangan lengkap, e-meterai Pakta belum).
+- Nama berkas Laporan diganti (disetujui PM, 23 Des 2026) dari `Laporan_PSTF1_FEED_DME_Area1.pdf` menjadi `Laporan_PSTF1_Kelompok1_Area1_DME.pdf` supaya memuat nomor kelompok. Tidak ada aturan nama resmi di Panduan, RFP, maupun arahan koordinator. Diganti di Drive (id dan link tetap), Matrix B6, daftar isi serahan, registry (entri aktif saja; entri arsip tetap), dan `build_all_latex.ps1`.
 - Sisa sebelum pengumpulan (tugas PM): e-meterai di Pakta Integritas, slide presentasi (05_PRESENTASI masih kosong), akses pembaca folder serahan, dan Google Form (batas 25 Des 2026 pukul 23.59 WIB).
 
 ---

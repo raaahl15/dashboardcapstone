@@ -1,4 +1,4 @@
-# =====================================================================
+﻿# =====================================================================
 # build_all_latex.ps1 — Kompilasi seluruh 7 dokumen final PSTF 1 (LaTeX -> PDF)
 # Jalankan dari mana saja: powershell -ExecutionPolicy Bypass -File .\build_all_latex.ps1
 # Urutan: 6 dokumen terkendali dulu, lalu Laporan (Lampiran A menyisipkan PDF
@@ -56,8 +56,8 @@ try {
 Write-Host "=== [7/7] Mengompilasi Laporan PSTF 1 ===" -ForegroundColor Cyan
 Push-Location (Join-Path $root "laporan_pstf1")
 try {
-  Invoke-Pdflatex "Laporan_PSTF1_FEED_DME_Area1" "laporan_pstf1.tex"
-  Copy-Item -Force "Laporan_PSTF1_FEED_DME_Area1.pdf" (Join-Path $dest "Laporan_PSTF1_FEED_DME_Area1.pdf")
+  Invoke-Pdflatex "Laporan_PSTF1_Kelompok1_Area1_DME" "laporan_pstf1.tex"
+  Copy-Item -Force "Laporan_PSTF1_Kelompok1_Area1_DME.pdf" (Join-Path $dest "Laporan_PSTF1_Kelompok1_Area1_DME.pdf")
   Remove-Item -Force *.aux,*.log,*.toc,*.lof,*.lot,*.out -ErrorAction SilentlyContinue
 } finally { Pop-Location }
 
