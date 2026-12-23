@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:07:19.975Z",
+ "generated_at": "2026-12-23T11:06:42.034Z",
  "documents": [
   {
    "path": "00_CORE_GUIDELINES/kuliah_koordinator/Arahan_Koordinator_Pertemuan13_14.md",
@@ -729,7 +729,7 @@
    "author": "Rahul Ghulam Hidayatulloh (PM); disiapkan Rakai (Claude Code)",
    "reviewer": "",
    "last_updated": "2026-12-23",
-   "google_ref": "",
+   "google_ref": "https://drive.google.com/file/d/1e1bdJx6wSRpRxdyTWIeh8wGHjTYTgekG/view",
    "target_files": [
     "slides/project/deck.json"
    ],
@@ -739,7 +739,7 @@
     "PSTF 1",
     "Evaluasi"
    ],
-   "body": "# Slide Presentasi Evaluasi PSTF 1\n\nProject FigCraft berisi 15 slide (1920×1080) dengan format yang sama dengan project skripsi: `slides/project/deck.json`, `deck.css`, `slides/*.html`, dan `assets/`. Project ini dibangun ulang dengan `python build_deck.py`.\n\nEkspor statisnya ada di `slides/Evaluasi_PSTF1_Kelompok1_Area1_DME.html`. PDF-nya dicetak dari HTML itu dengan Chrome headless. Catatan pembicara ada di `<aside>` tiap slide; catatan ini tidak ikut ke ekspor.\n\nRiwayat: LOG-171.\n"
+   "body": "# Slide Presentasi Evaluasi PSTF 1\n\nVersi serahan (LOG-172) adalah `Evaluasi_PSTF1_Kelompok1_Area1_DME.figcraft`. Berkas ini salinan template UGM OneRoof dengan halaman \"08 · Deck Evaluasi PSTF 1\" berisi 16 slide yang dibangun dari komponen template (Header Card, Soft Card, KPI Tile, Key Takeaway). PDF-nya diekspor dari FigCraft ke `slides/Evaluasi_PSTF1_Kelompok1_Area1_DME.pdf`. Ukuran berkas .figcraft 6,9 MB melebihi batas repo 5 MB, jadi berkas ini gitignored. Salinan aslinya ada di Drive 05_PRESENTASI (`1NI50rWT6eqGLEZJ2R0OxRfoL_wOiv7oN`). Untuk tampilan yang benar, buka berkas ini dengan font Gama.\n\nDeck HTML LOG-171 di bawah ini tetap disimpan sebagai sumber isi.\n\nProject FigCraft berisi 15 slide (1920×1080) dengan format yang sama dengan project skripsi: `slides/project/deck.json`, `deck.css`, `slides/*.html`, dan `assets/`. Project ini dibangun ulang dengan `python build_deck.py`.\n\nEkspor statisnya ada di `slides/Evaluasi_PSTF1_Kelompok1_Area1_DME.html`. PDF-nya dicetak dari HTML itu dengan Chrome headless. Catatan pembicara ada di `<aside>` tiap slide; catatan ini tidak ikut ke ekspor.\n\nRiwayat: LOG-171, LOG-172.\n"
   },
   {
    "path": "07_FINAL_DELIVERABLES/reports/laporan_pstf1.md",

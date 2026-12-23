@@ -2921,11 +2921,31 @@
    {
     "key": "serahan_presentasi_pstf1_pdf",
     "title": "Evaluasi_PSTF1_Kelompok1_Area1_DME.pdf",
-    "id": "1W1kr5MaTtPy1P6MsxmMSf4ayExeDB6VQ",
-    "url": "https://drive.google.com/file/d/1W1kr5MaTtPy1P6MsxmMSf4ayExeDB6VQ/view",
+    "id": "1e1bdJx6wSRpRxdyTWIeh8wGHjTYTgekG",
+    "url": "https://drive.google.com/file/d/1e1bdJx6wSRpRxdyTWIeh8wGHjTYTgekG/view",
     "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/05_PRESENTASI",
     "group": "Serahan PSTF 1",
-    "note": "Slide presentasi Evaluasi PSTF 1, 15 slide 1920x1080, template UGM FigCraft; sumber 07_FINAL_DELIVERABLES/presentasi_pstf1 (LOG-171)",
+    "note": "Slide presentasi Evaluasi PSTF 1, 16 slide 1920x1080, dibangun ulang di FigCraft dengan komponen template UGM OneRoof; sumber 07_FINAL_DELIVERABLES/presentasi_pstf1/Evaluasi_PSTF1_Kelompok1_Area1_DME.figcraft (LOG-172)",
+    "sha256_16": "53cbaeb385025c6b"
+   },
+   {
+    "key": "serahan_presentasi_pstf1_figcraft",
+    "title": "Evaluasi_PSTF1_Kelompok1_Area1_DME.figcraft",
+    "id": "1NI50rWT6eqGLEZJ2R0OxRfoL_wOiv7oN",
+    "url": "https://drive.google.com/file/d/1NI50rWT6eqGLEZJ2R0OxRfoL_wOiv7oN/view",
+    "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/05_PRESENTASI",
+    "group": "Serahan PSTF 1",
+    "note": "Berkas asli FigCraft (salinan template UGM OneRoof, halaman 08 · Deck Evaluasi PSTF 1); 6,9 MB > batas repo sehingga gitignored (LOG-172)",
+    "sha256_16": "c42efc7cc233efab"
+   },
+   {
+    "key": "arsip_presentasi_pstf1_pdf_superseded_log172",
+    "title": "Evaluasi_PSTF1_Kelompok1_Area1_DME_superseded_LOG172.pdf",
+    "id": "1W1kr5MaTtPy1P6MsxmMSf4ayExeDB6VQ",
+    "url": "https://drive.google.com/file/d/1W1kr5MaTtPy1P6MsxmMSf4ayExeDB6VQ/view",
+    "folder": "01_PROJECT_WORKSPACE/99_ARSIP",
+    "group": "Arsip",
+    "note": "Slide versi HTML (LOG-171, 15 slide), digantikan versi FigCraft OneRoof (LOG-172)",
     "sha256_16": "3362e124a50f01fc"
    },
    {

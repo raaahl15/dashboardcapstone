@@ -66,3 +66,6 @@ tools/out/
 tools/launch_claude_rc.bat
 # Tanda tangan anggota (data pribadi, tidak di-commit; ada di zip sumber LaTeX Drive)
 07_FINAL_DELIVERABLES/reports/laporan_pstf1/figures/ttd/
+
+# LOG-172: berkas FigCraft > 5 MB, disimpan di Drive 05_PRESENTASI (1NI50rWT6eqGLEZJ2R0OxRfoL_wOiv7oN)
+07_FINAL_DELIVERABLES/presentasi_pstf1/*.figcraft

@@ -293,6 +293,20 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-172] 2026-12-23 WIB — Slide Evaluasi PSTF 1 dibangun ulang di FigCraft (template UGM OneRoof)
+
+- PM meminta slide dibuat ulang sesuai template OneRoof (`D:\rahul\Design Deck PPT UGM\UGM OneRoof - Design Guideline PPT (2026-12-09).figcraft`). Template asli tidak diubah. Pengerjaan dilakukan di salinan `07_FINAL_DELIVERABLES/presentasi_pstf1/Evaluasi_PSTF1_Kelompok1_Area1_DME.figcraft` lewat MCP FigCraft (aplikasi sudah tersambung).
+- Halaman baru "08 · Deck Evaluasi PSTF 1" berisi 16 frame 1920×1080. Sampul, penutup, dan slide dasar memakai bingkai template, footer tracker 4 bagian, dan nomor halaman. Isi dibangun dari komponen OneRoof: Header Card, Soft Card, KPI Tile, dan Key Takeaway. Tabel dibuat sebagai auto-layout bergaya template. Isi sama dengan deck LOG-171, ditambah slide Agenda dan slide Ringkasan SCR.
+- Font Gama (Sans/Serif) hanya dimuat untuk sesi ini (`text.loadFont`), tidak diinstal.
+- Privasi: halaman deck skripsi, Arsip, foto pribadi, dan panel anggota contoh dihapus dari salinan sebelum disimpan.
+- Ekspor `slides/Evaluasi_PSTF1_Kelompok1_Area1_DME.pdf` (16 hlm, 3,33 MB, gitignored). Semua slide diperiksa visual dan teks PDF dapat diekstrak.
+- Drive 05_PRESENTASI: PDF baru `1e1bdJx6wSRpRxdyTWIeh8wGHjTYTgekG`. PDF LOG-171 `1W1kr5…` dipindah ke 99_ARSIP sebagai `_superseded_LOG172` dan diberi deskripsi.
+- Matrix Daftar Dokumen baris 24 (no. 16; kolom A sudah dibaca): uraian, link "Buka", dan catatan diperbarui. Registry dan daftar isi serahan (LOG-172, 16 slide) juga diperbarui.
+- Deck HTML LOG-171 (`slides/project/`, `build_deck.py`) tetap disimpan sebagai sumber isi.
+- Check pertama FAIL karena `.figcraft` berukuran 6,9 MB, di atas batas repo 5 MB. Berkas diunggah ke Drive 05_PRESENTASI (`1NI50rWT6eqGLEZJ2R0OxRfoL_wOiv7oN`) dan ditambahkan ke `.gitignore`. Companion `presentasi_pstf1.md` dan registry merujuk ke salinan di Drive.
+
+---
+
 ### [LOG-171] 2026-12-23 WIB — Slide presentasi Evaluasi PSTF 1 (format FigCraft, template skripsi)
 
 - PM meminta slide memakai template FigCraft yang sama dengan project skripsi (`D:\rahul\Project Skripsi\skripsi-ml\docs\bimbingan\B9_2026-12-04\slides\project`: biru UGM, emas, krem, Poppins, 1920×1080).
