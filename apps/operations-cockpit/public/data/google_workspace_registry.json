@@ -2929,6 +2929,45 @@
     "sha256_16": "53cbaeb385025c6b"
    },
    {
+    "key": "serahan_bukti_pengesahan_folder",
+    "title": "06_BUKTI_PENGESAHAN",
+    "id": "1qBZepXKogTaifkmnf7p837Ba_ivpapOH",
+    "url": "https://drive.google.com/drive/folders/1qBZepXKogTaifkmnf7p837Ba_ivpapOH",
+    "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1",
+    "group": "Serahan PSTF 1",
+    "note": "Bukti untuk Google Form: pengesahan SMS FT UGM dan logbook berparaf (LOG-174)"
+   },
+   {
+    "key": "serahan_bukti_pengesahan_sms_jpg",
+    "title": "Bukti_Pengesahan_SMS_FT_UGM_Laporan_PSTF1.jpg",
+    "id": "1VQdV3Y0PNu1d5Ln_3_Yf9Pza60EKphsV",
+    "url": "https://drive.google.com/file/d/1VQdV3Y0PNu1d5Ln_3_Yf9Pza60EKphsV/view",
+    "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/06_BUKTI_PENGESAHAN",
+    "group": "Serahan PSTF 1",
+    "note": "Screenshot status Selesai: Dosen Pembimbing, Kaprodi, dan Kadep menyetujui, 23 Des 2026 (LOG-174)",
+    "sha256_16": "9383e84e7dd7e81c"
+   },
+   {
+    "key": "serahan_bukti_pengesahan_sms_pdf",
+    "title": "Bukti_Pengesahan_SMS_FT_UGM_Laporan_PSTF1.pdf",
+    "id": "1coHcye9VLIPUO2Qb6nqgVqLnALr4S1g8",
+    "url": "https://drive.google.com/file/d/1coHcye9VLIPUO2Qb6nqgVqLnALr4S1g8/view",
+    "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/06_BUKTI_PENGESAHAN",
+    "group": "Serahan PSTF 1",
+    "note": "Informasi penandatanganan dokumen dari SMS FT UGM, PDF (LOG-174)",
+    "sha256_16": "437e8998acefb1d7"
+   },
+   {
+    "key": "serahan_logbook_berparaf_pdf",
+    "title": "Logbook_PSTF1_Kelompok1_Area1_DME.pdf",
+    "id": "1ApPbhjE7xYy88ESVvKa5ELunNwj6lsQy",
+    "url": "https://drive.google.com/file/d/1ApPbhjE7xYy88ESVvKa5ELunNwj6lsQy/view",
+    "folder": "02_PSTF1_SERAHAN_KELOMPOK1_AREA1/06_BUKTI_PENGESAHAN",
+    "group": "Serahan PSTF 1",
+    "note": "5 logbook berparaf Dosen Pembimbing (A4, urut anggota, sama dengan Laporan Gambar B.1-B.5) (LOG-174)",
+    "sha256_16": "54dbc338e94341f5"
+   },
+   {
     "key": "serahan_presentasi_pstf1_figcraft",
     "title": "Evaluasi_PSTF1_Kelompok1_Area1_DME.figcraft",
     "id": "1NI50rWT6eqGLEZJ2R0OxRfoL_wOiv7oN",

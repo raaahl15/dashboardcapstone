@@ -293,6 +293,21 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-174] 2026-12-24 WIB — Bukti pengesahan SMS FT UGM dan logbook berparaf untuk Google Form
+
+- Google Form meminta dua link Drive tambahan dengan akses "siapa saja yang memiliki link":
+  - bukti pengesahan selesai dari SMS FT UGM;
+  - logbook yang sudah ditandatangani Dosen Pembimbing.
+- PM mengirim screenshot dan PDF informasi penandatanganan dengan status Selesai: Dosen Pembimbing (paraf) 13.41, Kaprodi S1 Teknik Fisika (paraf) 15.14, Kadep DTNTF (tanda tangan) 16.16, 23 Des 2026.
+- Subfolder baru `02_PSTF1_SERAHAN_KELOMPOK1_AREA1/06_BUKTI_PENGESAHAN` (`1qBZepXKogTaifkmnf7p837Ba_ivpapOH`) berisi:
+  - `Bukti_Pengesahan_SMS_FT_UGM_Laporan_PSTF1.jpg` `1VQdV3Y0PNu1d5Ln_3_Yf9Pza60EKphsV`;
+  - `Bukti_Pengesahan_SMS_FT_UGM_Laporan_PSTF1.pdf` `1coHcye9VLIPUO2Qb6nqgVqLnALr4S1g8`;
+  - `Logbook_PSTF1_Kelompok1_Area1_DME.pdf` `1ApPbhjE7xYy88ESVvKa5ELunNwj6lsQy`: 5 halaman A4 dari scan `figures/ttd/logbook_*.jpg` LOG-170, urut anggota.
+- Akses mengikuti folder induk (siapa saja yang memiliki link, editor; LOG-173). Berkas tidak dimasukkan ke repo karena berisi data pribadi dan paraf.
+- Registry diperbarui. Catatan Matrix no. 20 (baris 28) diisi dengan link bukti.
+
+---
+
 ### [LOG-173] 2026-12-23 WIB — Akses folder serahan dibuka; tanggal logbook Heidi dikonfirmasi
 
 - Tanggal logbook Heidi yang berbeda dari anggota lain (catatan LOG-170) dikonfirmasi PM sudah benar. Tidak ada yang diubah.
