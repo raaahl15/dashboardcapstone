@@ -293,6 +293,15 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-175] 2026-12-26 WIB — Google Form pengumpulan PSTF 1 sudah dikirim
+
+- PM menyatakan Google Form pengumpulan PSTF 1 (G2, tenggat 25 Des 2026 pukul 23.59 WIB) sudah dikirim. Waktu kirim dan pengirimnya belum disebutkan.
+- Bukti: hanya keterangan PM. Tanda terima Google Form tidak ditemukan di dua Gmail PM (pencarian 26 Des 2026).
+- G2 belum dinyatakan lolos. Hasil evaluasi (Layak atau Revisi Mayor) masih ditunggu.
+- Tindak lanjut (usulan, menunggu PM): menurunkan akses folder serahan dari editor ke pembaca (risiko di LOG-173), pembagian bicara presentasi, dan mulai PSTF 2.
+
+---
+
 ### [LOG-174] 2026-12-24 WIB — Bukti pengesahan SMS FT UGM dan logbook berparaf untuk Google Form
 
 - Google Form meminta dua link Drive tambahan dengan akses "siapa saja yang memiliki link":
