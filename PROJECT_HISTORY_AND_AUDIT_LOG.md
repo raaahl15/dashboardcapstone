@@ -293,6 +293,20 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-177] 2026-12-26 WIB — Tiga kesalahan slide diperbaiki di FigCraft; unggahan ke Drive tertunda karena kuota penuh
+
+- PM menyetujui perbaikan tiga temuan LOG-176. Yang diubah di `Evaluasi_PSTF1_Kelompok1_Area1_DME.figcraft` hanya tiga teks:
+  - Slide 5: daur ulang S-114 "dari Area 2" menjadi "dari Area 3".
+  - Slide 6: "10.553 kg/jam ke T-101" menjadi "ke E-101".
+  - Slide 9: "PSV-101 di efluen" menjadi "PSV-101 di R-101".
+- PDF diekspor ulang (16 hlm) dan dibandingkan per halaman dengan PDF LOG-172 (render 72 dpi dan teks): hanya slide 5, 6, dan 9 yang berbeda, masing-masing satu baris; 13 slide lain identik.
+- sha256_16: PDF `9f1e91a87b71eebd`, .figcraft `a7ce101a593992ed`. Keduanya baru ada di komputer PM (gitignored).
+- **Belum selesai:** unggahan ke Drive 05_PRESENTASI ditolak karena kuota penyimpanan akun Drive PM penuh. Berkas LOG-172 di Drive (`1e1bdJ…`, `1NI50r…`) tidak dipindah atau diubah, jadi folder serahan masih berisi versi dengan tiga kesalahan itu. Registry, Matrix no. 16, dan daftar isi serahan juga belum diubah.
+- Temuan tambahan, belum diubah: slide 5 menulis "Batas lingkup tiap area disepakati lewat PRO-IC-DME-GEN-001". PRO hanya mengatur penomoran dokumen, dan statusnya masih draf untuk disepakati PM Area 1, 2, dan 3.
+- Deck HTML LOG-171 (`build_deck.py`, `slides/project/`) tidak diubah dan masih memuat teks lama.
+
+---
+
 ### [LOG-176] 2026-12-26 WIB — Akses folder serahan tetap editor; pembagian bicara evaluasi disetujui
 
 - Keputusan PM: akses link folder `02_PSTF1_SERAHAN_KELOMPOK1_AREA1` tetap editor (LOG-173 tidak berubah). Usul menurunkan ke pembaca di LOG-175 ditutup.

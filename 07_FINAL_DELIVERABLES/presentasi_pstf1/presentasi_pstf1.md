@@ -45,4 +45,8 @@ Nomor slide mengikuti versi serahan 16 slide (LOG-172).
 
 Di usulan LOG-171, slide keselamatan tertulis "Jonathan atau Altaf". Di sini dipilih Jonathan supaya slide 8–9 dibawakan satu orang.
 
-Riwayat: LOG-171, LOG-172, LOG-176.
+## Status versi (26 Des 2026, LOG-177)
+
+Teks slide 5, 6, dan 9 sudah diperbaiki di berkas lokal (.figcraft dan PDF). Salinan di Drive 05_PRESENTASI masih versi LOG-172 karena kuota Drive penuh. Deck HTML LOG-171 juga masih memuat teks lama di ketiga slide itu.
+
+Riwayat: LOG-171, LOG-172, LOG-176, LOG-177.
