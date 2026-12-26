@@ -14,7 +14,7 @@ reviewer: ""
 status: "Draft"
 review_evidence: ""
 google_ref: "https://drive.google.com/file/d/1e1bdJx6wSRpRxdyTWIeh8wGHjTYTgekG/view"
-last_updated: "2026-12-23"
+last_updated: "2026-12-26"
 tags: ["Presentasi", "FigCraft", "PSTF 1", "Evaluasi"]
 ---
 
@@ -28,4 +28,21 @@ Project FigCraft berisi 15 slide (1920×1080) dengan format yang sama dengan pro
 
 Ekspor statisnya ada di `slides/Evaluasi_PSTF1_Kelompok1_Area1_DME.html`. PDF-nya dicetak dari HTML itu dengan Chrome headless. Catatan pembicara ada di `<aside>` tiap slide; catatan ini tidak ikut ke ekspor.
 
-Riwayat: LOG-171, LOG-172.
+## Pembagian bicara (disetujui PM 26 Des 2026, LOG-176)
+
+Nomor slide mengikuti versi serahan 16 slide (LOG-172).
+
+| Slide | Isi | Pembicara |
+| :---: | :--- | :--- |
+| 1–3 | Sampul, agenda, ringkasan | Rahul |
+| 4–6 | Lingkup, BFD, PFD | Ihsaan |
+| 7 | Strategi kendali | Altaf |
+| 8–9 | Draf P&ID, keselamatan | Jonathan |
+| 10 | Dokumen terkendali | Rahul |
+| 11–13 | CAPEX I&C, kelayakan, sensitivitas | Heidi |
+| 14–15 | Kesimpulan, PSTF 2 | Rahul |
+| 16 | Tanya jawab | Semua anggota |
+
+Di usulan LOG-171, slide keselamatan tertulis "Jonathan atau Altaf". Di sini dipilih Jonathan supaya slide 8–9 dibawakan satu orang.
+
+Riwayat: LOG-171, LOG-172, LOG-176.

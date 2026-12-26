@@ -293,6 +293,19 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-176] 2026-12-26 WIB — Akses folder serahan tetap editor; pembagian bicara evaluasi disetujui
+
+- Keputusan PM: akses link folder `02_PSTF1_SERAHAN_KELOMPOK1_AREA1` tetap editor (LOG-173 tidak berubah). Usul menurunkan ke pembaca di LOG-175 ditutup.
+- PM menyetujui usulan pembagian bicara dari catatan slide LOG-171. Tabelnya, dengan nomor 16 slide versi LOG-172, ada di companion `07_FINAL_DELIVERABLES/presentasi_pstf1/presentasi_pstf1.md`: Rahul 1–3, 10, 14–15; Ihsaan 4–6; Altaf 7; Jonathan 8–9; Heidi 11–13; tanya jawab semua anggota.
+- Usulan untuk slide keselamatan semula "Jonathan atau Altaf". Dipilih Jonathan oleh Rakai supaya slide 8–9 dibawakan satu orang; PM bisa mengubahnya.
+- **Temuan di slide (belum diperbaiki, menunggu PM):**
+  - Slide 5 menulis daur ulang S-114 "dari Area 2". Yang benar dari Area 3 (BFD di slide yang sama; Laporan Bab 1 dan Bab 3).
+  - Slide 9 menulis PSV-101 "di efluen". Di P&ID Rev 1 dan IDX Rev 2, PSV-101 terpasang di R-101.
+  - Slide 6 menulis 10.553 kg/jam "ke T-101". Angka itu aliran S-103 yang keluar dari T-101; yang masuk 10.556,0 kg/jam (selisih 2,8 kg/jam, toleransi daur ulang DWSIM, Laporan Tabel 3.6).
+- Laporan dan dokumen terkendali tidak terpengaruh oleh temuan ini.
+
+---
+
 ### [LOG-175] 2026-12-26 WIB — Google Form pengumpulan PSTF 1 sudah dikirim
 
 - PM menyatakan Google Form pengumpulan PSTF 1 (G2, tenggat 25 Des 2026 pukul 23.59 WIB) sudah dikirim. Waktu kirim dan pengirimnya belum disebutkan.
