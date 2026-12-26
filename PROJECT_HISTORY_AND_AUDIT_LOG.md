@@ -293,6 +293,17 @@ Entri diurutkan dari yang **terbaru di atas**. Setiap entri mengikuti format BAB
 
 ---
 
+### [LOG-178] 2026-12-26 WIB — Rujukan batas lingkup di slide 5 diganti ke BFD Rev 1; berkas slide tetap lokal atas keputusan PM
+
+- Slide 5: "Batas lingkup tiap area disepakati lewat PRO-IC-DME-GEN-001" menjadi "Batas lingkup Area 1 sesuai BFD-IC-DME-REA-001 Rev 1" (disetujui PM; menutup temuan tambahan LOG-177). BFD Rev 1 menggambar garis "AREA 1 LIMIT".
+- PDF diekspor ulang (16 hlm) dan dibandingkan per halaman (render 72 dpi dan teks). Terhadap LOG-177 hanya satu baris di slide 5 yang berbeda. Terhadap versi Drive (LOG-172) hanya slide 5, 6, dan 9 yang berbeda.
+- sha256_16: PDF `876493557ed67a2c`, .figcraft `8518d7b85f4c74cf`.
+- **Keputusan PM: berkas slide disimpan di lokal dulu, jangan diunggah ke Drive.** Drive 05_PRESENTASI tetap berisi versi LOG-172, jadi registry, Matrix no. 16, dan daftar isi serahan tidak diubah.
+- **Belum selesai:** PM menyetujui Matrix no. 20 (Pengisian Google Form, tab `Daftar Dokumen` sel F28) ditandai selesai, tetapi penulisan lewat konektor Google Sheets ditolak dua kali ("Permission denied"). Akun PM adalah pemilik berkas dan `canEdit` bernilai true. Dugaan penyebabnya kuota Drive yang penuh (LOG-177); ini belum dipastikan. Sel F28 masih "Belum".
+- Deck HTML LOG-171 (`build_deck.py`, `slides/project/`) tidak diubah.
+
+---
+
 ### [LOG-177] 2026-12-26 WIB — Tiga kesalahan slide diperbaiki di FigCraft; unggahan ke Drive tertunda karena kuota penuh
 
 - PM menyetujui perbaikan tiga temuan LOG-176. Yang diubah di `Evaluasi_PSTF1_Kelompok1_Area1_DME.figcraft` hanya tiga teks:
